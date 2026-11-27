@@ -1,0 +1,3237 @@
+[
+  {
+    "id": 1,
+    "category": "Geometry",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given $n + 1$ vectors in $\\mathbb{R}^n$. Which of the following answers could be correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are linear independent."
+      },
+      {
+        "id": "B",
+        "text": "The angles between any pair of them could be the same."
+      },
+      {
+        "id": "C",
+        "text": "They form a basis."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Any n + 1 vectors in an n-dimensional space are dependent.",
+      "B": "A regular simplex gives n + 1 vectors with equal pairwise angles.",
+      "C": "A basis of R^n has n vectors, not n + 1."
+    }
+  },
+  {
+    "id": 2,
+    "category": "Geometry",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given a triangle $ABC$, $M$ is the point that minimizes the quantity $MA^2 + MB^2 + MC^2$. What could be the position of $M$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The centroid of $ABC$."
+      },
+      {
+        "id": "B",
+        "text": "The intersection of 3 altitudes of $ABC$."
+      },
+      {
+        "id": "C",
+        "text": "The center of inner circle of $ABC$."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "The sum of squared distances is minimized at the mean of the vertices: the centroid.",
+      "B": "The orthocenter is not generally the mean of the vertices.",
+      "C": "The incenter does not generally minimize this sum of squared distances."
+    }
+  },
+  {
+    "id": 3,
+    "category": "Geometry",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "In this question, a rotation means a rotation around the origin, a reflection means a reflection through a line containing the origin. Which of the following statement is wrong?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the plane, the product of a rotation and a rotation is another rotation."
+      },
+      {
+        "id": "B",
+        "text": "In the plane, the product of a rotation and a reflection is another rotation."
+      },
+      {
+        "id": "C",
+        "text": "In the plane, the product of a reflection and a reflection is another rotation."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Two rotations about the origin compose to another rotation.",
+      "B": "Rotation composed with reflection reverses orientation, so the result is a reflection.",
+      "C": "Two reflections preserve orientation and compose to a rotation (possibly identity)."
+    }
+  },
+  {
+    "id": 4,
+    "category": "Analysis",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "What is the Taylor expansion of $(e^x - 1)/x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + \\frac{1}{2}x + \\frac{1}{6}x^2 + \\cdots$"
+      },
+      {
+        "id": "B",
+        "text": "$1 + x + x^2 + x^3 + \\cdots$"
+      },
+      {
+        "id": "C",
+        "text": "$1 + 2x + 3x^2 + 4x^3 + \\cdots$"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "Dividing e^x - 1 by x gives 1 + x/2! + x²/3! + … .",
+      "B": "These are geometric-series coefficients, not the exponential Taylor coefficients.",
+      "C": "The Taylor coefficients are reciprocal factorials, not increasing integers."
+    }
+  },
+  {
+    "id": 5,
+    "category": "Analysis",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $f(x, y) = xy/(x^2 + y^2)$ when $(x, y) \\ne (0, 0)$, and $f(x, y) = c$ when $(x, y) = (0, 0)$. Which of the following statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f$ is continuous everywhere with suitable value of $c$."
+      },
+      {
+        "id": "B",
+        "text": "$f$ is differentiable everywhere."
+      },
+      {
+        "id": "C",
+        "text": "$f$ is not continuous at $(0, 0)$ for any value of $c$."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Along y=x the limit is 1/2; along y=-x it is -1/2.",
+      "B": "Differentiability implies continuity, which fails at the origin.",
+      "C": "The path limits differ, so no choice of c makes f continuous."
+    }
+  },
+  {
+    "id": 6,
+    "category": "Analysis",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Which of the following sequence converge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + x + x^2 + x^3 + \\cdots$"
+      },
+      {
+        "id": "B",
+        "text": "$1 + \\frac{x}{1^2} + \\frac{x^2}{2^2} + \\frac{x^3}{3^2} + \\cdots$"
+      },
+      {
+        "id": "C",
+        "text": "$1 + \\frac{x}{1} + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$"
+      }
+    ],
+    "correctAnswers": [],
+    "explanations": {
+      "A": "This geometric series converges only for |x| < 1; x is unspecified.",
+      "B": "This power series converges at x=1, but the missing x condition prevents a unique answer.",
+      "C": "This series converges for some x and diverges for others; x is unspecified."
+    },
+    "reviewNote": "The question does not specify the value or range of x, so convergence cannot be uniquely selected. At x = 1 only B converges; for |x| < 1 all three converge."
+  },
+  {
+    "id": 7,
+    "category": "Analysis",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given the curve $f(t) = t^3 + 2t = x$ and $g(t) = t^2 + t = y$. If we write $y$ as a function $h(x)$, what is the derivative of $h$ at $x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "At t=0, dy/dt=1 and dx/dt=2, so the derivative is not 2.",
+      "B": "The parametric derivative at zero is 1/2, not 1.",
+      "C": "h'(0)=(dy/dt)/(dx/dt)=1/2 at t=0."
+    }
+  },
+  {
+    "id": 8,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $P(x)$, $Q(x)$, $R(x)$ be polynomials of degree at most 2. Which, if any, of the following two conditions is sufficient for the conclusion that the polynomials are linearly dependent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At 1 each of the polynomials has the value 0."
+      },
+      {
+        "id": "B",
+        "text": "At 0 each of the polynomials has the value 1."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "Polynomials of degree at most 2 vanishing at 1 form a 2D subspace; three are dependent.",
+      "B": "The polynomials 1, 1+x, and 1+x² all equal 1 at zero and are independent."
+    }
+  },
+  {
+    "id": 9,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given the system of equations\n\n$$\n\\begin{aligned}\nx + 2y + 3z &= 2 \\\\\nx - y - z &= 1 \\\\\n-x + 4y + 5z &= 0\n\\end{aligned}\n$$\n\nThe solution of the above system of equations forms",
+    "options": [
+      {
+        "id": "A",
+        "text": "A line."
+      },
+      {
+        "id": "B",
+        "text": "Nothing."
+      },
+      {
+        "id": "C",
+        "text": "A point."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "The third equation equals the first minus twice the second, leaving two independent constraints in three variables: a line of solutions.",
+      "B": "The equations are consistent; the third is dependent on the first two.",
+      "C": "Two independent equations in three variables leave a one-dimensional solution set."
+    }
+  },
+  {
+    "id": 10,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $A$ be a $3 \\times 3$ matrix with eigenvalues 1, 2, 3. What is the determinant of matrix $A + I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "48"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "The shifted eigenvalues are 2, 3, and 4, whose product is not 6.",
+      "B": "det(A+I)=(1+1)(2+1)(3+1)=24.",
+      "C": "The product of the shifted eigenvalues is 24, not 48."
+    }
+  },
+  {
+    "id": 11,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $A$ and $B$ be two square matrices of size $3 \\times 3$. Which of the following statement is incorrect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\operatorname{trace}(AB) = \\operatorname{trace}(BA)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\operatorname{trace}(AB) = \\operatorname{trace}(A)\\operatorname{trace}(B)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\operatorname{trace}(ABA) = \\operatorname{trace}(A^2B)$"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Trace is cyclic: tr(AB)=tr(BA).",
+      "B": "In general tr(AB) is not tr(A)tr(B).",
+      "C": "Cyclicity gives tr(ABA)=tr(AAB)=tr(A²B)."
+    }
+  },
+  {
+    "id": 12,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $A$ be a $3 \\times 3$ matrix such that $A^3 = 0$. Which of the following statement could be correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\operatorname{rank}(A) = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\operatorname{rank}(A) = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\operatorname{rank}(A) = 4$"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "A nilpotent 3×3 matrix can have rank 1, e.g. one size-2 nilpotent block plus zero.",
+      "B": "Rank 3 means invertible, which is incompatible with A³=0.",
+      "C": "A 3×3 matrix cannot have rank 4."
+    }
+  },
+  {
+    "id": 13,
+    "category": "Linear Algebra",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $M$, $N$, $P$ be linear subspaces of vector space $V$. Which of the following statement is always correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$M \\cap N \\cap P$ is a linear subspace."
+      },
+      {
+        "id": "B",
+        "text": "$M \\cap N \\cup P$ is a linear subspace."
+      },
+      {
+        "id": "C",
+        "text": "$M \\cup N \\cup P$ is a linear subspace."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "The intersection of any collection of subspaces is a subspace.",
+      "B": "A union of subspaces is not generally a subspace.",
+      "C": "A union is only a subspace in special cases, such as nested subspaces."
+    }
+  },
+  {
+    "id": 14,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given distribution functions $f(x)$ and $g(x)$, which of the following is a distribution function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)g(x)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\int_z f(x - z)g(z)\\,dz$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) + g(x)$"
+      }
+    ],
+    "correctAnswers": [],
+    "explanations": {
+      "A": "The product of two CDFs is not generally a CDF of a stated random variable.",
+      "B": "Convolution gives the density of a sum when f and g are densities; with CDFs this integral is not written correctly.",
+      "C": "The sum of two CDFs can exceed 1, so it is not generally a CDF."
+    },
+    "reviewNote": "The prompt calls f and g distribution functions, but option B is a convolution formula requiring densities (or an integral with respect to a distribution measure). The intended answer depends on a missing assumption."
+  },
+  {
+    "id": 15,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $X$ be a random variable with normal distribution $N(\\mu, \\sigma^2)$. Which of the following statement is always correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When $\\sigma \\to 0$, the distribution of $X$ concentrates around 0."
+      },
+      {
+        "id": "B",
+        "text": "When $\\sigma$ is very large, the distribution of $X$ is close to uniform."
+      }
+    ],
+    "correctAnswers": [],
+    "explanations": {
+      "A": "The distribution concentrates at μ as σ→0; μ is not specified to be zero.",
+      "B": "Increasing σ spreads a normal distribution; it does not make it uniform."
+    },
+    "reviewNote": "Neither option is always correct as written. As σ→0, N(μ,σ²) concentrates around μ, not necessarily zero; a normal distribution with large σ does not become uniform."
+  },
+  {
+    "id": 16,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $X$ and $Y$ be two independent identically distributed random variables with variance 1 and mean 0. What is the variance of $X - Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "The difference is not constant; independent variables have additive variance here.",
+      "B": "Var(X-Y)=Var(X)+Var(Y)=2, not 1.",
+      "C": "Independence gives Var(X-Y)=1+1=2."
+    }
+  },
+  {
+    "id": 17,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $X$ and $Y$ be two independent identically distributed random variables following the standard normal distribution. Which of the following statement is wrong?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X + Y$ and $X - Y$ have the same distribution."
+      },
+      {
+        "id": "B",
+        "text": "$X + Y$ and $X - Y$ are independent."
+      },
+      {
+        "id": "C",
+        "text": "$X + Y$ and $X - Y$ are dependent."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "X+Y and X-Y have the same normal distribution by symmetry of Y.",
+      "B": "The pair is jointly normal with zero covariance, hence independent.",
+      "C": "This says dependent, but jointly normal variables with zero covariance are independent."
+    }
+  },
+  {
+    "id": 18,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given Cauchy distribution, Gauss distribution and Poisson distribution, which distribution has the lightest tail?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gaussian."
+      },
+      {
+        "id": "B",
+        "text": "Poisson."
+      },
+      {
+        "id": "C",
+        "text": "Cauchy."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "Gaussian tails decay faster asymptotically than Poisson tails; both are lighter than Cauchy.",
+      "B": "Poisson tails are light but decay more slowly than Gaussian tails asymptotically.",
+      "C": "Cauchy has a polynomial, heavy tail."
+    }
+  },
+  {
+    "id": 19,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "According to the Central Limit Theorem (CLT), the distribution of the sample mean of a large number of independent and identically distributed (i.i.d.) random variables with finite variance will approach which distribution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Student's t-distribution."
+      },
+      {
+        "id": "B",
+        "text": "Poisson distribution."
+      },
+      {
+        "id": "C",
+        "text": "Normal distribution."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Student's t is not the general limit stated by the CLT.",
+      "B": "Poisson is not the general large-sample limit for the sample mean.",
+      "C": "After centering and scaling, the sample mean approaches a normal distribution under CLT assumptions."
+    }
+  },
+  {
+    "id": 20,
+    "category": "Probability and Statistics",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Let $X$ be a random variable and $F(x)$ be its corresponding cumulative distribution function. Which of the following could be $F(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$F(x)$ is\n- $0$ for $x \\le 0$\n- $x$ for $0 \\le x \\le \\frac{1}{2}$\n- $\\frac{1}{2}x + \\frac{1}{2}$ for $\\frac{1}{2} < x \\le 1$\n- $1$ for $x \\ge 1$"
+      },
+      {
+        "id": "B",
+        "text": "$F(x) = x^2$."
+      },
+      {
+        "id": "C",
+        "text": "$F(x)$ is\n- $0$ for $x \\le 0$\n- $x$ for $0 \\le x < \\frac{1}{2}$\n- $\\frac{1}{2}x + \\frac{1}{2}$ for $\\frac{1}{2} \\le x \\le 1$\n- $1$ for $x \\ge 1$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "At x=1/2 the value is 1/2 but its right limit is 3/4, violating right-continuity.",
+      "B": "x² decreases for negative x and exceeds 1 for x>1, so it is not a CDF on R.",
+      "C": "This function is nondecreasing, right-continuous, and has limits 0 and 1."
+    }
+  },
+  {
+    "id": 21,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "You train a sequence of models with increasing complexity (e.g., polynomial degree, neural network width, tree depth). As complexity increases, you observe\n\n- Training error decreases monotonically.\n- Validation/test error first decreases, then increases.\n\nWhich statement best explains this behavior in terms of bias–variance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bias increases and variance decreases as complexity increases, causing test error to increase."
+      },
+      {
+        "id": "B",
+        "text": "Both bias and variance decrease as complexity increases, so test error should always decrease."
+      },
+      {
+        "id": "C",
+        "text": "Bias decreases and variance increases as complexity increases. Test error is minimized at an intermediate complexity where the bias–variance balance is best."
+      },
+      {
+        "id": "D",
+        "text": "Bias and variance are properties only of the dataset, not of the learning algorithm/model, so they do not change with complexity."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Increasing complexity typically lowers bias and raises variance, not the reverse.",
+      "B": "Variance does not generally decrease with complexity, and test error need not always fall.",
+      "C": "Bias tends to decrease while variance increases, producing a best balance at intermediate complexity.",
+      "D": "Bias and variance depend on the model and learning procedure as well as the data."
+    }
+  },
+  {
+    "id": 22,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "In logistic regression, the model is $\\Pr(Y = 1 \\mid x) = \\sigma(w^\\top x + b)$, with $\\sigma(t) = 1/(1 + e^{-t})$. Suppose you classify using the rule $\\hat{y}(x) = \\mathbf{1}[\\Pr(Y = 1 \\mid x) \\ge 0.5]$. Which statement is most correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The decision boundary is quadratic in $x$ because $\\sigma(\\cdot)$ is nonlinear."
+      },
+      {
+        "id": "B",
+        "text": "The decision boundary is the hyperplane $w^\\top x + b = 0$, equivalently $\\log\\bigl(p/(1-p)\\bigr) = 0$."
+      },
+      {
+        "id": "C",
+        "text": "The decision boundary depends on class priors only. It is independent of $w$ and $b$."
+      },
+      {
+        "id": "D",
+        "text": "The decision boundary is $w^\\top x + b = 0.5$ because the threshold is 0.5."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "The sigmoid is nonlinear, but threshold 0.5 gives a linear boundary in x.",
+      "B": "σ(t)=0.5 exactly when t=0, so the boundary is wᵀx+b=0.",
+      "C": "The boundary depends on w and b, not only on class priors.",
+      "D": "A probability threshold of 0.5 maps to logit 0, not 0.5."
+    }
+  },
+  {
+    "id": 23,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "In a VAE with a highly expressive decoder (e.g., autoregressive), posterior collapse can occur, with $q_\\phi(z \\mid x) \\approx p(z)$ regardless of $x$. Which explanation is most theoretically accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collapse happens only because the reparameterization trick introduces bias in gradients."
+      },
+      {
+        "id": "B",
+        "text": "Collapse reflects a local optimum where the model can maximize the reconstruction term without using $z$, making $\\operatorname{KL}(q(z \\mid x) \\mathbin\\Vert p(z))$ small."
+      },
+      {
+        "id": "C",
+        "text": "Collapse is impossible if the prior is standard normal."
+      },
+      {
+        "id": "D",
+        "text": "Collapse is equivalent to mode collapse in GANs."
+      },
+      {
+        "id": "E",
+        "text": "Collapse implies $\\log p_\\theta(x)$ is minimized."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Posterior collapse is not explained only by bias in reparameterization gradients.",
+      "B": "An expressive decoder can reconstruct x without z, allowing the posterior to match the prior and KL to shrink.",
+      "C": "Collapse can occur with a standard normal prior.",
+      "D": "VAE posterior collapse and GAN mode collapse are distinct failure modes.",
+      "E": "Collapse does not imply the marginal log-likelihood is minimized."
+    }
+  },
+  {
+    "id": 24,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given the standard setup of Softmax Attention\n\n- Queries $Q \\in \\mathbb{R}^{n \\times d_k}$, keys $K \\in \\mathbb{R}^{m \\times d_k}$, and values $V \\in \\mathbb{R}^{m \\times d_v}$.\n- Logits $S = QK^\\top/\\sqrt{d_k}$.\n- Attention weights $A = \\operatorname{softmax}(S)$ row-wise (each query row sums to 1).\n- Output $O = AV$.\n\nFor a fixed query row $s \\in \\mathbb{R}^m$, define $a = \\operatorname{softmax}(s)$. Which transformation leaves $a$ unchanged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$s \\mapsto s + c\\mathbf{1}$ for any scalar $c$."
+      },
+      {
+        "id": "B",
+        "text": "$s \\mapsto cs$ for any scalar $c > 0$."
+      },
+      {
+        "id": "C",
+        "text": "$s \\mapsto s + u$ for any vector $u$."
+      },
+      {
+        "id": "D",
+        "text": "$s \\mapsto s - \\lVert s\\rVert_2\\mathbf{1}$ only if $\\lVert s\\rVert_2 = 1$."
+      }
+    ],
+    "correctAnswers": [],
+    "explanations": {
+      "A": "Adding the same scalar to every logit leaves softmax unchanged.",
+      "B": "Scaling logits changes their relative sharpness and generally changes softmax.",
+      "C": "Adding different values by coordinate changes relative logits.",
+      "D": "Subtracting ||s||₂ from every coordinate is also a constant shift, so it leaves softmax unchanged for any s—not only when ||s||₂=1."
+    },
+    "reviewNote": "Both A and D describe constant shifts of every logit, which leave softmax unchanged. D's “only if” wording is therefore false as a uniqueness claim; this single-answer question needs revision."
+  },
+  {
+    "id": 25,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given the standard setup of Softmax Attention\n\n- Queries $Q \\in \\mathbb{R}^{n \\times d_k}$, keys $K \\in \\mathbb{R}^{m \\times d_k}$, and values $V \\in \\mathbb{R}^{m \\times d_v}$.\n- Logits $S = QK^\\top/\\sqrt{d_k}$.\n- Attention weights $A = \\operatorname{softmax}(S)$ row-wise (each query row sums to 1).\n- Output $O = AV$.\n\nSuppose during training you compute $A = \\operatorname{softmax}(\\operatorname{stopgrad}(S))$, then $O = AV$. What changes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gradients to $V$ are zero, but $Q$, $K$ still train."
+      },
+      {
+        "id": "B",
+        "text": "Gradients to $Q$, $K$ are zero (through attention), but $V$ can still receive gradients."
+      },
+      {
+        "id": "C",
+        "text": "Gradients to everything are zero."
+      },
+      {
+        "id": "D",
+        "text": "Only the bias terms in $Q$, $K$ get gradients."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "stopgrad blocks Q/K gradients through S; V still receives gradients through AV.",
+      "B": "Detached attention blocks gradients to Q,K through this path while V remains trainable.",
+      "C": "The output still depends on V, so not all gradients vanish.",
+      "D": "The stop-gradient blocks the Q/K attention path, not only their biases."
+    }
+  },
+  {
+    "id": 26,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "How can you prevent a clustering algorithm from getting stuck in bad local optima?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Set the same seed value for each run."
+      },
+      {
+        "id": "B",
+        "text": "Reshuffle the training data randomly."
+      },
+      {
+        "id": "C",
+        "text": "Use multiple random initializations."
+      },
+      {
+        "id": "D",
+        "text": "None of these."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "The same seed repeats the same starting point rather than exploring alternatives.",
+      "B": "Shuffling data alone does not reliably escape a clustering objective's local optimum.",
+      "C": "Multiple random initializations explore alternative basins; choose the best objective.",
+      "D": "Multiple initializations are a standard strategy, so this is not the best answer."
+    }
+  },
+  {
+    "id": 27,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Suppose we train a hard-margin linear SVM on $n > 100$ data points in $\\mathbb{R}^2$, yielding a hyperplane with exactly 2 support vectors. If we add one more data point and retrain the classifier, what is the maximum possible number of support vectors for the new hyperplane (assuming the $n + 1$ points are linearly separable)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$n$"
+      },
+      {
+        "id": "D",
+        "text": "$n + 1$"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanations": {
+      "A": "Adding a point can change the optimal margin, so the count need not remain two.",
+      "B": "There is no universal upper bound of three support vectors in 2D.",
+      "C": "The maximum cannot exceed the total number of training points.",
+      "D": "All n+1 separable points can lie on the margin in a degenerate configuration."
+    }
+  },
+  {
+    "id": 28,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "You study test error as model size increases in modern settings (deep nets, kernel methods). Consider overparameterization and the interpolation regime. Which statements are correct (select all that apply)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The classical U-shaped bias–variance intuition can fail in modern overparameterized models. Test error may decrease again after the interpolation threshold (“double descent”)."
+      },
+      {
+        "id": "B",
+        "text": "In linear regression with more parameters than samples ($p > n$), there are infinitely many interpolating solutions. Gradient descent initialized at zero (or small norm) converges to the minimum Euclidean norm interpolating solution (under standard settings)."
+      },
+      {
+        "id": "C",
+        "text": "Overparameterization necessarily causes severe overfitting. Hence test error must increase monotonically once $p$ exceeds $n$."
+      },
+      {
+        "id": "D",
+        "text": "Early stopping can improve generalization in overparameterized models by limiting the growth of certain components of the solution (acting like implicit regularization)."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "Double descent allows test error to decrease again beyond interpolation.",
+      "B": "For full-row-rank designs with p>n, interpolators are non-unique and zero-start gradient descent selects the minimum-norm one.",
+      "C": "Overparameterization does not force monotonically increasing test error.",
+      "D": "Early stopping can act as implicit regularization by limiting parameter growth."
+    }
+  },
+  {
+    "id": 29,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "You are evaluating a GAN using FID computed in Inception feature space. Which statements about FID vs. mode collapse are correct (select all that apply)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A model can have a reasonably low FID while still exhibiting mode collapse, because FID mainly reflects similarity of first and second moments in a feature embedding and may not fully capture coverage."
+      },
+      {
+        "id": "B",
+        "text": "If mode collapse occurs, FID is guaranteed to increase sharply because collapsing to fewer modes always reduces covariance, which FID always penalizes strongly."
+      },
+      {
+        "id": "C",
+        "text": "Reporting FID alone is insufficient to diagnose mode collapse. Complementary metrics (e.g., precision/recall for generative models, coverage measures) or qualitative checks are often needed."
+      },
+      {
+        "id": "D",
+        "text": "A generator that memorizes a subset of training images can achieve a low training-set FID, so evaluating FID on a held-out real set is more informative for generalization and may reveal collapse/memorization."
+      },
+      {
+        "id": "E",
+        "text": "If two models have identical FID, then they have identical diversity/coverage of the data distribution."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanations": {
+      "A": "FID compares feature-space Gaussian statistics and can miss some coverage failures.",
+      "B": "Mode collapse does not guarantee a sharp FID increase in every setting.",
+      "C": "FID alone cannot diagnose all diversity or coverage problems.",
+      "D": "Held-out evaluation is more informative about generalization than a potentially memorized training set.",
+      "E": "Equal FID does not imply equal diversity, coverage, or distributions."
+    }
+  },
+  {
+    "id": 30,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "You run gradient descent for 15 iterations with learning rate $a = 0.3$ and compute the objective value $J(\\theta)$ after each iteration. You find that the value of $J(\\theta)$ decreases quickly and then levels off. Based on this, which of the following conclusions seems most plausible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rather than using the current value of $a$, use a larger value of $a$ (say $a = 1.0$)."
+      },
+      {
+        "id": "B",
+        "text": "Rather than using the current value of $a$, use a smaller value of $a$ (say $a = 0.1$)."
+      },
+      {
+        "id": "C",
+        "text": "$a = 0.3$ is an effective choice of learning rate."
+      },
+      {
+        "id": "D",
+        "text": "None of these."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "A larger rate is not justified by a stable decrease and could cause divergence.",
+      "B": "A smaller rate would often slow progress; the observation does not show it is needed.",
+      "C": "Fast decrease followed by a plateau is consistent with an effective rate approaching convergence.",
+      "D": "The observed trend does support a plausible conclusion about the current rate."
+    }
+  },
+  {
+    "id": 31,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "multiple",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Which of the following techniques can be used to reduce the number of steps in diffusion models?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Progressive Distillation."
+      },
+      {
+        "id": "B",
+        "text": "Consistency Distillation."
+      },
+      {
+        "id": "C",
+        "text": "Score Distillation."
+      },
+      {
+        "id": "D",
+        "text": "Knowledge Distillation."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "Progressive distillation trains a student to replace multiple teacher denoising steps with fewer.",
+      "B": "Consistency distillation enables few-step generation by enforcing consistent outputs across noise levels.",
+      "C": "Score distillation uses a diffusion prior for optimization; it is not itself a sampling-step reduction method.",
+      "D": "Knowledge distillation can transfer a many-step teacher's behavior to a few-step student."
+    }
+  },
+  {
+    "id": 32,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "multiple",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Which ones below are NOT components of a text-to-image diffusion model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VAE Encoder."
+      },
+      {
+        "id": "B",
+        "text": "VAE Decoder."
+      },
+      {
+        "id": "C",
+        "text": "Text Encoder."
+      },
+      {
+        "id": "D",
+        "text": "Camera Encoding."
+      },
+      {
+        "id": "E",
+        "text": "Denoising network."
+      },
+      {
+        "id": "F",
+        "text": "Discriminator."
+      }
+    ],
+    "correctAnswers": [
+      "D",
+      "F"
+    ],
+    "explanations": {
+      "A": "A VAE encoder is commonly used to map images into latent space.",
+      "B": "A VAE decoder maps generated latents back to image space.",
+      "C": "A text encoder provides prompt conditioning.",
+      "D": "Camera encoding is not a standard required component of general text-to-image diffusion.",
+      "E": "The denoising network is central to the diffusion process.",
+      "F": "A discriminator is not required in the standard diffusion pipeline."
+    }
+  },
+  {
+    "id": 33,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given an image $A$ for background content and an image $B$ for the foreground object with mask $M$. Write the formula to compute the blended image.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A + B$"
+      },
+      {
+        "id": "B",
+        "text": "$A + B \\ast M$"
+      },
+      {
+        "id": "C",
+        "text": "$A \\ast (1 - M) + B \\ast M$"
+      },
+      {
+        "id": "D",
+        "text": "$A \\ast M + B \\ast (1 - M)$"
+      },
+      {
+        "id": "E",
+        "text": "$(A + B) \\ast M$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Direct addition ignores the mask and does not produce a proper blend.",
+      "B": "This leaves the entire background under the masked foreground.",
+      "C": "The mask selects B's foreground and 1-M retains A's background.",
+      "D": "This reverses the roles of the foreground and background masks.",
+      "E": "Masking the sum removes background outside the foreground mask."
+    }
+  },
+  {
+    "id": 34,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given an image with resolution $512 \\times 512$. We divide it into overlapping patches with the patch size 128. The overlapping region on each side takes at least 50% of the patch area. Compute the minimum number of patches needed.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 \\times 5$"
+      },
+      {
+        "id": "B",
+        "text": "$6 \\times 6$"
+      },
+      {
+        "id": "C",
+        "text": "$7 \\times 7$"
+      },
+      {
+        "id": "D",
+        "text": "$8 \\times 8$"
+      },
+      {
+        "id": "E",
+        "text": "$10 \\times 10$"
+      },
+      {
+        "id": "F",
+        "text": "$12 \\times 12$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Five patches would require strides too large to maintain 50% overlap.",
+      "B": "Six patches cannot cover a 512 side with 128 patches and stride at most 64.",
+      "C": "With stride 64, starts 0,64,…,384 cover the side: 7 patches.",
+      "D": "Eight patches work but are not the minimum under 50% overlap.",
+      "E": "Ten patches exceed the minimum.",
+      "F": "Twelve patches exceed the minimum."
+    }
+  },
+  {
+    "id": 35,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given a Diffusion Transformer (DiT) model. When scaling the output resolution from $512 \\times 512$ to $1024 \\times 1024$, how much does the computation cost in self-attention layers increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stay the same."
+      },
+      {
+        "id": "B",
+        "text": "2 times."
+      },
+      {
+        "id": "C",
+        "text": "4 times."
+      },
+      {
+        "id": "D",
+        "text": "8 times."
+      },
+      {
+        "id": "E",
+        "text": "16 times."
+      }
+    ],
+    "correctAnswers": [
+      "E"
+    ],
+    "explanations": {
+      "A": "Doubling both image dimensions quadruples the number of tokens.",
+      "B": "Self-attention cost is not merely linear in the token count.",
+      "C": "Four times as many tokens means about sixteen times the pairwise attention work.",
+      "D": "The attention cost scales quadratically, not eightfold.",
+      "E": "Token count grows 4× and quadratic attention costs 4²=16×."
+    }
+  },
+  {
+    "id": 36,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Four exact point correspondences between two images are available, and all four observed scene points lie on the same physical plane. No three source points are collinear. Which statement is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The correspondences uniquely determine a fundamental matrix."
+      },
+      {
+        "id": "B",
+        "text": "They are sufficient to determine a planar homography up to scale."
+      },
+      {
+        "id": "C",
+        "text": "They determine the relative rotation and translation uniquely without calibration."
+      },
+      {
+        "id": "D",
+        "text": "They are insufficient because a homography has nine matrix entries."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Planar correspondences create degeneracy for uniquely estimating a fundamental matrix.",
+      "B": "Four non-collinear correspondences provide enough constraints for a homography up to scale.",
+      "C": "Unique pose recovery requires calibration and can still have ambiguities.",
+      "D": "A homography has eight independent degrees of freedom after scale."
+    }
+  },
+  {
+    "id": 37,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "For corresponding image points $x$ and $x'$, which expression is the epipolar constraint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x')^\\top F x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$F x' = x$"
+      },
+      {
+        "id": "C",
+        "text": "$x^\\top F x = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$(x')^\\top F^\\top x = 1$"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "The epipolar constraint is (x')ᵀFx=0 for corresponding homogeneous points.",
+      "B": "F maps a point to an epipolar line, not directly to its matching point.",
+      "C": "The constraint must involve both x and x'.",
+      "D": "The epipolar constraint equals zero and has the stated orientation (x')ᵀFx."
+    }
+  },
+  {
+    "id": 38,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Given a simple CNN with 5 Conv2D layers, each has kernel size $5 \\times 5$, dilation 2, and stride 1. Compute the receptive field of the neurons in the last layer.",
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "29"
+      },
+      {
+        "id": "C",
+        "text": "37"
+      },
+      {
+        "id": "D",
+        "text": "41"
+      },
+      {
+        "id": "E",
+        "text": "80"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanations": {
+      "A": "This omits the initial pixel or the full dilated kernel contribution.",
+      "B": "Dilation 2 makes the effective kernel width 9, adding 8 per layer.",
+      "C": "Five layers add 5×8=40 to the initial receptive field of 1.",
+      "D": "1 + 5×((1+(5-1)×2)-1) = 41.",
+      "E": "The receptive field grows by 8 per layer, not 16."
+    }
+  },
+  {
+    "id": 39,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "A 25-step diffusion model can generate 1 image per second. After reducing its number of steps to 5, it can generate 4 images per second.\n\nIf we reduce the number of diffusion steps to 1, how many images can the model generate in a second?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      },
+      {
+        "id": "E",
+        "text": "16"
+      },
+      {
+        "id": "F",
+        "text": "20"
+      },
+      {
+        "id": "G",
+        "text": "25"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "The two measurements imply a 1-step time of 0.1 seconds, not this slower rate.",
+      "B": "This assumes zero fixed overhead, contradicted by the observed 5-step throughput.",
+      "C": "Fitting time = fixed overhead + per-step cost gives 0.1 seconds at one step: 10 images/s.",
+      "D": "This is faster than the fixed-overhead model implied by both measurements.",
+      "E": "This assumes perfect inverse scaling and ignores fixed overhead.",
+      "F": "This extrapolates from 25 steps and ignores the 5-step measurement.",
+      "G": "The 25 images/s estimate would require one step to take 0.04 seconds, inconsistent with both data points."
+    }
+  },
+  {
+    "id": 40,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Suppose four distinct planar point correspondences are used to estimate a homography. In the first image, all four source points lie on a single line. Their corresponding points in the second image are also collinear.\n\nWhich statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The homography is uniquely determined because four correspondences always provide eight equations."
+      },
+      {
+        "id": "B",
+        "text": "The homography is uniquely determined if the four points have different coordinates along the line."
+      },
+      {
+        "id": "C",
+        "text": "The homography is not uniquely determined because the configuration does not constrain the mapping away from that line."
+      },
+      {
+        "id": "D",
+        "text": "No homography can map four collinear points to four collinear points."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Collinearity makes the correspondence constraints dependent, so four points do not uniquely fix the homography.",
+      "B": "Different positions on the same line still leave the mapping away from it unconstrained.",
+      "C": "The points constrain the transformation only on that line, so the 2D homography is not unique.",
+      "D": "A homography can map a line to another line; the problem is non-uniqueness."
+    }
+  },
+  {
+    "id": 41,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "multiple",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Which training objective is associated with the original BERT model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Next-token prediction."
+      },
+      {
+        "id": "B",
+        "text": "Masked token prediction."
+      },
+      {
+        "id": "C",
+        "text": "Next sentence prediction."
+      },
+      {
+        "id": "D",
+        "text": "Probabilistic Context-Free Grammar (PCFG) prediction."
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "explanations": {
+      "A": "Next-token prediction is associated with autoregressive models, not original BERT pretraining.",
+      "B": "Masked language modeling predicts selected masked tokens from context.",
+      "C": "Next sentence prediction was also part of original BERT pretraining.",
+      "D": "PCFG prediction was not an original BERT objective."
+    }
+  },
+  {
+    "id": 42,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "What is the main benefit of subword tokenization methods such as BPE or WordPiece?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminating the need for embeddings."
+      },
+      {
+        "id": "B",
+        "text": "They allow models to handle rare or unseen words more effectively."
+      },
+      {
+        "id": "C",
+        "text": "They guarantee perfect grammatical parsing."
+      },
+      {
+        "id": "D",
+        "text": "They reduce sequence length in every case."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Subword tokenization still uses embeddings for token units.",
+      "B": "Rare words can be represented as combinations of common subword pieces.",
+      "C": "Tokenization does not guarantee grammatical parsing.",
+      "D": "Subword tokenization can increase sequence length in some cases."
+    }
+  },
+  {
+    "id": 43,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Which statement about label smoothing is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It typically improves top-1 accuracy by making decision boundaries sharper near frequent classes."
+      },
+      {
+        "id": "B",
+        "text": "It discourages overconfident distributions, which can improve calibration even when likelihood is affected."
+      },
+      {
+        "id": "C",
+        "text": "It acts mainly as a data-augmentation technique by injecting class ambiguity into the labels."
+      },
+      {
+        "id": "D",
+        "text": "It is most useful when the target taxonomy has hierarchical relations between classes."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Label smoothing softens targets; it does not generally sharpen boundaries around frequent classes.",
+      "B": "Softer targets discourage overconfidence and can improve calibration, though likelihood can be affected.",
+      "C": "It modifies training targets, not input examples, so it is not primarily data augmentation.",
+      "D": "It does not require a hierarchical taxonomy."
+    }
+  },
+  {
+    "id": 44,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "What is the main limitation introduced by truncated backpropagation through time (TBPTT) when training a recurrent/Transformer language model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The model cannot represent dependencies longer than the truncation length at inference time."
+      },
+      {
+        "id": "B",
+        "text": "Hidden states must be reset or cut off at the start of every truncation segment, removing all cross-segment context."
+      },
+      {
+        "id": "C",
+        "text": "Gradients are prevented from flowing across truncation boundaries, even if hidden states are carried forward."
+      },
+      {
+        "id": "D",
+        "text": "The softmax objective becomes biased toward short-range dependencies because hidden state normalization is local to each segment."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Truncated gradients do not inherently limit inference-time representational capacity.",
+      "B": "Hidden states may be carried across segments; resetting them is not required in every setup.",
+      "C": "TBPTT cuts gradient propagation at boundaries even when hidden states continue forward.",
+      "D": "The central limitation is truncated credit assignment, not local softmax normalization."
+    }
+  },
+  {
+    "id": 45,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "In Direct Preference Optimization (DPO), what is the model trained primarily to do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adjust relative likelihoods of preferred vs. dispreferred responses using preference pairs under a reference constraint."
+      },
+      {
+        "id": "B",
+        "text": "Learn a reward-calibrated policy by alternating between human-feedback ranking and reward models."
+      },
+      {
+        "id": "C",
+        "text": "Optimize ranking loss over generated completions while keeping token-level probabilities unchanged."
+      },
+      {
+        "id": "D",
+        "text": "Optimize for human scoring in generation using the Policy Gradient algorithm."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {
+      "A": "DPO directly adjusts preferred versus dispreferred response likelihoods relative to a reference policy.",
+      "B": "This describes a reward-model RLHF pipeline rather than DPO's direct objective.",
+      "C": "DPO changes token likelihoods; it does not keep them unchanged.",
+      "D": "Policy-gradient optimization against a learned reward is not DPO's defining procedure."
+    }
+  },
+  {
+    "id": 46,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "How does LoRA reduce the amount of required training memory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not storing the hidden states and their gradients."
+      },
+      {
+        "id": "B",
+        "text": "Bypassing the expensive softmax outputs and their gradients."
+      },
+      {
+        "id": "C",
+        "text": "Avoiding most of the optimization states for the model weights."
+      },
+      {
+        "id": "D",
+        "text": "Skipping backpropagation through most of the network components."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "LoRA does not primarily save memory by eliminating hidden-state activations.",
+      "B": "It does not bypass the model's softmax computation as its core strategy.",
+      "C": "Most base weights are frozen, so optimizer states and gradients are stored only for small adapters.",
+      "D": "Backpropagation still traverses the model to train adapter parameters."
+    }
+  },
+  {
+    "id": 47,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Why is the dot-product attention score scaled by $1/\\sqrt{d}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase sparsity in the attention matrix."
+      },
+      {
+        "id": "B",
+        "text": "To prevent large dot products from pushing the softmax into very small gradients."
+      },
+      {
+        "id": "C",
+        "text": "To reduce memory usage during training."
+      },
+      {
+        "id": "D",
+        "text": "To enforce causality in the decoder."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "Scaling logits does not directly impose sparsity.",
+      "B": "Scaling controls dot-product magnitude so softmax is less likely to saturate and yield tiny gradients.",
+      "C": "The factor does not primarily reduce memory.",
+      "D": "Causality comes from a causal mask, not this scale."
+    }
+  },
+  {
+    "id": 48,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "In an LSTM-based language model, which architectural feature is crucial to prevent gradient vanishing across long time spans?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The output gate, because it separates emitted hidden states from the internal memory state."
+      },
+      {
+        "id": "B",
+        "text": "The additive cell-state update, regulated by forget and input gates."
+      },
+      {
+        "id": "C",
+        "text": "Weight sharing across timesteps, which constrains the recurrent dynamics."
+      },
+      {
+        "id": "D",
+        "text": "The use of a separate cell state and hidden state, regardless of how updates are parameterized."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {
+      "A": "The output gate controls exposure but is not the main long-range gradient path.",
+      "B": "The gated additive cell-state update lets information and gradients persist across timesteps.",
+      "C": "Weight sharing alone does not prevent vanishing gradients.",
+      "D": "Separate states alone are insufficient; the gated additive update is key."
+    }
+  },
+  {
+    "id": 49,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "How does Proximal Policy Optimization (PPO) reduce training instability in reinforcement learning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Removing the need for advantage estimates."
+      },
+      {
+        "id": "B",
+        "text": "Replacing policy gradients with gradients from value function optimization."
+      },
+      {
+        "id": "C",
+        "text": "Using off-policy replay to decorrelate updates."
+      },
+      {
+        "id": "D",
+        "text": "Clipping policy updates that would move too far from the old policy."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanations": {
+      "A": "Standard PPO still uses advantage estimates.",
+      "B": "PPO remains a policy-gradient method; it does not use value-only policy updates.",
+      "C": "PPO is typically on-policy; replay is not its defining stabilization mechanism.",
+      "D": "Clipping discourages probability ratios from moving too far from the previous policy in one update."
+    }
+  },
+  {
+    "id": 50,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "inlineOptionExplanations": {},
+    "inlineExplanationLines": [],
+    "prompt": "Compared to PPO, how does Group-Relative Policy Optimization (GRPO) reduce training memory?\n\nDưới đây là **30 câu hỏi trắc nghiệm nâng cao (Câu 51 – Câu 80)** được thiết kế nối tiếp trực tiếp bộ đề trong file của bạn, chia đều cho **Machine Learning**, **Computer Vision** và **Natural Language Processing**. Các câu hỏi tránh lặp lại các chủ đề đã có (từ Câu 21–50), giữ đúng định dạng phân loại độ khó (`Standard` / `Difficult`), câu chọn nhiều đáp án và bài tập tính toán định lượng, kèm đáp án và giải thích chi tiết đã được kiểm chứng về mặt toán học.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Estimating policy updates directly from reference-model logits."
+      },
+      {
+        "id": "B",
+        "text": "Sharing one reward signal across all outputs in a minibatch."
+      },
+      {
+        "id": "C",
+        "text": "Removing the need for a separate critic model."
+      },
+      {
+        "id": "D",
+        "text": "Reducing the number of backpropagated decoder steps per sample."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {
+      "A": "Directly using reference logits is not GRPO's memory-saving distinction.",
+      "B": "Group-relative rewards are used, but removing the critic is the key memory reduction.",
+      "C": "GRPO removes the separate value critic required by PPO-style training.",
+      "D": "It does not primarily save memory by shortening decoder backpropagation."
+    }
+  },
+  {
+    "id": 51,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "When training deep neural networks with adaptive optimizers like Adam, why does **AdamW** (decoupled weight decay) often generalize better than standard Adam with an $L_2$ regularization term $\\frac{\\lambda}{2}\\Vert{}\\theta\\Vert{}_2^2$ added to the loss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adding an $L_2$ penalty to the loss makes the objective non-differentiable at zero, whereas AdamW avoids computing subgradients."
+      },
+      {
+        "id": "B",
+        "text": "In standard Adam, the $L_2$ gradient $\\lambda\\theta$ is divided by the running root-mean-square gradient $\\sqrt{\\hat{v}_t} + \\epsilon$, shrinking effective regularization for weights with large historical gradients; AdamW applies decay directly to the weights independent of $\\hat{v}_t$."
+      },
+      {
+        "id": "C",
+        "text": "AdamW removes the first-moment momentum term $m_t$ whenever weight decay $\\lambda > 0$."
+      },
+      {
+        "id": "D",
+        "text": "Standard Adam cannot apply weight decay to bias parameters, whereas AdamW applies uniform decay to both weights and biases."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Với SGD thông thường, thêm $\\frac{\\lambda}{2}\\Vert{}\\theta\\Vert{}_2^2$ vào loss tương đương với weight decay $\\theta_{t+1} = (1 - \\eta\\lambda)\\theta_t - \\eta g_t$. Tuy nhiên trong Adam, gradient tổng $g_t + \\lambda\\theta_t$ bị chia cho $\\sqrt{\\hat{v}_t} + \\epsilon$, khiến các tham số có gradient lớn bị phạt ít hơn đáng kể. AdamW tách biệt bước suy giảm trọng số $\\theta_{t+1} = \\theta_t - \\eta \\left(\\frac{\\hat{m}_t}{\\sqrt{\\hat{v}_t} + \\epsilon} + \\lambda \\theta_t\\right)$ để đảm bảo tỉ lệ suy giảm đồng đều."
+  },
+  {
+    "id": 52,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In second-order gradient boosted decision trees (such as XGBoost), the regularized objective at step $t$ is approximated via a second-order Taylor expansion:\n\n$$\\tilde{\\mathcal{L}}^{(t)} \\approx \\sum_{i=1}^n \\left[ g_i f_t(x_i) + \\frac{1}{2} h_i f_t(x_i)^2 \\right] + \\gamma T + \\frac{1}{2}\\lambda \\sum_{j=1}^T w_j^2$$\n\nwhere $g_i$ and $h_i > 0$ are the first and second derivatives of the loss with respect to the previous prediction, and $I_j$ is the set of instances assigned to leaf $j$. What is the optimal weight $w_j^*$ for leaf $j$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$w_j^* = -\\dfrac{\\sum_{i \\in I_j} g_i}{\\sum_{i \\in I_j} h_i + \\lambda}$"
+      },
+      {
+        "id": "B",
+        "text": "$w_j^* = -\\dfrac{\\sum_{i \\in I_j} h_i}{\\sum_{i \\in I_j} g_i + \\lambda}$"
+      },
+      {
+        "id": "C",
+        "text": "$w_j^* = -\\dfrac{\\sum_{i \\in I_j} g_i}{\\sqrt{\\sum_{i \\in I_j} h_i} + \\lambda}$"
+      },
+      {
+        "id": "D",
+        "text": "$w_j^* = -\\dfrac{\\sum_{i \\in I_j} g_i}{\\vert{}I_j\\vert{} + \\lambda}$"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "Gom nhóm các phần tử theo từng lá $j$, hàm mục tiêu là hàm bậc hai lồi theo $w_j$: $\\left(\\sum_{i \\in I_j} g_i\\right) w_j + \\frac{1}{2}\\left(\\sum_{i \\in I_j} h_i + \\lambda\\right) w_j^2$. Lấy đạo hàm theo $w_j$ và cho bằng $0$ ta được $w_j^* = -\\frac{\\sum_{i \\in I_j} g_i}{\\sum_{i \\in I_j} h_i + \\lambda}$."
+  },
+  {
+    "id": 53,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "multiple",
+    "prompt": "Which of the following statements about normalization layers (BatchNorm, LayerNorm, RMSNorm) are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LayerNorm computes statistics across the feature dimension for each individual sample, eliminating dependence on batch size and train/inference running averages."
+      },
+      {
+        "id": "B",
+        "text": "RMSNorm removes the mean-centering operation of LayerNorm and normalizes activations solely by their root mean square, reducing computation while preserving re-scaling invariance."
+      },
+      {
+        "id": "C",
+        "text": "BatchNorm behaves identically during training and inference without using running statistics when the mini-batch size is $1$."
+      },
+      {
+        "id": "D",
+        "text": "Placing BatchNorm immediately after a linear/convolutional layer makes an additive bias term in that preceding layer redundant."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "LayerNorm tính trung bình và phương sai trên chiều đặc trưng của từng mẫu độc lập nên không phụ thuộc batch size.",
+      "B": "RMSNorm bỏ bước trừ kỳ vọng $\\mu$, chỉ chia cho $\\operatorname{RMS}(x) = \\sqrt{\\frac{1}{d}\\sum x_i^2 + \\epsilon}$, giữ tính bất biến tỉ lệ (re-scaling invariance) và giảm chi phí tính toán.",
+      "C": "Khi batch size $= 1$ lúc train, phương sai theo batch bằng $0$ gây mất ổn định; khi inference, BatchNorm dùng running mean/variance đã tích lũy.",
+      "D": "Mọi hằng số cộng thêm từ bias trước BatchNorm đều bị triệt tiêu hoàn toàn ở bước trừ đi trung bình của batch."
+    }
+  },
+  {
+    "id": 54,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Consider a Support Vector Machine using the Radial Basis Function (RBF) kernel $K(x, x') = \\exp(-\\gamma \\Vert{}x - x'\\Vert{}_2^2)$ with $\\gamma > 0$. Which statement accurately describes the geometry and behavior of this kernel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The implicit feature map $\\phi(x)$ projects data into a finite-dimensional space of dimension $\\binom{d + 2}{2}$."
+      },
+      {
+        "id": "B",
+        "text": "As $\\gamma \\to \\infty$, the kernel matrix $K$ approaches the all-ones matrix $\\mathbf{1}\\mathbf{1}^\\top$, causing severe underfitting."
+      },
+      {
+        "id": "C",
+        "text": "The RBF kernel corresponds to an inner product in an infinite-dimensional Hilbert space; as $\\gamma \\to \\infty$, $K$ approaches the identity matrix $I$, leading to severe overfitting."
+      },
+      {
+        "id": "D",
+        "text": "$K(x, x')$ is not a valid Mercer kernel unless the inputs are normalized to unit $L_2$ norm."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Khai triển chuỗi Taylor của $\\exp(2\\gamma x^\\top x')$ cho thấy RBF kernel tương ứng với không gian đặc trưng vô hạn chiều. Khi $\\gamma \\to \\infty$, $\\exp(-\\gamma\\Vert{}x_i - x_j\\Vert{}_2^2) \\to 0$ với mọi $x_i \\neq x_j$ và bằng $1$ khi $i = j$, khiến ma trận Gram tiến về $I$ (mỗi điểm dữ liệu chỉ ảnh hưởng lên vùng lân cận cực nhỏ quanh chính nó, gây overfitting nghiêm trọng)."
+  },
+  {
+    "id": 55,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In self-supervised contrastive learning using the InfoNCE loss:\n\n$$\\mathcal{L}_i = -\\log \\frac{\\exp(\\operatorname{sim}(z_i, z_i^+) / \\tau)}{\\exp(\\operatorname{sim}(z_i, z_i^+) / \\tau) + \\sum_{k \\neq i} \\exp(\\operatorname{sim}(z_i, z_k^-) / \\tau)}$$\n\nwhere $\\operatorname{sim}(\\cdot, \\cdot)$ is cosine similarity, what is the primary effect of using a smaller temperature $\\tau > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It makes the softmax distribution flatter, weighting all negative samples equally regardless of similarity."
+      },
+      {
+        "id": "B",
+        "text": "It sharpens the softmax distribution, concentrating gradient updates heavily on hard negatives (negatives with high cosine similarity to $z_i$)."
+      },
+      {
+        "id": "C",
+        "text": "It prevents representation collapse even when the batch contains no negative samples."
+      },
+      {
+        "id": "D",
+        "text": "It bounds the norm of the gradients linearly in $\\tau$ as $\\tau \\to 0^+$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Nhiệt độ $\\tau$ nhỏ làm phóng đại sự chênh lệch điểm số $\\operatorname{sim}(z_i, z_k^-)/\\tau$, khiến phân phối softmax tập trung vào các **hard negatives** (các mẫu âm có độ tương đồng cosine cao với anchor $z_i$). Nếu $\\tau$ quá nhỏ, mô hình có thể đẩy cả các mẫu cùng ngữ nghĩa (false negatives) ra xa nhau quá mức."
+  },
+  {
+    "id": 56,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Suppose a true data distribution $P(x)$ is bimodal (two well-separated peaks), and you fit a unimodal Gaussian distribution $Q_\\theta(x)$ to approximate $P(x)$. Comparing forward KL divergence $D_{\\text{KL}}(P \\parallel Q_\\theta)$ and reverse KL divergence $D_{\\text{KL}}(Q_\\theta \\parallel P)$, which behavior holds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimizing $D_{\\text{KL}}(P \\parallel Q_\\theta)$ is mass-covering (zero-avoiding), spreading $Q_\\theta$ across both modes; minimizing $D_{\\text{KL}}(Q_\\theta \\parallel P)$ is mode-seeking (zero-forcing), locking $Q_\\theta$ onto a single mode."
+      },
+      {
+        "id": "B",
+        "text": "Minimizing $D_{\\text{KL}}(P \\parallel Q_\\theta)$ locks $Q_\\theta$ onto a single mode, whereas minimizing $D_{\\text{KL}}(Q_\\theta \\parallel P)$ places the mean of $Q_\\theta$ in the low-density valley between the modes."
+      },
+      {
+        "id": "C",
+        "text": "Both divergences yield the exact same optimal Gaussian $Q_\\theta^*$ because KL divergence is symmetric for exponential families."
+      },
+      {
+        "id": "D",
+        "text": "Neither divergence is well-defined when $Q_\\theta$ is unimodal and $P$ is multimodal."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "* $D_{\\text{KL}}(P \\parallel Q_\\theta) = \\mathbb{E}_{x \\sim P}[\\log(P(x)/Q_\\theta(x))]$: nơi nào $P(x) > 0$ mà $Q_\\theta(x) \\to 0$ thì tổn thất tiến tới $+\\infty$, buộc $Q_\\theta$ phải bao phủ cả hai đỉnh (*mass-covering / zero-avoiding*).\n* $D_{\\text{KL}}(Q_\\theta \\parallel P) = \\mathbb{E}_{x \\sim Q_\\theta}[\\log(Q_\\theta(x)/P(x))]$: nơi nào $P(x) \\approx 0$ thì $Q_\\theta(x)$ buộc phải tiến về $0$ để tránh bị phạt vô hạn, nên $Q_\\theta$ chỉ bám vào một đỉnh (*mode-seeking / zero-forcing*)."
+  },
+  {
+    "id": 57,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "Consider an $8$-layer deep neural network $h_l = \\operatorname{ReLU}(W_l h_{l-1})$ for $l = 1, \\dots, 8$, where every weight matrix $W_l \\in \\mathbb{R}^{d \\times d}$ is orthogonal ($W_l^\\top W_l = I$). Suppose that at every layer, exactly half of the pre-activation entries are positive and half are negative, independently of the incoming gradient direction. By approximately what factor does the expected squared Euclidean norm of the gradient $\\mathbb{E}\\bigl[\\Vert{}\\nabla_{h_0}\\mathcal{L}\\Vert{}_2^2\\bigr]$ scale relative to $\\Vert{}\\nabla_{h_8}\\mathcal{L}\\Vert{}_2^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dfrac{1}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\dfrac{1}{256}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\dfrac{1}{65536}$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Ma trận trực giao $W_l^\\top$ bảo toàn chuẩn Euclid ($\\Vert{}W_l^\\top v\\Vert{}_2^2 = \\Vert{}v\\Vert{}_2^2$). Tuy nhiên, đạo hàm của ReLU giữ lại một nửa số chiều (nhân $1$) và triệt tiêu một nửa số chiều (nhân $0$), làm kỳ vọng bình phương chuẩn của vector gradient giảm đi một nửa sau mỗi lớp: $\\mathbb{E}[\\Vert{}D_l W_l^\\top v\\Vert{}_2^2] = \\frac{1}{2}\\Vert{}v\\Vert{}_2^2$. Qua $8$ lớp, hệ số suy giảm là $\\left(\\frac{1}{2}\\right)^8 = \\frac{1}{256}$ (đây cũng là lý do khởi tạo He/Kaiming nhân phương sai trọng số thêm hệ số $2$)."
+  },
+  {
+    "id": 58,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "In Markov Decision Processes (MDPs) with discount factor $\\gamma \\in (0, 1)$, suppose we modify the original reward function $R(s, a, s')$ by adding a shaping reward $F(s, a, s')$:\n\n$$R'(s, a, s') = R(s, a, s') + F(s, a, s')$$\n\nWhich form of $F(s, a, s')$ is guaranteed (by Ng, Harada, and Russell's reward-shaping theorem) to preserve the exact set of optimal policies $\\pi^*$ for every MDP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$F(s, a, s') = \\Phi(s') - \\Phi(s)$ for any bounded state potential function $\\Phi: \\mathcal{S} \\to \\mathbb{R}$."
+      },
+      {
+        "id": "B",
+        "text": "$F(s, a, s') = \\gamma \\Phi(s') - \\Phi(s)$ for any real-valued potential function $\\Phi: \\mathcal{S} \\to \\mathbb{R}$."
+      },
+      {
+        "id": "C",
+        "text": "$F(s, a, s') = \\Phi(s) - \\gamma \\Phi(s')$ only when $\\Phi(s) \\ge 0$."
+      },
+      {
+        "id": "D",
+        "text": "$F(s, a, s') = c \\cdot R(s, a, s')$ for any real constant $c \\neq 0$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Theo định lý Potential-Based Reward Shaping (Ng et al., 1999), hàm thưởng phụ dạng $F(s, a, s') = \\gamma \\Phi(s') - \\Phi(s)$ làm dịch chuyển hàm giá trị tối ưu thành $Q'^*(s, a) = Q^*(s, a) - \\Phi(s)$. Vì $\\Phi(s)$ không phụ thuộc vào hành động $a$, $\\arg\\max_a Q'^*(s, a) = \\arg\\max_a Q^*(s, a)$ được bảo toàn tuyệt đối và không tạo ra vòng lặp \"reward hacking\"."
+  },
+  {
+    "id": 59,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "prompt": "Which of the following statements from Statistical Learning Theory are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In $\\mathbb{R}^d$, the VC dimension of homogeneous linear classifiers $\\{x \\mapsto \\operatorname{sign}(w^\\top x)\\}$ is $d$, whereas for general affine linear classifiers $\\{x \\mapsto \\operatorname{sign}(w^\\top x + b)\\}$ it is $d + 1$."
+      },
+      {
+        "id": "B",
+        "text": "A binary hypothesis class with infinite VC dimension is not PAC-learnable in the distribution-free setting."
+      },
+      {
+        "id": "C",
+        "text": "For linear predictors with bounded norm $\\Vert{}w\\Vert{}_2 \\le B$ over inputs with $\\Vert{}x\\Vert{}_2 \\le R$, the empirical Rademacher complexity is bounded by $\\frac{BR}{\\sqrt{n}}$, independent of the ambient dimension $d$."
+      },
+      {
+        "id": "D",
+        "text": "The VC dimension of any parametric model family is always equal to its total number of trainable scalar parameters."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanations": {
+      "A": "Siêu phẳng đi qua gốc tọa độ có $d$ bậc tự do (VC dimension $= d$), siêu phẳng tổng quát có thêm hệ số tự do $b$ nên VC dimension $= d + 1$.",
+      "B": "Theo Định lý cơ bản của Học thống kê (Fundamental Theorem of Statistical Learning), một lớp giả thuyết khả học PAC (distribution-free) khi và chỉ khi VC dimension của nó hữu hạn.",
+      "C": "Rademacher complexity của lớp tuyến tính bị chặn chuẩn chỉ phụ thuộc vào tích chuẩn $BR/\\sqrt{n}$ mà không phụ thuộc số chiều $d$ (cơ sở lý thuyết cho kernel methods).",
+      "D": "Ví dụ hàm $x \\mapsto \\operatorname{sign}(\\sin(\\theta x))$ chỉ có $1$ tham số $\\theta$ nhưng có VC dimension vô hạn."
+    }
+  },
+  {
+    "id": 60,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "Post-hoc **Temperature Scaling** calibrates a trained $K$-class neural classifier by replacing its softmax probabilities $p_i = \\frac{\\exp(z_i)}{\\sum_j \\exp(z_j)}$ with $p_i^{(T)} = \\frac{\\exp(z_i / T)}{\\sum_j \\exp(z_j / T)}$, where $T > 0$ is optimized on a validation set using negative log-likelihood (NLL). Why does Temperature Scaling leave the model's top-1 classification accuracy completely unchanged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $T$ is constrained to satisfy $T \\ge 1$, which preserves the L2 norm of the logits."
+      },
+      {
+        "id": "B",
+        "text": "Because dividing all logits by a positive scalar $T > 0$ is a strictly monotonically increasing transformation, so $\\arg\\max_i p_i^{(T)} = \\arg\\max_i z_i$ for every input."
+      },
+      {
+        "id": "C",
+        "text": "Because cross-entropy loss has zero gradient with respect to the predicted class index."
+      },
+      {
+        "id": "D",
+        "text": "Because temperature scaling only modifies off-diagonal entries of the confusion matrix without changing class priors."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Với mọi $T > 0$, hàm $f(z) = z / T$ là hàm đơn điệu tăng ngặt. Do đó thứ tự tương đối giữa các logit $z_1, \\dots, z_K$ và xác suất sau softmax được giữ nguyên hoàn toàn, dẫn đến $\\arg\\max_i p_i^{(T)} = \\arg\\max_i z_i$ trên mọi mẫu dữ liệu (top-1 accuracy bất biến)."
+  },
+  {
+    "id": 61,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In a calibrated pinhole camera model $s\\tilde{x} = K [R \\mid t] \\tilde{X}$, suppose we scale all 3D world coordinates $X \\mapsto \\alpha X$ and the camera translation vector $t \\mapsto \\alpha t$ by a positive constant $\\alpha > 0$, while keeping the intrinsic matrix $K$ and rotation $R$ fixed. How do the projected 2D pixel coordinates $(u, v)$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They remain completely unchanged."
+      },
+      {
+        "id": "B",
+        "text": "They are scaled by a factor of $\\alpha$: $(\\alpha u, \\alpha v)$."
+      },
+      {
+        "id": "C",
+        "text": "They are scaled by a factor of $1/\\alpha$: $(u/\\alpha, v/\\alpha)$."
+      },
+      {
+        "id": "D",
+        "text": "They shift by a constant offset proportional to $\\alpha t$."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "Ta có $s'\\tilde{x}' = K(R(\\alpha X) + \\alpha t) = \\alpha K(RX + t) = \\alpha s \\tilde{x}$. Trong tọa độ đồng nhất (homogeneous coordinates), nhân toàn bộ vector với hằng số $\\alpha \\neq 0$ cho ra cùng một điểm ảnh 2D $(u, v) = (x_1/x_3, x_2/x_3)$. Đây chính là tính bất định tỉ lệ (scale ambiguity) cố hữu của thị giác đơn nhãn (monocular SfM)."
+  },
+  {
+    "id": 62,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Why does standard Intersection over Union ($\\operatorname{IoU}$) fail when used directly as a bounding-box regression loss $\\mathcal{L}_{\\text{IoU}} = 1 - \\operatorname{IoU}(B, B_{\\text{gt}})$, and how does Generalized IoU ($\\operatorname{GIoU}$) resolve this issue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\operatorname{IoU}$ is not invariant to bounding-box scale; $\\operatorname{GIoU}$ normalizes boxes by image resolution."
+      },
+      {
+        "id": "B",
+        "text": "When predicted and ground-truth boxes do not overlap, $\\operatorname{IoU} = 0$ everywhere with zero gradient; $\\operatorname{GIoU} = \\operatorname{IoU} - \\frac{\\vert{}C \\setminus (B \\cup B_{\\text{gt}})\\vert{}}{\\vert{}C\\vert{}}$ introduces a gradient signal based on the smallest enclosing box $C$."
+      },
+      {
+        "id": "C",
+        "text": "$\\operatorname{IoU}$ cannot be computed for axis-aligned rectangles; $\\operatorname{GIoU}$ replaces intersection area with center-to-center Euclidean distance."
+      },
+      {
+        "id": "D",
+        "text": "$\\operatorname{GIoU}$ enforces aspect-ratio consistency by adding an explicit angular penalty term between box diagonals."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Khi hai hộp không giao nhau ($\\vert{}B \\cap B_{\\text{gt}}\\vert{} = 0$), $\\operatorname{IoU}$ luôn bằng $0$ bất kể hai hộp cách xa nhau bao nhiêu, khiến gradient triệt tiêu ($\\nabla \\mathcal{L}_{\\text{IoU}} = 0$). $\\operatorname{GIoU}$ trừ thêm tỉ lệ diện tích phần rỗng trong hộp bao nhỏ nhất $C$ chứa cả hai hộp, tạo ra gradient kéo hai hộp lại gần nhau ngay cả khi chưa giao nhau."
+  },
+  {
+    "id": 63,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "multiple",
+    "prompt": "Which of the following statements comparing Vision Transformers (ViTs) and Convolutional Neural Networks (CNNs) are accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Without positional embeddings, a standard ViT encoder is permutation-equivariant with respect to the ordering of input image patches."
+      },
+      {
+        "id": "B",
+        "text": "Unlike standard $3 \\times 3$ convolutions, self-attention in ViT has a global receptive field across the entire image starting from the very first layer."
+      },
+      {
+        "id": "C",
+        "text": "ViT inherently possesses strong 2D translation equivariance by design, requiring less training data than ResNets to generalize from scratch."
+      },
+      {
+        "id": "D",
+        "text": "When adapting a pretrained ViT to a higher input resolution while keeping the patch size fixed, 2D bicubic interpolation of the pretrained positional embeddings is commonly used to match the longer token sequence."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "Cơ chế self-attention không có thông tin thứ tự nên nếu bỏ positional embeddings, hoán vị các patch đầu vào sẽ cho ra các token đầu ra hoán vị tương ứng (permutation-equivariant).",
+      "B": "Self-attention tính tương tác giữa mọi cặp patch ngay từ block đầu tiên.",
+      "C": "ViT thiếu inductive bias về tính cục bộ 2D và đồng biến tịnh tiến (translation equivariance) như CNN nên cần nhiều dữ liệu hơn nếu train từ đầu.",
+      "D": "Đây là kỹ thuật chuẩn được đề xuất trong bài báo ViT gốc (Dosovitskiy et al., 2021) khi fine-tune ở độ phân giải cao hơn."
+    }
+  },
+  {
+    "id": 64,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In Denoising Diffusion Probabilistic Models (DDPM), the forward noising process samples $x_t = \\sqrt{\\bar{\\alpha}_t}\\,x_0 + \\sqrt{1 - \\bar{\\alpha}_t}\\,\\epsilon$ with $\\epsilon \\sim \\mathcal{N}(0, I)$, where $\\alpha_t = 1 - \\beta_t$ and $\\bar{\\alpha}_t = \\prod_{s=1}^t \\alpha_s$ for $\\beta_t \\in (0, 1)$. What happens to the Signal-to-Noise Ratio $\\operatorname{SNR}(t) = \\frac{\\bar{\\alpha}_t}{1 - \\bar{\\alpha}_t}$ as $t$ increases toward $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\operatorname{SNR}(t)$ increases monotonically toward $+\\infty$."
+      },
+      {
+        "id": "B",
+        "text": "$\\operatorname{SNR}(t)$ remains constant at $1$ across all timesteps."
+      },
+      {
+        "id": "C",
+        "text": "$\\operatorname{SNR}(t)$ decreases monotonically toward $0$, causing $q(x_T \\mid x_0)$ to converge to $\\mathcal{N}(0, I)$."
+      },
+      {
+        "id": "D",
+        "text": "$\\operatorname{SNR}(t)$ oscillates between $0$ and $1$ depending on the parity of $t$."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Vì $0 < \\alpha_t < 1$ nên tích $\\bar{\\alpha}_t = \\prod_{s=1}^t \\alpha_s$ giảm đơn điệu về $0$ khi $t \\to T$. Do đó $\\operatorname{SNR}(t) = \\frac{\\bar{\\alpha}_t}{1 - \\bar{\\alpha}_t} \\to 0$, biến phân phối $q(x_T \\mid x_0)$ thành nhiễu chuẩn $\\mathcal{N}(0, I)$."
+  },
+  {
+    "id": 65,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "What is the primary architectural reason that **3D Gaussian Splatting (3DGS)** achieves real-time rendering speeds compared to vanilla Neural Radiance Fields (**NeRF**)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3DGS replaces perspective projection with orthographic projection, eliminating depth sorting."
+      },
+      {
+        "id": "B",
+        "text": "3DGS represents the scene explicitly using anisotropic 3D Gaussians and projects them via a differentiable tile-based rasterizer, avoiding hundreds of coordinate-MLP evaluations per ray during rendering."
+      },
+      {
+        "id": "C",
+        "text": "3DGS quantizes all spherical harmonics coefficients to $1$-bit binary values during inference."
+      },
+      {
+        "id": "D",
+        "text": "3DGS reconstructs a watertight triangle mesh before rendering and uses standard OpenGL backface culling."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "NeRF phải lấy mẫu hàng trăm điểm dọc theo mỗi tia (ray marching) và chạy mạng MLP cho từng điểm trên mỗi pixel. Ngược lại, 3DGS biểu diễn cảnh bằng tập các 3D Gaussians tường minh và chiếu trực tiếp (splatting) lên mặt phẳng ảnh thông qua bộ rasterizer phân mảnh (tile-based) khả vi, loại bỏ hoàn toàn việc gọi MLP theo từng điểm lấy mẫu."
+  },
+  {
+    "id": 66,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In **Masked Autoencoders (MAE)** for self-supervised vision pretraining, how does the asymmetric encoder–decoder design substantially reduce pretraining compute compared to BERT-style masked image modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The encoder freezes all self-attention weights and only updates LayerNorm parameters."
+      },
+      {
+        "id": "B",
+        "text": "The heavy ViT encoder processes only the small subset of unmasked visible patches (e.g., $25\\%$), while mask tokens are introduced only at the input of a lightweight decoder."
+      },
+      {
+        "id": "C",
+        "text": "The decoder predicts discrete VQ-VAE codebook indices instead of raw pixel patches, eliminating backward passes through the encoder."
+      },
+      {
+        "id": "D",
+        "text": "MAE drops all positional embeddings in both the encoder and decoder to halve matrix multiplication sizes."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "MAE chỉ đưa các patch không bị che (thường chỉ chiếm $25\\%$) vào bộ encoder ViT lớn (giảm chi phí encoder hơn $4\\times$ do độ phức tạp bậc hai của attention), sau đó mới chèn các mask token vào bộ decoder rất nhẹ để tái tạo pixel."
+  },
+  {
+    "id": 67,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "A ResNet backbone processes an input image of resolution $640 \\times 480$, producing feature maps $C_2, C_3, C_4, C_5$ with spatial strides $4, 8, 16, 32$, respectively. A Feature Pyramid Network (FPN) maps each level to $256$ channels ($P_2, P_3, P_4, P_5$). What is the total number of spatial feature locations (across all four levels $P_2, P_3, P_4, P_5$ combined)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$19,200$"
+      },
+      {
+        "id": "B",
+        "text": "$24,000$"
+      },
+      {
+        "id": "C",
+        "text": "$25,500$"
+      },
+      {
+        "id": "D",
+        "text": "$30,720$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Tính kích thước không gian tại từng tầng:\n* $P_2$ (stride $4$): $(640/4) \\times (480/4) = 160 \\times 120 = 19,200$\n* $P_3$ (stride $8$): $(640/8) \\times (480/8) = 80 \\times 60 = 4,800$\n* $P_4$ (stride $16$): $(640/16) \\times (480/16) = 40 \\times 30 = 1,200$\n* $P_5$ (stride $32$): $(640/32) \\times (480/32) = 20 \\times 15 = 300$\nTổng cộng: $19,200 + 4,800 + 1,200 + 300 = 25,500$ vị trí không gian."
+  },
+  {
+    "id": 68,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "In two-view epipolar geometry, compare the degrees of freedom (DoF) of the **Essential matrix** $E = [t]_\\times R$ (for calibrated cameras) and the **Fundamental matrix** $F$ (for uncalibrated cameras). Which pair of values is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E$ has $6$ DoF; $F$ has $8$ DoF."
+      },
+      {
+        "id": "B",
+        "text": "$E$ has $5$ DoF; $F$ has $7$ DoF."
+      },
+      {
+        "id": "C",
+        "text": "$E$ has $5$ DoF; $F$ has $8$ DoF."
+      },
+      {
+        "id": "D",
+        "text": "$E$ has $7$ DoF; $F$ has $9$ DoF."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "* **Ma trận Essential $E$:** Gồm $3$ bậc tự do của phép quay $R$, $3$ bậc tự do của tịnh tiến $t$, trừ đi $1$ bậc tự do do bất định tỉ lệ toàn cục $\\implies \\mathbf{5\\text{ DoF}}$ (cơ sở của thuật toán 5 điểm Nistér).\n* **Ma trận Fundamental $F$:** Ma trận $3 \\times 3$ ($9$ phần tử), trừ $1$ do tỉ lệ đồng nhất và trừ $1$ do ràng buộc hạng $\\det(F) = 0 \\implies \\mathbf{7\\text{ DoF}}$ (cơ sở của thuật toán 7 điểm)."
+  },
+  {
+    "id": 69,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "Consider a $2\\text{D}$ convolutional layer operating on a feature map of spatial size $H \\times W$ with $C_{\\text{in}} = 128$ input channels and $C_{\\text{out}} = 72$ output channels, using a $3 \\times 3$ kernel ($K = 3$), stride $1$, and same padding (ignoring biases). If we replace this standard convolution with a **depthwise separable convolution** (a $3 \\times 3$ depthwise convolution followed by a $1 \\times 1$ pointwise convolution), by what exact factor are the multiply-accumulate operations (MACs) reduced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\times$"
+      },
+      {
+        "id": "B",
+        "text": "$7.2\\times$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\times$"
+      },
+      {
+        "id": "D",
+        "text": "$9\\times$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "* Số phép tính của Conv2D chuẩn: $\\text{MACs}_{\\text{std}} = H \\cdot W \\cdot C_{\\text{in}} \\cdot C_{\\text{out}} \\cdot K^2$.\n* Số phép tính của Depthwise Separable Conv: $\\text{MACs}_{\\text{ds}} = H \\cdot W \\cdot C_{\\text{in}} \\cdot K^2 + H \\cdot W \\cdot C_{\\text{in}} \\cdot C_{\\text{out}}$.\n* Tỉ số giảm chi phí:\n$$\\frac{\\text{MACs}_{\\text{std}}}{\\text{MACs}_{\\text{ds}}} = \\frac{C_{\\text{out}} K^2}{K^2 + C_{\\text{out}}} = \\frac{72 \\times 9}{9 + 72} = \\frac{648}{81} = 8\\times$$"
+  },
+  {
+    "id": 70,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "prompt": "In diffusion models, **Classifier-Free Guidance (CFG)** modifies the noise prediction at step $t$ using a guidance scale $w$:\n\n$$\\tilde{\\epsilon}_\\theta(x_t, c) = \\epsilon_\\theta(x_t, \\varnothing) + w \\bigl(\\epsilon_\\theta(x_t, c) - \\epsilon_\\theta(x_t, \\varnothing)\\bigr)$$\n\nWhich statements about CFG are accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Setting $w = 1$ recovers standard conditional sampling $\\epsilon_\\theta(x_t, c)$, while setting $w = 0$ produces unconditional sampling $\\epsilon_\\theta(x_t, \\varnothing)$."
+      },
+      {
+        "id": "B",
+        "text": "CFG eliminates the need to train a separate noisy-image classifier $p_\\phi(c \\mid x_t)$ by jointly training a single diffusion model with random conditioning dropout."
+      },
+      {
+        "id": "C",
+        "text": "Increasing $w > 1$ implicitly samples from a sharpened distribution proportional to $p(x_t \\mid c)^w / p(x_t)^{w-1}$, typically improving prompt alignment and visual fidelity at the cost of sample diversity."
+      },
+      {
+        "id": "D",
+        "text": "CFG halves inference latency compared to standard conditional generation because unconditional and conditional branches share attention maps."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanations": {
+      "A": "Thay $w = 1$ cho ra $\\epsilon_\\theta(x_t, c)$; thay $w = 0$ cho ra $\\epsilon_\\theta(x_t, \\varnothing)$.",
+      "B": "Mô hình được huấn luyện đồng thời cả có điều kiện và không điều kiện thông qua dropout nhãn/text nên không cần classifier phụ trợ.",
+      "C": "Về mặt xác suất, CFG khuếch đại log-likelihood tương đối $\\log p(c \\mid x_t)$, làm ảnh sắc nét và bám sát prompt hơn nhưng giảm tính đa dạng (diversity).",
+      "D": "CFG đòi hỏi chạy **hai lần forward pass** (một có điều kiện $c$, một rỗng $\\varnothing$) ở mỗi bước khử nhiễu nên làm tăng gấp đôi chi phí tính toán khi suy luận."
+    }
+  },
+  {
+    "id": 71,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "What is the key mathematical property of **Rotary Position Embedding (RoPE)** when applied to query vector $q_m$ at position $m$ and key vector $k_n$ at position $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It adds a learnable bias matrix $B_{m-n}$ directly to the post-softmax attention weights."
+      },
+      {
+        "id": "B",
+        "text": "It rotates $2\\text{D}$ subspaces of $q_m$ and $k_n$ by angles proportional to $m$ and $n$, such that the inner product $\\langle R_m q_m, R_n k_n \\rangle = q_m^\\top R_{n-m} k_n$ depends only on the relative distance $(n - m)$ while preserving vector norms."
+      },
+      {
+        "id": "C",
+        "text": "It projects queries and keys onto orthogonal Chebyshev polynomials, enforcing strict causal masking without an attention mask."
+      },
+      {
+        "id": "D",
+        "text": "It reduces the dimensionality of $q_m$ and $k_n$ by half before computing dot products."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Nhờ tính chất trực giao của ma trận quay $R_m^\\top R_n = R_{n - m}$, tích vô hướng $\\langle R_m q_m, R_n k_n \\rangle = q_m^\\top R_{n - m} k_n$ chỉ phụ thuộc vào khoảng cách tương đối $(n - m)$ dù phép biến đổi được áp dụng độc lập trên từng token, đồng thời bảo toàn chuẩn Euclidean $\\|R_m q_m\\|_2 = \\|q_m\\|_2$."
+  },
+  {
+    "id": 72,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "How does **Grouped-Query Attention (GQA)** bridge the gap between Multi-Head Attention (MHA) and Multi-Query Attention (MQA) in large language models?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shares a single Query head across multiple Key and Value heads to reduce training FLOPs."
+      },
+      {
+        "id": "B",
+        "text": "It partitions the $H$ query heads into $G$ groups ($1 < G < H$), where each group shares a single Key head and Value head, reducing KV-cache size by a factor of $H/G$ while maintaining quality close to MHA."
+      },
+      {
+        "id": "C",
+        "text": "It dynamically routes each token to only one attention head using a top-$1$ gating network."
+      },
+      {
+        "id": "D",
+        "text": "It computes exact attention only within local sliding windows and approximates distant tokens using low-rank SVD."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "MHA có $H$ cặp K/V riêng biệt (chất lượng cao nhưng KV-cache lớn), MQA chỉ có $1$ cặp K/V chung (KV-cache nhỏ nhất nhưng dễ giảm chất lượng). GQA chia $H$ query heads thành $G$ nhóm dùng chung K/V, giảm bộ nhớ KV-cache đi $H/G$ lần mà vẫn giữ hiệu năng gần tương đương MHA."
+  },
+  {
+    "id": 73,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "For an autoregressive language model with token-level average negative log-likelihood (cross-entropy in nats) $\\mathcal{L}_{\\text{CE}} = -\\frac{1}{N} \\sum_{t=1}^N \\log P(x_t \\mid x_{<t})$, which statement about **Perplexity ($\\operatorname{PPL}$)** is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\operatorname{PPL} = \\log(\\mathcal{L}_{\\text{CE}})$, and lower values indicate higher uncertainty."
+      },
+      {
+        "id": "B",
+        "text": "$\\operatorname{PPL} = \\exp(\\mathcal{L}_{\\text{CE}})$, and models using different subword vocabularies can be fairly compared solely by their raw token-level $\\operatorname{PPL}$."
+      },
+      {
+        "id": "C",
+        "text": "$\\operatorname{PPL} = \\exp(\\mathcal{L}_{\\text{CE}})$, and comparing raw token-level $\\operatorname{PPL}$ across models with different tokenizers is invalid because $N$ varies with tokenization granularity."
+      },
+      {
+        "id": "D",
+        "text": "$\\operatorname{PPL}$ is always bounded between $0$ and $1$ for normalized probability distributions."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "$\\operatorname{PPL} = \\exp(\\mathcal{L}_{\\text{CE}}) \\in [1, +\\infty)$. Vì mẫu số $N$ là tổng số **token** của văn bản, một tokenizer tách từ thành nhiều mảnh nhỏ hơn sẽ chia tổng log-xác suất cho một số $N$ lớn hơn, làm giảm giả tạo $\\mathcal{L}_{\\text{CE}}$ và $\\operatorname{PPL}$ trên mỗi token. Để so sánh công bằng giữa hai tokenizer khác nhau, phải quy về **bits-per-character/byte (BPC/BPB)** trên cùng một chuỗi văn bản gốc."
+  },
+  {
+    "id": 74,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In Sparse Mixture-of-Experts (MoE) language models (e.g., Switch Transformer, Mixtral), why is an **auxiliary load-balancing loss** added during training?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To force all experts to converge to identical weights so that they can be merged at inference time."
+      },
+      {
+        "id": "B",
+        "text": "To prevent routing collapse, where a positive feedback loop causes the router to send nearly all tokens to a small subset of experts while leaving other experts undertrained and causing hardware bottlenecks."
+      },
+      {
+        "id": "C",
+        "text": "To ensure the router's top-$k$ gating probabilities sum to strictly less than $1$ for regularization."
+      },
+      {
+        "id": "D",
+        "text": "To eliminate the need for residual connections around the MoE feed-forward block."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Nếu không có auxiliary load-balancing loss, các expert được chọn ngẫu nhiên nhiều hơn ở giai đoạn đầu sẽ học nhanh hơn và tiếp tục được router ưu tiên chọn (hiện tượng *routing collapse*), khiến các expert còn lại bị bỏ hoang và gây nghẽn cổ chai tính toán trên GPU."
+  },
+  {
+    "id": 75,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "When building a semantic search pipeline, what is the primary architectural trade-off between a **Bi-Encoder** (dense retriever) and a **Cross-Encoder** (reranker)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bi-encoders encode queries and documents independently, enabling offline document indexing and fast ANN search without cross-token attention; Cross-encoders concatenate query and document for full cross-attention, achieving higher accuracy at the cost of $O(|D|)$ forward passes per query."
+      },
+      {
+        "id": "B",
+        "text": "Bi-encoders use causal masking on both queries and documents, whereas Cross-encoders use bidirectional attention only on the query."
+      },
+      {
+        "id": "C",
+        "text": "Cross-encoders allow precomputing document embeddings offline in a vector database, whereas Bi-encoders must re-encode every document at query time."
+      },
+      {
+        "id": "D",
+        "text": "Bi-encoders have higher inference latency than Cross-encoders because they require two separate transformer backbones."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "Bi-encoder ánh xạ query và document thành hai vector độc lập nên có thể tính trước embedding cho toàn bộ kho tài liệu và tìm kiếm gần đúng (ANN) trong vài mili-giây. Cross-encoder ghép `[CLS] query [SEP] doc` để mọi token tương tác chéo với nhau nên chính xác hơn nhưng không thể index trước, chỉ phù hợp cho bước rerank top-$k$."
+  },
+  {
+    "id": 76,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "How does **Speculative Decoding** accelerate autoregressive LLM inference while preserving the **exact** output probability distribution of the target model $p_{\\text{target}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It quantizes the target model's weights to INT4 during odd decoding steps and uses FP16 during even steps."
+      },
+      {
+        "id": "B",
+        "text": "A smaller, faster draft model proposes $\\gamma$ candidate tokens autoregressively, and the target model verifies all $\\gamma + 1$ positions in parallel in a single forward pass using a modified rejection sampling scheme."
+      },
+      {
+        "id": "C",
+        "text": "It skips self-attention layers whenever the draft model's top-1 token probability exceeds $0.9$."
+      },
+      {
+        "id": "D",
+        "text": "It replaces autoregressive sampling with beam search of width $\\gamma$ using only the draft model's logits."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Mô hình nháp (draft) sinh nhanh $\\gamma$ token liên tiếp, sau đó mô hình đích (target) kiểm tra đồng thời cả $\\gamma$ token trong một lần chạy song song. Cơ chế lấy mẫu từ chối (modified rejection sampling: chấp nhận với xác suất $\\min(1, p_{\\text{target}}/p_{\\text{draft}})$ và lấy mẫu lại từ phân phối hiệu chuẩn hóa nếu bị từ chối) đảm bảo phân phối đầu ra khớp **chính xác 100%** với $p_{\\text{target}}$."
+  },
+  {
+    "id": 77,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "You are serving an LLM with the following specifications:\n\n* Number of transformer layers: $L = 32$\n* Query heads: $H_q = 32$, using **Grouped-Query Attention (GQA)** with $G = 8$ key-value heads\n* Head dimension: $d_h = 128$\n* Precision: BF16 ($2\\text{ bytes}$ per scalar element)\n\nWhat is the exact total memory footprint (in $\\text{GiB}$, where $1\\text{ GiB} = 2^{30}\\text{ bytes}$) required to store the **KV cache** for a batch of $B = 4$ sequences, each of length $S = 8192$ tokens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ GiB}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ GiB}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ GiB}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ GiB}$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Tính tổng số byte theo lũy thừa của $2$:\n* Số phần tử cho cả Key và Value trên mỗi token tại $1$ lớp: $2 \\times G \\times d_h = 2^1 \\times 2^3 \\times 2^7 = 2^{11}$ phần tử.\n* Số byte trên mỗi token tại $1$ lớp (BF16 $= 2^1\\text{ bytes}$): $2^{11} \\times 2^1 = 2^{12}\\text{ bytes}$.\n* Qua tất cả $L = 32 = 2^5$ lớp: $2^5 \\times 2^{12} = 2^{17}\\text{ bytes/token}$.\n* Với batch $B = 4 = 2^2$ và độ dài $S = 8192 = 2^{13}$:\n$$\\text{Total Bytes} = 2^2 \\times 2^{13} \\times 2^{17} = 2^{32}\\text{ bytes} = \\frac{2^{32}}{2^{30}}\\text{ GiB} = 4\\text{ GiB}$$"
+  },
+  {
+    "id": 78,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "How does **FlashAttention** compute exact scaled dot-product attention without materializing the $O(N^2)$ attention matrix in GPU High-Bandwidth Memory (HBM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It approximates the softmax kernel using random Fourier features so that attention can be computed in $O(N)$ time."
+      },
+      {
+        "id": "B",
+        "text": "It partitions $Q, K, V$ into blocks loaded into fast on-chip SRAM, computes softmax incrementally using online running maximum and normalization statistics, and recomputes attention weights during the backward pass instead of storing them in HBM."
+      },
+      {
+        "id": "C",
+        "text": "It prunes all attention scores below $1/\\sqrt{d_k}$ to zero so the attention matrix can be stored in sparse CSR format."
+      },
+      {
+        "id": "D",
+        "text": "It computes the forward pass in FP8 and skips gradient computation for the softmax Jacobian during backpropagation."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "FlashAttention chia nhỏ $Q, K, V$ thành các khối (blocks) vừa với bộ nhớ đệm SRAM siêu nhanh trên chip, dùng thuật toán **online softmax** (cập nhật giá trị lớn nhất $m$ và tổng chuẩn hóa $\\ell$ theo từng khối) để tính đầu ra chính xác mà không bao giờ ghi ma trận $N \\times N$ ra HBM. Ở pha backward, nó chỉ lưu $(O, m, \\ell)$ và tính lại khối attention trên SRAM."
+  },
+  {
+    "id": 79,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "prompt": "Consider the theoretical derivation of **Direct Preference Optimization (DPO)** from the KL-constrained RLHF objective $\\max_\\pi \\mathbb{E}_{x, y \\sim \\pi}[r(x, y)] - \\beta D_{\\text{KL}}\\bigl(\\pi(y \\mid x) \\mathbin\\Vert \\pi_{\\text{ref}}(y \\mid x)\\bigr)$. Which statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The closed-form optimal policy takes the Boltzmann form $\\pi^*(y \\mid x) = \\frac{1}{Z(x)} \\pi_{\\text{ref}}(y \\mid x) \\exp\\bigl(\\frac{1}{\\beta} r(x, y)\\bigr)$."
+      },
+      {
+        "id": "B",
+        "text": "Substituting the reparameterized reward $r(x, y) = \\beta \\log \\frac{\\pi^*(y \\mid x)}{\\pi_{\\text{ref}}(y \\mid x)} + \\beta \\log Z(x)$ into the Bradley–Terry preference model cancels the intractable partition function $Z(x)$ because preference probabilities depend only on reward differences $r(x, y_w) - r(x, y_l)$."
+      },
+      {
+        "id": "C",
+        "text": "Increasing the hyperparameter $\\beta$ weakens the KL constraint, allowing $\\pi_\\theta$ to deviate more aggressively from $\\pi_{\\text{ref}}$."
+      },
+      {
+        "id": "D",
+        "text": "Because DPO optimizes purely on static offline preference pairs $(x, y_w, y_l)$ without on-policy sampling or an explicit reward model, it can suffer from distribution shift as $\\pi_\\theta$ moves away from the data-generating policy."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "Nghiệm giải tích của bài toán tối ưu có ràng buộc KL chính là phân phối Gibbs/Boltzmann chuẩn hóa bởi hàm phân hoạch $Z(x)$.",
+      "B": "Trong mô hình Bradley–Terry $\\sigma(r(x, y_w) - r(x, y_l))$, số hạng $\\beta \\log Z(x)$ ở cả hai vế tự triệt tiêu hoàn toàn.",
+      "C": "$\\beta$ là hệ số phạt KL; tăng $\\beta$ làm **tăng** lực kéo giữ $\\pi_\\theta$ ở gần $\\pi_{\\text{ref}}$.",
+      "D": "DPO là thuật toán offline trên tập cặp cố định nên dễ gặp hiện tượng lệch phân phối (out-of-distribution shift) khi chính sách cập nhật đi xa dữ liệu gốc."
+    }
+  },
+  {
+    "id": 80,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "In modern LLM architectures (such as LLaMA and Mistral), standard FFN layers with two linear projections ($W_{\\text{up}} \\in \\mathbb{R}^{d \\times d_{\\text{ff}}}$ and $W_{\\text{down}} \\in \\mathbb{R}^{d_{\\text{ff}} \\times d}$, where $d_{\\text{ff}} = 4d$) are replaced by **SwiGLU** FFN layers containing three linear projections ($W_{\\text{gate}}, W_{\\text{up}} \\in \\mathbb{R}^{d \\times d'_{\\text{ff}}}$ and $W_{\\text{down}} \\in \\mathbb{R}^{d'_{\\text{ff}} \\times d}$). Ignoring biases, what value of $d'_{\\text{ff}}$ keeps the total parameter count of the SwiGLU FFN layer identical to that of the standard $4d$ FFN layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2d$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dfrac{5}{2}d$"
+      },
+      {
+        "id": "C",
+        "text": "$\\dfrac{8}{3}d$"
+      },
+      {
+        "id": "D",
+        "text": "$3d$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "* Số tham số của FFN chuẩn ($2$ ma trận với $d_{\\text{ff}} = 4d$): $2 \\times (d \\cdot 4d) = 8d^2$.\n* Số tham số của SwiGLU FFN ($3$ ma trận với chiều ẩn $d'_{\\text{ff}}$): $3 \\times (d \\cdot d'_{\\text{ff}}) = 3d \\cdot d'_{\\text{ff}}$.\n* Cân bằng ngân sách tham số: $3d \\cdot d'_{\\text{ff}} = 8d^2 \\implies d'_{\\text{ff}} = \\frac{8}{3}d$."
+  },
+  {
+    "id": 81,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Suppose you train a multinomial Naive Bayes spam classifier with vocabulary size $\\vert{}V\\vert{} = 10{,}000$ using Laplace (add-1) smoothing. In the training set, documents belonging to class $y = 1$ (\"spam\") contain a total of $50{,}000$ word tokens, and the word `\"lottery\"` appears $0$ times in spam documents. What is the estimated conditional probability $\\hat{P}(\\text{\"lottery\"} \\mid y = 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dfrac{1}{50{,}000}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\dfrac{1}{60{,}000}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\dfrac{1}{10{,}000}$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Công thức ước lượng Multinomial Naive Bayes với làm trơn Laplace (add-1) là $\\hat{P}(w \\mid y = 1) = \\frac{\\operatorname{count}(w, y=1) + 1}{\\sum_{w' \\in V} \\operatorname{count}(w', y=1) + \\vert{}V\\vert{}} = \\frac{0 + 1}{50{,}000 + 10{,}000} = \\frac{1}{60{,}000}$."
+  },
+  {
+    "id": 82,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Let $X \\in \\mathbb{R}^{n \\times d}$ have singular value decomposition $X = U \\Sigma V^\\top$ with nonzero singular values $\\sigma_1, \\dots, \\sigma_r > 0$. In Ridge Regression $\\hat{w}_{\\text{ridge}} = \\arg\\min_w \\Vert{}Xw - y\\Vert{}_2^2 + \\lambda \\Vert{}w\\Vert{}_2^2$ ($\\lambda > 0$), by what factor does $\\lambda$ shrink the component of the fitted prediction $X\\hat{w}_{\\text{ridge}}$ along the $j$-th left singular vector $u_j$ compared to ordinary least squares ($\\lambda = 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\dfrac{\\sigma_j}{\\sigma_j + \\lambda}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dfrac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\dfrac{\\lambda}{\\sigma_j^2 + \\lambda}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\dfrac{1}{1 + \\lambda \\sigma_j^2}$"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Thay $X = U\\Sigma V^\\top$ vào nghiệm đóng $\\hat{w}_{\\text{ridge}} = (X^\\top X + \\lambda I)^{-1} X^\\top y$, ta có $X\\hat{w}_{\\text{ridge}} = U \\Sigma (\\Sigma^2 + \\lambda I)^{-1} \\Sigma U^\\top y = \\sum_{j=1}^r \\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda} u_j (u_j^\\top y)$. Các phương có phương sai nhỏ ($\\sigma_j^2 \\ll \\lambda$) bị co rút mạnh nhất."
+  },
+  {
+    "id": 83,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In binary AdaBoost with labels $y_i \\in \\{-1, +1\\}$, at round $t$, a weak classifier $h_t$ achieves weighted training error $\\epsilon_t = 0.2$ (where $\\sum_{i=1}^n D_t(i) = 1$) and receives voting weight $\\alpha_t = \\frac{1}{2}\\ln\\!\\left(\\frac{1 - \\epsilon_t}{\\epsilon_t}\\right)$. After updating and normalizing the sample weights $D_{t+1}(i) = \\frac{D_t(i)\\exp(-\\alpha_t y_i h_t(x_i))}{Z_t}$, what is the total probability mass $\\sum_{i : y_i \\neq h_t(x_i)} D_{t+1}(i)$ assigned to the examples misclassified by $h_t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5$"
+      },
+      {
+        "id": "D",
+        "text": "$0.8$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Với các mẫu phân loại sai ($y_i h_t(x_i) = -1$), tổng trọng số trước chuẩn hóa là $\\epsilon_t e^{\\alpha_t} = \\epsilon_t \\sqrt{\\frac{1-\\epsilon_t}{\\epsilon_t}} = \\sqrt{\\epsilon_t(1-\\epsilon_t)}$. Với các mẫu phân loại đúng ($y_i h_t(x_i) = +1$), tổng trọng số trước chuẩn hóa là $(1-\\epsilon_t)e^{-\\alpha_t} = \\sqrt{\\epsilon_t(1-\\epsilon_t)}$. Do đó sau chuẩn hóa, tổng trọng số của nhóm phân loại sai luôn bằng chính xác $\\frac{1}{2} = 0.5$ bất kể giá trị $\\epsilon_t \\in (0, 0.5)$."
+  },
+  {
+    "id": 84,
+    "category": "Machine Learning",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In Gaussian Discriminant Analysis (GDA) for binary classification $y \\in \\{0, 1\\}$, suppose the class-conditional densities are $x \\mid y = 0 \\sim \\mathcal{N}(\\mu_0, \\Sigma)$ and $x \\mid y = 1 \\sim \\mathcal{N}(\\mu_1, \\Sigma)$ with a **shared** positive-definite covariance matrix $\\Sigma \\succ 0$ and prior $P(y = 1) = \\pi$. Which statement about the posterior probability $P(y = 1 \\mid x)$ is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P(y = 1 \\mid x)$ takes the logistic sigmoid form $\\sigma(w^\\top x + b)$ with weight vector $w = \\Sigma^{-1}(\\mu_1 - \\mu_0)$, yielding a linear decision boundary."
+      },
+      {
+        "id": "B",
+        "text": "$P(y = 1 \\mid x)$ produces a quadratic decision boundary unless $\\mu_0 = -\\mu_1$."
+      },
+      {
+        "id": "C",
+        "text": "$P(y = 1 \\mid x)$ is independent of the class prior $\\pi$ whenever $\\Sigma = I$."
+      },
+      {
+        "id": "D",
+        "text": "GDA requires iterative gradient ascent to estimate $\\mu_0, \\mu_1, \\Sigma$ because no closed-form MLE exists."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "Khi hai lớp dùng chung ma trận hiệp phương sai $\\Sigma$, số hạng bậc hai $-\\frac{1}{2}x^\\top \\Sigma^{-1} x$ ở tử và mẫu triệt tiêu lẫn nhau trong định lý Bayes, đưa $\\log \\frac{P(y=1\\mid x)}{P(y=0\\mid x)}$ về hàm tuyến tính $w^\\top x + b$ với $w = \\Sigma^{-1}(\\mu_1 - \\mu_0)$."
+  },
+  {
+    "id": 85,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "prompt": "Consider the Evidence Lower Bound (ELBO) identity for a latent-variable model with observed data $x$ and latent variable $z$:\n\n$$\\log p_\\theta(x) = \\mathcal{L}(q, \\theta) + D_{\\text{KL}}\\bigl(q(z) \\mathbin\\Vert p_\\theta(z \\mid x)\\bigr), \\quad \\mathcal{L}(q, \\theta) = \\mathbb{E}_{z \\sim q}\\!\\left[\\log \\frac{p_\\theta(x, z)}{q(z)}\\right]$$\n\nWhich statements about the exact Expectation–Maximization (EM) algorithm are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the E-step at iteration $t$, setting $q^{(t)}(z) = p_{\\theta^{(t)}}(z \\mid x)$ maximizes $\\mathcal{L}(q, \\theta^{(t)})$ with respect to $q$ and makes the bound tight: $\\mathcal{L}(q^{(t)}, \\theta^{(t)}) = \\log p_{\\theta^{(t)}}(x)$."
+      },
+      {
+        "id": "B",
+        "text": "In the M-step, maximizing $\\mathcal{L}(q^{(t)}, \\theta)$ with respect to $\\theta$ is equivalent to maximizing the expected complete-data log-likelihood $\\mathbb{E}_{z \\sim p_{\\theta^{(t)}}(z \\mid x)}[\\log p_\\theta(x, z)]$."
+      },
+      {
+        "id": "C",
+        "text": "Every EM sequence $\\{\\theta^{(t)}\\}$ is guaranteed to converge to the unique global maximum of $\\log p_\\theta(x)$ regardless of initialization."
+      },
+      {
+        "id": "D",
+        "text": "During the M-step, as $\\theta$ updates from $\\theta^{(t)}$ to $\\theta^{(t+1)}$ with $q^{(t)}$ held fixed, $D_{\\text{KL}}\\bigl(q^{(t)}(z) \\mathbin\\Vert p_\\theta(z \\mid x)\\bigr)$ stays identically equal to $0$."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanations": {
+      "A": "Vì $D_{\\text{KL}} \\ge 0$ và bằng $0$ khi $q(z) = p_{\\theta^{(t)}}(z \\mid x)$, bước E làm chặt chặn dưới ELBO bằng đúng $\\log p_{\\theta^{(t)}}(x)$.",
+      "B": "Khai triển $\\mathcal{L}(q^{(t)}, \\theta) = \\mathbb{E}_{q^{(t)}}[\\log p_\\theta(x, z)] - \\mathbb{E}_{q^{(t)}}[\\log q^{(t)}(z)]$; số hạng thứ hai không phụ thuộc $\\theta$.",
+      "C": "EM đảm bảo $\\log p_{\\theta^{(t+1)}}(x) \\ge \\log p_{\\theta^{(t)}}(x)$ nhưng chỉ hội tụ về cực đại địa phương (hoặc điểm yên ngựa), phụ thuộc khởi tạo.",
+      "D": "Khi $\\theta$ thay đổi, hậu nghiệm $p_\\theta(z \\mid x)$ dịch chuyển khỏi $q^{(t)}(z)$ nên $D_{\\text{KL}} \\ge 0$ tăng lên, giúp $\\log p_\\theta(x)$ tăng còn nhiều hơn mức tăng của ELBO."
+    }
+  },
+  {
+    "id": 86,
+    "category": "Machine Learning",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "A zero-mean dataset $X \\in \\mathbb{R}^{100 \\times 5}$ ($100$ samples in $\\mathbb{R}^5$) has sample covariance matrix $S = \\frac{1}{100} X^\\top X$ with eigenvalues $\\lambda_1 = 10$, $\\lambda_2 = 6$, $\\lambda_3 = 3$, $\\lambda_4 = 0.8$, and $\\lambda_5 = 0.2$. If we project all $100$ samples onto the top $k = 2$ principal components and reconstruct them back in $\\mathbb{R}^5$, what is the **average squared Euclidean reconstruction error** $\\frac{1}{100}\\sum_{i=1}^{100} \\Vert{}x_i - \\hat{x}_i\\Vert{}_2^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0$"
+      },
+      {
+        "id": "B",
+        "text": "$4.0$"
+      },
+      {
+        "id": "C",
+        "text": "$16.0$"
+      },
+      {
+        "id": "D",
+        "text": "$400.0$"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Sai số tái tạo bình phương trung bình trên mỗi điểm dữ liệu khi giữ lại $k$ thành phần chính đầu tiên bằng đúng tổng các trị riêng bị loại bỏ của ma trận hiệp phương sai mẫu $S = \\frac{1}{n}X^\\top X$: $\\sum_{j=3}^5 \\lambda_j = 3 + 0.8 + 0.2 = 4.0$."
+  },
+  {
+    "id": 87,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Consider a `Conv2d` layer with $C_{\\text{in}} = 32$ input channels, $C_{\\text{out}} = 64$ output channels, kernel size $3 \\times 3$, and `bias=False`, immediately followed by a `BatchNorm2d(64)` layer with learnable affine parameters $\\gamma$ and $\\beta$. What is the **exact total number of learnable parameters** across both layers combined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18{,}432$"
+      },
+      {
+        "id": "B",
+        "text": "$18{,}496$"
+      },
+      {
+        "id": "C",
+        "text": "$18{,}560$"
+      },
+      {
+        "id": "D",
+        "text": "$18{,}688$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "* Số tham số học được của `Conv2d` (không bias): $64 \\times 32 \\times 3 \\times 3 = 18{,}432$.\n* Số tham số học được của `BatchNorm2d(64)`: gồm vector scale $\\gamma \\in \\mathbb{R}^{64}$ và shift $\\beta \\in \\mathbb{R}^{64}$, tổng cộng $2 \\times 64 = 128$ (lưu ý `running_mean` và `running_var` là buffer thống kê cập nhật bằng trung bình trượt, không phải tham số học qua gradient).\n* Tổng cộng: $18{,}432 + 128 = 18{,}560$."
+  },
+  {
+    "id": 88,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Which statement accurately contrasts **vanilla input-gradient saliency maps** (Simonyan et al.) and the **Fast Gradient Sign Method (FGSM)** for an image classifier with class score $S_c(I)$ and training loss $\\mathcal{L}(\\theta, I, y)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saliency maps compute $\\nabla_\\theta S_c(I)$ with respect to network weights, whereas FGSM computes $\\nabla_I \\mathcal{L}$ with respect to pixels."
+      },
+      {
+        "id": "B",
+        "text": "Saliency maps compute $\\nabla_I S_c(I)$ with respect to input pixels via a single backward pass to highlight influential spatial regions; FGSM perturbs pixels by $+\\epsilon \\operatorname{sign}(\\nabla_I \\mathcal{L}(\\theta, I, y))$ to maximize loss and craft adversarial examples."
+      },
+      {
+        "id": "C",
+        "text": "Both methods require modifying the network architecture to insert global average pooling before the final linear layer."
+      },
+      {
+        "id": "D",
+        "text": "FGSM perturbs the image by $-\\epsilon \\nabla_I S_c(I)$ to maximize the predicted probability of the ground-truth class $y$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Cả hai kỹ thuật đều lấy gradient theo ảnh đầu vào $I$: Saliency map đo độ nhạy $\\vert{}\\nabla_I S_c(I)\\vert{}$ của điểm số lớp $c$ đối với từng pixel, còn FGSM dịch chuyển ảnh theo dấu của gradient hàm mất mát $+\\epsilon \\operatorname{sign}(\\nabla_I \\mathcal{L})$ để làm mô hình dự đoán sai."
+  },
+  {
+    "id": 89,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In the Harris corner detector, the $2 \\times 2$ structure tensor (second-moment matrix) over a local image window $W$ is\n\n$$M = \\sum_{(x, y) \\in W} w(x, y) \\begin{bmatrix} I_x^2 & I_x I_y \\\\ I_x I_y & I_y^2 \\end{bmatrix}$$\n\nwith eigenvalues $\\lambda_1 \\ge \\lambda_2 \\ge 0$. Which eigenvalue profile characterizes a **corner** versus an **edge**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corner: $\\lambda_1 \\gg \\lambda_2 \\approx 0$; Edge: $\\lambda_1 \\approx \\lambda_2 \\gg 0$."
+      },
+      {
+        "id": "B",
+        "text": "Corner: $\\lambda_1 \\approx \\lambda_2 \\gg 0$; Edge: $\\lambda_1 \\gg \\lambda_2 \\approx 0$."
+      },
+      {
+        "id": "C",
+        "text": "Corner: $\\lambda_1 \\approx \\lambda_2 \\approx 0$; Edge: $\\lambda_1 < 0$ and $\\lambda_2 > 0$."
+      },
+      {
+        "id": "D",
+        "text": "Corner: $\\det(M) < 0$; Edge: $\\operatorname{trace}(M) = 0$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Tại một góc (corner), cường độ ảnh biến thiên mạnh theo cả hai phương trực giao nên cả hai trị riêng $\\lambda_1, \\lambda_2$ đều lớn. Tại một cạnh (edge), cường độ chỉ biến thiên vuông góc với cạnh và không đổi dọc theo cạnh nên $\\lambda_1 \\gg \\lambda_2 \\approx 0$. Tại vùng phẳng (flat), $\\lambda_1 \\approx \\lambda_2 \\approx 0$."
+  },
+  {
+    "id": 90,
+    "category": "Computer Vision",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "During inference in a standard object detector, class-wise Non-Maximum Suppression (NMS) is applied with threshold $\\tau_{\\text{NMS}} = 0.5$. Suppose two distinct people stand closely side-by-side in the image, and the detector predicts two high-scoring `\"person\"` bounding boxes $B_1$ (score $0.95$) and $B_2$ (score $0.88$) with $\\operatorname{IoU}(B_1, B_2) = 0.72$. What happens under standard hard NMS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $B_1$ and $B_2$ are retained because both scores exceed $0.5$."
+      },
+      {
+        "id": "B",
+        "text": "$B_2$ is completely discarded (producing a false negative) because it has the same class as $B_1$ and $\\operatorname{IoU}(B_1, B_2) > 0.5$."
+      },
+      {
+        "id": "C",
+        "text": "$B_1$ and $B_2$ are averaged into a single wider bounding box with score $0.915$."
+      },
+      {
+        "id": "D",
+        "text": "Standard NMS only suppresses boxes whose $\\operatorname{IoU}$ is strictly less than $\\tau_{\\text{NMS}}$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Hard NMS loại bỏ mọi hộp cùng lớp có $\\operatorname{IoU} > \\tau_{\\text{NMS}}$ với hộp có điểm cao hơn ($B_1$), bất kể đó là dự đoán trùng lặp hay một đối tượng thật khác bị che khuất một phần (đây là hạn chế chính được khắc phục bởi Soft-NMS)."
+  },
+  {
+    "id": 91,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "In a rectified stereo camera rig with focal length $f$ (in pixels) and baseline $B$ (in meters), a 3D point at depth $Z$ has horizontal disparity $d = u_L - u_R = \\frac{fB}{Z}$. Suppose disparity estimation has a constant measurement uncertainty $\\vert{}\\Delta d\\vert{}$ (in pixels). How does the resulting depth error $\\vert{}\\Delta Z\\vert{}$ scale with true depth $Z$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vert{}\\Delta Z\\vert{}$ is independent of $Z$."
+      },
+      {
+        "id": "B",
+        "text": "$\\vert{}\\Delta Z\\vert{}$ scales linearly with $Z$ ($\\vert{}\\Delta Z\\vert{} \\propto Z$)."
+      },
+      {
+        "id": "C",
+        "text": "$\\vert{}\\Delta Z\\vert{}$ scales quadratically with $Z$ ($\\vert{}\\Delta Z\\vert{} \\propto Z^2$)."
+      },
+      {
+        "id": "D",
+        "text": "$\\vert{}\\Delta Z\\vert{}$ scales inversely with $Z$ ($\\vert{}\\Delta Z\\vert{} \\propto 1/Z$)."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Từ $Z = \\frac{fB}{d}$, lấy vi phân theo $d$ ta được $\\left\\vert{}\\frac{dZ}{dd}\\right\\vert{} = \\frac{fB}{d^2} = \\frac{Z^2}{fB}$. Do đó $\\vert{}\\Delta Z\\vert{} \\approx \\frac{Z^2}{fB}\\vert{}\\Delta d\\vert{} \\propto Z^2$: sai số độ sâu tăng theo bình phương khoảng cách."
+  },
+  {
+    "id": 92,
+    "category": "Computer Vision",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "An input tensor of spatial resolution $7 \\times 7$ is passed through a `ConvTranspose2d` layer with kernel size $K = 4$, stride $S = 2$, padding $P = 1$, and `output_padding = 0`. What is the exact output spatial resolution $H_{\\text{out}} \\times W_{\\text{out}}$?\n\n\n$$> H_{\\text{out}} = (H_{\\text{in}} - 1) \\times S - 2P + K + \\text{output\\_padding} = (7 - 1) \\times 2 - 2(1) + 4 + 0 = 12 - 2 + 4 = 14 >$$",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12 \\times 12$"
+      },
+      {
+        "id": "B",
+        "text": "$13 \\times 13$"
+      },
+      {
+        "id": "C",
+        "text": "$14 \\times 14$"
+      },
+      {
+        "id": "D",
+        "text": "$15 \\times 15$"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "Công thức tính kích thước đầu ra của `ConvTranspose2d` là:"
+  },
+  {
+    "id": 93,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "What computational bottleneck in standard Skip-Gram Word2Vec does **Negative Sampling (SGNS)** solve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need to store separate center-word and context-word embedding matrices."
+      },
+      {
+        "id": "B",
+        "text": "It replaces the expensive full-vocabulary softmax denominator $\\sum_{w' \\in V} \\exp(u_{w'}^\\top v_c)$ of cost $O(|V| \\cdot d)$ per update with $k$ binary logistic classifications over sampled noise words, reducing per-step cost to $O(k \\cdot d)$."
+      },
+      {
+        "id": "C",
+        "text": "It allows Word2Vec to produce contextualized token embeddings that change dynamically with sentence syntax."
+      },
+      {
+        "id": "D",
+        "text": "It guarantees that the learned word embedding matrix $W \\in \\mathbb{R}^{|V| \\times d}$ has orthonormal columns."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Tính mẫu số chuẩn hóa của softmax trên toàn bộ từ điển $|V|$ (thường hàng trăm nghìn từ) ở mỗi bước cập nhật tốn $O(|V\\vert{} \\cdot d)$. SGNS chuyển bài toán thành phân loại nhị phân phân biệt cặp từ thật với $k$ từ nhiễu ngẫu nhiên ($k \\approx 5\\text{–}20$), giảm độ phức tạp xuống $O(k \\cdot d)$."
+  },
+  {
+    "id": 94,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "In sequence-to-sequence text generation, why does **unnormalized Beam Search** (scoring partial hypotheses by $\\sum_{t=1}^T \\log P(y_t \\mid y_{<t}, x)$) systematically prefer overly short outputs, and how is this corrected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because conditional probabilities satisfy $P(y_t \\mid \\cdot) \\le 1$, each additional token adds a non-positive term $\\log P(y_t \\mid \\cdot) \\le 0$; dividing the cumulative log-probability by $T^\\alpha$ (length normalization, e.g., $\\alpha \\approx 0.7$) removes this penalty."
+      },
+      {
+        "id": "B",
+        "text": "Because softmax temperature automatically decays to $0$ after $10$ decoding steps."
+      },
+      {
+        "id": "C",
+        "text": "Because the `` token is always assigned a prior probability of $0.5$ at every timestep."
+      },
+      {
+        "id": "D",
+        "text": "Because beam width $B$ shrinks by $1$ after every generated token."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanations": {},
+    "answerExplanation": "Vì $\\log P(y_t \\mid y_{<t}, x) \\le 0$ tại mọi bước $t$, chuỗi càng dài thì tổng log-xác suất càng âm. Chia tổng điểm cho $T^\\alpha$ ($\\alpha \\in [0.6, 0.7]$) giúp so sánh công bằng các giả thuyết có độ dài khác nhau."
+  },
+  {
+    "id": 95,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Why does the **BLEU** machine translation metric include an explicit **Brevity Penalty (BP)** alongside modified $n$-gram precision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To penalize translations that contain out-of-vocabulary subword tokens."
+      },
+      {
+        "id": "B",
+        "text": "Because modified $n$-gram precision measures precision without recall; without BP, a degenerate system emitting a single frequent word (e.g., `\"the\"`) could achieve $100\\%$ unigram precision."
+      },
+      {
+        "id": "C",
+        "text": "To ensure BLEU scores remain invariant to sentence-level word order permutations."
+      },
+      {
+        "id": "D",
+        "text": "To normalize BLEU scores across different target languages with different morphological complexity."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Modified $n$-gram precision chỉ kiểm tra xem các $n$-gram sinh ra có xuất hiện trong bản dịch tham chiếu hay không (precision) mà không kiểm tra độ phủ (recall). Brevity Penalty phạt các bản dịch ngắn hơn độ dài tham chiếu để ngăn mô hình gian lận điểm bằng cách chỉ sinh 1–2 từ phổ biến."
+  },
+  {
+    "id": 96,
+    "category": "Natural Language Processing",
+    "difficulty": "standard",
+    "type": "single",
+    "prompt": "Which statement accurately describes the attention masks in **BERT** (encoder-only), **GPT** (causal decoder-only), and **T5** (encoder–decoder)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BERT uses causal masking; GPT uses bidirectional masking; T5 uses causal masking in both encoder and decoder."
+      },
+      {
+        "id": "B",
+        "text": "BERT uses bidirectional self-attention; GPT uses lower-triangular causal self-attention; T5 uses bidirectional self-attention in the encoder, causal self-attention in the decoder, and unmasked cross-attention from decoder queries to all encoder outputs."
+      },
+      {
+        "id": "C",
+        "text": "All three architectures apply causal masking during pretraining and switch to bidirectional masking during fine-tuning."
+      },
+      {
+        "id": "D",
+        "text": "T5 applies causal masking in its cross-attention layer so decoder step $t$ can only attend to encoder positions $1 \\dots t$."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanations": {},
+    "answerExplanation": "Encoder luôn nhìn toàn bộ chuỗi nguồn hai chiều (bidirectional); Decoder tự hồi quy phải che các token tương lai (causal mask); Cross-attention cho phép mọi vị trí decoder truy vấn toàn bộ biểu diễn của encoder."
+  },
+  {
+    "id": 97,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "single",
+    "prompt": "Consider a standard Transformer decoder block with hidden dimension $d_{\\text{model}} = 1024$, multi-head self-attention projections $W_Q, W_K, W_V, W_O \\in \\mathbb{R}^{d_{\\text{model}} \\times d_{\\text{model}}}$, and a standard two-layer FFN with inner dimension $d_{\\text{ff}} = 4 d_{\\text{model}} = 4096$. Ignoring biases and LayerNorm parameters, what is the **exact total number of trainable parameters** in one Transformer decoder block?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6{,}291{,}456$ ($6 d_{\\text{model}}^2$)"
+      },
+      {
+        "id": "B",
+        "text": "$8{,}388{,}608$ ($8 d_{\\text{model}}^2$)"
+      },
+      {
+        "id": "C",
+        "text": "$12{,}582{,}912$ ($12 d_{\\text{model}}^2$)"
+      },
+      {
+        "id": "D",
+        "text": "$16{,}777{,}216$ ($16 d_{\\text{model}}^2$)"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanations": {},
+    "answerExplanation": "* Khối Self-Attention ($W_Q, W_K, W_V, W_O$): $4 \\times d_{\\text{model}}^2$.\n* Khối FFN ($W_1 \\in \\mathbb{R}^{d_{\\text{model}} \\times 4d_{\\text{model}}}$ và $W_2 \\in \\mathbb{R}^{4d_{\\text{model}} \\times d_{\\text{model}}}$): $4d_{\\text{model}}^2 + 4d_{\\text{model}}^2 = 8d_{\\text{model}}^2$.\n* Tổng tham số mỗi block: $12 d_{\\text{model}}^2 = 12 \\times 1024^2 = 12 \\times 1{,}048{,}576 = 12{,}582{,}912$."
+  },
+  {
+    "id": 98,
+    "category": "Natural Language Processing",
+    "difficulty": "difficult",
+    "type": "multiple",
+    "prompt": "During autoregressive language model training, **Teacher Forcing** feeds the ground-truth token $y_{t-1}^*$ at step $t$ rather than the model's own predicted token $\\hat{y}_{t-1}$. Which statements about **exposure bias** and its mitigations are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teacher forcing causes **exposure bias**: at inference time, the model conditions on its own imperfect generated prefix $\\hat{y}_{<t}$, causing errors to compound along the sequence because self-generated prefixes were never seen during training."
+      },
+      {
+        "id": "B",
+        "text": "**Scheduled Sampling** mitigates exposure bias by gradually increasing the probability of feeding the model's own sampled/predicted token $\\hat{y}_{t-1}$ instead of $y_{t-1}^*$ during training."
+      },
+      {
+        "id": "C",
+        "text": "In a Transformer decoder, teacher forcing prevents parallel computation across sequence positions during training, forcing sequential step-by-step forward passes."
+      },
+      {
+        "id": "D",
+        "text": "**Sequence-level RL / Minimum Risk Training** (optimizing sequence-level rewards over full model rollouts) directly mitigates exposure bias by training the policy on its own sampled trajectories."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanations": {
+      "A": "Đây là định nghĩa chuẩn của *exposure bias* (sự lệch phân phối đầu vào giữa lúc train dùng ground-truth và lúc inference dùng tự hồi quy).",
+      "B": "Scheduled Sampling (Bengio et al., 2015) trộn dần token tự sinh $\\hat{y}_{t-1}$ vào quá trình huấn luyện.",
+      "C": "Ngược lại hoàn toàn—chính nhờ Teacher Forcing kết hợp causal mask mà Transformer có thể tính song song toàn bộ $T$ vị trí cùng lúc khi train.",
+      "D": "Huấn luyện cấp độ chuỗi (sequence-level RL / MRT) cho phép mô hình tự sinh quỹ đạo (rollout) và nhận phản hồi trực tiếp trên phân phối sinh của chính nó."
+    }
+  }
+]

@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "1",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi đối mặt với bài toán kinh doanh không rõ ràng, việc đầu tiên cần làm là?",
+      "en": "When faced with an unclear business problem, the first thing to do is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Train model ngay.",
+          "en": "Train model ngay."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm rõ KPI và mục tiêu với Stakeholders.",
+          "en": "Clear KPI and target with Stakeholders."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm dữ liệu.",
+          "en": "Find the data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cài đặt thư viện mới.",
+          "en": "Install new library."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "KPI xác định thế nào là thành công và dữ liệu cần thu thập.",
+      "en": "KPI determines how successful and data is to be collected."
+    }
+  },
+  {
+    "id": "2",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Churn\" (Rời mạng) trong viễn thông thường được định nghĩa dựa trên?",
+      "en": "\"Churrn\" ( Network) in the conventional telecommunications is defined based on?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số ngày khách hàng không nạp thẻ/không phát sinh cước.",
+          "en": "The number of days the customer does not load the card/no title the ID."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khách hàng đổi máy.",
+          "en": "Customers switch machines."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khách hàng hay gọi tổng đài.",
+          "en": "Customers call for operators."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả đều sai.",
+          "en": "It's all wrong."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cần quy ước một khoảng thời gian không còn hoạt động để xác định rời mạng.",
+      "en": "A period of no longer operating is required to determine the departure of the network."
+    }
+  },
+  {
+    "id": "3",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao bài toán Churn thường là bài toán phân loại nhị phân (Binary Classification)?",
+      "en": "Why is the Churn problem often a binary classification problem (Binary Classic)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì khách hàng chỉ có 2 trạng thái: Rời mạng hoặc Ở lại.",
+          "en": "Because the customer has only two states: Leave the network or stay."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì dễ code.",
+          "en": "Because it's easy to code."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì dữ liệu chỉ có 2 cột.",
+          "en": "Because the data only has two columns."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì máy tính nhanh hơn.",
+          "en": "Because computers are faster."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong cửa sổ dự báo, mỗi khách hàng có hai nhãn ở lại hoặc rời đi.",
+      "en": "In the forecast window, each customer has two labels to stay or leave."
+    }
+  },
+  {
+    "id": "4",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Việc xây dựng baseline model (mô hình cơ sở) có ý nghĩa gì?",
+      "en": "What does the construction of the baseline model mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Làm thước đo để so sánh hiệu năng các mô hình phức tạp sau này.",
+          "en": "Make the measure to compare the performance of later complex models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để cho đẹp.",
+          "en": "Let it be."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để xóa sau này.",
+          "en": "To erase later."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không quan trọng.",
+          "en": "It doesn't matter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mốc đơn giản cho biết mô hình phức tạp có tạo thêm giá trị hay không.",
+      "en": "The och simply tells us whether the complex model creates extra value."
+    }
+  },
+  {
+    "id": "5",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chọn metric nào nếu chi phí \"bỏ sót khách hàng sắp rời mạng\" cao hơn \"chi phí khuyến mãi nhầm\"?",
+      "en": "Which metric option if the \"lost customer's going to leave the network\" costs are higher than the \"tollal fee\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision.",
+          "en": "Precision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall.",
+          "en": "Recall."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Accuracy.",
+          "en": "Accuracy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "F1-score.",
+          "en": "F1-score."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Recall cao giúp giảm số khách có nguy cơ rời mạng bị bỏ sót.",
+      "en": "High Recall helps reduce the number of passengers at risk of missing the network."
+    }
+  },
+  {
+    "id": "6",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dữ liệu viễn thông gồm các loại nào chính?",
+      "en": "What are the main types of telecommunications data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu cước, dữ liệu hành vi dùng data, thông tin cá nhân.",
+          "en": "\"DL data, skinta behavior data, personal information\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ảnh vệ tinh.",
+          "en": "Satellite photos."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Văn bản pháp luật.",
+          "en": "Legal text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu chứng khoán.",
+          "en": "Stock data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lịch sử cước và hành vi sử dụng mô tả tương tác của thuê bao.",
+      "en": "The history of the Billing and Behavior uses the interactive description of the sack."
+    }
+  },
+  {
+    "id": "7",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lợi ích của việc phân khúc khách hàng (Segmentation) trước khi dự báo Churn?",
+      "en": "Benefits of the customer segment (Segmentation) before the Churn forecast?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp mô hình dự báo chính xác hơn cho từng nhóm đối tượng cụ thể.",
+          "en": "Helps model predict more accurately for each particular group of subjects."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cho vui.",
+          "en": "Cho vui."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để lưu trữ.",
+          "en": "For storage."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần thiết.",
+          "en": "Not necessary."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các nhóm hành vi khác nhau có thể cần chiến lược dự đoán và chăm sóc riêng.",
+      "en": "Different behavior groups may need their own forecast strategy and care."
+    }
+  },
+  {
+    "id": "8",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi dữ liệu khách hàng thiếu quá nhiều, bạn nên?",
+      "en": "When customer data lacks too much, should you?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa hết.",
+          "en": "Delete them all."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Impute (điền giá trị thiếu) bằng trung bình/trung vị hoặc dùng mô hình dự đoán giá trị thiếu.",
+          "en": "Impute (permanent value) is equal to average/integration or use the model to predict missing value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điền số 0.",
+          "en": "Fill Zero."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bỏ qua bài toán.",
+          "en": "Ignore the problem."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điền khuyết tận dụng phần thông tin còn lại, cần kiểm tra cơ chế thiếu dữ liệu.",
+      "en": "Filling out the rest of the information, you need to check for a lack of data."
+    }
+  },
+  {
+    "id": "9",
+    "page": 69,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần quan tâm tới \"Data Leakage\" (rò rỉ dữ liệu) trong bài toán dự báo?",
+      "en": "Why is it important to be interested in \"Data Leakage\" (reported data) in the forecasting problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó làm mô hình có độ chính xác ảo (tốt trên tập train nhưng hỏng trên thực tế).",
+          "en": "Because it makes the model have virtual accuracy (good on the episode but broken in reality)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó làm chậm máy.",
+          "en": "Because it slows down the engine."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó tốn bộ nhớ.",
+          "en": "Because it costs memory."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thông tin chưa tồn tại lúc dự báo làm điểm thử nghiệm cao giả tạo.",
+      "en": "Information did not exist at the time of forecast as a fake high test point."
+    }
+  },
+  {
+    "id": "10",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tư duy \"Actionable Insight\" nghĩa là gì?",
+      "en": "What does \"Acretionable Insight\" mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Insight từ dữ liệu phải dẫn đến một hành động kinh doanh cụ thể.",
+          "en": "Insight from data must lead to a specific business action."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Insight phải khó hiểu.",
+          "en": "Insight must be confusing."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Insight phải dài.",
+          "en": "Insight must be long."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ là báo cáo cho sếp xem.",
+          "en": "It's just a report to the boss."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kết quả phân tích hữu ích khi có thể chuyển thành quyết định cụ thể.",
+      "en": "The analysis results are useful when it can be converted into a specific decision."
+    }
+  },
+  {
+    "id": "11",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong môi trường Big Data, công cụ nào xử lý tốt nhất?",
+      "en": "In the Big Data environment, which tool works best?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Pandas.",
+          "en": "Pandas."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Apache Spark (PySpark).",
+          "en": "Apache Spark (PySpark)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Excel.",
+          "en": "Excel."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Note.",
+          "en": "Note."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Spark phân chia công việc trên nhiều nút để xử lý dữ liệu lớn.",
+      "en": "Spark divides the work on multiple buttons to process large data."
+    }
+  },
+  {
+    "id": "12",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chiến lược xử lý dữ liệu mất cân bằng (Imbalanced)?",
+      "en": "Imbaranced data processing strategy?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Undersampling/Oversampling (SMOTE).",
+          "en": "Undersampling/Oversampling (SMOTE)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa hết dữ liệu.",
+          "en": "Delete all data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng số lượng khách hàng ảo.",
+          "en": "Increase the number of virtual customers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không xử lý.",
+          "en": "Don't handle it."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lấy mẫu lại thay đổi tỷ lệ lớp trên tập học, giúp lớp hiếm có ảnh hưởng hơn.",
+      "en": "Taking samples again changes the class's levels of higher learning, making the class rarer to be more influential."
+    }
+  },
+  {
+    "id": "13",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần Feature Engineering trong bài toán này?",
+      "en": "Why is Feature Entrance in this problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để tạo các biến phản ánh hành vi (vd: số tiền trung bình 3 tháng qua).",
+          "en": "To create variations reflect behavior (vd: the amount of money that has averaged 3 months ago)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để làm đẹp code.",
+          "en": "To beautycode."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để giảm RAM.",
+          "en": "To reduce RAM."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần.",
+          "en": "No need."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tần suất và xu hướng sử dụng thể hiện hành vi rõ hơn các bản ghi đơn lẻ.",
+      "en": "The frequency and tendency to use behavior is more specific than single logs."
+    }
+  },
+  {
+    "id": "14",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào giúp mô hình giải thích được (Explainable AI)?",
+      "en": "What technique helps the model to explain (Explainable AI)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "SHAP/LIME.",
+          "en": "SHAP/LIME."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "PCA.",
+          "en": "PCA."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "KMeans.",
+          "en": "KMeans."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dropout.",
+          "en": "Dropout."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SHAP và LIME ước lượng đóng góp của các đặc trưng cho một dự đoán.",
+      "en": "TRP and LIME estimate of the contributions of the features for a prediction."
+    }
+  },
+  {
+    "id": "15",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chọn model nào nếu cần tốc độ cao và khả năng giải thích tốt?",
+      "en": "What model select if high speed and good interpretation is needed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Logistic Regression hoặc Decision Tree.",
+          "en": "Logistic Regression or Decision Tree."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Deep Neural Network 200 tầng.",
+          "en": "Deep Neural Network 200 floors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Transformer.",
+          "en": "Transformer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "CNN.",
+          "en": "CNN."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình tuyến tính và cây nhỏ cho dự đoán nhanh, dễ diễn giải.",
+      "en": "The linear model and small plant for fast, easy to interpret."
+    }
+  },
+  {
+    "id": "16",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Việc sử dụng Cross-validation trong bài toán dự báo churn giúp?",
+      "en": "The use of Cross-valition in the churn forecast?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đảm bảo mô hình ổn định trên các tập con dữ liệu khác nhau.",
+          "en": "Make sure the model stabilizes on different subsets."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc GPU.",
+          "en": "Accelerate GPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa outlier.",
+          "en": "Clear outlier."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuyển kiểu dữ liệu.",
+          "en": "Transfer data type."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đánh giá trên nhiều phần dữ liệu cho biết độ ổn định ngoài mẫu.",
+      "en": "Evaluation on many parts of the data indicates the stability outside the template."
+    }
+  },
+  {
+    "id": "17",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong pipeline dữ liệu viễn thông, ETL là gì?",
+      "en": "What is the ETL in telecommunications data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Extract - Transform - Load.",
+          "en": "Extract - Transform - Load."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Eat - Talk - Love.",
+          "en": "Eat - Talk - Love."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Everything - To - Log.",
+          "en": "Everything - To - Log."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Exit - To - Life.",
+          "en": "Exit - To - Life."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ETL lần lượt lấy dữ liệu, biến đổi và nạp vào đích.",
+      "en": "ETL takes turns taking data, transformations, and loading it to the destination."
+    }
+  },
+  {
+    "id": "18",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần kiểm tra \"Feature Importance\"?",
+      "en": "Why do we need to check out \"Feature Importance\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để biết biến nào tác động mạnh nhất đến quyết định của mô hình.",
+          "en": "To know which variable impacts the model's decision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để làm đẹp bảng.",
+          "en": "For the board."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để tăng số lượng cột.",
+          "en": "To increase the number of columns."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để xóa biến.",
+          "en": "To erase."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tầm quan trọng cho biết mô hình dựa nhiều vào những biến nào.",
+      "en": "The importance of telling what the model is based heavily on."
+    }
+  },
+  {
+    "id": "19",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Early Stopping\" giúp?",
+      "en": "\"Elroy Stopping Technology\" help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tránh Overfitting bằng cách dừng training khi Validation Loss không giảm.",
+          "en": "Avoid Overfitting by stopping menning when Valdation Loss does not decrease."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dừng train sớm để về nhà.",
+          "en": "Stop early to go home."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc.",
+          "en": "Accelerate."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sửa lỗi.",
+          "en": "Bug correction."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dừng khi lỗi xác thực không còn cải thiện hạn chế học cả nhiễu.",
+      "en": "Stop when authentication error no longer improves learning restrictions and noise."
+    }
+  },
+  {
+    "id": "20",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cách xử lý biến categorical (như loại máy điện thoại)?",
+      "en": "How to handle the Jacksonville (as a phone)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "One-hot encoding hoặc Label encoding.",
+          "en": "One-hot ensemble or Label enjection."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa đi.",
+          "en": "Delete it."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đổi tên.",
+          "en": "Rename."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gộp làm một.",
+          "en": "I'm going to do one."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mã hóa chuyển hạng mục thành biểu diễn số mà thuật toán xử lý được.",
+      "en": "The encoding converts the category into a representation that the algorithm can handle."
+    }
+  },
+  {
+    "id": "21",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình sau khi deploy cần được?",
+      "en": "Model after deploy needs it?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giám sát liên tục hiệu năng (Monitoring).",
+          "en": "Continuous Monitor (Monitoring)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để đó 1 năm.",
+          "en": "Leave it for a year."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa ngay.",
+          "en": "Delete it."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tự động tắt.",
+          "en": "Auto-off."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối và hành vi khách hàng có thể biến đổi sau triển khai.",
+      "en": "Distribution and customer behavior can be transformed after deployment."
+    }
+  },
+  {
+    "id": "22",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Data Drift là gì?",
+      "en": "What's Data Dyke?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân phối dữ liệu thực tế thay đổi theo thời gian.",
+          "en": "The real data distribution changes over time."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự thay đổi giá điện.",
+          "en": "The change in the price of electricity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ internet chậm.",
+          "en": "The internet speed is slow."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu sạch.",
+          "en": "Clean data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Data drift là sự thay đổi phân phối dữ liệu so với mốc tham chiếu.",
+      "en": "Data drift is a change in data distribution compared to reference landmarks."
+    }
+  },
+  {
+    "id": "23",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần A/B Testing trong triển khai?",
+      "en": "Why need A/B Testing in deploying?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "So sánh hiệu quả giữa nhóm được khuyến mãi (theo model) và nhóm đối chứng để đo doanh thu thực.",
+          "en": "Comparative efficiency between the group is consistently recommended (by model) and the opposing group to measure real revenue."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để so sánh 2 máy tính.",
+          "en": "To compare 2 computers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để chọn font chữ.",
+          "en": "To select text font."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để tăng RAM.",
+          "en": "To increase RAM."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "So sánh nhóm can thiệp với nhóm đối chứng giúp đo tác động thực tế.",
+      "en": "Comparing the group intervention with the evidence group helps measure the practical impact."
+    }
+  },
+  {
+    "id": "24",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Model Monitoring phát hiện điều gì?",
+      "en": "What did Model Monictoring discover?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision bị tụt dốc.",
+          "en": "Precion has fallen."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Máy tính bị nóng.",
+          "en": "Computer's hot."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhân viên đi làm muộn.",
+          "en": "The staff is late."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lỗi email.",
+          "en": "An email error."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Theo dõi chỉ số qua thời gian phát hiện suy giảm chất lượng dự báo.",
+      "en": "Tracking the index over time detects a downgrade of predictive quality."
+    }
+  },
+  {
+    "id": "25",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Retraining (Huấn luyện lại) định kỳ nhằm?",
+      "en": "Retrieving (Retrieving) on purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cập nhật dữ liệu mới để mô hình không bị lạc hậu.",
+          "en": "Update new data so the model is not backward."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm mới giao diện.",
+          "en": "New interface."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa log.",
+          "en": "Clear log."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chạy cho vui.",
+          "en": "Run for fun."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Huấn luyện lại đưa các mẫu hành vi mới vào quá trình ước lượng.",
+      "en": "Training re-investrates new behavior samples into the quantitative process."
+    }
+  },
+  {
+    "id": "26",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "API đóng vai trò gì trong triển khai mô hình?",
+      "en": "What role does API play in model deployment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để ứng dụng kinh doanh gọi mô hình dự báo từ xa.",
+          "en": "For business applications to call the distance forecast model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để lưu dữ liệu.",
+          "en": "To save data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để vẽ hình.",
+          "en": "To draw pictures."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để xóa mô hình.",
+          "en": "To erase the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giao diện dịch vụ nhận dữ liệu và trả dự đoán cho ứng dụng gọi.",
+      "en": "The service interface receives data and pays predictions for the caller application."
+    }
+  },
+  {
+    "id": "27",
+    "page": 70,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Model Versioning\" (Quản lý phiên bản mô hình) giúp?",
+      "en": "\"Model Versioning\" (Presidential version) helps?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quay lại phiên bản cũ nếu phiên bản mới lỗi.",
+          "en": "Back to the old version if the new version failed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng dung lượng.",
+          "en": "Increase capacity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm đẹp tên file.",
+          "en": "Beauty file name."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không quan trọng.",
+          "en": "It doesn't matter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lưu phiên bản giúp tái lập kết quả và khôi phục mô hình trước.",
+      "en": "Save version help re-establish results and restore previous models."
+    }
+  },
+  {
+    "id": "28",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt giữa Online Learning và Batch Learning?",
+      "en": "The difference between Online Learning and Batch Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Online cập nhật liên tục với dữ liệu mới, Batch cập nhật theo từng đợt.",
+          "en": "Online updates continuously with new data, Batch updates in each wave."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không khác nhau.",
+          "en": "No difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Online chạy trên web.",
+          "en": "Online runs on the web."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Batch chạy trên điện thoại.",
+          "en": "Batch runs on the phone."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học trực tuyến cập nhật dần, học theo lô dùng tập mẫu tích lũy.",
+      "en": "Learning online updates, learning from the block using the accruing template."
+    }
+  },
+  {
+    "id": "29",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Latency (Độ trễ) trong dự báo quan trọng khi nào?",
+      "en": "When is Latency Late in the important forecast?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi hệ thống cần dự báo tức thì (ví dụ: phát hiện gian lận trong 1 giây).",
+          "en": "When the system needs immediate forecasts (e.g.: cheating detection for a second)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi dự báo hàng tháng.",
+          "en": "When the monthly forecast."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi chạy trên Excel.",
+          "en": "On Excelsior."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không quan trọng.",
+          "en": "It doesn't matter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ trễ quyết định dự đoán có kịp phục vụ quyết định tức thời hay không.",
+      "en": "The delay determines whether or not to serve the decision in time."
+    }
+  },
+  {
+    "id": "30",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống cảnh báo lỗi hệ thống nên có?",
+      "en": "The system's system of warning system error should be available?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Alert (Email/Telegram/Slack) cho kỹ sư khi model bị lỗi hoặc dữ liệu bất thường.",
+          "en": "Alert (Email/Telegram/Slack) for engineers when the model failed or the data was unusual."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhạc nền.",
+          "en": "The background music."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đèn báo.",
+          "en": "The lights."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần.",
+          "en": "No need."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cảnh báo tự động giúp người vận hành xử lý kịp thời khi vượt ngưỡng.",
+      "en": "Automatic warning helps the operator to handle the task on time when crossing the threshold."
+    }
+  },
+  {
+    "id": "31",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đội ngũ Data Scientist làm việc với ai nhiều nhất?",
+      "en": "Who's the most Data Scientist team working with?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Business Analysts, Data Engineers, Developers.",
+          "en": "Business Analysts, Data Engineers, Developers."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ làm việc một mình.",
+          "en": "Working alone."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ làm với sếp.",
+          "en": "Just with the boss."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không làm việc với ai.",
+          "en": "Don't work with anyone."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dự án cần phối hợp hiểu nhu cầu, chuẩn bị dữ liệu và triển khai.",
+      "en": "The project needs to coordinate understanding the demand, preparing data and deploying."
+    }
+  },
+  {
+    "id": "32",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu cuối cùng của dự án Data Science tại Viettel là?",
+      "en": "The final target of the Data Science project at Vittel is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tối ưu hóa giá trị vòng đời khách hàng và hiệu quả kinh doanh.",
+          "en": "Advise customer life cycle value and business efficiency."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Viết bài báo khoa học.",
+          "en": "Write scientific paper."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng model mới nhất.",
+          "en": "Use the latest model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay thế con người.",
+          "en": "Human replaces."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giữ chân thuê bao tạo giá trị khi lợi ích dài hạn vượt chi phí can thiệp.",
+      "en": "Keeping the leased leg gives value when long-term benefits exceed interference costs."
+    }
+  },
+  {
+    "id": "33",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thế nào là một \"Data-Driven Culture\"?",
+      "en": "What is a \"Data-Data Culture\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mọi quyết định đều dựa trên dữ liệu thay vì cảm tính.",
+          "en": "Every decision is based on data instead of feelings."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mọi người đều là DS.",
+          "en": "Everyone's DS."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng thật nhiều máy tính.",
+          "en": "Use a lot of computers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tự động hóa hoàn toàn.",
+          "en": "Total automation."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Quyết định cần có bằng chứng đo được và kiểm tra được.",
+      "en": "The decision needs proof of metric and verification."
+    }
+  },
+  {
+    "id": "34",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi model cực tốt nhưng lãnh đạo không dùng?",
+      "en": "When the model is so good but the leadership doesn't use it?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm cách giải thích giá trị kinh doanh một cách đơn giản, gần gũi.",
+          "en": "Find a way to explain business value simply, closely."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nghỉ việc.",
+          "en": "He quit."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chửi lãnh đạo.",
+          "en": "The leader."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa model.",
+          "en": "Clear the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Liên hệ chỉ số mô hình với chi phí và lợi ích giúp người quyết định đánh giá.",
+      "en": "Contact the model index with costs and benefits that help the decisionr to evaluate."
+    }
+  },
+  {
+    "id": "35",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tài sản lớn nhất của một DS tại Viettel?",
+      "en": "The biggest asset of a DS at Vittel?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tư duy giải quyết vấn đề và sự thấu hiểu dữ liệu đặc thù ngành.",
+          "en": "Thinking solves problems and understanding of the privileged data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biết code 100 ngôn ngữ.",
+          "en": "Knows the code of 100 languages."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bằng cấp.",
+          "en": "His degree."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số năm kinh nghiệm.",
+          "en": "Five Experiences."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác định đúng vấn đề và hiểu bối cảnh giúp chọn phương pháp phù hợp.",
+      "en": "Figure the matter out properly and understand the context that helps to choose the right method."
+    }
+  },
+  {
+    "id": "36",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao phải quản lý chi phí tài nguyên Cloud?",
+      "en": "Why manage the Cloud Resources Cost?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì tài nguyên Cloud (GPU/RAM) rất đắt đỏ, cần tối ưu.",
+          "en": "For Cloud Resources (GPU/ BRC) is expensive, requiring optimum."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nhà cung cấp thích thế.",
+          "en": "Because the supplier likes it."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì dư tiền.",
+          "en": "For the extra money."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần.",
+          "en": "No need."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Số câu trong bảng đáp án bị lặp. Đáp án được suy ra từ nội dung.",
+      "en": "The number of sentences in the table is repeated."
+    },
+    "solution": {
+      "vi": "Tài nguyên tính toán được tính phí theo cấu hình và thời lượng.",
+      "en": "Computing Resources are calculated by configuration and time."
+    }
+  },
+  {
+    "id": "37",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vai trò của Data Engineer là?",
+      "en": "The role of Data Enngineer is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xây dựng đường ống (pipeline) dữ liệu, đảm bảo dữ liệu sạch và sẵn sàng.",
+          "en": "Building the pipeline (pipeline) data, ensure clean and available data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm model.",
+          "en": "Do model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Marketing.",
+          "en": "Marketing."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bán hàng.",
+          "en": "Sales."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kỹ sư dữ liệu bảo đảm luồng thu thập, biến đổi và cung cấp dữ liệu.",
+      "en": "Data engineer secures stream acquisition, transformation and feeds data."
+    }
+  },
+  {
+    "id": "38",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Data Scientist cần kiến thức domain (lĩnh vực)?",
+      "en": "Data Scientist needs knowledge of domain?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có, để biết dữ liệu đó có nghĩa là gì.",
+          "en": "Yes, to know what that data means."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không cần.",
+          "en": "No need."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ cần biết code.",
+          "en": "Just know the code."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ cần biết toán.",
+          "en": "Just know math."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hiểu nghiệp vụ giúp giải thích biến và nhận diện giả định sai.",
+      "en": "Understanding the job helps explain the variable and identify the false assumption."
+    }
+  },
+  {
+    "id": "39",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Việc học tập liên tục (Continuous Learning) có cần thiết không?",
+      "en": "Is it necessary to study continuously (Continous Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rất cần, vì công nghệ DS thay đổi từng ngày.",
+          "en": "Very much, because DS technology changes every day."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không.",
+          "en": "No, no."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chờ khi rảnh.",
+          "en": "Wait when you're free."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ cần học đại học.",
+          "en": "Just go to college."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dữ liệu và công cụ thay đổi nên cần cập nhật kiến thức.",
+      "en": "Data and tool changes need to update knowledge."
+    }
+  },
+  {
+    "id": "40",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tư duy \"Think Big, Start Small\"?",
+      "en": "Think \"Think Big, Start Small\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lên kế hoạch lớn nhưng hãy bắt đầu từ việc nhỏ để thấy hiệu quả sớm (MVP).",
+          "en": "Plan big but start small to see early efficiency (MVP)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cái lớn ngay.",
+          "en": "Make a big one."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm cái nhỏ thôi.",
+          "en": "Let's do the little one."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm hết một lúc.",
+          "en": "We're running out of time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thử nghiệm nhỏ giúp kiểm tra giả định trước khi đầu tư mở rộng.",
+      "en": "Small testing helps test the assumption before the investment expands."
+    }
+  }
+]

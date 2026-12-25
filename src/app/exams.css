@@ -56,3 +56,30 @@
 .exams .question-card .exam-feedback > .markdown { margin-top:8px }
 .exams .exam-box .eyebrow { line-height:1.45 }
 @media(max-width:600px){.topbar .local-badge { display:none }}
+.shortcuts { margin:0 0 20px }
+.bank-topics { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr)); gap:10px; margin:10px 0 18px }
+.bank-topics button { display:grid; grid-template-columns:1fr auto; text-align:left; gap:12px; padding:16px }
+.bank-topics progress { grid-column:1/-1; width:100%; height:5px; accent-color:var(--green) }
+.bank-controls { gap:16px; margin-bottom:20px }
+.bank-controls .filters { margin:0 }
+.bank-controls input:not([type=checkbox]),.bank-controls select { min-width:0; max-width:100%; flex:1 1 215px; border:1px solid var(--line); background:var(--paper); color:var(--ink); padding:10px; font:inherit; border-radius:8px }
+.bank-controls input[type=number] { width:80px }
+.bank-controls label { display:inline-flex; align-items:center; gap:6px }
+.bank-controls input { accent-color:var(--green) }
+.bank-modes { border-top:1px solid var(--line); padding-top:16px }
+.exams button:disabled:not(.answer-option) { opacity:.5 }
+.exams .exam-map .exam-numbers { max-height:42vh; overflow:auto; padding:4px }
+.exams .exam-map { align-self:start; min-width:0 }
+.mix-options { margin-bottom:18px }
+.exam-original { color:var(--muted); font-size:.83rem; line-height:1.6; margin-block:12px }
+.exams summary { cursor:pointer }
+.exam-original[open] { padding:12px; border:1px solid var(--line); border-radius:10px }
+.bank-preview { margin-bottom:16px }
+.bank-preview > div { max-height:52vh; overflow:auto; padding:0 4px }
+.bank-preview button { display:grid; gap:5px; width:100%; line-height:1.5; padding-block:14px; border-bottom:1px solid var(--line); overflow-wrap:anywhere }
+.bank-preview button:hover { text-decoration:underline }
+@media(max-width:600px) {
+  .bank-topics { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px }
+  .bank-topics button { grid-template-columns:1fr; gap:5px; padding:11px; align-content:space-between }
+  .bank-topics button span { min-height:2.5em }
+}

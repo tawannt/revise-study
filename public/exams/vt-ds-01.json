@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận A được gọi là suy biến khi nào?",
+      "en": "When is a square matrix A singular?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Định thức của A khác 0.",
+          "en": "\"A's Formation A\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Định thức của A bằng 0.",
+          "en": "The A's format is equal to 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "A là ma trận đơn vị.",
+          "en": "A is the unit matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "A là ma trận đối xứng.",
+          "en": "A is the symmetric matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định thức bằng 0 khi các cột phụ thuộc tuyến tính, nên ma trận không có nghịch đảo.",
+      "en": "A zero determinant implies linearly dependent columns, so the matrix has no inverse."
+    }
+  },
+  {
+    "id": "2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trị riêng của ma trận đơn vị I kích thước 3x3 là gì?",
+      "en": "What are the eigenvalues of the 3×3 identity matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.",
+          "en": "3."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không tồn tại.",
+          "en": "Doesn't exist."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các phần tử đường chéo chính là 1",
+      "en": "The line element is 1."
+    }
+  },
+  {
+    "id": "3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong phân phối chuẩn, trung bình, trung vị và yếu vị có mối quan hệ gì?",
+      "en": "In standard distribution, average, medium and weak, what relationship is there?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không bằng nhau.",
+          "en": "Not equal."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bằng nhau.",
+          "en": "It's equal."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trung bình lớn nhất.",
+          "en": "The largest average."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trung bình nhỏ nhất.",
+          "en": "The smallest average."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tính chất đối xứng",
+      "en": "Symmetry Properties"
+    }
+  },
+  {
+    "id": "4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của hàm f(x) = e^x là gì?",
+      "en": "What is the derivative of the function f(x) = e to the x?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "x.",
+          "en": "x."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "e^x.",
+          "en": "e^x."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm e^x = e^x",
+      "en": "The derivative e to the x is equal to e to the x."
+    }
+  },
+  {
+    "id": "5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent dùng để làm gì?",
+      "en": "What's the use of Descent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm cực trị của hàm lỗi.",
+          "en": "Find extreme of error function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính định thức.",
+          "en": "Structure."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính xác suất.",
+          "en": "Computing probability."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vẽ đồ thị.",
+          "en": "Plot."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán tối ưu hóa",
+      "en": "Optimisation Algorithm"
+    }
+  },
+  {
+    "id": "6",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vector riêng v của ma trận A thỏa mãn phương trình nào?",
+      "en": "What equation does the individual game A satisfy?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Av = v.",
+          "en": "Av = v."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Av = lambda * v.",
+          "en": "Av = lambda * v."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "vA = lambda.",
+          "en": "vA = lambda."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "A + v = lambda.",
+          "en": "A + v = lambda."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định nghĩa trị riêng",
+      "en": "Custom Value"
+    }
+  },
+  {
+    "id": "7",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sai lầm loại I là gì?",
+      "en": "What's the Type I mistake?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chấp nhận H0 khi H0 sai.",
+          "en": "Accept H0 when H0 is wrong."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bác bỏ H0 khi H0 đúng.",
+          "en": "Reject H0 when H0 is right."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bác bỏ H0 khi H0 sai.",
+          "en": "Reject H0 when H0 is wrong."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chấp nhận H1 khi H1 sai.",
+          "en": "Accept H1 when H1 is wrong."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bác bỏ H0 đúng",
+      "en": "Veto H0 Right"
+    }
+  },
+  {
+    "id": "8",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của ln(x) là gì?",
+      "en": "What's the derivative of the n(x)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1/x.",
+          "en": "1/x."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "x.",
+          "en": "x."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "e^x.",
+          "en": "e^x."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm log tự nhiên",
+      "en": "Natural log derivative"
+    }
+  },
+  {
+    "id": "9",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối Bernoulli dùng cho loại dữ liệu nào?",
+      "en": "What kind of data is Bernoulli distributed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu liên tục.",
+          "en": "Continuous data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu nhị phân (0, 1).",
+          "en": "Binary Data (0, 1)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu đếm.",
+          "en": "The count data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu thời gian.",
+          "en": "Time data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thành công/thất bại",
+      "en": "Success/Default"
+    }
+  },
+  {
+    "id": "10",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chuyển vị của ma trận A là gì?",
+      "en": "What is the transposition of matrix A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đảo hàng thành cột.",
+          "en": "The rowing is a pole."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nghịch đảo ma trận.",
+          "en": "The matrix inverse."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính định thức.",
+          "en": "Structure."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trị riêng.",
+          "en": "Own."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàng thành cột",
+      "en": "Row to Column"
+    }
+  },
+  {
+    "id": "11",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ lệch chuẩn là căn bậc hai của cái gì?",
+      "en": "What is the square root of what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình.",
+          "en": "Average."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phương sai.",
+          "en": "Fang's wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hiệp phương sai.",
+          "en": "The other side of the equation is wrong."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hiệu số.",
+          "en": "The number."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Công thức định nghĩa",
+      "en": "Formula definition"
+    }
+  },
+  {
+    "id": "12",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Learning rate trong Gradient Descent ảnh hưởng thế nào?",
+      "en": "How does Learning Rate in Descent Descent affect?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tốc độ thay đổi trọng số.",
+          "en": "The speed changes the weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng dữ liệu.",
+          "en": "Data count."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lớp mạng.",
+          "en": "Network grade number."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kích thước bước nhảy",
+      "en": "Dance size"
+    }
+  },
+  {
+    "id": "13",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của f(x) = x^2 + 3x tại x=1 là?",
+      "en": "The derivative of f(x)=x + 3x at x=1 is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "5.",
+          "en": "5."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4.",
+          "en": "4."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6.",
+          "en": "6."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2.",
+          "en": "2."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 3.",
+          "en": "3 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "2*1+3=5",
+      "en": "2*1+3=5"
+    }
+  },
+  {
+    "id": "14",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định thức của ma trận [[2, 1], [1, 2]] là?",
+      "en": "The format of the matrix [[2, 1], [1, 2]] is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2.",
+          "en": "2."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "3.",
+          "en": "3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "4.",
+          "en": "4."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định thức bằng 2 × 2 − 1 × 1 = 3.",
+      "en": "The determinant is 2 × 2 − 1 × 1 = 3."
+    }
+  },
+  {
+    "id": "15",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu P(A)=0.5, P(B)=0.4 và A, B độc lập, P(A giao B) là?",
+      "en": "If P(A)=0.5, P(B)=0.4 and A, B Independent, P(A delivered B) is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.9.",
+          "en": "0.9."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.7.",
+          "en": "0.7 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.2.",
+          "en": "0.2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.1.",
+          "en": "0.1."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.1.",
+          "en": "0.1 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.5.",
+          "en": "0.5."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.3.",
+          "en": "0.3 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "0.5 * 0.4 = 0.2",
+      "en": "0.5 * 0.4 = 0.2"
+    }
+  },
+  {
+    "id": "16",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm riêng theo x của f(x, y) = x^2 * y là?",
+      "en": "The derivative itself according to x of f(x, y) is equal to x squared * y is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2xy.",
+          "en": "2xy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "x^2.",
+          "en": "x^2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "y.",
+          "en": "y."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2x.",
+          "en": "2x."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "2x nhân y",
+      "en": "2x times y"
+    }
+  },
+  {
+    "id": "17",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tổng các trị riêng của ma trận bằng?",
+      "en": "Total values of the individual matrix equals?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Định thức.",
+          "en": "Protocol."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vết (Trace).",
+          "en": "Tracks (Trace)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hạng (Rank).",
+          "en": "Class (Rank)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trace",
+      "en": "Trace"
+    }
+  },
+  {
+    "id": "18",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiểm định giả thuyết so sánh p-value với?",
+      "en": "A hypothesis to compare the p-value with?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình mẫu.",
+          "en": "The average sample."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mức ý nghĩa alpha.",
+          "en": "Alpha-level meaning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phương sai.",
+          "en": "Fang's wrong."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trị riêng.",
+          "en": "Own."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "So sánh để kết luận",
+      "en": "Comparisons to the Conclusion"
+    }
+  },
+  {
+    "id": "19",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của sin(x) là?",
+      "en": "The derivative of sine(x) is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "cos(x).",
+          "en": "cos(x)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "-cos(x).",
+          "en": "-cos(x)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "sin(x).",
+          "en": "sin(x)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "-sin(x).",
+          "en": "-sin(x)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Công thức đạo hàm",
+      "en": "Function Formulas"
+    }
+  },
+  {
+    "id": "20",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu A^T = A, A là ma trận gì?",
+      "en": "If A^T=A, what matrix is A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ma trận đơn vị.",
+          "en": "Unit Matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ma trận đối xứng.",
+          "en": "The matrix is symmetric."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ma trận nghịch đảo.",
+          "en": "The matrix is reversed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ma trận không.",
+          "en": "The Matrix is not."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định nghĩa đối xứng",
+      "en": "Desplarization"
+    }
+  },
+  {
+    "id": "21",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối Poisson dùng cho sự kiện nào?",
+      "en": "Poisson distribution used for what event?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự kiện đếm trong khoảng thời gian.",
+          "en": "The event counts in time."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự kiện liên tục.",
+          "en": "Continuous events."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sự kiện nhị phân.",
+          "en": "The binary event."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chiều cao.",
+          "en": "Height."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sự kiện đếm",
+      "en": "Counting Event"
+    }
+  },
+  {
+    "id": "22",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vector v=[1,1] là vector riêng của ma trận [[2,0],[0,2]] với trị riêng bằng?",
+      "en": "Griffith v=[1,1] is the individual vector of the matrix [[reg],[0,2] with a separate value equal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2.",
+          "en": "2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3.",
+          "en": "3."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Av = [2,2] = 2v",
+      "en": "Av = [2,2] = 2v"
+    }
+  },
+  {
+    "id": "23",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient của f(x,y)=x^2+y^2 tại (1,1) là?",
+      "en": "Bottom of f(x,y)=x+1+yaceae at (1,1) is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[2,2].",
+          "en": "[2,2]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[1,1].",
+          "en": "[1,1]."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[0,0].",
+          "en": "[0,0]."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[2,0].",
+          "en": "[2,0]."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "[2x, 2y] tại (1,1) là [2,2]",
+      "en": "[2x, 2y] at (1,1) is [2,22]"
+    }
+  },
+  {
+    "id": "24",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khoảng +- 2 độ lệch chuẩn trong phân phối chuẩn chiếm?",
+      "en": "Around + 2 Standard Displacement in Standard Distribution?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "68%.",
+          "en": "68%."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 27 điểm phần trăm.",
+          "en": "27 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "95%.",
+          "en": "95%."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "99.7%.",
+          "en": "99.7%."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 4.7 điểm phần trăm.",
+          "en": "4.7 percentage points above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "50%.",
+          "en": "50%."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 45 điểm phần trăm.",
+          "en": "45 percentage points below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Quy tắc 68-95-99.7",
+      "en": "Rule 68-95-99.7"
+    }
+  },
+  {
+    "id": "25",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quy tắc tính đạo hàm hàm hợp là?",
+      "en": "The rule of derivatives compounded derivatives is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quy tắc chuỗi.",
+          "en": "The Rule of Strings."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quy tắc cộng.",
+          "en": "Rule plus."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quy tắc nhân.",
+          "en": "The Rule of Man."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quy tắc chia.",
+          "en": "Rule of division."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chain rule",
+      "en": "Chain rule"
+    }
+  },
+  {
+    "id": "26",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi dữ liệu nhiễu, loại Gradient Descent nào ổn định?",
+      "en": "When the data jams, what type of Descent Descent is stable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Batch GD.",
+          "en": "Batch GD."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Stochastic GD.",
+          "en": "Stochastic GD."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mini-batch GD.",
+          "en": "Mini-batch GD."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cái nào.",
+          "en": "None."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Nguồn chọn SGD vì cập nhật nhanh. Xét độ ổn định của gradient, lấy trung bình trên cả lô thường ít nhiễu hơn.",
+      "en": "The SGD selector for fast updates. Evaluation of Midland's stability, citing an average over the whole lot is usually less noise."
+    },
+    "solution": {
+      "vi": "Sử dụng mẫu nhỏ để cập nhật nhanh",
+      "en": "Use small template for fast updates"
+    }
+  },
+  {
+    "id": "27",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận [[1, 2], [2, 4]] có định thức bằng?",
+      "en": "Matrix [[1, 2], [2, 4]] Is the formula equal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "8.",
+          "en": "8."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 8.",
+          "en": "8 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "5.",
+          "en": "5."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 5.",
+          "en": "5 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàng 2 gấp đôi hàng 1",
+      "en": "Line 2 doubles line 1"
+    }
+  },
+  {
+    "id": "28",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi mẫu lớn, trung bình mẫu tiệm cận với?",
+      "en": "When the model is large, average of a neighboring shop with?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình quần thể.",
+          "en": "The average."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phương sai.",
+          "en": "Fang's wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Luật số lớn",
+      "en": "Big Number Rule"
+    }
+  },
+  {
+    "id": "29",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận A có trị riêng 3 và 5, định thức là?",
+      "en": "The matrix A has its own value of 3 and 5, which is the formula?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "8.",
+          "en": "8."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 7.",
+          "en": "7 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "15.",
+          "en": "15."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "2.",
+          "en": "2."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 13.",
+          "en": "13 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 15.",
+          "en": "15 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "3*5=15",
+      "en": "3*5=15"
+    }
+  },
+  {
+    "id": "30",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent hội tụ tốt nhất khi hàm số là?",
+      "en": "Sander Descent best converge when the function is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hàm lồi.",
+          "en": "The contiguous jaw."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hàm lõm.",
+          "en": "The concave function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hàm bậc 3.",
+          "en": "Function 3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm bất kỳ.",
+          "en": "Any function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Với hàm lồi, mọi cực tiểu cục bộ đều là cực tiểu toàn cục. Hội tụ còn phụ thuộc tốc độ học.",
+      "en": "For convex functions, every local minimum is global. Convergence also depends on the learning rate."
+    }
+  },
+  {
+    "id": "31",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nghịch đảo của [[1, 2], [0, 1]] là?",
+      "en": "The inverse of [[1] 2], [0, 1] is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[[1, -2], [0, 1]].",
+          "en": "[[1, -2], [0, 1]]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[[1, 2], [0, 1]].",
+          "en": "[[1, 2], [0, 1]]."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[[-1, 2], [0, - 1]].",
+          "en": "[[-1, 2], [0, - 1]]."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có.",
+          "en": "No, I didn't."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận nghịch đảo cơ bản",
+      "en": "Basic inverse matrix"
+    }
+  },
+  {
+    "id": "32",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chi-square kiểm định điều gì?",
+      "en": "Chi-square examines what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độc lập giữa biến phân loại.",
+          "en": "Independent between classification variants."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khác biệt trung bình.",
+          "en": "The average difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phương sai.",
+          "en": "Fang's wrong."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trị riêng.",
+          "en": "Own."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiểm định sự độc lập",
+      "en": "Evaluation"
+    }
+  },
+  {
+    "id": "33",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm bậc 2 của f(x)=x^4 tại x=1 là?",
+      "en": "The 2nd derivative of f(x)=x^4 at x=1 is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "4.",
+          "en": "4."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 8.",
+          "en": "8 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "12.",
+          "en": "12."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6.",
+          "en": "6."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 6.",
+          "en": "6 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "24.",
+          "en": "24."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 12.",
+          "en": "12 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "f'=4x^3, f''=12x^2",
+      "en": "f'=4x^3, f''=12x^2"
+    }
+  },
+  {
+    "id": "34",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu ma trận đối xứng, trị riêng luôn là?",
+      "en": "If the matrix is symmetric, what's the personal value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số thực.",
+          "en": "Real number."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số phức.",
+          "en": "Complicated."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số âm.",
+          "en": "Negative."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bằng 0.",
+          "en": "Zero."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định lý phổ",
+      "en": "Common theorem"
+    }
+  },
+  {
+    "id": "35",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Learning rate quá lớn dẫn đến?",
+      "en": "Learning outte too large leads to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hội tụ nhanh.",
+          "en": "Quick convergence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân kỳ.",
+          "en": "Bilateral."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hội tụ chậm.",
+          "en": "Slow rally."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhảy qua điểm tối ưu",
+      "en": "Jump past optimum point"
+    }
+  },
+  {
+    "id": "36",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xác suất rút lá bài đỏ từ bộ 52 lá là?",
+      "en": "The probability of pulling the red card from the 52nd set is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.25.",
+          "en": "0.25."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.25.",
+          "en": "0.25 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.5.",
+          "en": "0.5."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.75.",
+          "en": "0.75."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.25.",
+          "en": "0.25 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "26/52 = 0.5",
+      "en": "26/52 = 0.5"
+    }
+  },
+  {
+    "id": "37",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vector riêng ứng với trị riêng tạo thành?",
+      "en": "The personal response to the form-up treatment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không gian con.",
+          "en": "My space."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đường thẳng.",
+          "en": "Straight line."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mặt phẳng.",
+          "en": "Flat."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Điểm.",
+          "en": "Point."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Không gian riêng",
+      "en": "Private Space"
+    }
+  },
+  {
+    "id": "38",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối nền tảng của MLE trong Regression là?",
+      "en": "The foundation distribution of MLE in Regression is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân phối chuẩn.",
+          "en": "Standard distribution."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân phối Poisson.",
+          "en": "Poisson distribution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân phối Bernoulli.",
+          "en": "Bernoulli distribution."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân phối đều.",
+          "en": "Regular distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả định sai số có phân phối chuẩn",
+      "en": "The assumption that error has standard distribution"
+    }
+  },
+  {
+    "id": "39",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của x*ln(x) là?",
+      "en": "The derivative of x*ln(x) is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "ln(x)+1.",
+          "en": "ln(x)+1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "ln(x).",
+          "en": "ln(x)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1/x.",
+          "en": "1/x."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "x.",
+          "en": "x."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ln(x) + x*(1/x) = ln(x)+1",
+      "en": "ln(x) + x*(1/x) = ln(x)+1"
+    }
+  },
+  {
+    "id": "40",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận lũy đẳng (A^2=A) có trị riêng là?",
+      "en": "The A squared=A matrix has its own value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0 hoặc 1.",
+          "en": "0 or 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1 hoặc -1.",
+          "en": "One or one."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0 hoặc -1.",
+          "en": "0 or -1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "lambda^2 = lambda",
+      "en": "lambda^2 = lambda"
+    }
+  }
+]

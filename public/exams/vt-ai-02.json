@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một sự kiện có xác suất bằng 1 có nghĩa là gì?",
+      "en": "What does a one-off event mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự kiện đó chắc chắn không xảy ra.",
+          "en": "That event certainly did not happen."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự kiện đó có thể xảy ra hoặc không.",
+          "en": "That may or may not occur."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sự kiện đó chắc chắn xảy ra.",
+          "en": "That event was certain to occur."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không thể xác định được.",
+          "en": "It's impossible to determine."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một sự kiện có xác suất bằng 1 nghĩa là sự kiện đó chắc chắn sẽ xảy ra.",
+      "en": "An event that has a probability of 1 means that the event is certain to happen."
+    }
+  },
+  {
+    "id": "2",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ đo nào sau đây dùng để đo lường độ phân tán của dữ liệu?",
+      "en": "What following measurement is used to measure the dissolution of data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình (Mean)",
+          "en": "Average (Mean)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trung vị (Median)",
+          "en": "Central (Median)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phương sai (Variance)",
+          "en": "Misc (Variance)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mode",
+          "en": "Mode"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phương sai (Variance) và Độ lệch chuẩn (Standard Deviation) là các độ đo chính để đánh giá mức độ phân tán của dữ liệu.",
+      "en": "The wrong direction (Variance) and the standard deflection (Strand Deviation) are the main measurements to assess the extent of the data's dissolution."
+    }
+  },
+  {
+    "id": "3",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thống kê, phân phối chuẩn (Normal Distribution) có đặc điểm gì?",
+      "en": "In statistics, standard distribution (Normal Distriction) has what characterized?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biểu đồ có dạng hình chuông, đối xứng.",
+          "en": "The chart is a bell shape, symmetric."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị trung bình, trung vị và mode không trùng nhau.",
+          "en": "Average values, medium and mode don't coincide."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có độ lệch chuẩn bằng 0.",
+          "en": "There's a standard deviation of zero."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biểu đồ bị lệch sang phải.",
+          "en": "The chart is deflected to the right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối chuẩn là phân phối xác suất phổ biến nhất, với đặc trưng là biểu đồ hình chuông, đối xứng và trung bình, trung vị, mode đều nằm ở trung tâm.",
+      "en": "The standard distribution is the most common probability distribution, with features as bell-shaped, symmetric and medium, medium, mode is all located in the centre."
+    }
+  },
+  {
+    "id": "4",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ số tương quan Pearson (Pearson correlation coefficient) được dùng để làm gì?",
+      "en": "What is the use of the GH (Pearson correlatition coefficient) system?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường mối quan hệ tuyến tính giữa hai biến.",
+          "en": "Metrics linear relations between the two variables."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo lường độ phân tán của một biến.",
+          "en": "Measuring the dissolution of a variable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác định giá trị trung bình của dữ liệu.",
+          "en": "Defines the average value of data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ số tương quan Pearson đo lường mức độ và hướng của mối quan hệ tuyến tính giữa hai biến. Giá trị nằm trong khoảng từ -1 đến 1.",
+      "en": "The GHP correlation factor measures the degree and direction of the linear relationship between the two variables. value is within ranges of one to one."
+    }
+  },
+  {
+    "id": "5",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả sử hai sự kiện A và B là độc lập. Khẳng định nào sau đây là đúng?",
+      "en": "Suppose two events A and B are independent."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "P(A và B) = P(A) + P(B).",
+          "en": "P(A and B)=P(A) + P(B)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "P(A và B) = P(A) * P(B).",
+          "en": "P(A and B) = P(A) * P(B)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "P(A hoặc B) = P(A) * P(B).",
+          "en": "P(A or B)=P(A) * P(B)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "P(A và B) = 0.",
+          "en": "P(A and B)=0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Với hai sự kiện độc lập, xác suất của cả hai sự kiện xảy ra đồng thời (giao) bằng tích xác suất của từng sự kiện.",
+      "en": "With two independent events, the probability of both events occurs simultaneously (shortly) is equal to the probability of each event."
+    }
+  },
+  {
+    "id": "6",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tích vô hướng (dot product) của hai vector đại diện cho điều gì?",
+      "en": "Instrumental (dot prod) of two vectors represents what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tích của các thành phần tương ứng.",
+          "en": "The pattern of the corresponding components."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ dài của hai vector.",
+          "en": "The length of two vectors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mức độ tương đồng về hướng giữa hai vector.",
+          "en": "The level of similarity towards the two vectors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tổng của các thành phần của hai vector.",
+          "en": "Total of the components of two vectors."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tích vô hướng của hai vector cho biết mức độ tương đồng về hướng giữa chúng. Nếu tích vô hướng bằng 0, hai vector đó vuông góc với nhau.",
+      "en": "The ostracism of the two vectors indicates that the same degree of similarity is in between them. if the scalar volume is zero, those two vectors are equal to one another."
+    }
+  },
+  {
+    "id": "7",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận đơn vị (identity matrix) có đặc điểm gì?",
+      "en": "The unit matrix (identity matrix) has what characteristics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tất cả các phần tử đều là 0.",
+          "en": "All the elements are 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tất cả các phần tử đều là 1.",
+          "en": "All the elements are 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các phần tử trên đường chéo chính là 1 và các phần tử còn lại là 0.",
+          "en": "The elements on the crossline are 1 and the rest of the elements are 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các phần tử trên đường chéo chính là 0.",
+          "en": "All the elements on the crossline are zero."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận đơn vị là ma trận vuông, có các phần tử trên đường chéo chính bằng 1 và các phần tử còn lại bằng 0.",
+      "en": "The unit matrix is the square matrix, which has the elements on the main crossline equal to 1 and the remaining elements equal to 0."
+    }
+  },
+  {
+    "id": "8",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép nhân ma trận A×B có thể thực hiện được khi nào?",
+      "en": "When could the AxxB matrix multiplication be performed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số hàng của A bằng số hàng của B.",
+          "en": "The number of rows of A is equal to the row number of B."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số cột của A bằng số hàng của B.",
+          "en": "The number of columns of A is equal to the number of rows of B."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số hàng của A bằng số cột của B.",
+          "en": "The number of rows of A equals the number of columns of B."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "A và B có cùng kích thước.",
+          "en": "A and B are of the same size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phép nhân ma trận A×B chỉ thực hiện được khi số cột của ma trận A bằng số hàng của ma trận B.",
+      "en": "The AxxB matrix multiplication is only done when the number of columns of the matrix A equals the number of rows of B matrix."
+    }
+  },
+  {
+    "id": "9",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trị riêng (Eigenvalue) và vector riêng (Eigenvector) có ứng dụng quan trọng nào trong Machine Learning?",
+      "en": "What important application in Machine Learning is there in the primaries (Eigenvalue) and individual vectors (Eigenvors)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giải quyết bài toán hồi quy.",
+          "en": "Solve the regression problem."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thực hiện gom nhóm dữ liệu.",
+          "en": "Perform data grouping."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu (ví dụ: PCA).",
+          "en": "Reduce DataD (e.g.: PCA)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Eigenvector và Eigenvalue là khái niệm cốt lõi trong Phân tích thành phần chính (PCA), một kỹ thuật giảm chiều dữ liệu quan trọng trong Machine Learning.",
+      "en": "Eigenvors and Eigenvalue are core concepts in the main component analysis (PCA), an important data reduction technique in Machine Learning."
+    }
+  },
+  {
+    "id": "10",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định thức (determinant) của một ma trận vuông có ý nghĩa gì?",
+      "en": "What is the meaning of the formal (determinant) of a square matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ lớn của ma trận.",
+          "en": "The magnitude of the matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cho biết ma trận có khả nghịch hay không.",
+          "en": "Whether or not the matrix is likely to be invert."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng các phần tử trên đường chéo chính.",
+          "en": "Total elements on the main crossline."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xác định kích thước của ma trận.",
+          "en": "determine the size of the matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định thức của một ma trận vuông cho biết ma trận đó có khả nghịch (có ma trận nghịch đảo) hay không. Nếu định thức bằng 0, ma trận đó không khả nghịch.",
+      "en": "Formation of a square matrix indicates whether the matrix is invertible (there is a inverse matrix). If defined by 0, that matrix cannot be invertible."
+    }
+  },
+  {
+    "id": "11",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của một hàm số tại một điểm cho biết điều gì?",
+      "en": "What does the derivative of a function at a point indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị của hàm số tại điểm đó.",
+          "en": "The value of the function at that point."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vị trí của điểm đó.",
+          "en": "The location of that point."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ dốc (slope) của tiếp tuyến của hàm số tại điểm đó.",
+          "en": "The slope (slope) of the serial of function number at that point."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Diện tích dưới đồ thị hàm số.",
+          "en": "The area below the function graph."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm của một hàm số tại một điểm cho biết tốc độ thay đổi tức thời của hàm số tại điểm đó, hay còn gọi là độ dốc của tiếp tuyến.",
+      "en": "The derivative of a function number at a point indicates the rate of immediate change of the function at that point, or also called the slope of the relay."
+    }
+  },
+  {
+    "id": "12",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient của một hàm số đa biến là gì?",
+      "en": "What is the slide of a multi-formation function?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một vector chứa các đạo hàm riêng của hàm số.",
+          "en": "A vector contains the individual derivatives of the function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một giá trị vô hướng.",
+          "en": "A aimless value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ dốc của hàm số tại một điểm.",
+          "en": "The slope of the function at a point."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ma trận Jacobi.",
+          "en": "The Jacobi Matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient của một hàm số đa biến là một vector chứa các đạo hàm riêng theo từng biến.",
+      "en": "Bottoms of a multi-frequency function is a vector containing individual derivatives in each variable."
+    }
+  },
+  {
+    "id": "13",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent là một thuật toán tối ưu hóa được sử dụng để làm gì?",
+      "en": "Descent Descent is an optimization algorithm used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm điểm cực đại của hàm số.",
+          "en": "Find the maximum of the function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm điểm cực tiểu của hàm số.",
+          "en": "Find the osmosis of the function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính đạo hàm của hàm số.",
+          "en": "Computing the derivative of the function."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biểu diễn hàm số bằng đồ thị.",
+          "en": "Performing function using graph."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Descent là một thuật toán lặp đi lặp lại để tìm điểm cực tiểu của một hàm số bằng cách di chuyển ngược lại hướng của gradient.",
+      "en": "Descent Descent is an algorithm that repeats to find the mitigation of a function by moving backwards in the direction of Krist."
+    }
+  },
+  {
+    "id": "14",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bước nhảy học (Learning Rate) trong Gradient Descent có vai trò gì?",
+      "en": "What role does the dance (Learning Rate) in Descent Descent play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác định số lần lặp lại thuật toán.",
+          "en": "Define the number of repeating algorithms."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kiểm soát tốc độ mô hình học và cập nhật các tham số.",
+          "en": "Control the model speed and update the parameters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giới hạn số lượng tham số của mô hình.",
+          "en": "Limits the number of parameters of the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đảm bảo mô hình không bị overfitting.",
+          "en": "Make sure the model doesn't get overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Learning Rate kiểm soát kích thước của bước nhảy trong mỗi lần lặp. Learning Rate quá nhỏ có thể làm mô hình học rất chậm, trong khi quá lớn có thể khiến mô hình không hội tụ.",
+      "en": "Learning Rate controls the size of the jumps in each repeat. Learning Rate too small can make the geometry very slow, while too big can cause the model to not converge."
+    }
+  },
+  {
+    "id": "15",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu đạo hàm của hàm chi phí tại một điểm bằng 0, điều đó có nghĩa là gì?",
+      "en": "If the derivative of the cost function at a point equals 0, what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình đã hội tụ tới một điểm cực đại hoặc cực tiểu cục bộ.",
+          "en": "The model has converged to an extreme or urethra."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không thể học được nữa.",
+          "en": "Models can no longer be learned."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hàm chi phí không thể được tối ưu hóa.",
+          "en": "Cost function cannot be optimized."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm chi phí là một đường thẳng.",
+          "en": "The cost function is a straight line."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nếu đạo hàm bằng 0, hàm số đạt cực trị (cực đại hoặc cực tiểu) tại điểm đó.",
+      "en": "If the derivative is equal to 0, the function reaches polarity (proximity or utera) at that point."
+    }
+  },
+  {
+    "id": "16",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định lý Bayes có ứng dụng chính nào trong Machine Learning?",
+      "en": "What's the main application of Bayes theorem in Machine Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để tìm ra giá trị trung bình của dữ liệu.",
+          "en": "To figure out the average value of data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dựa trên xác suất có điều kiện để cập nhật niềm tin về một sự kiện.",
+          "en": "Based on the probability of conditional updates faith in an event."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để gom nhóm dữ liệu.",
+          "en": "To gather data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để giảm thiểu lỗi của mô hình.",
+          "en": "To minimize model error."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định lý Bayes giúp cập nhật xác suất của một giả thuyết khi có thêm bằng chứng mới.",
+      "en": "The Bayes theorem helps update the probability of a hypothesis when further evidence is available."
+    }
+  },
+  {
+    "id": "17",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối nào sau đây được sử dụng để mô hình hóa số lượng sự kiện xảy ra trong một khoảng thời gian cố định?",
+      "en": "What distributions are later used to model the number of events that occur in a fixed period?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân phối nhị thức (Binomial Distribution).",
+          "en": "Binomial Distribution."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân phối Poisson (Poisson Distribution).",
+          "en": "Poisson Release (Poisson Distriction)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân phối chuẩn (Normal Distribution).",
+          "en": "Standard Distribution (Normal Distriction)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân phối đều (Uniform Distribution).",
+          "en": "Regular Distribution (Uniform Distriction)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối Poisson được sử dụng để mô hình hóa số lần một sự kiện xảy ra trong một khoảng thời gian hoặc không gian cố định.",
+      "en": "Poisson distribution is used to model digital times an event occurs over a fixed period or space."
+    }
+  },
+  {
+    "id": "18",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khái niệm \"p-value\" trong kiểm định giả thuyết thống kê có ý nghĩa gì?",
+      "en": "What does the concept of \"p-value\" in statistical hypothesis mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất bác bỏ giả thuyết null.",
+          "en": "The probability of rejecting null theory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất xảy ra sai lầm loại I (Type I error).",
+          "en": "The probability of a Type I error (Type I error)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mức ý nghĩa thống kê.",
+          "en": "The level of statistical significance."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tỷ lệ phần trăm dữ liệu bị lỗi.",
+          "en": "The percentage of the data failed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "\"P-value\" là xác suất để có được kết quả quan sát được (hoặc cực đoan hơn) nếu giả thuyết null là đúng. Nó giúp nhà thống kê đưa ra quyết định bác bỏ hay không bác bỏ giả thuyết null.",
+      "en": "\"P-value\" is the probability of getting observation results (or more extreme) if the hypothesis null is correct. it helps the statistical person to make the decision to reject or not reject the null theory."
+    }
+  },
+  {
+    "id": "19",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thống kê, hồi quy tuyến tính đa biến (Multiple Linear Regression) mô hình hóa mối quan hệ giữa biến phụ thuộc và:",
+      "en": "In statistics, linear regression (Musingle Linear Regestion) model the relationship between dependency variables and:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một biến độc lập.",
+          "en": "An independent turn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhiều biến độc lập.",
+          "en": "Many independent variations."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một biến định tính.",
+          "en": "A variable of quantification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một biến ngẫu nhiên.",
+          "en": "A random turn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính đa biến (Multiple Linear Regression) mô hình hóa mối quan hệ giữa một biến phụ thuộc với nhiều biến độc lập.",
+      "en": "Multivaric linear regression (Musingle Linear Regression) modeled the relationship between a dependency variable with many independent variables."
+    }
+  },
+  {
+    "id": "20",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ lệch chuẩn (Standard Deviation) là căn bậc hai của đại lượng nào?",
+      "en": "The standard deviation (Sturrand Deviation) is the square root of what quantity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung vị (Median).",
+          "en": "Central (Median)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phương sai (Variance).",
+          "en": "Misc (Variance)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trung bình (Mean).",
+          "en": "Average (Mean)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khoảng biến thiên (Range).",
+          "en": "Variation Range (Ringe)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ lệch chuẩn là căn bậc hai của phương sai, dùng để đưa đơn vị về ban đầu.",
+      "en": "The standard deflection is the square root of the variation, which is used to bring the unit back to the beginning."
+    }
+  },
+  {
+    "id": "21",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích SVD (Singular Value Decomposition) là kỹ thuật được sử dụng để làm gì?",
+      "en": "SVD analysis (Singular Value Decomposition) is the technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ma trận nghịch đảo.",
+          "en": "Find the inverse matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân rã ma trận để giảm chiều dữ liệu và nén thông tin.",
+          "en": "Disinformation of matrices to reduce data dimensions and compression of information."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giải hệ phương trình tuyến tính.",
+          "en": "The linear equation solution."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính định thức của ma trận.",
+          "en": "Structure of the matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SVD là một kỹ thuật phân rã ma trận mạnh mẽ, được sử dụng trong các bài toán giảm chiều, nén dữ liệu và phân tích ngữ nghĩa tiềm ẩn (Latent Semantic Analysis).",
+      "en": "SVD is a powerful matrix dissolution technique, used in reduced problems, compression of the data and analysis of the underlying meaning (Latent Semantic Analysis)."
+    }
+  },
+  {
+    "id": "22",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận hiệp phương sai (Covariance Matrix) cho biết điều gì?",
+      "en": "What does the wrong game (Covariance Matrix) indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tích vô hướng của các vector đặc trưng.",
+          "en": "The scalar of the specific vectors."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mối quan hệ giữa các biến trong tập dữ liệu.",
+          "en": "The relationship between variables in the data set."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Định thức của ma trận.",
+          "en": "The format of the matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các trị riêng của ma trận.",
+          "en": "The individual values of the matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận hiệp phương sai cho biết mối quan hệ giữa các biến trong tập dữ liệu. Các phần tử trên đường chéo chính là phương sai của từng biến.",
+      "en": "The variation matrix tells the relationship between variables in the data set. The elements on the cross-line are just the opposite of each variable."
+    }
+  },
+  {
+    "id": "23",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PCA, các thành phần chính (Principal Components) là gì?",
+      "en": "In PCA, what are the main components (Principal Componants)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các vector riêng của ma trận hiệp phương sai.",
+          "en": "The own vectors of the variation matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các giá trị trung bình của dữ liệu.",
+          "en": "The median values of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các vector ngẫu nhiên.",
+          "en": "Random vectors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các trọng số của mô hình.",
+          "en": "The weights of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong PCA, các thành phần chính là các eigenvector của ma trận hiệp phương sai, được sắp xếp theo thứ tự giảm dần của eigenvalue.",
+      "en": "In PCA, the main components are the eigenvections of the wrong game, which are arranged in the gradual order of eigenvalue."
+    }
+  },
+  {
+    "id": "24",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Machine Learning, vector hóa (vectorization) là gì?",
+      "en": "What is in Machine Learning, vectorization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển đổi dữ liệu thành dạng vector để tính toán song song hiệu quả hơn.",
+          "en": "Converting data into vector form to compute parallels more effectively."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi dữ liệu thành dạng ma trận.",
+          "en": "Convert the data into a matrix."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa dữ liệu.",
+          "en": "Normalise data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mã hóa dữ liệu định tính.",
+          "en": "Computing data code."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vectorization là kỹ thuật chuyển đổi dữ liệu thành các ma trận/vector, cho phép thực hiện các phép toán trên toàn bộ dữ liệu cùng lúc, tận dụng sức mạnh tính toán của GPU.",
+      "en": "Griffithization is the technique of converting data into matrices/vsors, which allows for performing calculations on the entire data at once, taking advantage of the computing power of GPU."
+    }
+  },
+  {
+    "id": "25",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Rank của một ma trận là gì?",
+      "en": "What is the Rank of a matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số cột của ma trận.",
+          "en": "The number of columns of the matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số hàng của ma trận.",
+          "en": "The number of items of the matrix."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số vector hàng (hoặc cột) độc lập tuyến tính tối đa.",
+          "en": "The serial vector number (or column) is the maximum linear independence."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích của số hàng và số cột.",
+          "en": "The stints of the row and the number of columns."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Rank của một ma trận là số vector hàng (hoặc cột) độc lập tuyến tính tối đa.",
+      "en": "The Rank of a matrix is the number of row vectors (or columns) of maximum linear independence."
+    }
+  },
+  {
+    "id": "26",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát (Loss Function) trong học máy có vai trò gì?",
+      "en": "What role does loss function (Loss Function) play in machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường mức độ sai khác giữa dự đoán của mô hình và giá trị thực tế.",
+          "en": "So let's see how much variation there is between the prediction of the model and the actual value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng để tính toán độ phức tạp của mô hình.",
+          "en": "Used to calculate the complexity of models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng để biểu diễn dữ liệu.",
+          "en": "Used to show data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xác định số lượng tham số của mô hình.",
+          "en": "Defines the number of parameters of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát đo lường mức độ dự đoán của mô hình \"sai\" so với giá trị thực tế.",
+      "en": "The cost function measures the predictive level of the model \"wrong\" compared to the actual value."
+    }
+  },
+  {
+    "id": "27",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Stochastic Gradient Descent (SGD) khác gì so với Gradient Descent truyền thống?",
+      "en": "What is the difference between Stochastic Descent (SGD) algorithm and traditional Descent Descent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "SGD sử dụng toàn bộ dữ liệu để tính toán gradient.",
+          "en": "SGD uses all the data to calculate KRTT."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SGD sử dụng một tập con (mini-batch) ngẫu nhiên của dữ liệu để tính toán gradient.",
+          "en": "SGD uses a subset (mini-batch) random of data to compute KSID."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "SGD luôn hội tụ nhanh hơn.",
+          "en": "The SGD has always been a faster convergence."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SGD không sử dụng đạo hàm.",
+          "en": "SGD does not use derivatives."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SGD sử dụng một tập con dữ liệu ngẫu nhiên (mini-batch) trong mỗi lần lặp, giúp tăng tốc độ huấn luyện và tránh mắc kẹt tại local minima.",
+      "en": "SGD uses a set of random data (mini-batch) in each repeat, which helps speed up training and avoid being stuck at local minima."
+    }
+  },
+  {
+    "id": "28",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hesse Ma trận (Hessian Matrix) là ma trận chứa các đạo hàm nào?",
+      "en": "Hesse Matrix (Heessian Matrix) is the matrix containing what derivatives?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đạo hàm bậc nhất.",
+          "en": "The top derivative."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đạo hàm bậc hai.",
+          "en": "The derivative of the square root."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đạo hàm riêng.",
+          "en": "Individual derivatives."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận Hessian là ma trận chứa các đạo hàm bậc hai của một hàm số.",
+      "en": "The Hessian Matrix is the matrix that contains the square derivatives of a function."
+    }
+  },
+  {
+    "id": "29",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khái niệm điểm yên ngựa (saddle point) trong tối ưu hóa có nghĩa là gì?",
+      "en": "What does the concept of a saddle point (saddle point) in optimization mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một điểm mà gradient bằng 0, nhưng nó không phải là cực đại hay cực tiểu.",
+          "en": "A point where Midget is equal to 0, but it's not extreme or extremely small."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một điểm cực tiểu toàn cục.",
+          "en": "A global urinary."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một điểm cực đại toàn cục.",
+          "en": "A global maximum."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một điểm mà hàm số không có đạo hàm.",
+          "en": "A point where the function has no derivatives."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm yên ngựa là một điểm mà gradient bằng 0 nhưng nó không phải là cực đại hay cực tiểu, giống như một \"yên ngựa\" trong đồ thị 3D.",
+      "en": "The saddle score is a point where Midget is equal to 0 but it's not extreme or omnipotent, like a \"horse saddle\" in the 3D graph."
+    }
+  },
+  {
+    "id": "30",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Gradient Descent lại được sử dụng rộng rãi trong Deep Learning?",
+      "en": "Why is Descent Descent widely used in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó luôn tìm được cực tiểu toàn cục.",
+          "en": "It's always finding the super-highst of the whole."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó rất dễ hiểu.",
+          "en": "It's very understandable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó hiệu quả trong việc tối ưu hóa các hàm mất mát phi lồi của mạng nơ-ron.",
+          "en": "It works in optimizing the non-fabricated jaw loss of neurons network."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó không yêu cầu tính toán đạo hàm.",
+          "en": "It doesn't require derivative calculations."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Descent (và các biến thể của nó) rất hiệu quả trong việc tối ưu hóa các hàm mất mát phức tạp của mạng nơ-ron sâu, ngay cả khi chúng không phải là hàm lồi.",
+      "en": "Descent Descent (and its variants) are very effective in optimizing the complex cost jaws of deep neurons, even if they're not gnarly functions."
+    }
+  },
+  {
+    "id": "31",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một tập dữ liệu được gọi là phân phối không cân bằng (imbalanced distribution) khi nào?",
+      "en": "When was a data set known as non-resolved distribution (Burlanced distribation)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các lớp dữ liệu có số lượng mẫu tương đương nhau.",
+          "en": "The data layers have the same number of samples."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một lớp dữ liệu có số lượng mẫu ít hơn rất nhiều so với các lớp khác.",
+          "en": "A layer of data has a lot less samples than the others."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu có nhiều biến.",
+          "en": "Data has many variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu có nhiều giá trị bị thiếu.",
+          "en": "Data has many missing values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối không cân bằng xảy ra khi một lớp dữ liệu có số lượng mẫu ít hơn đáng kể so với các lớp khác.",
+      "en": "Unbalanced distribution occurs when a layer of data has significantly fewer samples than the other layers."
+    }
+  },
+  {
+    "id": "32",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy là một khái niệm trong lý thuyết thông tin, được dùng để đo lường gì?",
+      "en": "Entropy is a concept in information theory, used for what measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ phức tạp của thuật toán.",
+          "en": "The complexity of the algorithm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mức độ không chắc chắn hoặc hỗn loạn trong một tập dữ liệu.",
+          "en": "The level of uncertainty or chaos in a data set."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ truyền dữ liệu.",
+          "en": "Data transmission speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mối quan hệ tương quan giữa hai biến.",
+          "en": "The relation between the two variables."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Entropy đo lường mức độ không chắc chắn hoặc hỗn loạn của một tập dữ liệu. Entropy càng cao, dữ liệu càng ngẫu nhiên.",
+      "en": "Entropy measures the uncertainty or chaos of a data set. Entropy is higher, the more random the data is."
+    }
+  },
+  {
+    "id": "33",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thuật toán Naive Bayes, giả định chính là gì?",
+      "en": "In the Naive Bayes algorithm, what's the main assumption?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các đặc trưng là độc lập có điều kiện với nhau, cho trước nhãn lớp.",
+          "en": "The features are independently conditional to each other, for pre-labeling."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các đặc trưng có phân phối chuẩn.",
+          "en": "Standard distribution features."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các đặc trưng có phân phối đồng đều.",
+          "en": "The features are uniformly distributed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các đặc trưng có mối tương quan mạnh mẽ với nhau.",
+          "en": "The features have strong interdependences."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Naive Bayes đưa ra giả định đơn giản hóa rằng các đặc trưng là độc lập với nhau, cho trước nhãn lớp.",
+      "en": "The Naive Bayes algorithm offers a simplified assumption that the features are independent of each other, given prior to the label."
+    }
+  },
+  {
+    "id": "34",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Công dụng của phương sai (Variance) trong Machine Learning là gì?",
+      "en": "What are the uses of the variation (Variance) in Machine Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường giá trị trung bình của dữ liệu.",
+          "en": "The average value of the data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo lường mức độ phân tán của dữ liệu.",
+          "en": "Measuring the extent of the dissolution of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để tìm ra mối quan hệ giữa các biến.",
+          "en": "To find the relationship between variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để xác định số lượng mẫu trong tập dữ liệu.",
+          "en": "To determine the number of samples in the data set."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phương sai là thước đo sự phân tán của các điểm dữ liệu so với giá trị trung bình của chúng.",
+      "en": "The variation is the measure of the distribution of data points compared to their average value."
+    }
+  },
+  {
+    "id": "35",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép nhân ma trận và vector trong mạng nơ-ron đại diện cho điều gì?",
+      "en": "What do the matrix and vector multiplications in the neurons network represent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính toán hàm mất mát.",
+          "en": "Computing loss function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biểu diễn trọng số của mạng.",
+          "en": "Performing the weight of the network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biến đổi dữ liệu đầu vào khi đi qua một lớp.",
+          "en": "Transform input data when passing a class."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong một mạng nơ-ron, phép nhân ma trận và vector thể hiện sự biến đổi tuyến tính của dữ liệu khi đi qua một lớp.",
+      "en": "In a neuronal network, matrix multiplication and vector representations of the linear transformation of data as they pass through a layer."
+    }
+  },
+  {
+    "id": "36",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lỗi Mean Squared Error (MSE) có ý nghĩa gì?",
+      "en": "What is the meaning of Mean Squared Error (MSE) error?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường trung bình của các sai số.",
+          "en": "The median measurement of the error."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo lường trung bình của bình phương các sai số.",
+          "en": "The median measurement of the squared of the error."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo lường độ lớn của các sai số tuyệt đối.",
+          "en": "Measuring the magnitude of the absolute error."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đo lường độ chính xác của mô hình.",
+          "en": "So, the accuracy of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MSE tính trung bình của bình phương các sai số giữa giá trị dự đoán và giá trị thực tế.",
+      "en": "MSE averages the squared of the error between the predictive value and the actual value."
+    }
+  },
+  {
+    "id": "37",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khoảng tin cậy (Confidence Interval) cho biết điều gì?",
+      "en": "What does the distance of trust (Confidence Interval) reveal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị chính xác của tham số quần thể.",
+          "en": "The exact value of the collective parameter."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khoảng giá trị mà tham số quần thể có thể nằm trong đó với một mức độ tin cậy nhất định.",
+          "en": "The range of values that the community parameter can be in there with a certain degree of trust."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mức độ sai lầm trong thống kê.",
+          "en": "The levels of error in the statistics."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khoảng biến thiên của dữ liệu.",
+          "en": "The variation of the data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khoảng tin cậy là một khoảng ước lượng mà trong đó tham số quần thể có khả năng cao sẽ nằm trong đó.",
+      "en": "The distance of trust is an estimated interval in which the high-performance community parameters will be included."
+    }
+  },
+  {
+    "id": "38",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm Sigmoid và ReLU là các hàm nào?",
+      "en": "What are the functions of Sigmoid and ReLU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hàm mất mát (Loss function).",
+          "en": "Loss Function (Loss funcation)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hàm kích hoạt (Activation function).",
+          "en": "Functionactivated (Activalation function)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hàm tối ưu.",
+          "en": "The optimum function."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm chi phí.",
+          "en": "Cost function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sigmoid và ReLU là các hàm kích hoạt được sử dụng để đưa phi tuyến tính vào mạng nơ-ron.",
+      "en": "Sigmoid and ReLU are the active jaws used to insert non-linear into the neuronal network."
+    }
+  },
+  {
+    "id": "39",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lý do chính để sử dụng kỹ thuật chuẩn hóa dữ liệu (Data Normalization) là gì?",
+      "en": "What is the primary reason for using standardization techniques?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu.",
+          "en": "Reduce data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giúp mô hình hội tụ nhanh hơn và tránh các đặc trưng có giá trị lớn chi phối kết quả.",
+          "en": "Helps the model to converge faster and avoid large-value features that govern results."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Loại bỏ các giá trị nhiễu.",
+          "en": "Remove noise values."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho dữ liệu có phân phối chuẩn.",
+          "en": "Makes data standard distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuẩn hóa dữ liệu giúp các đặc trưng có cùng thang đo, ngăn các đặc trưng có giá trị lớn chi phối mô hình, từ đó giúp mô hình hội tụ nhanh hơn.",
+      "en": "Standardisation of data helps the features to have the same scale, preventing large-value features that govern the model, thus helping the convergence model to get faster."
+    }
+  },
+  {
+    "id": "40",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong phép nhân ma trận, phép toán element-wise multiplication có đặc điểm gì?",
+      "en": "In matrix multiplication, what features element-wise multiplication?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhân từng phần tử tương ứng của hai ma trận.",
+          "en": "Multiplication of the corresponding elements of two matrices."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhân một ma trận với một số vô hướng.",
+          "en": "times a matrix by some scalar number."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tích vô hướng của các vector.",
+          "en": "Instruments of vectors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phép nhân ma trận thông thường.",
+          "en": "Normal matrix multiplication."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phép nhân element-wise là phép nhân từng phần tử tương ứng của hai ma trận có cùng kích thước.",
+      "en": "The multiplication of element-wise is the multiplication of the corresponding elements of the two matrices of the same size."
+    }
+  },
+  {
+    "id": "41",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo quy tắc 68-95-99.7, khoảng μ±2σ của một phân phối chuẩn chứa bao nhiêu phần trăm dữ liệu?",
+      "en": "According to rule 68-95-99.7, approximately 060/0270 of a standard distribution contains what percentage of data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khoảng 68%",
+          "en": "About 68%"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khoảng 95%",
+          "en": "About 95%."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khoảng 99.7%",
+          "en": "About 99.7%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khoảng 50%",
+          "en": "About 50%."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Theo quy tắc 68-95-99.7, khoảng μ±2σ của một phân phối chuẩn chứa khoảng 95% dữ liệu.",
+      "en": "According to rule 68-95-99.7, approximately 060/0270 of a standard distribution contains about 95% of the data."
+    }
+  },
+  {
+    "id": "42",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của hàm mất mát Binary Cross-Entropy đối với đầu ra của mô hình được sử dụng trong bài toán nào?",
+      "en": "The derivative of the Binary Cross-Entropy loss function for the output of the model used in what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại nhị phân.",
+          "en": "The binary classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Binary Cross-Entropy là hàm mất mát tiêu chuẩn cho bài toán phân loại nhị phân.",
+      "en": "Binary Cross-Entropy is the standard loss function for binary classification problem."
+    }
+  },
+  {
+    "id": "43",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Eigenvector của một ma trận là gì?",
+      "en": "What is Eigenvor of a matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một vector khi được nhân với ma trận đó sẽ trở thành vector 0.",
+          "en": "A vector when multiplied by that matrix becomes vector 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một vector khi được nhân với ma trận đó sẽ chỉ thay đổi theo hệ số nhân (eigenvalue) mà không thay đổi hướng.",
+          "en": "A vector when multiplied by that matrix will only change by the multiplication (eigenvalue) system without changing direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một vector có độ lớn bằng 1.",
+          "en": "A vector has a magnitude of 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một vector được tạo ra ngẫu nhiên.",
+          "en": "A vector is created randomly."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi một ma trận tác động lên eigenvector của nó, kết quả là một vector mới cùng hướng với eigenvector ban đầu, chỉ khác về độ lớn (được nhân với eigenvalue).",
+      "en": "When a matrix acts on its eigenvor, the result is a new vector which is in the same direction as the original eigenvors, only different about magnitude (inducted with eigenvalue)."
+    }
+  },
+  {
+    "id": "44",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ phức tạp tính toán của việc nhân ma trận được sử dụng để ước lượng điều gì?",
+      "en": "What is the calculation complexity of matrix multiplication used to estimate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thời gian xử lý dữ liệu.",
+          "en": "Data processing time."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lượng bộ nhớ cần thiết.",
+          "en": "The amount of memory required."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ thực hiện thuật toán.",
+          "en": "The speed of implementing the algorithm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp tính toán cho biết thời gian và tài nguyên cần thiết để thực hiện một thuật toán, giúp ước lượng tốc độ thực hiện và khả năng mở rộng.",
+      "en": "Computing complexity tells the time and resources needed to implement an algorithm, which helps estimate the speed of implementation and expansion."
+    }
+  },
+  {
+    "id": "45",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Python, thư viện nào được sử dụng phổ biến cho các phép toán ma trận và vector?",
+      "en": "In Python, which library is commonly used for matrix and vector calculations?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Pandas",
+          "en": "Pandas"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Matplotlib",
+          "en": "Matplotlib"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "NumPy",
+          "en": "NumPy"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Scikit-learn",
+          "en": "Scikit-learn"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NumPy là thư viện nền tảng trong Python cho các phép toán số học, đặc biệt là trên mảng và ma trận.",
+      "en": "Numpyy is the foundation library in Python for arithmetic, especially on arrays and matrices."
+    }
+  },
+  {
+    "id": "46",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao hàm ReLU (Rectified Linear Unit) lại phổ biến trong Deep Learning?",
+      "en": "Why the ReLU (Rectified Linear Unit) jaws are common in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó đơn giản, dễ tính toán và giải quyết một phần vấn đề vanishing gradient.",
+          "en": "It's simple, easy to calculate and solve part of the problem."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó là một hàm tuyến tính hoàn toàn.",
+          "en": "It's a completely linear function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó có miền giá trị từ 0 đến 1.",
+          "en": "It has a value domain from 0 to 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó luôn có đạo hàm khác 0.",
+          "en": "It's always got another derivative."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ReLU đơn giản, hiệu quả và giúp giải quyết vấn đề Vanishing Gradient phổ biến trong các mạng sâu.",
+      "en": "ReLU is simple, effective and helps solve the problem of Vanishing Sport which is common in deep networks."
+    }
+  },
+  {
+    "id": "47",
+    "page": 22,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tích chập (Convolution) trong CNN là phép toán gì?",
+      "en": "What's the math in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tích vô hướng của ma trận đầu vào với một ma trận nhân.",
+          "en": "The scalaring of the first matrix in with a multiplication matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phép nhân ma trận thông thường.",
+          "en": "Normal matrix multiplication."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một phép toán tuyến tính kết hợp với một kernel (bộ lọc) để tạo ra bản đồ đặc trưng.",
+          "en": "A linear calculation that combines with a kernell (the filter) to create a specific map."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phép cộng từng phần tử.",
+          "en": "The magic adds up to one element."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tích chập là một phép toán tuyến tính, trong đó một bộ lọc (kernel) trượt qua ma trận đầu vào để tạo ra một ma trận đầu ra chứa các đặc trưng.",
+      "en": "Bulk is a linear calculation, in which a filter (kernel) slips through input matrix to create an output matrix containing features."
+    }
+  },
+  {
+    "id": "48",
+    "page": 22,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm softmax thường được sử dụng ở lớp đầu ra của mô hình phân loại đa lớp (multi-class classification) để làm gì?",
+      "en": "The softmax function is typically used in the output layer of multi-class classification model (multi-class classification) for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trả về một giá trị duy nhất.",
+          "en": "Return to a single value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi đầu ra thành xác suất cho mỗi lớp, với tổng xác suất bằng 1.",
+          "en": "Transforming the output into probability for each layer, with a total probability equal to 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa mô hình.",
+          "en": "Exclusive models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm Softmax biến đổi một vector đầu ra thành một vector xác suất, đảm bảo tổng các phần tử bằng 1.",
+      "en": "Softmax function transforms a vector output into a probability vector, ensuring the sum of the elements to be equal to 1."
+    }
+  },
+  {
+    "id": "49",
+    "page": 22,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong tối ưu hóa, một lỗi cục bộ (local minimum) là gì?",
+      "en": "In optimum, what is a local error (local minimum)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Điểm có giá trị hàm số nhỏ nhất trên toàn bộ miền xác định.",
+          "en": "Points have the smallest function value on the entire specified domain."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điểm có giá trị hàm số nhỏ nhất trong một lân cận của nó.",
+          "en": "Points have the smallest function value in one of its neighbors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điểm có đạo hàm bằng 0.",
+          "en": "The point has a derivative equal to 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Điểm có giá trị hàm số lớn nhất.",
+          "en": "The score has the greatest function value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lỗi cục bộ là điểm có giá trị thấp nhất trong một lân cận của nó, nhưng không phải là thấp nhất trên toàn bộ miền xác định.",
+      "en": "Local error is the lowest point in one of its neighbours, but is not the lowest on the whole specified domain."
+    }
+  },
+  {
+    "id": "50",
+    "page": 22,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép toán tích chéo (cross product) giữa hai vector trong không gian 3D cho ra kết quả là gì?",
+      "en": "What is the result of cross-proximation (cross profection) between two vectors in 3D space?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một giá trị vô hướng.",
+          "en": "A aimless value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một vector mới vuông góc với cả hai vector ban đầu.",
+          "en": "A new vector is square with both original vectors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một ma trận.",
+          "en": "A matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một giá trị ngẫu nhiên.",
+          "en": "A random value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tích chéo của hai vector trong không gian 3D là một vector mới vuông góc với mặt phẳng chứa hai vector ban đầu.",
+      "en": "Crossing the two vectors in 3D space is a new square vector with flat surface containing the original two vectors."
+    }
+  }
+]

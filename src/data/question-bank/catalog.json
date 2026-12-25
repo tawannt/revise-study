@@ -1,0 +1,58 @@
+[
+  {
+    "id": "math_for_ai",
+    "title": {
+      "en": "Mathematics for AI",
+      "vi": "Toán cho AI"
+    },
+    "count": 50
+  },
+  {
+    "id": "data_processing",
+    "title": {
+      "en": "Data Processing",
+      "vi": "Xử lý dữ liệu"
+    },
+    "count": 50
+  },
+  {
+    "id": "machine_learning",
+    "title": {
+      "en": "Classical Machine Learning",
+      "vi": "Học máy cổ điển"
+    },
+    "count": 50
+  },
+  {
+    "id": "deep_learning",
+    "title": {
+      "en": "Deep Learning",
+      "vi": "Học sâu"
+    },
+    "count": 50
+  },
+  {
+    "id": "computer_vision",
+    "title": {
+      "en": "Computer Vision",
+      "vi": "Thị giác máy tính"
+    },
+    "count": 51
+  },
+  {
+    "id": "nlp_llm",
+    "title": {
+      "en": "Natural Language Processing",
+      "vi": "Xử lý ngôn ngữ tự nhiên"
+    },
+    "count": 50
+  },
+  {
+    "id": "new_technology",
+    "title": {
+      "en": "Emerging AI Technologies",
+      "vi": "Công nghệ AI mới"
+    },
+    "count": 30
+  }
+]

@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "1",
+    "page": 33,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thành phần chính cấu tạo nên một Neural Network là gì?",
+      "en": "What is the main component of a Neural Network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các nơ-ron (nodes) được kết nối theo các tầng.",
+          "en": "The neurons (nodes) are connected on the floor."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các tập hợp dữ liệu.",
+          "en": "Data collections."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các biến logic.",
+          "en": "Logical variants."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các đồ thị ngẫu nhiên.",
+          "en": "Random graphs."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ANN cấu tạo từ nơ-ron các tầng.",
+      "en": "ANN made out of neurons on the floor."
+    }
+  },
+  {
+    "id": "2",
+    "page": 33,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tác dụng của hàm kích hoạt (Activation Function) là gì?",
+      "en": "What is the effect of the active jaw (activalation Function)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để mô hình chạy nhanh hơn.",
+          "en": "To model run faster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để đưa tính phi tuyến (non-linearity) vào mạng, cho phép mô hình học các hàm phức tạp.",
+          "en": "To bring non-linearity (non-linearity) into the network, allows modeling complex functions."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để chuẩn hóa dữ liệu đầu vào.",
+          "en": "To standardise input data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để nén dữ liệu.",
+          "en": "To compress data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kích hoạt thêm tính phi tuyến.",
+      "en": "Additional non-linear activation."
+    }
+  },
+  {
+    "id": "3",
+    "page": 33,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao hàm kích hoạt Sigmoid dễ bị vấn đề \"Vanishing Gradient\" (Triệt tiêu đạo hàm)?",
+      "en": "Why is the jaws that activate Sigmoid so easily subject to \"Vanishing Sands\" (Trating derivatives)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó luôn trả về giá trị dương.",
+          "en": "Because it always returns positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì đạo hàm của nó tiến tới 0 khi đầu vào quá lớn hoặc quá nhỏ.",
+          "en": "Because its derivative approaches 0 as the input is too large or too small."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó tính toán quá lâu.",
+          "en": "Because it's been over the years."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó là hàm tuyến tính.",
+          "en": "Because it's a linear function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm Sigmoid rất nhỏ ở hai đầu.",
+      "en": "The Sigmoid derivative is very small at either end."
+    }
+  },
+  {
+    "id": "4",
+    "page": 34,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt ReLU (Rectified Linear Unit) được định nghĩa thế nào?",
+      "en": "How is the function of the ReLU (Rectified Linear Unit) defined?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "$f(x) = \\max(0, x)$.",
+          "en": "$f(x) = \\max(0, x)$."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "$f(x) = \\frac{1}{1 + e^{-x}}$.",
+          "en": "$f(x) = \\frac{1}{1 + e^{-x}}$."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "$f(x) = x^2$.",
+          "en": "$f(x) = x^2$."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "$f(x) = \\sin(x)$.",
+          "en": "$f(x) = \\sin(x)$."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định nghĩa cơ bản của ReLU.",
+      "en": "The basic definition of ReLU."
+    }
+  },
+  {
+    "id": "5",
+    "page": 34,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ưu điểm lớn nhất của ReLU so với Sigmoid là gì?",
+      "en": "What's the biggest advantage of ReLU compared to Sigmoid?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đạo hàm không bị triệt tiêu với giá trị dương, giúp huấn luyện mạng sâu nhanh hơn.",
+          "en": "The derivatives are not terminated with positive values, helping to train the network further."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó trả về giá trị âm.",
+          "en": "It returns to negative value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó đơn giản hơn.",
+          "en": "It's simpler."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó giống hàm tuyến tính.",
+          "en": "It's like linear functions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ReLU giải quyết vanisihing gradient.",
+      "en": "ReLU dealt with Vassilhing Schindlert."
+    }
+  },
+  {
+    "id": "6",
+    "page": 34,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Dead ReLU\" là hiện tượng gì?",
+      "en": "\"Dead ReLU\" What is the phenomenon?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các nơ-ron bị hỏng phần cứng.",
+          "en": "The neurons have damaged the hardware."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nơ-ron luôn trả về 0 với mọi đầu vào và không cập nhật trọng số nữa.",
+          "en": "ZP-ron always returns 0 with all inputs and no more weight updates."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mạng không có nơ-ron.",
+          "en": "The network has no neurons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đạo hàm bị nổ.",
+          "en": "The derivative is blown."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nơ-ron bị kẹt ở vùng âm (0).",
+      "en": "Château-ron is stuck in the sound zone (2010)."
+    }
+  },
+  {
+    "id": "7",
+    "page": 34,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt Softmax thường dùng ở tầng nào của mạng?",
+      "en": "What floor of the network is commonly used by Softmax?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tầng ẩn (Hidden layer).",
+          "en": "Hidden Level (Hidden Layer)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tầng đầu ra (Output layer) cho bài toán phân loại đa lớp.",
+          "en": "The first floor out (Output layer) for multi-class classification problem."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tầng đầu vào (Input layer).",
+          "en": "Access level (Input Layer)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng tầng nào.",
+          "en": "No floors."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax cho phân loại đa lớp.",
+      "en": "Softmax for multi-class classification."
+    }
+  },
+  {
+    "id": "8",
+    "page": 34,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu một mạng thần kinh không có hàm kích hoạt, nó chỉ tương đương với?",
+      "en": "If a neural network has no trigger jaws, is it just equal to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một mô hình hồi quy tuyến tính đơn giản.",
+          "en": "A simple linear regression model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một mô hình Deep Learning phức tạp.",
+          "en": "A complex Deep Learning model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một bộ lọc nhiễu.",
+          "en": "A noise filter."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một hàm logic.",
+          "en": "A logical function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mạng không hàm kích hoạt là tuyến tính.",
+      "en": "The network without the function is linear."
+    }
+  },
+  {
+    "id": "9",
+    "page": 35,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bias (độ chệch) trong một nơ-ron có vai trò gì?",
+      "en": "What role does the beer play in a neuron?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để làm cho mô hình luôn dự đoán đúng.",
+          "en": "To make models always predict correctly."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cho phép dịch chuyển hàm kích hoạt, tạo sự linh hoạt hơn trong việc khớp dữ liệu.",
+          "en": "Allows the jaw transfer to activate, creating more flexibility in matching data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để nén nơ-ron.",
+          "en": "To compress neurons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để thay thế trọng số (weights).",
+          "en": "To replace the weights (weights)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bias dịch chuyển hàm kích hoạt.",
+      "en": "Beers teleport the jaws activate."
+    }
+  },
+  {
+    "id": "10",
+    "page": 35,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Weights initialization\" (Khởi tạo trọng số) quan trọng vì?",
+      "en": "\"Weights Intellectualization\" (PDF) is important because?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp mô hình không bị kẹt ở cực trị địa phương ngay từ đầu và hội tụ nhanh hơn.",
+          "en": "Helps the model not to get stuck at the local optimum in the first place and to converge faster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho code chạy đẹp hơn.",
+          "en": "Makes the code work better."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng thời gian chạy.",
+          "en": "Increase running time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tránh cực trị địa phương xấu.",
+      "en": "Avoid bad locals."
+    }
+  },
+  {
+    "id": "11",
+    "page": 35,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm Tanh có ưu điểm gì so với Sigmoid?",
+      "en": "What advantage does the Tang function have over Sigmoid?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị trả về nằm trong khoảng (-1, 1), giúp trung bình cộng của đầu ra gần 0 hơn, dễ hội tụ hơn.",
+          "en": "The return value is in between (1-1), making the output's average closer to 0, easier to converge."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó không bao giờ triệt tiêu đạo hàm.",
+          "en": "It's never eradicated the derivative."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó có thể trả về giá trị lớn hơn 100.",
+          "en": "It can return the value of more than 100."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó nhanh gấp 100 lần.",
+          "en": "It's 100 times faster."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tanh có trung bình đầu ra gần 0.",
+      "en": "The average output is near 0."
+    }
+  },
+  {
+    "id": "12",
+    "page": 35,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tầng ẩn (Hidden layer) có nhiệm vụ gì?",
+      "en": "What is the mission of the hidden floor (Hidden class)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trích xuất đặc trưng (features) từ dữ liệu đầu vào.",
+          "en": "Feature extracts (feature) from input data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lưu trữ dữ liệu gốc.",
+          "en": "Archive original data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa dữ liệu sai.",
+          "en": "Delete data incorrectly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự báo kết quả cuối cùng.",
+          "en": "Final results expected."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hidden layer trích xuất đặc trưng.",
+      "en": "Hidden layer extracts feature."
+    }
+  },
+  {
+    "id": "13",
+    "page": 35,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Số lượng nơ-ron trong tầng đầu vào phụ thuộc vào?",
+      "en": "The number of neurons in the input level depends on?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng đặc trưng (features) của dữ liệu đầu vào.",
+          "en": "The specific number (features) of input data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng lớp cần phân loại.",
+          "en": "Classes need classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ máy tính.",
+          "en": "Computer speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm kích hoạt.",
+          "en": "Function activates."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Input layer = số lượng feature.",
+      "en": "Input layer = number of features."
+    }
+  },
+  {
+    "id": "14",
+    "page": 36,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc \"Fully Connected Layer\" (Dense) nghĩa là?",
+      "en": "\"Fully Connected Layer\" architecture?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mọi nơ-ron ở tầng trước đều kết nối tới mọi nơ-ron ở tầng sau.",
+          "en": "Every neuron on the front floor connects to every neuron on the back."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ có 1 kết nối duy nhất.",
+          "en": "There's only one connection."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mạng không có kết nối.",
+          "en": "The network is not connected."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mạng chỉ có 1 tầng.",
+          "en": "The network is only one story."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dense layer kết nối toàn bộ.",
+      "en": "Dense layer connects the whole."
+    }
+  },
+  {
+    "id": "15",
+    "page": 36,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề \"Exploding Gradient\" (Nổ đạo hàm) thường xảy ra khi nào?",
+      "en": "When does the issue of \"Exploding Sande\" (The derivative) typically occur?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi trọng số quá lớn, làm đạo hàm tích lũy trở nên khổng lồ.",
+          "en": "When the weight is too large, making the derivative accumulate to be huge."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi mạng quá nhỏ.",
+          "en": "When the network is too small."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dùng ReLU.",
+          "en": "When using ReLU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dùng hàm Sigmoid.",
+          "en": "When using Sigmoid function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient quá lớn làm update trọng số bất ổn.",
+      "en": "Sander's too big to update the number of unrest."
+    }
+  },
+  {
+    "id": "16",
+    "page": 36,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Batch Normalization\" giúp gì?",
+      "en": "How does \"Batch Normalization\" technology help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa giá trị các nơ-ron theo từng batch, giúp ổn định và tăng tốc độ huấn luyện.",
+          "en": "Standardizing the value of the neurons in three-track, helps stabilize and speed up training."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa dữ liệu lỗi.",
+          "en": "Delete error data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng số lượng layer.",
+          "en": "Increase Layer count."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho mạng chạy chậm đi.",
+          "en": "Make the network slow."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Batch Norm ổn định phân phối nơ-ron.",
+      "en": "Batch Norm stabilizes the distribution of neurons."
+    }
+  },
+  {
+    "id": "17",
+    "page": 36,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Dropout\" là kỹ thuật dùng để?",
+      "en": "\"Dropout\" is the technique used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chống Overfitting bằng cách tắt ngẫu nhiên một số nơ-ron trong quá trình train.",
+          "en": "Anti Overfitting by taking random off some neurons during the genus."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc độ tính toán.",
+          "en": "Acceleration speed."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ phức tạp mạng.",
+          "en": "Increase network complexity."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm sạch dữ liệu.",
+          "en": "Clean data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dropout giảm sự phụ thuộc lẫn nhau.",
+      "en": "Dropout reduces mutual dependence."
+    }
+  },
+  {
+    "id": "18",
+    "page": 36,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm Leaky ReLU giải quyết vấn đề gì của ReLU?",
+      "en": "What problem of ReLU's Leaky ReLU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vấn đề \"Dead ReLU\" bằng cách cho một độ dốc nhỏ với giá trị âm.",
+          "en": "The \"Dead ReLU problem\" by giving a small slope to negative values."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vấn đề nổ đạo hàm.",
+          "en": "The problem of derivatives."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vấn đề tốn RAM.",
+          "en": "The problem costs RAM."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vấn đề thiếu dữ liệu.",
+          "en": "The problem is data shortage."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Leaky ReLU cho giá trị âm nhỏ.",
+      "en": "Leaky ReLU for minor negative values."
+    }
+  },
+  {
+    "id": "19",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao dùng hàm Softmax cho phân loại đa lớp?",
+      "en": "Why use Softmax functions for multi-class classification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó chuyển đổi đầu ra thành xác suất tổng bằng 1.",
+          "en": "Because it converts the output into a probability of sum by 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó nhanh.",
+          "en": "Because it's fast."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó không cần tính đạo hàm.",
+          "en": "Because it doesn't have to be derivative."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó dùng cho hồi quy.",
+          "en": "Because it's for the regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax đưa output về dạng phân phối xác suất.",
+      "en": "Softmax takes the agent back to probability distribution form."
+    }
+  },
+  {
+    "id": "20",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Input scaling\" (Chuẩn hóa input) giúp mạng thần kinh như thế nào?",
+      "en": "How does \"Input Sciling\" help neural networks?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tránh việc các feature lớn làm lệch quá trình học, giúp hàm loss mượt mà hơn.",
+          "en": "Avoiding the large features deflecting the learning process, helps the loss function to be smoother."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho mạng bớt thông minh hơn.",
+          "en": "Makes the network less smart."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm bớt số lượng nơ-ron.",
+          "en": "Reduce the number of neurons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay thế hàm kích hoạt.",
+          "en": "Replace the trigger jaws."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Scaling giúp hàm loss tối ưu ổn định.",
+      "en": "Scaling helps the loss function to opt for stability."
+    }
+  },
+  {
+    "id": "21",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Backpropagation\" (Lan truyền ngược) là gì?",
+      "en": "\"Backproagation\" (Lan reverse) What is it?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thuật toán dùng Chain Rule để tính đạo hàm ngược từ đầu ra về đầu vào nhằm cập nhật trọng số.",
+          "en": "The algorithm uses Charin Rule to calculate the opposite derivative from the output to the input in order to update the weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thuật toán lưu trữ dữ liệu.",
+          "en": "Data Archiver Algorithm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán tạo nơ-ron mới.",
+          "en": "The algorithm makes new neurons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thuật toán xóa dữ liệu.",
+          "en": "The algorithm deletes data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Backprop dùng Chain rule tính đạo hàm.",
+      "en": "Backprofy uses Charin ruble to calculate derivatives."
+    }
+  },
+  {
+    "id": "22",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của hàm Loss (Cost Function) trong Deep Learning là gì?",
+      "en": "What is the purpose of Loss (Cost Function) in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường mức độ sai lệch giữa kết quả dự báo và nhãn thực tế.",
+          "en": "Measuring the degree of error between forecast results and actual labels."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc độ train.",
+          "en": "Speed up."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu kết quả cuối cùng.",
+          "en": "Save the final result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm loss đo độ sai lệch.",
+      "en": "The loss measure error function."
+    }
+  },
+  {
+    "id": "23",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán SGD (Stochastic Gradient Descent) khác GD (Gradient Descent) ở đâu?",
+      "en": "Where is the SGD algorithm (Stochastic Descent) different GD (Gradient Descent)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "SGD cập nhật trọng số sau mỗi mẫu dữ liệu (hoặc mini-batch), GD cập nhật sau khi quét toàn bộ dataset.",
+          "en": "SGD updates numbers after each sample of data (or mini-batch), GD updates after sweeping the entire dataset."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SGD không dùng đạo hàm.",
+          "en": "SGD does not use derivatives."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "SGD luôn hội tụ nhanh hơn.",
+          "en": "The SGD has always been a faster convergence."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GD nhanh hơn nhiều.",
+          "en": "GD is much faster."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SGD tính theo batch nhỏ, GD tính theo toàn bộ.",
+      "en": "SGD calculated according to small bitch, GD calculated in whole."
+    }
+  },
+  {
+    "id": "24",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ưu điểm của phương pháp cập nhật theo \"Mini-batch\"?",
+      "en": "Advantage of the update method according to \"Mini-batch\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cân bằng giữa tốc độ tính toán của SGD và tính ổn định của GD.",
+          "en": "Balanced between SGD's calculation speed and GD's stability."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tốn ít RAM hơn.",
+          "en": "Cost less RAM."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không cần GPU.",
+          "en": "No need for GPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho mô hình đơn giản hơn.",
+          "en": "Makes the model simpler."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mini-batch cân bằng tốc độ và độ ổn định.",
+      "en": "Mini-batch balances speed and stability."
+    }
+  },
+  {
+    "id": "25",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Learning Rate\" (Tốc độ học) quá lớn sẽ dẫn đến?",
+      "en": "\"Learning Rate\" (Stateship) Too big will lead to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình không hội tụ được, dao động liên tục hoặc nhảy ra khỏi cực trị.",
+          "en": "The model is unintegregated, oscillating constantly or jumping out of the extreme."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình hội tụ rất nhanh.",
+          "en": "The model converged very quickly."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình bị overfitting.",
+          "en": "The model is overfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình bị thiếu bộ nhớ.",
+          "en": "Model lacks memory."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LR lớn làm model nhảy mất cực trị.",
+      "en": "Large LR makes the model jump extremely low."
+    }
+  },
+  {
+    "id": "26",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Adam\" Optimizer là sự kết hợp của những kỹ thuật nào?",
+      "en": "\"Adam\" Optinizer is a combination of what techniques?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Momentum và RMSProp (điều chỉnh learning rate cho từng trọng số).",
+          "en": "Momentum and RMSProp (adjusted learning raptor for each weight)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SGD và GD.",
+          "en": "SGD and GD."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Backpropagation và Forward pass.",
+          "en": "Backprogation and Forward pass."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "ReLU và Sigmoid.",
+          "en": "ReLU and Sigmoid."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Adam kết hợp Momentum và RMSProp.",
+      "en": "Adam combines Momentum and RMSProp."
+    }
+  },
+  {
+    "id": "27",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Momentum\" trong tối ưu hóa có ý nghĩa gì?",
+      "en": "What does \"Momentum\" in optimization mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp tích lũy động lượng từ các bước gradient trước để vượt qua cực trị địa phương và tăng tốc độ hội tụ.",
+          "en": "Helps accumulate the momentum from the previous steps to cross local optimum and speed up convergence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm bớt số lượng lớp.",
+          "en": "Reduced class numbers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các trọng số nhỏ.",
+          "en": "Delete small weights."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng thời gian train.",
+          "en": "More time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Momentum giúp vượt local minima.",
+      "en": "Momentum helps pass local minima."
+    }
+  },
+  {
+    "id": "28",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề \"Local Minima\" (Cực trị địa phương) trong Deep Learning được khắc phục nhờ?",
+      "en": "The matter of \"Local Minima\" in Deep Learning was overcome by?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các thuật toán tối ưu hóa như Adam, Momentum và khởi tạo trọng số tốt.",
+          "en": "The optimization algorithms such as Adam, Momentum and the creation of good weights."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chạy trên máy tính chậm.",
+          "en": "Running on slow computer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng ít dữ liệu hơn.",
+          "en": "Use less data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số tầng ẩn.",
+          "en": "Increase the number of hidden floors."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán hiện đại giúp thoát local minima.",
+      "en": "Modern algorithms help escape local minima."
+    }
+  },
+  {
+    "id": "29",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Việc train mạng càng nhiều epochs (vòng lặp) thì mô hình luôn tốt hơn?",
+      "en": "(Bob) So the more life-saving epochs, the better model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không, sẽ dẫn đến Overfitting (học thuộc dữ liệu train).",
+          "en": "No, it will lead to Overfitting (information in data)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có, càng train càng giỏi.",
+          "en": "Yes, the better."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ đúng với mô hình tuyến tính.",
+          "en": "Just right with the linear model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ đúng với mô hình nhỏ.",
+          "en": "It's just right for the small model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Epoch nhiều gây Overfitting.",
+      "en": "The Expoch caused more Overfitting."
+    }
+  },
+  {
+    "id": "30",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Chain Rule\" (Quy tắc chuỗi) dùng để làm gì trong lan truyền ngược?",
+      "en": "\"Chain Rule\" (The String Rule) used for what in the reverse spread?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính đạo hàm của hàm hợp, cho phép truyền tín hiệu lỗi qua từng tầng.",
+          "en": "Computing the derivative of the matching function, allowing error transmissions across the floor."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhân các trọng số với nhau.",
+          "en": "Multiacting the weights together."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cộng các bias lại.",
+          "en": "Add up the beer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu trữ trọng số.",
+          "en": "Keep the weight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chain rule truyền lỗi ngược về các tầng.",
+      "en": "Charin rule transmits the error back into the floors."
+    }
+  },
+  {
+    "id": "31",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần \"Learning Rate Scheduling\" (Lên lịch giảm tốc độ học)?",
+      "en": "Why is it necessary to \"Learning Rate Scheduling\" (President speed reduction schedule)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp mô hình hội tụ tinh tế hơn khi tiến gần tới cực trị toàn cục.",
+          "en": "Helps the convergence model to be more subtle as we get closer to the global optimum."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để mô hình chạy lâu hơn.",
+          "en": "Let the model run longer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để tốn nhiều GPU hơn.",
+          "en": "To cost more GPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để thay đổi số tầng.",
+          "en": "To change the floor number."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm LR giúp model hội tụ chính xác.",
+      "en": "Less LR helps the model converge exactly."
+    }
+  },
+  {
+    "id": "32",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Weight Decay\" (L2 Regularization) trong tối ưu hóa giúp gì?",
+      "en": "\"Weight Deyay\" (L2 Regience) in what optimization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ép các trọng số không được quá lớn, giảm Overfitting.",
+          "en": "Force the weights not to be too large, drop Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa các trọng số không dùng.",
+          "en": "Delete non-use weights."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ hội tụ.",
+          "en": "Acceleration speeds."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho mô hình phức tạp hơn.",
+          "en": "Makes the model more complicated."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Weight Decay giảm độ lớn trọng số.",
+      "en": "Weight Deyay reduces the weight."
+    }
+  },
+  {
+    "id": "33",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Tại sao các mô hình hiện đại thường dùng Adam thay vì SGD nguyên bản?",
+      "en": "(VDC) Why do modern models often use Adam instead of the original SGD?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Adam tự động điều chỉnh learning rate cho từng trọng số, giúp hội tụ nhanh và ổn định hơn trên nhiều kiến trúc.",
+          "en": "Adam automatically adjusts learning outte for each weight, helping to converge faster and more stable on many structures."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SGD là thuật toán cũ không còn dùng được.",
+          "en": "SGD is the old algorithm no longer available."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Adam tốn ít tài nguyên hơn.",
+          "en": "Adam costs less resources."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Adam không bị overfitting.",
+          "en": "Adam didn't get overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Adam thích ứng tốt với nhiều cấu trúc.",
+      "en": "Adam adapts well to many structures."
+    }
+  },
+  {
+    "id": "34",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Epoch\" là gì?",
+      "en": "What's \"Epoch\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một vòng lặp huấn luyện đi qua toàn bộ tập dữ liệu huấn luyện một lần.",
+          "en": "A training loop passes through the entire training data set once."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thời gian chạy 1 giây.",
+          "en": "Time runs for a second."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng layer trong mạng.",
+          "en": "Layer count in the network."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một batch dữ liệu.",
+          "en": "A batch data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Epoch = 1 vòng quét toàn bộ dữ liệu.",
+      "en": "Epoch = one round of full data sweep."
+    }
+  },
+  {
+    "id": "35",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Validation Loss\" dùng để làm gì trong quá trình training?",
+      "en": "\"Validation Loss\" for what in the course of thening?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đánh giá khả năng tổng quát hóa trên dữ liệu chưa học, giúp phát hiện overfitting.",
+          "en": "Evaluating generalization on unlearned data, helps detect overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để tăng thời gian chạy.",
+          "en": "To increase running time."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để ghi log.",
+          "en": "For logs."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để tính đạo hàm.",
+          "en": "To compute derivatives."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Val loss đánh giá tổng quát hóa.",
+      "en": "Val loss review generalization."
+    }
+  },
+  {
+    "id": "36",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Nếu hàm loss không giảm dù đã train nhiều, nguyên nhân không thể là?",
+      "en": "(VDC) If the loss function doesn't drop much parachute, the cause can't be?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Learning rate quá thấp hoặc mạng không đủ khả năng học.",
+          "en": "Learning rate is too low or the network is not capable of learning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng có quá ít tham số (Underfitting).",
+          "en": "The network has too few parameters (Underfitting)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu đầu vào bị lỗi hoặc label sai nghiêm trọng.",
+          "en": "The input data is severely faulty or label wrong."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình đã hội tụ hoàn hảo đến 100% accuracy.",
+          "en": "The model has been fully converged to 100% accuperial."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nếu Loss không giảm, chắc chắn mô hình đang có vấn đề.",
+      "en": "If Loss doesn't drop, the model is definitely in trouble."
+    }
+  },
+  {
+    "id": "37",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Gradient Clipping\" được dùng để giải quyết vấn đề gì?",
+      "en": "\"Gradient Clipping\" is used to solve what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Exploding Gradient (giới hạn giá trị của gradient để không cho nó quá lớn).",
+          "en": "Exploding Sander (the limit of the value of Krist to prevent it from being too large)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vanishing Gradient.",
+          "en": "Vanishing Gradient."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quá ít dữ liệu.",
+          "en": "Too little data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mạng quá nhỏ.",
+          "en": "The network is too small."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Clipping chặn gradient quá lớn.",
+      "en": "The Clipping intercepts are too big."
+    }
+  },
+  {
+    "id": "38",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán lan truyền ngược là nền tảng của mạng nào?",
+      "en": "What network is the basis of the reverse-translation algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mọi mạng thần kinh có nhiều tầng (Deep Learning).",
+          "en": "All neural networks have multiple floors (Deep Learning)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng hồi quy tuyến tính.",
+          "en": "The linear regression network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ mạng có 1 tầng.",
+          "en": "The network only has one floor."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ mạng không có hàm kích hoạt.",
+          "en": "Only the network has no trigger jaws."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Backprop là \"trái tim\" của Deep Learning.",
+      "en": "Backprofy is Deep Learning's \"heart\"."
+    }
+  },
+  {
+    "id": "39",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Trọng số (weights) của mạng được cập nhật ở bước nào?",
+      "en": "(Bob) What is the rate of the network updated?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Forward pass.",
+          "en": "Forward pass."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Backward pass.",
+          "en": "Backward pass."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Load dữ liệu.",
+          "en": "Load Data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vẽ đồ thị.",
+          "en": "Plot."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số cập nhật khi có gradient từ Backprop.",
+      "en": "The gravity updates when there's a GRT from Backprop."
+    }
+  },
+  {
+    "id": "40",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) Thành công của Deep Learning hiện nay đến từ?",
+      "en": "(key) Deep Learning's current success comes from?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự kết hợp của thuật toán hiệu quả, dữ liệu khổng lồ và sức mạnh tính toán của GPU.",
+          "en": "The combination of effective algorithms, massive data and the computing power of GPU."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ nhờ thuật toán Backpropagation.",
+          "en": "Only due to the backproagation algorithm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ nhờ dùng nhiều layer.",
+          "en": "It's only due to the use of multiple layer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không biết lý do.",
+          "en": "I don't know why."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Deep Learning cần data, algo và compute.",
+      "en": "Deep Learning needs data, algo and compute."
+    }
+  }
+]

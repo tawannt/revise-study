@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "1",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-Means clustering hoạt động dựa trên nguyên lý nào?",
+      "en": "K-Means clustering operating on what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tối thiểu hóa phương sai nội nhóm (Within-cluster sum of squares).",
+          "en": "Minimalization of the group (Weithin-cluster sum of squares)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tối đa hóa khoảng cách giữa các tâm cụm.",
+          "en": "Maximumize the gap between the clustering centres."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mật độ điểm dữ liệu.",
+          "en": "Data points density."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cấu trúc cây phân cấp.",
+          "en": "The hierarchy structure."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means tối ưu hóa WCSS.",
+      "en": "K-Means optimize WCSS."
+    }
+  },
+  {
+    "id": "2",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm yếu lớn nhất của K-Means so với Hierarchical Clustering là gì?",
+      "en": "What is K-Means' greatest weakness compared to Hierarchical Clustering?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tốn bộ nhớ.",
+          "en": "Costs memory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cần phải định nghĩa trước số lượng cụm $k$ và nhạy cảm với khởi tạo tâm cụm.",
+          "en": "The number of $K clusters and sensitivity must be defined in advance for the clustering start."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không xử lý được dữ liệu lớn.",
+          "en": "No big data processing."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng được cho dữ liệu 1 chiều.",
+          "en": "It's only used for one-way data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means đòi hỏi $k$ và nhạy cảm với khởi tạo.",
+      "en": "K-Means require US$$5 and sensitive to the creation."
+    }
+  },
+  {
+    "id": "3",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PCA (Principal Component Analysis), các thành phần chính (Principal Components) có đặc điểm gì?",
+      "en": "In PCA (Principal Component Analysis), what is characterized by the main components (Principal Components)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chúng là các tổ hợp tuyến tính của các biến gốc và vuông góc với nhau.",
+          "en": "They are linear combinations of original and horizontal variables together."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chúng là các biến gốc được lọc bỏ nhiễu.",
+          "en": "They are the filtered originals of noise."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chúng là các biến có phương sai thấp nhất.",
+          "en": "They're the lowest variation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chúng luôn bằng với số lượng biến gốc.",
+          "en": "They're always equal to the number of original variables."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đặc tính toán học của các PC trong PCA.",
+      "en": "The mathematical properties of PCs in PCA."
+    }
+  },
+  {
+    "id": "4",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "t-SNE khác PCA ở điểm cơ bản nào?",
+      "en": "What is the basic point of t-SNE different PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "t-SNE là thuật toán tuyến tính, PCA là phi tuyến tính.",
+          "en": "t-SNE is a linear algorithm, PCA is non-linear."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "t-SNE bảo toàn khoảng cách cục bộ (local structure), PCA bảo toàn phương sai toàn cục.",
+          "en": "t-SNE preserves local distance (local mediaurre), PCA preserves global misdirection."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "t-SNE nhanh hơn PCA rất nhiều.",
+          "en": "t-SNE is a lot faster than PCA."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "t-SNE không cần thiết lập tham số perplexity.",
+          "en": "t-SNE does not need to set the perplexity parameter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA bảo toàn toàn cục, t-SNE bảo toàn cục bộ.",
+      "en": "The PCA preserves the entire, t-SNE preserves the whole area."
+    }
+  },
+  {
+    "id": "5",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao PCA lại giúp tăng tốc độ huấn luyện mô hình supervised?",
+      "en": "Why would PCA help speed up supervised model training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó tăng thêm dữ liệu.",
+          "en": "Because it's increasing data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó giảm số chiều (features), giúp mô hình tránh lời nguyền đa cộng tuyến và giảm độ phức tạp tính toán.",
+          "en": "Because it reduces the number of dimensions (features), helping the model avoid the multi-linear curse and reduce the complexity of computing."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó thay đổi giá trị nhãn (labels).",
+          "en": "Because it changes label value (labels)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó loại bỏ các hàng (rows) dữ liệu.",
+          "en": "Because it removes rows (rows) data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm chiều giúp giảm nhiễu và chi phí tính toán.",
+      "en": "Reduced dimensions help reduce noise and calculated costs."
+    }
+  },
+  {
+    "id": "6",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-Means, thuật toán dừng lại khi nào?",
+      "en": "In K-Means, when did the algorithm stop?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi số lượng cụm bằng số lượng điểm dữ liệu.",
+          "en": "When the number of clusters is equal to the amount of data points."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi các tâm cụm (centroids) không còn thay đổi đáng kể sau mỗi vòng lặp.",
+          "en": "When the contours (centroids) no longer significantly change after each loop."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi đạt đến giới hạn RAM của máy tính.",
+          "en": "Upon reaching the computer's RAM limit."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dữ liệu được phân loại hoàn hảo 100%.",
+          "en": "When the data is perfectly classified, 100%."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tiêu chí dừng hội tụ của K-Means.",
+      "en": "The focus stops K-Means' convergence."
+    }
+  },
+  {
+    "id": "7",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Elbow Method\" được dùng để làm gì trong K-Means?",
+      "en": "\"Elbow Methhod\" is used for what in K-Means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chọn tâm cụm ban đầu.",
+          "en": "Select the original content."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm số lượng cụm $k$ tối ưu bằng cách quan sát điểm gãy trong đồ thị WCSS.",
+          "en": "Find the number of optimum $K clusters by observing the break point in the WCSS graph."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các điểm dữ liệu nhiễu.",
+          "en": "Delete noise data points."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuyển đổi dữ liệu sang dạng hình học.",
+          "en": "Converting data to geometry."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dùng Elbow tìm $k$ tối ưu.",
+      "en": "Use Elbow to find optimum $K."
+    }
+  },
+  {
+    "id": "8",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hierarchical Clustering dạng \"Agglomerative\" (từ dưới lên) hoạt động thế nào?",
+      "en": "Hierarchical Clustering as \"Agglomethive\" (from below) How does it work?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bắt đầu từ 1 cụm lớn và chia nhỏ dần.",
+          "en": "Start from a large cluster and split."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bắt đầu từ mỗi điểm là 1 cụm, sau đó gộp dần các cụm gần nhau nhất.",
+          "en": "Start at each point as a cluster, then combine the closest clusters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ngẫu nhiên chọn các cụm.",
+          "en": "Random selection of clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần tính khoảng cách.",
+          "en": "There's no need for distance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Agglomerative là gộp từ dưới lên.",
+      "en": "Agglomerative is a combination of bottom-up words."
+    }
+  },
+  {
+    "id": "9",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Metric nào sau đây thường dùng để đo khoảng cách trong K-Means với dữ liệu số?",
+      "en": "Which of the following Metrics is often used to measure the distance in K-Means with data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Manhattan distance.",
+          "en": "Manhattan distance."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Euclidean distance.",
+          "en": "Euclidean distance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hamming distance.",
+          "en": "Hamming distance."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cosine similarity.",
+          "en": "Cosine similarity."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Euclidean là metric tiêu chuẩn.",
+      "en": "Euclidean is the standard metric."
+    }
+  },
+  {
+    "id": "10",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Curse of Dimensionality\" (Lời nguyền đa chiều) gây khó khăn gì cho các thuật toán dựa trên khoảng cách?",
+      "en": "\"Curse of Dimensionality\" (Distituency) What difficulty does the algorithm have with the distance?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi số chiều tăng, khoảng cách giữa các điểm trở nên gần như bằng nhau, làm giảm ý nghĩa của việc gom nhóm.",
+          "en": "As the number of dimensions increased, the gap between the points became almost equal, reducing the meaning of grouping."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Máy tính bị thiếu điện.",
+          "en": "Computers lack electricity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán chạy quá nhanh.",
+          "en": "The algorithm ran too fast."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu bị xóa mất.",
+          "en": "The data's been erased."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi $d$ lớn, khoảng cách các điểm hội tụ về một giá trị.",
+      "en": "When $D is large, the distance of points converges on a value."
+    }
+  },
+  {
+    "id": "11",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "t-SNE thường được dùng cho mục đích gì trong Data Science?",
+      "en": "T-SNE is often used for what purpose in Data Science?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự báo chuỗi thời gian.",
+          "en": "The time series forecast."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trực quan hóa dữ liệu có số chiều cao trên không gian 2D/3D.",
+          "en": "Visualisation of data has a number of height in space 2D/3D."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay thế hoàn toàn cho K-Means.",
+          "en": "Full replacement for K-Means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm sạch dữ liệu missing values.",
+          "en": "Cleaning up the missings data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "t-SNE là kỹ thuật trực quan hóa mạnh mẽ.",
+      "en": "t-SNE is a powerful visualization technique."
+    }
+  },
+  {
+    "id": "12",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý nghĩa của các \"Eigenvalues\" trong PCA là gì?",
+      "en": "What is the meaning of the \"Eigenvalies\" in PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng điểm dữ liệu.",
+          "en": "The data scores."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lượng phương sai mà mỗi thành phần chính giải thích được.",
+          "en": "The amount of variation that each major component explains."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khoảng cách giữa các cụm.",
+          "en": "The distance between clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng class trong tập train.",
+          "en": "The number of classes in the men's episode."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Eigenvalue thể hiện lượng phương sai.",
+      "en": "Eigenvalue shows a false amount of variation."
+    }
+  },
+  {
+    "id": "13",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần thực hiện \"Feature Scaling\" (ví dụ: StandardScalar) trước khi chạy K-Means?",
+      "en": "Why do you need to perform \"Feature Scaling\" (e.g.: StandardScarar) before running K-Means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để làm đẹp code.",
+          "en": "To beautycode."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-Means dựa trên khoảng cách, nếu không chuẩn hóa, biến có giá trị lớn sẽ áp đảo biến có giá trị nhỏ.",
+          "en": "K-Means based on the distance, if not standardized, large-value variable will overwhelm the variable with small values."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để tăng số lượng cụm $k$.",
+          "en": "To increase the number of $K clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để loại bỏ biến rác.",
+          "en": "To remove the trash."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khoảng cách bị sai lệch nếu scale khác nhau.",
+      "en": "The distance is distorted if the scale is different."
+    }
+  },
+  {
+    "id": "14",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "DBSCAN khác K-Means ở điểm cốt lõi nào?",
+      "en": "What is the core of DBSCAN's other K-Means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "DBSCAN dựa trên mật độ và không cần định nghĩa $k$ trước.",
+          "en": "DBSCAN is based on density and does not have to define the previous $K."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "DBSCAN bắt buộc phải có số $k$.",
+          "en": "DBSCAN was forced to have a$k."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "DBSCAN chỉ chạy được trên CPU.",
+          "en": "DBSCAN only runs on CPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "DBSCAN không xử lý được nhiễu.",
+          "en": "DBSCAN failed to process noise."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DBSCAN là thuật toán mật độ, không cần $k$.",
+      "en": "DBSCAN is a density algorithm, without US$5."
+    }
+  },
+  {
+    "id": "15",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Dendrogram\" là biểu đồ dùng để diễn giải thuật toán nào?",
+      "en": "\"Dandrogram\" is a chart used to interpret which algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-Means.",
+          "en": "K-Means."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "PCA.",
+          "en": "PCA."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hierarchical Clustering.",
+          "en": "Hierarchical Clustering."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dendrogram hiển thị cây phân cấp.",
+      "en": "Dendrogram displays a hierarchy tree."
+    }
+  },
+  {
+    "id": "16",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi PCA có tỷ lệ phương sai tích lũy (cumulative variance) là 95%, điều đó có nghĩa là gì?",
+      "en": "When PCA has a build-up error ratio (cumulatative Institution) is 95%, what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình đã chính xác 95%.",
+          "en": "The model is 95% accurate."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng thành phần chính đã giữ lại được 95% thông tin (phương sai) của tập dữ liệu gốc.",
+          "en": "The main component number has retained 95% of the information (official) of the original data set."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có 5% dữ liệu bị mất hoàn toàn.",
+          "en": "There are 5% of data missing completely."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình bị overfit.",
+          "en": "The model is overfit."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "95% phương sai giải thích được.",
+      "en": "95% of the variation is explained."
+    }
+  },
+  {
+    "id": "17",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ưu điểm của phương pháp \"Ward's Linkage\" trong Hierarchical Clustering?",
+      "en": "Advantage of the \"Daniel's Linkage\" method in Hierarchical Clustering?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm thiểu phương sai nội nhóm khi gộp, tạo ra các cụm cân đối.",
+          "en": "Minimise the group's wrong side when combined, creating contiguous clusters."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính toán nhanh nhất.",
+          "en": "Fastest calculation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không cần tính khoảng cách.",
+          "en": "There's no need for distance."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng cho dữ liệu âm.",
+          "en": "It's only for audio data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ward's Linkage tạo cụm đồng nhất.",
+      "en": "Ward's Linkage creates the bronze cluster."
+    }
+  },
+  {
+    "id": "18",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) PCA có phải là kỹ thuật chọn biến (Feature Selection) không?",
+      "en": "(Beatbox) PCA is it a variable selection technique (Feature Selection)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không, nó là kỹ thuật trích xuất biến (Feature Extraction/Transformation).",
+          "en": "No, it's the extracting technique (Feature Erection/Transformation)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có, nó loại bỏ biến gốc.",
+          "en": "Yes, it removes the original variable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó vừa là cả hai.",
+          "en": "It's both."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó không liên quan đến biến.",
+          "en": "It has nothing to do with variable."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA chuyển đổi không gian, không chọn biến gốc.",
+      "en": "PCA transforms space, not selecting original variable."
+    }
+  },
+  {
+    "id": "19",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tham số \"Perplexity\" trong t-SNE đại diện cho điều gì?",
+      "en": "What does the \"Perplexity\" parameter in t-SNE represent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng cụm.",
+          "en": "The number of clusters."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự cân bằng giữa số lượng láng giềng gần và xa khi tính toán phân phối xác suất.",
+          "en": "The balance between the number of neighbors is near and far when calculating the distribution of probability."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ chính xác của PCA.",
+          "en": "PCA accuracy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng hàng dữ liệu.",
+          "en": "Data shipments."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Perplexity kiểm soát láng giềng.",
+      "en": "Perplexity controls the neighbourhood."
+    }
+  },
+  {
+    "id": "20",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điều gì xảy ra nếu K-Means khởi tạo tâm cụm sai vị trí ban đầu?",
+      "en": "What happens if K-Means start the wrong grouping center in the original position?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thuật toán dừng ngay lập tức.",
+          "en": "The algorithm stopped immediately."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thể dẫn đến hội tụ tại một \"Local Optimum\" (cực trị địa phương) thay vì Global Optimum.",
+          "en": "Could lead to convergence at a \"Local Optimum\" (regulation) instead of Global Optimum."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu sẽ bị đảo ngược.",
+          "en": "Data will be reversed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng gì đến kết quả.",
+          "en": "It doesn't affect the outcome."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means bị ảnh hưởng bởi điểm khởi tạo.",
+      "en": "K-Means are affected by the starting point."
+    }
+  },
+  {
+    "id": "21",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao PCA không hoạt động hiệu quả với các mối quan hệ phi tuyến tính (non- linear)?",
+      "en": "Why doesn't PCA work with non-linear relationships (non-linear)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì PCA chỉ tìm các thành phần là tổ hợp tuyến tính, nó sẽ bỏ lỡ các cấu trúc cong.",
+          "en": "Since PCA only finds the components as a linear combination, it will miss the curved structures."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì PCA không hỗ trợ số thập phân.",
+          "en": "Because PCA doesn't support decimals."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì PCA cần label.",
+          "en": "Because PCA needs the label."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì máy tính quá yếu.",
+          "en": "Because computers are too weak."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA dựa trên ma trận hiệp phương sai tuyến tính.",
+      "en": "PCA is based on linearly wrong game matrix."
+    }
+  },
+  {
+    "id": "22",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân khúc khách hàng Viettel, nếu dữ liệu có rất nhiều nhiễu, thuật toán nào chịu lỗi tốt hơn?",
+      "en": "In the Ottel customer segment problem, if the data has a lot of noise, which algorithm suffers better?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-Means.",
+          "en": "K-Means."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "DBSCAN.",
+          "en": "DBSCAN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hierarchical Clustering.",
+          "en": "Hierarchical Clustering."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "PCA.",
+          "en": "PCA."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DBSCAN xử lý nhiễu cực tốt.",
+      "en": "DBSCAN handles extremely good noise."
+    }
+  },
+  {
+    "id": "23",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Làm thế nào để giải quyết vấn đề hội tụ tại cực trị địa phương trong K-Means?",
+      "en": "How do we solve the problem of convergence at the local extreme in K-Means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng K-Means++ để khởi tạo tâm cụm thông minh hơn hoặc chạy K-Means nhiều lần với các khởi tạo ngẫu nhiên khác nhau.",
+          "en": "Use K-Means++ to start the cluster core smarter or run K-Means multiple times with different random creations."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng cụm $k$.",
+          "en": "Reduced the amount of $K cluster."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa nhiễu bằng tay.",
+          "en": "Delete the noise manually."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chạy trên một máy tính mạnh hơn.",
+          "en": "Run on a stronger computer."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means++ cải thiện khả năng khởi tạo.",
+      "en": "K-Means++ improves the ability to create."
+    }
+  },
+  {
+    "id": "24",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mối quan hệ giữa SVD (Singular Value Decomposition) và PCA là gì?",
+      "en": "What is the relationship between SVD (Singular Value Decomposition) and PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "SVD là phương pháp toán học cơ sở để thực hiện PCA.",
+          "en": "SVD is the basic mathematical method to implement PCA."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "PCA là phương pháp toán học để thực hiện SVD.",
+          "en": "PCA is the mathematical method to implement SVD."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chúng không liên quan.",
+          "en": "They're unrelated."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SVD là một loại PCA.",
+          "en": "SVD is a PCA type."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SVD là công cụ toán học để tính PCA.",
+      "en": "SVD is a mathematical tool for calculating PCA."
+    }
+  },
+  {
+    "id": "25",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Giả sử dữ liệu có 1000 chiều. Bạn thực hiện PCA và giữ lại 10 thành phần chính. Khoảng cách Euclid của dữ liệu trong không gian 10 chiều này có ý nghĩa gì?",
+      "en": "(VDC) Suppose the data has 1000 dimensions. You perform PCA and retain 10 main components. What does this 10-dimensional distance of Euclid mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó là khoảng cách thực tế trong không gian gốc.",
+          "en": "It's a real distance in the original space."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó là một giá trị xấp xỉ khoảng cách trong không gian gốc, dựa trên các thành phần giữ được phương sai lớn nhất.",
+          "en": "It is a relative value of distance in original space, based on the components that hold the greatest variation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó không còn ý nghĩa.",
+          "en": "It doesn't make sense."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó bằng 0.",
+          "en": "It's equal to 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA giữ lại các phần quan trọng nhất của khoảng cách.",
+      "en": "PCA retains the most important sections of the distance."
+    }
+  },
+  {
+    "id": "26",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Thuật toán nào sau đây không phải là Clustering?",
+      "en": "(Bob) What algorithm is next not Clustering?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-Means.",
+          "en": "K-Means."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "PCA.",
+          "en": "PCA."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "DBSCAN.",
+          "en": "DBSCAN."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GMM (Gaussian Mixture Model).",
+          "en": "GMM (Gaussian Mixture Model)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA là thuật toán giảm chiều, không phải clustering.",
+      "en": "PCA is a reduction algorithm, not clustring."
+    }
+  },
+  {
+    "id": "27",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Silhouette Coefficient\" dùng để làm gì?",
+      "en": "\"Silhouette Coefficient\" for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường độ chặt chẽ và tách biệt của các cụm (giá trị từ -1 đến 1).",
+          "en": "A strict and separate measurement of clusters (values from 1 to 1)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo thời gian chạy của code.",
+          "en": "Measuring the running time of the code."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo số lượng biến gốc.",
+          "en": "Measure the original variable."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đo độ nhiễu của biến.",
+          "en": "Measures noise levels of variable."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ số đo độ tốt của cụm.",
+      "en": "The group's fine-review index."
+    }
+  },
+  {
+    "id": "28",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GMM (Gaussian Mixture Model) khác K-Means ở điểm nào?",
+      "en": "GMM (Gaussian Mixture Model) Other than K-Means at what point?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-Means là \"hard clustering\" (mỗi điểm thuộc 1 cụm), GMM là \"soft clustering\" (mỗi điểm có xác suất thuộc nhiều cụm).",
+          "en": "K-Means are \"hard clusting\" (each point in one cluster), GMM is \"soft clusting\" (each point of probability in multiple clusters)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-Means không cần label, GMM cần label.",
+          "en": "K-Means don't need the label, GMM needs the label."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GMM nhanh hơn.",
+          "en": "GMM is faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-Means phức tạp hơn.",
+          "en": "K-Means are more complicated."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GMM dùng xác suất mềm (soft assignment).",
+      "en": "GMM uses soft probability (soft assignment)."
+    }
+  },
+  {
+    "id": "29",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Làm sao để xử lý biến phân loại (Categorical) trước khi dùng PCA?",
+      "en": "How do you process classification variants before you use PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng One-Hot Encoding hoặc Ordinal Encoding trước khi chuẩn hóa.",
+          "en": "Use One-Hot Enjection or Ordinal Enprection before standardization."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không cần làm gì.",
+          "en": "There's no need."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa hết biến đó.",
+          "en": "Delete it all."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng được PCA nếu biến đó là số.",
+          "en": "Only use PCA if the variable is the number."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Biến categorical phải mã hóa số.",
+      "en": "Turns Jacksonville to encode the numbers."
+    }
+  },
+  {
+    "id": "30",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Trong t-SNE, nếu để perplexity quá thấp, kết quả sẽ bị tình trạng gì?",
+      "en": "(VDC) In t-SNE, if left to perplexity too low, what would the outcome be?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các cụm sẽ bị vỡ vụn, không thấy cấu trúc toàn cục.",
+          "en": "The clusters will be broken, no global structure."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá trình chạy bị lỗi.",
+          "en": "The process failed."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các cụm bị chồng lên nhau hoàn toàn.",
+          "en": "The clusters are completely piled up."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thuật toán không chạy.",
+          "en": "The algorithm doesn't run."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Perplexity quá thấp làm dữ liệu vỡ vụn.",
+      "en": "Perplexity is too low to make data break down."
+    }
+  },
+  {
+    "id": "31",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm chung của PCA và t-SNE là gì?",
+      "en": "What's the common point of PCA and t-SNE?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đều là kỹ thuật Unsupervised Learning.",
+          "en": "It's all Unsupperviously Learning Engineering."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đều là kỹ thuật Supervised Learning.",
+          "en": "They're all supervised Learning techniques."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đều cần cột target.",
+          "en": "We all need the target."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đều cho ra kết quả duy nhất.",
+          "en": "It's all working out the only result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả hai là Unsupervised.",
+      "en": "Both are Unsuppervices."
+    }
+  },
+  {
+    "id": "32",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào Hierarchical Clustering trở nên bất khả thi?",
+      "en": "When does Hierarchical Clustering become impossible?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi tập dữ liệu có hàng triệu dòng (do độ phức tạp tính toán rất lớn).",
+          "en": "When the data set has millions of lines (because of very large mathematical complexity)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi tập dữ liệu có quá ít dòng.",
+          "en": "When the data set is too few lines."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi không có nhiễu.",
+          "en": "When there's no noise."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dữ liệu chỉ có 2 chiều.",
+          "en": "When the data is only two dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp Hierarchical $O(n^2)$ hoặc $O(n^3)$.",
+      "en": "Hierarchical complexity US$O(naceae) or US$O(N)."
+    }
+  },
+  {
+    "id": "33",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) PCA có làm mất thông tin không?",
+      "en": "Does PCA lose information?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không bao giờ.",
+          "en": "Never."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có, khi chúng ta giảm chiều, chúng ta luôn mất đi một phần thông tin (phương sai) của dữ liệu gốc.",
+          "en": "Yes, as we reduce the dimensions, we always lose some of the information (the wrong direction) of original data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ mất khi dữ liệu xấu.",
+          "en": "Only if the data is bad."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ mất khi số chiều giảm xuống dưới 2.",
+          "en": "Only if the number of dimensions dropped to below 2."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA luôn làm mất một phần thông tin.",
+      "en": "PCA always loses part of the information."
+    }
+  },
+  {
+    "id": "34",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để kiểm tra K-Means đã gom nhóm tốt chưa khi không có nhãn, bạn dùng phương pháp nào?",
+      "en": "To test if K-Means have gathered well without the label, what method do you use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Silhouette Score hoặc Elbow Method.",
+          "en": "Silhouette Score or Elbow Method."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Accuracy Score.",
+          "en": "Accuracy Score."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Confusion Matrix.",
+          "en": "Confusion Matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "F1-Score.",
+          "en": "F1-Score."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ số kiểm tra không nhãn.",
+      "en": "No labels on the test index."
+    }
+  },
+  {
+    "id": "35",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Manifold Learning\" (PCA, t-SNE, Isomap) dựa trên giả định gì?",
+      "en": "\"Manifold Learning\" (PCA, t-SNE, Isomap) On what assumption?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu thực tế nằm trên một cấu trúc (manifold) có số chiều thấp hơn số chiều không gian nhúng của nó.",
+          "en": "The actual data is on a structure (manifold) which has lower dimensions than its embedded space number."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu là ngẫu nhiên.",
+          "en": "Data is random."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu là tuyến tính hoàn toàn.",
+          "en": "Data is entirely linear."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu không có giá trị nào.",
+          "en": "Data has no value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả định cốt lõi của Manifold Learning.",
+      "en": "The core assumption of Manifold Learning."
+    }
+  },
+  {
+    "id": "36",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Tại sao chuẩn hóa dữ liệu lại quan trọng trong PCA?",
+      "en": "(VDC) Why is data standardization important in PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nếu không, các biến có quy mô lớn sẽ thống trị phương sai và chiếm hết quyền quyết định của các thành phần chính.",
+          "en": "Otherwise, large-scale variables will dominate the wrong equation and take over the decision-making rights of major components."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để máy tính chạy mượt hơn.",
+          "en": "Let the computer run smoother."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để PCA ra kết quả là số nguyên.",
+          "en": "Let PCA come out as an integer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để loại bỏ biến số 0.",
+          "en": "To remove the variable zero."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA nhạy cảm với scale của biến.",
+      "en": "PCA is sensitive to the scale of the variable."
+    }
+  },
+  {
+    "id": "37",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Kernel PCA\" giúp PCA làm được điều gì?",
+      "en": "What does \"Kernell PCA\" technology do for PCA?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển đổi dữ liệu sang không gian cao hơn để tách biệt được dữ liệu phi tuyến tính.",
+          "en": "Convert data to higher space to separate non-linear data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho PCA chạy nhanh hơn.",
+          "en": "Make PCA run faster."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Loại bỏ nhu cầu chuẩn hóa.",
+          "en": "Remove the need for standardization."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho PCA giống K-Means.",
+          "en": "Make PCA look like K-Means."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kernel giúp tách phi tuyến.",
+      "en": "Kernel helps with the separation of non-commissions."
+    }
+  },
+  {
+    "id": "38",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Noise\" trong DBSCAN được định nghĩa là gì?",
+      "en": "\"Noise\" in DBSCAN is defined as what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các điểm dữ liệu không thỏa mãn điều kiện mật độ của bất kỳ cụm nào.",
+          "en": "Data points do not satisfy the density conditions of any cluster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các điểm thuộc cụm chính.",
+          "en": "The points are in the main cluster."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các điểm nằm ở tâm cụm.",
+          "en": "The points are at the center of the cluster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các điểm dữ liệu bị trùng.",
+          "en": "The data points are coincided."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định nghĩa nhiễu trong DBSCAN.",
+      "en": "The definition of noise in the DBSCAN."
+    }
+  },
+  {
+    "id": "39",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-Means, nếu dữ liệu có dạng hình tròn lồng nhau (concentric circles), kết quả gom nhóm sẽ ra sao?",
+      "en": "In K-Means, if the data is in a rounded shape interlocking (concentric circles), what would be the result of the group?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-Means sẽ gom nhóm rất chính xác.",
+          "en": "K-Means will gather the group very precisely."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-Means thường thất bại (gom sai) vì nó tìm kiếm các cụm có dạng hình cầu (convex).",
+          "en": "K-Means often fail (gom wrong) as it seeks the clusters of sphere formations (convex)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-Means sẽ tự động phát hiện hình tròn.",
+          "en": "K-Means will automatically detect the circular shape."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-Means sẽ không gom nhóm.",
+          "en": "K-Means won't group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means không tách được hình tròn đồng tâm.",
+      "en": "K-Means can't separate concentric circular shapes."
+    }
+  },
+  {
+    "id": "40",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) Mục tiêu cuối cùng của Unsupervised Learning trong bài toán Viettel là gì?",
+      "en": "(key) What is Unsuppervired Learning's final goal in the Vittel problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khám phá các cấu trúc ẩn, phân khúc khách hàng hoặc nhận diện bất thường khi không có dữ liệu nhãn.",
+          "en": "Discovering hidden structures, customer segments or unusual identification when there is no label data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay thế con người làm việc.",
+          "en": "Human work substitute."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm cho dữ liệu nhẹ hơn.",
+          "en": "Make the data lighter."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ phân giải cho dữ liệu.",
+          "en": "Increase resolution for data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khám phá cấu trúc ẩn là mục tiêu chính.",
+      "en": "The discovery of the hidden structure is the main target."
+    }
+  }
+]

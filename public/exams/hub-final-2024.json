@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán nào sau đây phù hợp với học máy không giám sát?",
+      "en": "Which of the following problems is consistent with unsupervised machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại email thành \"Spam\" và \"Không phải Spam\"",
+          "en": "\"Spam email classification\" and \"Not Squire\""
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán giá trị cổ phiếu trong tương lai",
+          "en": "Proximating future stock value"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom cụm dữ liệu thành các nhóm không yêu cầu nhãn",
+          "en": "Groups of data into non-visored groups"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy từ tiếng Anh sang tiếng Pháp",
+          "en": "Translate the machine from English to French"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân cụm tìm cấu trúc từ độ tương đồng mà không cần nhãn.",
+      "en": "The cluster search for structure from the similarities without labeling."
+    }
+  },
+  {
+    "id": "2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dữ liệu mất cân bằng là gì trong lĩnh vực học máy?",
+      "en": "What is the imbalance data in the field of machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu có trọng số lớn hơn",
+          "en": "The data has a larger weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tình trạng khi một số lớp dữ liệu xuất hiện ít hơn mức kỳ vọng",
+          "en": "The state when some layer of data appears less than expected"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tất cả các điểm dữ liệu đều có trọng số như nhau",
+          "en": "All data points have the same weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu không chứa giá trị ngoại lai",
+          "en": "Data does not contain foreign values"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mất cân bằng nghĩa là một số lớp có ít quan sát hơn đáng kể.",
+      "en": "Loss of balance means that some classes have significantly fewer observations."
+    }
+  },
+  {
+    "id": "3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào sau đây thường được sử dụng để đánh giá hiệu suất của mô hình trong điều kiện dữ liệu mất cân bằng?",
+      "en": "What approach is often used to assess the performance of models in terms of disproportionate data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ chính xác (Accuracy)",
+          "en": "accuracy (Accuberation)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Precision",
+          "en": "Precision"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ phủ (Recall)",
+          "en": "Clone (Recal)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các câu trên",
+          "en": "All the above."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Precision và recall đều hữu ích. Accuracy riêng lẻ dễ gây hiểu nhầm nếu số mẫu của hai lớp chênh lệch lớn.",
+      "en": "Precion and refall are all useful. the individual Accuperation is easily misunderstood if the sample number of two large disparities."
+    },
+    "solution": {
+      "vi": "Cần xem precision và recall từng lớp cùng tỷ lệ dự đoán đúng chung.",
+      "en": "We need to view precision and recillation classes with the same predicted ratings."
+    }
+  },
+  {
+    "id": "4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ưu điểm của thuật toán hồi quy tuyến tính là:",
+      "en": "The advantage of the linear regression algorithm is:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dễ hiểu, ít yêu cầu dữ liệu, và linh hoạt.",
+          "en": "Easy, less data requirements, and flexible."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phù hợp với dữ liệu phi tuyến.",
+          "en": "Fits the non-linear data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn tạo ra mô hình chính xác.",
+          "en": "Always create the right model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ sử dụng dữ liệu phân loại.",
+          "en": "Only use classification data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ số tuyến tính trực tiếp diễn tả mức thay đổi dự đoán theo đầu vào.",
+      "en": "The linear system directly describes the rate of predictive change according to input."
+    }
+  },
+  {
+    "id": "5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp ẩn (hidden layer) trong mạng nơ-ron là:",
+      "en": "Hidden layer (hidden layer) in neurons network is:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lớp đầu vào",
+          "en": "Header Layer"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lớp đầu ra",
+          "en": "Output Layer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lớp nơ-ron chứa các perceptron",
+          "en": "The neuron layer contains perceptrons"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lớp nơ-ron nằm giữa lớp đầu vào và lớp đầu ra",
+          "en": "The neuron layer is between the input and the output layer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp ẩn biến đổi biểu diễn sau đầu vào và trước đầu ra.",
+      "en": "The hidden layer performs behind input and front of the exit."
+    }
+  },
+  {
+    "id": "6",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý tưởng chính của Support Vector Machine (SVM) là gì?",
+      "en": "What's the main idea of Support Griffith Machine (SVM)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng một tập hợp lớn các thuật toán học máy để đạt được hiệu suất tốt",
+          "en": "Using a large set of machine learning algorithms to achieve good performance"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại dữ liệu bằng cách tìm ra siêu phẳng tốt nhất chia tách giữa các lớp",
+          "en": "Classify data by finding the best super flat divide between layers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng mô hình học máy thống kê để dự đoán giá trị của biến phụ thuộc",
+          "en": "Use the statistical machine learning model to predict the value of dependency variable"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chia dữ liệu thành các cụm dựa trên sự tương đồng giữa các mẫu",
+          "en": "Split data into clusters based on similarities between templates"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SVM chọn siêu phẳng có biên lớn theo các ràng buộc phân lớp.",
+      "en": "The SVM selects super flat with large borders according to the layered bindings."
+    }
+  },
+  {
+    "id": "7",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán SVM lề mềm (Soft Margin SVM) cho phép:",
+      "en": "Soft margin SVM algorithm (Soft Margain SVM) allows:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đưa ra quyết định chặt chẽ mà không chấp nhận sự mất mát.",
+          "en": "Make a tight decision without accepting the loss."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điều chỉnh độ rộng của lề (margin) để chấp nhận một số sai lầm.",
+          "en": "Adjust the width of the margin (margin) to accept some mistakes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự động chọn kernel tốt nhất cho dữ liệu.",
+          "en": "Automatic selecting the best kerril for data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ các điểm ngoại lệ từ dữ liệu.",
+          "en": "Remove the exceptions from the data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Biến slack cho phép vi phạm biên với chi phí do tham số C điều khiển.",
+      "en": "The variable slack allows for a border breach at cost due to the C-section parameter."
+    }
+  },
+  {
+    "id": "8",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-Score là sự kết hợp giữa precision và recall. Khi nào F1 Score đạt giá trị cao nhất?",
+      "en": "F1-Score is a combination of precision and refall. When is F1 Score reaching highest value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi cả precision và recall đều cao",
+          "en": "When both precision and recillation are high"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi precision cao và recall thấp",
+          "en": "When the precision is high and the low refall"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi precision thấp và recall cao",
+          "en": "When the precision is low and high-record"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi cả precision và recall đều thấp",
+          "en": "When both precision and refall"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trung bình điều hòa bị kéo xuống nếu một trong hai chỉ số thấp.",
+      "en": "The air conditioning was pulled down if one of the two indexes were low."
+    }
+  },
+  {
+    "id": "9",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hiện tượng mô hình đạt hiệu quả tốt trên tập dữ liệu huấn luyện nhưng kết quả thấp trên tập dữ liệu kiểm thử thường gặp là do:",
+      "en": "Model phenomena are effective on training data sets but low results on test data are often due to:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting",
+          "en": "Overfitting"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Underfitting",
+          "en": "Underfitting"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu không cân bằng",
+          "en": "Unbalanced Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khả năng tổng quát hóa tốt",
+          "en": "Good generalization ability"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khớp tốt tập học nhưng kém trên dữ liệu mới là dấu hiệu quá khớp.",
+      "en": "Matching well in learning but poor on new data is a sign too consistent."
+    }
+  },
+  {
+    "id": "10",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-Means, làm thế nào để chọn số lượng cụm (clusters)?",
+      "en": "In K-Means, how do you select the cluster number (clusters)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số lượng cụm để tăng độ chính xác.",
+          "en": "Increase number of clusters to increase accuracy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng cụm để giảm độ phức tạp của mô hình.",
+          "en": "Reduce cluster numbers to reduce the complexity of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng phương pháp elbow (cổ tay) để xác định số lượng cụm tối ưu.",
+          "en": "Use elbow method (wrong) to determine the optimum number of clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng cụm không ảnh hưởng đến kết quả.",
+          "en": "The number of clusters does not affect the results."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm khuỷu cho thấy tăng thêm cụm chỉ giảm ít sai số nội cụm.",
+      "en": "The elbow score shows that additional clustering has only reduced the number of clustering errors."
+    }
+  },
+  {
+    "id": "11",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán hồi quy, độ đo thường được sử dụng để đánh giá hiệu suất của mô hình là:",
+      "en": "In the regression problem, the measurement is often used to evaluate the performance of the model as:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Accuracy",
+          "en": "Accuracy"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Precision",
+          "en": "Precision"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Recall",
+          "en": "Recall"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mean Squared Error (MSE)",
+          "en": "Mean Squared Error (MSE)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bình phương chênh lệch đo sai số dự đoán số thực mà không triệt tiêu dấu.",
+      "en": "The square miscalculation of real numbers without deconstruction."
+    }
+  },
+  {
+    "id": "12",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi qui logistic, hàm sigmoid được sử dụng để làm gì?",
+      "en": "In the quilogistic, the sigmoid function was used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm độ phức tạp của mô hình",
+          "en": "Reduce the complexity of models"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuyển đổi đầu ra thành xác suất",
+          "en": "Convert the output to probability"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện của mô hình",
+          "en": "Increase the model's training speed"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm độ chệch của mô hình",
+          "en": "Reduce the model's deflection"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sigmoid ánh xạ giá trị thực về khoảng (0,1).",
+      "en": "Sigmoids of real value radiation about around (0,1)."
+    }
+  },
+  {
+    "id": "13",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes giả định gì về các đặc trưng (features) trong dữ liệu?",
+      "en": "Naive Bayes assume what about the features (features) in data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các đặc trưng có sự tương đồng lớn với nhau",
+          "en": "Characters of Large Similarities"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các đặc trưng độc lập với nhau",
+          "en": "Independent Characters Together"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các đặc trưng không liên quan đến nhau",
+          "en": "Unrelated Characters"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các đặc trưng hoàn toàn phụ thuộc vào nhau",
+          "en": "The features are entirely dependent on each other"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả định độc lập được áp dụng khi đã biết lớp.",
+      "en": "Independent assumptions are applied upon knowing the class."
+    }
+  },
+  {
+    "id": "14",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-Means có thể được sử dụng cho bài toán nào?",
+      "en": "K-Means can be used for what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại dữ liệu thành hai lớp.",
+          "en": "Classified the data into two layers."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục của một biến phụ thuộc.",
+          "en": "The constant value of a dependency variable is predicted."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom cụm dữ liệu thành các nhóm có sự tương đồng.",
+          "en": "Gather data into similar groups."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán xác suất của các lớp trong bài toán phân loại.",
+          "en": "The probability of the classes in the classification problem."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means lặp gán điểm vào tâm gần nhất và cập nhật tâm.",
+      "en": "K-Means repeated the point to the nearest center and updated the center."
+    }
+  },
+  {
+    "id": "15",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học máy, thuật toán nào có thể được sử dụng để tối ưu hàm mất mát trong quá trình huấn luyện mô hình?",
+      "en": "In machine learning, what algorithm can be used to optimize loss function during model training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gradient Descent.",
+          "en": "Gradient Descent."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-Nearest Neighbors.",
+          "en": "K-Nearest Neighbors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đi theo hướng ngược gradient làm giảm hàm mất mát với bước đủ nhỏ.",
+      "en": "Walking in the opposite direction reduces loss jaws with small enough steps."
+    }
+  },
+  {
+    "id": "16",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán PCA giảm chiều dữ liệu như thế nào?",
+      "en": "How does PCA algorithm reduce data dimensions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bằng cách loại bỏ ngẫu nhiên một số biến.",
+          "en": "By removing some random variables."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bằng cách chọn các biến quan trọng nhất.",
+          "en": "By choosing the most important variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bằng cách chuyển đổi dữ liệu ban đầu thành các thành phần chính mới.",
+          "en": "By converting the original data into new primary components."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bằng cách tăng số biến để tăng độ chệch (bias).",
+          "en": "By increasing the variable number to increase the deflection (bias)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA chiếu dữ liệu lên các trục trực giao giữ phương sai lớn.",
+      "en": "PCA projects the data onto the intersection shafts holding the large error."
+    }
+  },
+  {
+    "id": "17",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Perceptron trong mạng nơ-ron là gì?",
+      "en": "What is Perceptron in the neural network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một lớp trung gian giữa lớp đầu vào và lớp đầu ra",
+          "en": "An intermediate layer between input and output layer"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một thuật toán tối ưu hóa trọng số trong mạng nơ-ron",
+          "en": "An algorithm that optimizes the weight in the neural network"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một hàm kích hoạt thường được sử dụng trong mạng nơ-ron",
+          "en": "An active jaw is typically used in neurons network"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đơn vị cơ bản của mạng nơ-ron, thường có một hoặc nhiều đầu vào và một đầu ra.",
+          "en": "A basic unit of the neural network, usually has one or more inputs and one output."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một perceptron cộng đầu vào có trọng số rồi áp dụng hàm kích hoạt.",
+      "en": "One perceptron adds the input to weight and applies the trigger function."
+    }
+  },
+  {
+    "id": "18",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán nào sau đây có thể vừa thực hiện tác vụ Phân lớp và hồi quy.",
+      "en": "The following algorithm may just perform the Classification and Recursive Task."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi qui tuyến tính",
+          "en": "linear regression"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cây quyết định",
+          "en": "Decision Tree"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "k-Láng giềng gần nhất (k-NN)",
+          "en": "k-song nearest (k-NN)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Câu B và C đều đúng.",
+          "en": "B and C are both right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả cây quyết định và k-NN đều hỗ trợ bỏ phiếu cho lớp hoặc dự đoán giá trị số.",
+      "en": "Both the decision tree and the k-NNN support the vote for the class or predict the value of the number."
+    }
+  },
+  {
+    "id": "19",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thuật toán SVM, mục đích chính khi sử dụng kernel là gì?",
+      "en": "In the SVM algorithm, what is the main purpose of using kerril?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước của dữ liệu.",
+          "en": "Increase data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm độ phức tạp của mô hình.",
+          "en": "Reduce the complexity of models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển đổi dữ liệu sang không gian mới để phân loại linh hoạt hơn.",
+          "en": "Convert data to new space for more flexible classification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ nhiễu từ dữ liệu.",
+          "en": "Remove noise from data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kernel tính tích vô hướng trong không gian đặc trưng để biểu diễn biên phi tuyến.",
+      "en": "Kernel calculates scalarly in the specific space to perform non-linear editors."
+    }
+  },
+  {
+    "id": "20",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả sử chúng ta cần dự đoán kết quả xét nghiệm COVID-19 của 1000 người nghi nhiễm. Dưới đây là kết quả dự đoán của mô hình: - Mô hình dự đoán có 30 ca dương tính, nhưng thực tế trong 30 ca đó có 13 ca nhiễm bệnh. - Mô hình dự đoán có 970 ca âm tính, nhưng thực tế trong 970 ca đó có 20 ca nhiễm bệnh . Độ chính xác, precision, recall của mô hình lần lượt là:",
+      "en": "Of 1,000 tests, 30 are predicted positive and 13 of these are true positives. Of 970 predicted negatives, 20 are actually positive. What are accuracy, precision and recall, respectively?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.98, 0.39, 0.43",
+          "en": "0.98, 0.39, 0.43"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.98, 0.43, 0.39",
+          "en": "0.98, 0.43, 0.39"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.96, 0.43, 0.39",
+          "en": "0.96, 0.43, 0.39"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.96, 0.39, 0.43",
+          "en": "0.96, 0.39, 0.43"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "TP = 13, TN = 950. Accuracy = 963/1000, precision = 13/30, recall = 13/33.",
+      "en": "TP = 13, TN = 950. Accuracy = 963/1000, precision = 13/30 and recall = 13/33."
+    }
+  },
+  {
+    "id": "II.1",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes không làm trơn. Trong 10 khách hàng, 6 có rủi ro thấp, 4 có rủi ro cao. Số người sở hữu nhà, đã ly hôn, thu nhập trung bình lần lượt là (3,1,1) ở lớp thấp và (1,1,3) ở lớp cao. Khách hàng 11 có cả ba thuộc tính. Dự đoán lớp nào?",
+      "en": "Use unsmoothed naive Bayes. Six customers have low risk and four have high risk. The counts for home ownership, divorce and medium income are (3,1,1) for low risk and (1,1,3) for high risk. Which class is predicted for customer 11 with all three attributes?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rủi ro thấp",
+          "en": "Low Risk"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Rủi ro cao",
+          "en": "High Risks"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hai lớp bằng nhau",
+          "en": "The two classes are equal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không tính được xác suất",
+          "en": "Could not calculate probability"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm lớp thấp = 0.6 × 3/6 × 1/6 × 1/6 ≈ 0.00833. Điểm lớp cao = 0.4 × 1/4 × 1/4 × 3/4 = 0.01875.",
+      "en": "Low-risk score = 0.6 × 3/6 × 1/6 × 1/6 ≈ 0.00833. High-risk score = 0.4 × 1/4 × 1/4 × 3/4 = 0.01875."
+    }
+  },
+  {
+    "id": "II.2",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "vi": "Dùng 7 điểm trong bảng đề gốc theo thứ tự (1,1), (1.5,2), (3,4), (5,7), (3.5,5), (4.5,5), (3.5,4.5). Chạy K-Means với khoảng cách Euclid và tâm ban đầu P2, P5. Hai tâm khi hội tụ là gì?",
+      "en": "Use the seven listed points (1,1), (1.5,2), (3,4), (5,7), (3.5,5), (4.5,5), (3.5,4.5). Run Euclidean K-means starting at P2 and P5. What are the final centroids?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(1.25,1.50) và (3.90,5.10)",
+          "en": "(1.25,1.50) and (3.90,5.10)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(1.50,2.00) và (3.50,5.00)",
+          "en": "(1.50,2.00) and (3.50,5.00)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(1.83,2.33) và (4.13,5.38)",
+          "en": "(8.83) and (4.13,5.38)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(1.00,1.00) và (5.00,7.00)",
+          "en": "(1.00,1.00) and (5.00,7.00)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "P1 và P2 vào cụm một, năm điểm còn lại vào cụm hai. Trung bình từng tọa độ cho (1.25,1.50) và (3.90,5.10). Vòng sau không có điểm đổi cụm.",
+      "en": "P1 and P2 form one cluster and the other five form the second. Their means are (1.25,1.50) and (3.90,5.10), with no further reassignments."
+    }
+  }
+]

@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khẳng định nào sau đây mô tả đúng nhất về Trí tuệ nhân tạo (AI)?",
+      "en": "What is the following assertion that best describes artificial intelligence?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lập trình một cỗ máy để thực hiện các tác vụ cụ thể một cách hiệu quả.",
+          "en": "Programming a machine to perform specific tasks effectively."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thiết kế các hệ thống máy tính có khả năng suy nghĩ và hành động như con người.",
+          "en": "Designing computer systems is capable of thinking and acting like humans."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán để học từ dữ liệu mà không được lập trình tường minh.",
+          "en": "The algorithm to learn from the data without being reported."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một lĩnh vực con của khoa học máy tính chỉ liên quan đến robot.",
+          "en": "A subfield of computer science has nothing to do with robots."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AI là một lĩnh vực rộng lớn, nhằm mục đích tạo ra các hệ thống có khả năng mô phỏng trí thông minh của con người.",
+      "en": "AI is a broad field, intended to create systems capable of mimicking human intelligence."
+    }
+  },
+  {
+    "id": "2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm khác biệt chính giữa Machine Learning (ML) và Deep Learning (DL) là gì?",
+      "en": "What is the main difference between Machine Learning (ML) and Deep Learning (DL)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "DL sử dụng dữ liệu có cấu trúc, trong khi ML sử dụng dữ liệu phi cấu trúc.",
+          "en": "DL uses structural data, while ML uses non-constructive data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "ML yêu cầu tính toán mạnh hơn DL.",
+          "en": "ML requires stronger calculations than DL."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "DL là một tập con của ML, sử dụng mạng nơ-ron sâu.",
+          "en": "DL is a subset of ML, using deep neurons network."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "ML là một tập con của DL.",
+          "en": "ML is a subset of DL."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Deep Learning là một nhánh của Machine Learning, sử dụng các mạng nơ-ron sâu để học các biểu diễn phức tạp từ dữ liệu.",
+      "en": "Deep Learning is a branch of Machine Learning, using deep neurons networks to learn complex performances from data."
+    }
+  },
+  {
+    "id": "3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán nào sau đây là ví dụ điển hình của học có giám sát (Supervised Learning)?",
+      "en": "What is the following example of supervised learning (Supervied Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại email spam.",
+          "en": "\"States e-mails\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm khách hàng dựa trên hành vi mua sắm.",
+          "en": "Picking up customers based on shopping behavior."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dạy robot đi lại trong môi trường mới.",
+          "en": "Teach robots to walk in new environments."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phát hiện các giao dịch gian lận bất thường.",
+          "en": "Absorption of unusual fraud transactions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học có giám sát cần dữ liệu có nhãn. Phân loại email spam là bài toán điển hình với nhãn \"spam\" hoặc \"không spam\".",
+      "en": "Supervised Learning requires labeled data. Escal e-mail category is typical with the \"spam\" or \"No GE\" label."
+    }
+  },
+  {
+    "id": "4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán nào sau đây là ví dụ của học không giám sát (Unsupervised Learning)?",
+      "en": "What is the following example of unsupervised Learning (Unsupposed Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá nhà.",
+          "en": "The housing price expected."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhận dạng khuôn mặt trong một bức ảnh.",
+          "en": "The facial recognition in a photo."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phát hiện các nhóm gen có liên quan trong dữ liệu sinh học.",
+          "en": "Discovering gene groups related in biological data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại bệnh dựa trên triệu chứng.",
+          "en": "Disease-based classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học không giám sát làm việc với dữ liệu không có nhãn. Mục tiêu là tìm ra các cấu trúc hoặc mẫu ẩn.",
+      "en": "Unsupervised Learning works with untitled data. The goal is to find hidden structures or patterns."
+    }
+  },
+  {
+    "id": "5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học tăng cường (Reinforcement Learning) phù hợp nhất với bài toán nào?",
+      "en": "Intension Learning (Reinforcement Learning) is best suited to what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán doanh số bán hàng quý tới.",
+          "en": "The next quarter sales expected."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dịch văn bản từ tiếng Anh sang tiếng Việt.",
+          "en": "Translate text from English into Vietnamese."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điều khiển một hệ thống robot để hoàn thành một nhiệm vụ phức tạp.",
+          "en": "Control a robotic system to complete a complex mission."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại cảm xúc từ đoạn hội thoại.",
+          "en": "An emotional classification from the dialogue."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học tăng cường học cách ra quyết định thông qua tương tác với môi trường và nhận phần thưởng/phạt.",
+      "en": "Learning to enhance learning how to make decisions through environmental interaction and receiving reward/ fines."
+    }
+  },
+  {
+    "id": "6",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán nào sau đây là một mô hình phân loại (classification)?",
+      "en": "What algorithm is the following a classification model (classification)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính (Linear Regression).",
+          "en": "The Line Regression (Linear Regression)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cây quyết định (Decision Tree).",
+          "en": "Decision Plant (Decion Tree)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "PCA (Principal Component Analysis).",
+          "en": "PCA (Principal Component Analysis)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cây quyết định được sử dụng cho cả phân loại và hồi quy, nhưng đây là mô hình phân loại phổ biến.",
+      "en": "The decision tree is used for both classification and regression, but this is a common classification model."
+    }
+  },
+  {
+    "id": "7",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Hồi quy tuyến tính (Linear Regression) được sử dụng để giải quyết bài toán gì?",
+      "en": "The linear Regression algorithm (Linar Regression) is used to solve what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại (Classification).",
+          "en": "Category (PDFification)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy (Regression).",
+          "en": "Regression (Regrest)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm (Clustering).",
+          "en": "Gomings (Clustring)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều (Dimensionality Reduction).",
+          "en": "Dimensionity Resortation."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính được sử dụng để dự đoán một giá trị liên tục, ví dụ như giá nhà.",
+      "en": "The linear regression is used to predict a continuous value, such as housing prices."
+    }
+  },
+  {
+    "id": "8",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means là một thuật toán thuộc loại học nào?",
+      "en": "What kind of an algorithm is K-means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học bán giám sát.",
+          "en": "Learning to sell surveillance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means là thuật toán gom nhóm, thuộc loại học không giám sát vì nó không sử dụng nhãn.",
+      "en": "K-means are grouping algorithms, of the type of Unsupervised Learning as it does not use label."
+    }
+  },
+  {
+    "id": "9",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Overfitting (quá khớp) là hiện tượng gì trong Machine Learning?",
+      "en": "Overfitting (over-sharp) is what phenomenon in Machine Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình hoạt động tốt trên dữ liệu huấn luyện nhưng kém trên dữ liệu mới.",
+          "en": "The model works well on training data but is poor on new data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không thể học được quy luật từ dữ liệu.",
+          "en": "Models cannot learn rules from data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình quá đơn giản, không đủ phức tạp.",
+          "en": "The model is too simple, not complicated enough."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình hoạt động tốt trên cả dữ liệu huấn luyện và dữ liệu mới.",
+          "en": "The model works well on both new training and data data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Overfitting xảy ra khi mô hình học quá \"khớp\" với dữ liệu huấn luyện, làm giảm hiệu suất trên dữ liệu mới.",
+      "en": "Overfitting occurs when the model is over-hauled with training data, reducing performance on new data."
+    }
+  },
+  {
+    "id": "10",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ đo nào sau đây được sử dụng để đánh giá mô hình phân loại?",
+      "en": "What following measurement is used to evaluate the classification model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "R-squared.",
+          "en": "R-squared."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mean Squared Error (MSE).",
+          "en": "Mean Squared Error (MSE)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Accuracy (độ chính xác).",
+          "en": "Accuuper (inaccurate)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lỗi tuyệt đối trung bình (MAE).",
+          "en": "Absolute error (MAE)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Accuracy là độ đo phổ biến nhất cho bài toán phân loại.",
+      "en": "Accuyco is the most common measure for classification problem."
+    }
+  },
+  {
+    "id": "11",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thành phần cơ bản của một mạng nơ-ron là gì?",
+      "en": "What is the basic component of a neuronal network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vòng lặp (loops).",
+          "en": "Loop (loops)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lớp (layers) và nơ-ron (neurons).",
+          "en": "Class (layers) and neurons (neurons)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các biến số độc lập.",
+          "en": "Independent variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ma trận đơn vị.",
+          "en": "Unit Matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mạng nơ-ron được cấu tạo từ các lớp, mỗi lớp chứa các nơ-ron được kết nối với nhau.",
+      "en": "The neurons network is made up of layers, each containing neurons connected to each other."
+    }
+  },
+  {
+    "id": "12",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt (Activation Function) có vai trò gì trong mạng nơ-ron?",
+      "en": "What role does the active function (Activalation Function) play in the neuronal network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính toán lỗi của mô hình.",
+          "en": "Computing the model's error."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi đầu vào thành dạng tuyến tính.",
+          "en": "Convert input to linear form."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giới thiệu phi tuyến tính vào mô hình.",
+          "en": "Unlinear Introduction to Model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm kích hoạt giúp mô hình học các mối quan hệ phi tuyến tính phức tạp trong dữ liệu.",
+      "en": "The trigger function helps model learning non-linear relationships in data."
+    }
+  },
+  {
+    "id": "13",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp tích chập (Convolutional Layer) trong CNN có vai trò chính là gì?",
+      "en": "What's the main role in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Áp dụng một bộ lọc để trích xuất đặc trưng cục bộ từ dữ liệu.",
+          "en": "Apply a filter to extract local specifications from data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm chiều dữ liệu đầu vào.",
+          "en": "Reduce input data length."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kết nối đầy đủ tất cả các nơ-ron với nhau.",
+          "en": "Connect all neurons to each other."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biến đổi dữ liệu thành dạng 1 chiều.",
+          "en": "Convert the data into one-dimensional."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp tích chập sử dụng các bộ lọc để trích xuất các đặc trưng như cạnh, góc,... từ ảnh.",
+      "en": "The slag layer uses filters to extract features such as edges, angles,... from images."
+    }
+  },
+  {
+    "id": "14",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "RNN (Recurrent Neural Network) được thiết kế đặc biệt để xử lý loại dữ liệu nào?",
+      "en": "RNN (Revision Neural Network) specifically designed for handling what type of data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ảnh.",
+          "en": "Pictures."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu bảng.",
+          "en": "Table data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu chuỗi (như văn bản, chuỗi thời gian).",
+          "en": "String Data (such as text, time series)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu âm thanh.",
+          "en": "Audio Data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "RNN có khả năng xử lý chuỗi dữ liệu nhờ có \"bộ nhớ\" ngắn hạn.",
+      "en": "RNN is capable of processing data sequences due to short-term \"memories\"."
+    }
+  },
+  {
+    "id": "15",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron sâu (Deep Neural Network) có đặc điểm gì so với mạng nơ-ron truyền thống?",
+      "en": "What features the deep neural network (Deep Neural Network) have compared to traditional neurons?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ có một lớp ẩn.",
+          "en": "There's only one hidden layer."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ít nơ-ron hơn.",
+          "en": "Less neurons."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có nhiều lớp ẩn hơn.",
+          "en": "There are more hidden layers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần hàm kích hoạt.",
+          "en": "Don't need the trigger jaws."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mạng nơ-ron sâu có nhiều lớp ẩn, cho phép học các đặc trưng phức tạp hơn.",
+      "en": "The deep neural network has many hidden layers, which allow for learning more complex features."
+    }
+  },
+  {
+    "id": "16",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent là thuật toán được sử dụng để làm gì?",
+      "en": "Descent is the algorithm used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tối ưu hóa hàm chi phí (cost function) bằng cách tìm cực tiểu cục bộ.",
+          "en": "Exclusive cost function (cost funcation) by looking for local urinary extremes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Descent là thuật toán tối ưu hóa để tìm điểm cực tiểu của hàm mất mát.",
+      "en": "Descent Descent is the optimum algorithm for finding the mitochondal point of loss function."
+    }
+  },
+  {
+    "id": "17",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đạo hàm của hàm chi phí theo trọng số (weights) trong mạng nơ-ron cho biết điều gì?",
+      "en": "What do the derivatives of the cost function in weight (weights) in the neurons network indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mức độ quan trọng của trọng số đó.",
+          "en": "The importance of that."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hướng và tốc độ cần thay đổi trọng số để giảm lỗi.",
+          "en": "Coordinates and speeds need to change the weight to reduce errors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước của mô hình.",
+          "en": "The size of the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng dữ liệu cần thiết.",
+          "en": "The amount of data required."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm chỉ ra hướng dốc của hàm mất mát, giúp xác định cách thay đổi trọng số để giảm lỗi.",
+      "en": "The derivative points to the slope of the loss function, which helps determine how to change the weight to reduce the error."
+    }
+  },
+  {
+    "id": "18",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thống kê, phân phối chuẩn (Normal Distribution) còn được biết đến với tên gọi nào?",
+      "en": "In statistics, standard distribution (Normal Distriction) is also known for what name?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân phối Poisson.",
+          "en": "Poisson distribution."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân phối nhị thức.",
+          "en": "The binary distribution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân phối t.",
+          "en": "Distribution t."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân phối hình chuông (Bell Curve).",
+          "en": "Bell-shaped distribution (Bell Curve)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối chuẩn có hình dạng giống cái chuông, được gọi là Bell Curve.",
+      "en": "The standard distribution is shaped like the bell, known as Bell Curve."
+    }
+  },
+  {
+    "id": "19",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định lý Bayes (Bayes' Theorem) có ứng dụng chính nào trong Machine Learning?",
+      "en": "Bayes' theorem (Bayes' Theorem) what major application is there in Machine Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xây dựng mô hình hồi quy.",
+          "en": "Construction of the Recursive Model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dựa trên xác suất có điều kiện để cập nhật niềm tin về một sự kiện.",
+          "en": "Based on the probability of conditional updates faith in an event."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm ra các cụm dữ liệu.",
+          "en": "Find the data clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm thiểu lỗi của mô hình.",
+          "en": "Minimize the model's error."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định lý Bayes cho phép chúng ta cập nhật xác suất của một sự kiện dựa trên các thông tin mới.",
+      "en": "Bayes theorem allows us to update the probability of an event based on new information."
+    }
+  },
+  {
+    "id": "20",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khái niệm Bias trong mô hình Machine Learning đề cập đến điều gì?",
+      "en": "What does the concept of Bis in Machine Learning refer to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lỗi do mô hình quá phức tạp.",
+          "en": "The error of the model is too complicated."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lỗi do mô hình không đủ linh hoạt để nắm bắt được quy luật của dữ liệu.",
+          "en": "The error of modeling is not flexible enough to capture the rules of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ biến thiên của mô hình khi huấn luyện trên các tập dữ liệu khác nhau.",
+          "en": "The variation of the model when training on different data sets."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lỗi do dữ liệu bị nhiễu.",
+          "en": "The error was caused by noise."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bias là lỗi do mô hình quá đơn giản, không đủ sức để mô tả mối quan hệ giữa các biến.",
+      "en": "Beers is the error of the model too simple, not strong enough to describe the relationship between variables."
+    }
+  },
+  {
+    "id": "21",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào giúp tránh Overfitting?",
+      "en": "What techniques help to avoid Overfitting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước tập dữ liệu huấn luyện.",
+          "en": "Increase training data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng tham số của mô hình.",
+          "en": "Reduces the parameter of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng kỹ thuật Regularization.",
+          "en": "Use of Registration Engineering."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các phương án trên.",
+          "en": "All of these options."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tăng dữ liệu, giảm tham số và regularization đều là các kỹ thuật hiệu quả để chống overfitting.",
+      "en": "Adding data, reducing parameters and regularization are both effective techniques to fight overfitting."
+    }
+  },
+  {
+    "id": "22",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Accuracy (độ chính xác) được tính bằng công thức nào?",
+      "en": "What formula is calculated by Accuper (inaccurate)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(TP + TN) / (TP + TN + FP + FN).",
+          "en": "(TP + TN) / (TP + TN + FP + FN)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "TP / (TP + FP).",
+          "en": "TP / (TP + FP)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "TP / (TP + FN).",
+          "en": "TP / (TP + FN)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2 * (Precision * Recall) / (Precision + Recall).",
+          "en": "2 * (Precision * Recall) / (Precision + Recall)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Accuracy = (Số lượng dự đoán đúng) / (Tổng số dự đoán).",
+      "en": "Accuuper= (the correct prediction amount) / (the predicted number)."
+    }
+  },
+  {
+    "id": "23",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cross-validation là kỹ thuật được sử dụng để làm gì?",
+      "en": "Cross-valition is the technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện mô hình trên toàn bộ dữ liệu.",
+          "en": "Model training on the entire data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá mô hình một cách khách quan trên các tập con của dữ liệu.",
+          "en": "The model assessment is objectively on subsets of the data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu.",
+          "en": "Reduce data size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-validation giúp đánh giá mô hình một cách khách quan bằng cách chia dữ liệu thành nhiều tập con.",
+      "en": "Cross-valition helps assess models objectively by dividing data into multiple subsets."
+    }
+  },
+  {
+    "id": "24",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Precision là độ đo cho biết điều gì?",
+      "en": "What is the measure of precion?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp được dự đoán là dương tính.",
+          "en": "The rate of positive cases is predicted correctly in the total number of cases predicted to be positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp dương tính thực tế.",
+          "en": "The rate of positive cases is predicted correctly in the total number of actual positive cases."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp âm tính được dự đoán đúng.",
+          "en": "The rate of negative cases is predicted correctly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức độ cân bằng giữa Precision và Recall.",
+          "en": "The level of balance between Precion and Recall."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Precision là tỷ lệ dự đoán dương tính đúng trong tổng số các dự đoán dương tính.",
+      "en": "Precion is the correct rate of positive predictions in the total number of positive predictions."
+    }
+  },
+  {
+    "id": "25",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-score là trung bình điều hòa của hai độ đo nào?",
+      "en": "F1-score is the average air conditioning of what two degrees?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision và Accuracy.",
+          "en": "Precision and Accuord."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall và Specificity.",
+          "en": "Recall and Specificity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Precision và Recall.",
+          "en": "Precion and Recall."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Accuracy và MSE.",
+          "en": "Accuper and MSE."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "F1-score là trung bình điều hòa của Precision và Recall, được sử dụng khi dữ liệu không cân bằng.",
+      "en": "F1-score is the average air conditioning of Precion and Recall, which is used when data is non-regulated."
+    }
+  },
+  {
+    "id": "26",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thị giác máy tính (Computer Vision) giải quyết bài toán nào?",
+      "en": "Computer Vision (Computer Vision) solves what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân tích hình ảnh và video.",
+          "en": "Image analysis and video."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán chuỗi thời gian.",
+          "en": "The time series predicts."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Computer Vision là lĩnh vực tập trung vào xử lý và phân tích hình ảnh/video.",
+      "en": "Compputer Vision is a field that focuses on processing and visual analysis/video."
+    }
+  },
+  {
+    "id": "27",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình YOLO (You Only Look Once) nổi tiếng với ứng dụng nào?",
+      "en": "What application is known for the Yoruba Model (You Only Look Once)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại hình ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân đoạn ngữ nghĩa.",
+          "en": "The linguistic segments."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phát hiện đối tượng (Object Detection).",
+          "en": "Object Detection (Ottension Detection)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhận dạng ký tự quang học (OCR).",
+          "en": "Identification of optical character (OCR)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "YOLO là một thuật toán phát hiện đối tượng theo thời gian thực rất nổi tiếng.",
+      "en": "YMCA is a very popular real-time detection algorithm."
+    }
+  },
+  {
+    "id": "28",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xử lý ngôn ngữ tự nhiên (NLP) bao gồm các bài toán nào?",
+      "en": "The natural language processing (NLP) includes what problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy, phân loại, gom nhóm.",
+          "en": "Regression, classification, grouping."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dịch máy, phân tích cảm xúc, tóm tắt văn bản.",
+          "en": "Translates the machine, analyzes the emotions, summarizes the text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích ảnh, nhận dạng khuôn mặt.",
+          "en": "Photograph analysis, facial recognition."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học tăng cường và robot.",
+          "en": "Learning enhanced and robotics."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NLP liên quan đến việc xử lý, phân tích và hiểu ngôn ngữ của con người.",
+      "en": "The NLP is involved in processing, analyzing and understanding human language."
+    }
+  },
+  {
+    "id": "29",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình BERT và GPT sử dụng kiến trúc mạng nơ-ron nào?",
+      "en": "What neural network architecture does the ALS and GPT model use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CNN.",
+          "en": "CNN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "RNN.",
+          "en": "RNN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Transformer.",
+          "en": "Transformer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mạng nơ-ron truyền thẳng.",
+          "en": "The neurons network is straight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BERT và GPT là các mô hình ngôn ngữ lớn sử dụng kiến trúc Transformer.",
+      "en": "ACT and GPT are major language models using Transformer architecture."
+    }
+  },
+  {
+    "id": "30",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống đề xuất (Recommender System) hoạt động dựa trên nguyên lý nào?",
+      "en": "The proposed system (Recommender System) operating on what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm kiếm sự tương đồng giữa người dùng và sản phẩm hoặc giữa các sản phẩm với nhau.",
+          "en": "Look for similarities between users and products or between products."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại đối tượng trong ảnh.",
+          "en": "Object classification in the image."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhận dạng giọng nói.",
+          "en": "Voice recognition."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống đề xuất gợi ý sản phẩm/nội dung dựa trên sở thích và hành vi của người dùng, hoặc sự tương đồng giữa các sản phẩm.",
+      "en": "The proposed system suggests product/regularity based on user preference and behavior, or similarities between products."
+    }
+  },
+  {
+    "id": "31",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề Vanishing Gradient xảy ra khi nào trong mạng nơ-ron sâu?",
+      "en": "When did the issue of Vanishing Squire in the deep neural network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát trở nên rất lớn.",
+          "en": "The slope of the loss function becomes very large."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát tiến về 0, làm cho việc cập nhật trọng số không hiệu quả.",
+          "en": "The slope of the loss function progresses towards 0, making the weight update ineffective."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các trọng số của mô hình tăng lên rất nhanh.",
+          "en": "The scale of the model rose very rapidly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình không thể hội tụ.",
+          "en": "Models cannot converge."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vanishing Gradient là hiện tượng độ dốc của hàm mất mát giảm dần về 0 khi lan truyền ngược qua các lớp, khiến việc cập nhật trọng số ở các lớp đầu tiên gần như không xảy ra.",
+      "en": "Vanishing Squire is a slope phenomenon of loss jaws which decreases to 0 as the spread is reversed through layers, making the weight update in the first classes almost non-regulated."
+    }
+  },
+  {
+    "id": "32",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "PCA (Principal Component Analysis) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "PCA (Principal Component Analysis) is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA là một kỹ thuật giảm chiều, giúp biến đổi dữ liệu sang không gian mới với ít chiều hơn nhưng vẫn giữ lại phần lớn thông tin.",
+      "en": "PCA is a reduction technique, which helps transform data into new space with less dimensions but retains much of the information."
+    }
+  },
+  {
+    "id": "33",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Regularization là kỹ thuật gì?",
+      "en": "What's Regiment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình để giảm lỗi.",
+          "en": "Increase the complexity of the model to reduce errors."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm độ phức tạp của mô hình để tránh overfitting.",
+          "en": "Reduce the complexity of the model to avoid overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện mô hình.",
+          "en": "Increase model training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cải thiện chất lượng dữ liệu.",
+          "en": "Data Quality improvements."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Regularization giúp thêm một \"hình phạt\" vào hàm mất mát để kiểm soát độ phức tạp của mô hình, từ đó giảm overfitting.",
+      "en": "Regirization helps add a \"private\" to the missing jaw to control the complexity of the model, from which fall overfitting."
+    }
+  },
+  {
+    "id": "34",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GAN (Generative Adversarial Network) bao gồm hai thành phần chính nào?",
+      "en": "GAN (Generative Adversarial Network) includes what two main components?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Discriminator và Classifier.",
+          "en": "Discriminator and Classifier."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Generator và Discriminator.",
+          "en": "Generator and Discriminator."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Encoder và Decoder.",
+          "en": "Brewer and Decoder."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích chập và gộp.",
+          "en": "A short and a round."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GAN bao gồm một mạng tạo sinh (Generator) và một mạng phân biệt (Discriminator) cạnh tranh với nhau.",
+      "en": "GAN includes a life-form (Geneator) and a separate network (Discriminator) competing with each other."
+    }
+  },
+  {
+    "id": "35",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một Autoencoder được sử dụng chủ yếu cho mục đích nào?",
+      "en": "For what primarily purpose was an Autoencoder used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén dữ liệu và giảm chiều.",
+          "en": "Packing data and reducing dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán chuỗi thời gian.",
+          "en": "The time series predicts."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Autoencoder được sử dụng để nén dữ liệu (Encoder) và sau đó giải nén nó (Decoder) để tái tạo lại dữ liệu gốc.",
+      "en": "Autoencoder is used for compression of data (Encoder) and then uncompression it (Decoder) to recreate the original data."
+    }
+  },
+  {
+    "id": "36",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Pooling (gộp) trong CNN có vai trò gì?",
+      "en": "What role does the Pooling Class play in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước đặc trưng, giảm số lượng tham số và tính toán.",
+          "en": "Reduced specification size, reduced number of parameters and calculations."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng độ phân giải của ảnh.",
+          "en": "Increase image resolution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kết nối các nơ-ron giữa các lớp.",
+          "en": "Connect the neurons between the layers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Áp dụng hàm kích hoạt.",
+          "en": "Applying activated jaw."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp Pooling giúp giảm kích thước của bản đồ đặc trưng, từ đó giảm số lượng tham số và tính toán, đồng thời giúp mô hình trở nên bất biến với sự dịch chuyển nhỏ.",
+      "en": "The Pooling Class helps reduce the size of the specification map, from which it reduces the number of parameters and calculations, while at the same time helping the model become immutable with the small transition."
+    }
+  },
+  {
+    "id": "37",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Decision Tree được coi là một mô hình \"hộp trắng\" (white-box) vì sao?",
+      "en": "Decision Tree algorithm is considered a \"white box\" model (white-box) why?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rất dễ lập trình.",
+          "en": "Easy to program."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thể giải thích và diễn giải được cách nó đưa ra quyết định.",
+          "en": "It can explain and interpret how it makes decisions."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hoạt động rất nhanh.",
+          "en": "It works fast."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dễ dàng xử lý dữ liệu lớn.",
+          "en": "Easy to process big data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cây quyết định được coi là \"hộp trắng\" vì bạn có thể dễ dàng hiểu được luồng logic mà nó sử dụng để đưa ra quyết định.",
+      "en": "The decision tree is considered \"white cartridge\" because you can easily understand the logical flow it uses to make decisions."
+    }
+  },
+  {
+    "id": "38",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật ngữ \"Bias-Variance Tradeoff\" đề cập đến sự đánh đổi giữa hai yếu tố nào?",
+      "en": "The term \"Bias-Variance Tradeoff\" refers to what two factors?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tốc độ và độ chính xác của mô hình.",
+          "en": "The speed and accuracy of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ phức tạp của mô hình và kích thước dữ liệu.",
+          "en": "The complexity of modeling and data size."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lỗi do mô hình quá đơn giản (bias) và lỗi do mô hình quá nhạy cảm với dữ liệu (variance).",
+          "en": "Error due to modeling too simple (bias) and error due to models that are too sensitive to data (variance)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thời gian huấn luyện và thời gian dự đoán.",
+          "en": "Time of training and time of prediction."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đây là một khái niệm cơ bản trong ML, chỉ ra sự đánh đổi giữa lỗi do mô hình quá đơn giản (Bias) và lỗi do mô hình quá phức tạp (Variance).",
+      "en": "This is a basic concept in the ML, indicating the tradeoffs between errors due to over-complicated models (Bias) and error due to overcomplicated models (Variance)."
+    }
+  },
+  {
+    "id": "39",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Công thức tính Recall (độ nhạy) là gì?",
+      "en": "What's the Revell Formula?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "TP / (TP + FP).",
+          "en": "TP / (TP + FP)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "TP / (TP + FN).",
+          "en": "TP / (TP + FN)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "TN / (FP + TN).",
+          "en": "TN / (FP + TN)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(TP + TN) / (TP + TN + FP + FN).",
+          "en": "(TP + TN) / (TP + TN + FP + FN)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Recall = (Số trường hợp dương tính dự đoán đúng) / (Tổng số trường hợp dương tính thực tế).",
+      "en": "Recall = (March positive case of right prediction) / (the number of actual positive cases)."
+    }
+  },
+  {
+    "id": "40",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Python, thư viện nào được sử dụng phổ biến nhất cho việc xử lý dữ liệu và phân tích?",
+      "en": "In Python, which library is most commonly used for data processing and analysis?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Matplotlib.",
+          "en": "Matplotlib."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Scikit-learn.",
+          "en": "Scikit-learn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Pandas.",
+          "en": "Pandas."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "TensorFlow.",
+          "en": "TensorFlow."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Pandas là thư viện hàng đầu cho việc xử lý và phân tích dữ liệu dạng bảng trong Python.",
+      "en": "Pandas is the leading library for the processing and analysis of table-type data in Python."
+    }
+  },
+  {
+    "id": "41",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây KHÔNG phải là một mô hình phân loại?",
+      "en": "Which of the following models is not a classification model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Logistic Regression.",
+          "en": "Logistic Regression."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Support Vector Machine (SVM).",
+          "en": "Support Vector Machine (SVM)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means là thuật toán gom nhóm (clustering), không phải phân loại (classification).",
+      "en": "K-means are grouping algorithms (clusturing), not classifications (classification)."
+    }
+  },
+  {
+    "id": "42",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tên viết tắt của TP, TN, FP, FN trong ma trận nhầm lẫn (Confusion Matrix) là gì?",
+      "en": "What is the initial name of TP, TN, FP, FN in the confusion matrix (Confusion Matrix)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "True Positive, True Negative, False Positive, False Negative.",
+          "en": "True Positive, True Negative, False Positive, False Negative."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Total Positive, Total Negative, False Positive, False Negative.",
+          "en": "Total Positive, Total Negative, False Positive, False Negative."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "True Prediction, True Negative, False Prediction, False Negative.",
+          "en": "True Prediction, True Negative, False Prediction, False Negative."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Top Positive, Top Negative, Final Positive, Final Negative.",
+          "en": "Top Positive, Top Negative, Final Positive, Final Negative."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "TP: True Positive, TN: True Negative, FP: False Positive, FN: False Negative.",
+      "en": "TP: True Positive, TN: True Negative, FP: False Positive, FN: False Negative."
+    }
+  },
+  {
+    "id": "43",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong các thuật toán sau, thuật toán nào thường được sử dụng cho bài toán Regression?",
+      "en": "In the following algorithms, which algorithm is often used for Regression problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Decision Tree.",
+          "en": "Decision Tree."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A, B, C đều đúng.",
+          "en": "Both A, B, C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các mô hình này có thể được sử dụng cho cả hồi quy và phân loại.",
+      "en": "These models can be used for both regression and classification."
+    }
+  },
+  {
+    "id": "44",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát (Loss Function) có vai trò gì?",
+      "en": "What role does the missing jaw have?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường sự khác biệt giữa giá trị dự đoán và giá trị thực tế.",
+          "en": "Measuring the difference between predictive value and actual value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra các đặc trưng mới từ dữ liệu.",
+          "en": "Create new features from data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm cho mô hình đơn giản hơn.",
+          "en": "Makes the model simpler."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ tính toán.",
+          "en": "Acceleration speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát đo lường mức độ \"sai\" của mô hình, là cơ sở để thuật toán tối ưu hóa cải thiện.",
+      "en": "The loss function measures the \"state\" level of the model, which is the basis for optimization algorithms to improve."
+    }
+  },
+  {
+    "id": "45",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điều gì xảy ra khi chúng ta sử dụng một mô hình quá đơn giản (high bias)?",
+      "en": "What happens when we use a model that's too simple (high beer)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình sẽ có overfitting.",
+          "en": "The model will have overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình sẽ có underfitting.",
+          "en": "The model will have underfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình sẽ có high variance.",
+          "en": "The model will have a high altitude."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình sẽ có độ chính xác cao trên dữ liệu mới.",
+          "en": "The model will have high accuracy on new data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình quá đơn giản sẽ không thể nắm bắt được quy luật của dữ liệu, dẫn đến underfitting.",
+      "en": "The too simple model will not be able to grasp the rules of data, leading to underfitting."
+    }
+  },
+  {
+    "id": "46",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào giúp giải quyết vấn đề Underfitting?",
+      "en": "What technique helps solve Underfitting problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình.",
+          "en": "Increase the complexity of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng đặc trưng.",
+          "en": "Reduced number of features."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng dữ liệu huấn luyện.",
+          "en": "Reduced the amount of training data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng Regularization.",
+          "en": "Use Regience."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tăng độ phức tạp (ví dụ: thêm lớp, tăng nơ-ron) sẽ giúp mô hình có khả năng học các mối quan hệ phức tạp hơn.",
+      "en": "Increase complexity (e.g.: extra layers, increased neurons) will enable models to learn more complex relationships."
+    }
+  },
+  {
+    "id": "47",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mạng nơ-ron, Batch Normalization được sử dụng để làm gì?",
+      "en": "In the neural network, Batch Normalization is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa đầu vào của mỗi lớp, giúp tăng tốc độ huấn luyện và ổn định mô hình.",
+          "en": "Normalizing the input of each layer, helps speed up training and stabilize models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng tham số của mô hình.",
+          "en": "Reduces the parameter of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ngăn chặn hiện tượng Vanishing Gradient.",
+          "en": "Stops Vanishing Sport."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Batch Normalization giúp chuẩn hóa đầu vào của mỗi lớp, làm ổn định quá trình huấn luyện và tăng tốc độ hội tụ.",
+      "en": "Batch Normalization helps to standardise the input of each class, stabilize the training process and speed up the convergence."
+    }
+  },
+  {
+    "id": "48",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tokenization là một bước tiền xử lý quan trọng trong lĩnh vực nào?",
+      "en": "In what area is Tokenization an important preprocessor step?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý ảnh.",
+          "en": "Deal with the photos."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên.",
+          "en": "Processing natural language."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu bảng.",
+          "en": "Table data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu chuỗi thời gian.",
+          "en": "Time series data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tokenization là bước chia văn bản thành các đơn vị nhỏ (từ, cụm từ, ký tự).",
+      "en": "Tokenization is the step that divides text into small units (from, phrases, characters)."
+    }
+  },
+  {
+    "id": "49",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của Phân tích thành phần chính (PCA) là gì?",
+      "en": "What is the purpose of the primary composition analysis?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra mối quan hệ giữa các biến.",
+          "en": "Find the relationship between variables."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm ra các hướng chính chứa nhiều thông tin nhất của dữ liệu.",
+          "en": "Finding the main directions contains the most information of the data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA giúp tìm ra các thành phần chính, tức là các hướng có phương sai lớn nhất (chứa nhiều thông tin nhất).",
+      "en": "PCA helps to find the main components, i.e. the largest misdirected directions (the most information)."
+    }
+  },
+  {
+    "id": "50",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình LSTM là một biến thể của RNN được thiết kế để giải quyết vấn đề gì?",
+      "en": "The LSTM model is a variant of RNN that was designed to solve what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vanishing Gradient.",
+          "en": "Vanishing Gradient."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LSTM là một biến thể của RNN được thiết kế để giải quyết vấn đề vanishing gradient trong các chuỗi dài.",
+      "en": "LSTM is a variant of RNN designed to solve the Lymanskskskst problem in long sequences."
+    }
+  }
+]

@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "1",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát (Loss Function) phổ biến nhất cho Linear Regression là?",
+      "en": "Loss Function (Loss Function) most popular for Linear Regression is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Log Loss",
+          "en": "Log Loss"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mean Squared Error (MSE)",
+          "en": "Mean Squared Error (MSE)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hinge Loss",
+          "en": "Hinge Loss"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cross Entropy",
+          "en": "Cross Entropy"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bình phương phần dư giúp tránh triệt tiêu sai số trái dấu. Chia tổng cho số mẫu cho ta MSE.",
+      "en": "Squaring residuals prevents errors with opposite signs from canceling. Their mean gives MSE."
+    }
+  },
+  {
+    "id": "2",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Logistic Regression được dùng để giải quyết bài toán gì?",
+      "en": "What problem was Logistic Regression used to solve?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính",
+          "en": "linear Regression"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại (Classification)",
+          "en": "Category (PDFification)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm (Clustering)",
+          "en": "Group Gom (Clustring)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số chiều",
+          "en": "Reduce dimensions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân loại xác suất",
+      "en": "Proposition of probability"
+    }
+  },
+  {
+    "id": "3",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chỉ số nào sau đây thường dùng để đo độ tinh khiết (purity) trong Decision Trees?",
+      "en": "Which of the following indicators is commonly used to measure purity (purity) in Decision Trees?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "MSE",
+          "en": "MSE"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gini Impurity",
+          "en": "Gini Impurity"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "R-squared",
+          "en": "R-squared"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Log Loss",
+          "en": "Log Loss"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đo độ tinh khiết",
+      "en": "Clearness Metric"
+    }
+  },
+  {
+    "id": "4",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Forest sử dụng kỹ thuật nào để giảm phương sai (variance)?",
+      "en": "What technique does the Forest use to reduce the variation (variance)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Boosting",
+          "en": "Boosting"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bagging",
+          "en": "Bagging"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Pruning",
+          "en": "Pruning"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient Descent",
+          "en": "Gradient Descent"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bagging giảm variance",
+      "en": "Bagging Downstance"
+    }
+  },
+  {
+    "id": "5",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa Gradient Boosting và Random Forest?",
+      "en": "The main difference between the Boosting and the Brusm Forest?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Forest học tuần tự, Boosting học song song",
+          "en": "Forest learns by week, Boosting learns parallel"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Boosting học tuần tự, Forest học song song",
+          "en": "Boosting study sequence, Forest study parallel"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai đều học tuần tự",
+          "en": "They both study it in a row."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả hai đều học song song",
+          "en": "Both learn parallel"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Boosting tuần tự",
+      "en": "Next Boosting"
+    }
+  },
+  {
+    "id": "6",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Logistic Regression gọi là \"hồi quy\" dù dùng cho phân loại?",
+      "en": "Why is Logistic Regression called \"regulation\" even used for classification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó dùng hàm tuyến tính để tính log-odds",
+          "en": "Because it uses linear functions to calculate log-odds"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó dùng MSE",
+          "en": "Because it uses MSE"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó dùng cây",
+          "en": "Because it uses trees."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó không có hàm kích hoạt",
+          "en": "Because it has no trigger function"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dựa trên hàm tuyến tính log-odds",
+      "en": "Based on the log-odds linear function"
+    }
+  },
+  {
+    "id": "7",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hậu quả của Đa cộng tuyến (Multicollinearity) trong Linear Regression?",
+      "en": "The aftermath of the Multiline (Multicollis) in Linear Regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình chạy nhanh hơn",
+          "en": "The model runs faster"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hệ số hồi quy kém ổn định",
+          "en": "Unstable regression factor"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ chính xác",
+          "en": "Increase accuracy"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình không hội tụ",
+          "en": "The model does not converge."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ số không ổn định",
+      "en": "Unstabilized factor"
+    }
+  },
+  {
+    "id": "8",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán nào sau đây thuộc nhóm Bagging?",
+      "en": "Which of the following algorithms is in the Bagging Group?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "XGBoost",
+          "en": "XGBoost"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Random Forest",
+          "en": "Random Forest"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "LightGBM",
+          "en": "LightGBM"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "CatBoost",
+          "en": "CatBoost"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Random Forest",
+      "en": "Random Forest"
+    }
+  },
+  {
+    "id": "9",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt trong Logistic Regression là?",
+      "en": "The active function in the Logistic Regression is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "ReLU",
+          "en": "ReLU"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tanh",
+          "en": "Tanh"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sigmoid",
+          "en": "Sigmoid"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Softmax",
+          "en": "Softmax"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ép về [0,1]",
+      "en": "Forced about [0,1]"
+    }
+  },
+  {
+    "id": "10",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của \"Pruning\" (cắt tỉa) trong Decision Trees?",
+      "en": "The goal of \"Pruning\" (cutting) in Decision Trees?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ sâu",
+          "en": "Increase Depth"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tránh Overfitting",
+          "en": "Avoid Overfitting"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ tính",
+          "en": "Acceleration speed"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa dữ liệu thiếu",
+          "en": "Missing Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Loại bỏ nhánh thừa",
+      "en": "Remove extra branch"
+    }
+  },
+  {
+    "id": "11",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "XGBoost khác biệt với Gradient Boosting truyền thống ở điểm nào?",
+      "en": "Where does XGBoost differ from traditional Boosting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không dùng gradient",
+          "en": "Unselect"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tối ưu hàm mục tiêu bậc 2 và có Regularization",
+          "en": "Exclusive 2nd target function and has Regiorization"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng cho hồi quy",
+          "en": "Only Used for Regression"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng cây",
+          "en": "No trees."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Regularization & toán tối ưu",
+      "en": "Regirization & optimum math"
+    }
+  },
+  {
+    "id": "12",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Forest chọn tập dữ liệu con bằng cách nào?",
+      "en": "How did the Forest choose the subset?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bootstrap (ngẫu nhiên có hoàn lại)",
+          "en": "Bootstrap (suddenly returned)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn ngẫu nhiên không hoàn lại",
+          "en": "Random selection not returned"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn toàn bộ",
+          "en": "Select Full"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn theo thứ tự",
+          "en": "Select in Order"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bootstrap",
+      "en": "Bootstrap"
+    }
+  },
+  {
+    "id": "13",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "R-squared đo lường điều gì trong hồi quy?",
+      "en": "R-squared what measure in the regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sai số trung bình",
+          "en": "Average number error"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ phương sai được mô hình giải thích",
+          "en": "The error ratio is explained by models"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ chính xác phân loại",
+          "en": "Category accuracy"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng biến",
+          "en": "Number of variables"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giải thích phương sai",
+      "en": "Explains the variation"
+    }
+  },
+  {
+    "id": "14",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Underfitting xảy ra khi mô hình?",
+      "en": "Underfitting happens when model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá phức tạp",
+          "en": "Too complicated."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá đơn giản (High bias)",
+          "en": "Too simple (High beers)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học thuộc lòng dữ liệu",
+          "en": "Memorize data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quá ổn định",
+          "en": "Too stable."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "High bias",
+      "en": "High bias"
+    }
+  },
+  {
+    "id": "15",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Overfitting xảy ra khi mô hình?",
+      "en": "Overfitting happens when model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học quá kỹ nhiễu (High variance)",
+          "en": "Learning too much noise (Highernce)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá đơn giản",
+          "en": "Too simple."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không học được gì",
+          "en": "Nothing to Learn"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chạy quá nhanh",
+          "en": "Run too fast"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "High variance",
+      "en": "High variance"
+    }
+  },
+  {
+    "id": "16",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm yếu lớn nhất của Decision Tree chưa cắt tỉa là?",
+      "en": "Decision Tree's greatest weakness is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chậm",
+          "en": "Slow"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dễ Overfitting",
+          "en": "Overfitting Easy"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng cho số",
+          "en": "Used only for numbers"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng được cho phân loại",
+          "en": "Unused for Category"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dễ overfit",
+      "en": "Overfit Easy"
+    }
+  },
+  {
+    "id": "17",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "LightGBM nổi tiếng với kỹ thuật phát triển cây nào?",
+      "en": "LightGBM is known for what tree development technique?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Level-wise",
+          "en": "Level-wise"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Leaf-wise",
+          "en": "Leaf-wise"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Random-wise",
+          "en": "Random-wise"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Greedy-wise",
+          "en": "Greedy-wise"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tăng nhanh",
+      "en": "Accelerate"
+    }
+  },
+  {
+    "id": "18",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Logistic Regression xử lý phân loại đa lớp bằng cách nào?",
+      "en": "How does Logistic Regression handle multi-class classification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Softmax",
+          "en": "Softmax"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sigmoid",
+          "en": "Sigmoid"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "ReLU",
+          "en": "ReLU"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tanh",
+          "en": "Tanh"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax",
+      "en": "Softmax"
+    }
+  },
+  {
+    "id": "19",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Regularization (L1, L2) giúp mô hình tránh điều gì?",
+      "en": "Regirization (L1, L2) Help models avoid what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Underfitting",
+          "en": "Underfitting"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Overfitting",
+          "en": "Overfitting"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thiếu dữ liệu",
+          "en": "Missing Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Outlier",
+          "en": "Outlier"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phạt trọng số lớn",
+      "en": "Big Number Charger"
+    }
+  },
+  {
+    "id": "20",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "XGBoost xử lý dữ liệu thiếu như thế nào?",
+      "en": "How is XGBoost handling data missing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa hết",
+          "en": "Delete All"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay bằng 0",
+          "en": "Change to 0"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự học hướng tối ưu (default direction) tại mỗi node",
+          "en": "Self-improvement Learning at Every Node"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Báo lỗi",
+          "en": "Error report"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cơ chế chia nhánh thông minh",
+      "en": "Smart Branching Engine"
+    }
+  },
+  {
+    "id": "21",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Feature Importance trong Random Forest thường dựa trên?",
+      "en": "Feature Importance in the Aragon Forest often based?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gini Importance (Mean Decrease Impurity)",
+          "en": "Gini Importance (Mean Decrease Impurity)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Định thức",
+          "en": "Format"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trị riêng",
+          "en": "Customize"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn",
+          "en": "Standard offset"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ giảm tạp chất",
+      "en": "Consumption"
+    }
+  },
+  {
+    "id": "22",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Boosting khó song song hóa vì?",
+      "en": "The Boosting is hard to parallel because?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cây sau phụ thuộc vào sai số cây trước",
+          "en": "The latter tree depends on the previous number of trees."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá nhiều tham số",
+          "en": "Too many parameters"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốn bộ nhớ",
+          "en": "Cost Memory"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chậm",
+          "en": "Slow"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tuần tự lỗi",
+      "en": "Error Week"
+    }
+  },
+  {
+    "id": "23",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Decision Tree có cần chuẩn hóa dữ liệu (Scaling) không?",
+      "en": "Does Decision Tree Need to Standard Data (Scasting)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có",
+          "en": "Yes."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không (dựa trên ngưỡng cắt)",
+          "en": "No (referent on cutting threshold)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ khi có outlier",
+          "en": "Only if there's outlier"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ cho hồi quy",
+          "en": "Only for Regression"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dựa trên ngưỡng",
+      "en": "Based on threshold"
+    }
+  },
+  {
+    "id": "24",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ngưỡng phân loại mặc định trong Logistic Regression là?",
+      "en": "The default classification in Logistic Regression is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.1",
+          "en": "0.1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.4.",
+          "en": "0.4 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.9",
+          "en": "0.9"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.4.",
+          "en": "0.4 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mặc định",
+      "en": "Default"
+    }
+  },
+  {
+    "id": "25",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bias trong Machine Learning là?",
+      "en": "Beers in Machine Learning is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sai số do giả định đơn giản hóa",
+          "en": "Wrong number due to simplifying assumption"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sai số do nhiễu",
+          "en": "Bad number due to noise"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ ổn định",
+          "en": "Stable"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tốc độ",
+          "en": "Speed"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sai lệch do giả định",
+      "en": "The Distortion of Hypothetism"
+    }
+  },
+  {
+    "id": "26",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Boosting xây dựng cây theo mô hình?",
+      "en": "The Boosting Paint builds the trees in a model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Song song",
+          "en": "Song song"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tuần tự (Sequential)",
+          "en": "Weekly (Sequential)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ngẫu nhiên",
+          "en": "Random"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân tán",
+          "en": "Disperse"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học tuần tự",
+      "en": "Study Weekly"
+    }
+  },
+  {
+    "id": "27",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả định về sai số trong Linear Regression?",
+      "en": "Hypothetically wrong number in Linear Regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân phối chuẩn, phương sai không đổi",
+          "en": "Standard distribution, constant error."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân phối đều",
+          "en": "Frequency"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân phối Poisson",
+          "en": "Poisson Releases"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không giả định",
+          "en": "No assumptions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả định chuẩn",
+      "en": "Standard assumption"
+    }
+  },
+  {
+    "id": "28",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bagging là viết tắt của?",
+      "en": "Bagging is short for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bootstrap Aggregating",
+          "en": "Bootstrap Aggregating"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Boosting Aggregating",
+          "en": "Boosting Aggregating"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Basic Aggregating",
+          "en": "Basic Aggregating"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Binary Aggregating",
+          "en": "Binary Aggregating"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bootstrap Aggregating",
+      "en": "Bootstrap Aggregating"
+    }
+  },
+  {
+    "id": "29",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Boosting tập trung cải thiện vào?",
+      "en": "Boosting focused on improving?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các điểm dễ dự đoán",
+          "en": "The Predictable Points"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các điểm mô hình cũ dự đoán sai",
+          "en": "The old model points are wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu thiếu",
+          "en": "Missing Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Outlier",
+          "en": "Outlier"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cải thiện điểm sai",
+      "en": "Bettering Wrong Points"
+    }
+  },
+  {
+    "id": "30",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-score là trung bình điều hòa của?",
+      "en": "F1-score is the average air conditioning of?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "MSE và MAE",
+          "en": "MSE and MAE"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Precision và Recall",
+          "en": "Precion and Recall"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bias và Variance",
+          "en": "Beers and Variance"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Accuracy và Error",
+          "en": "Accury and Error"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "P và R",
+      "en": "P and R"
+    }
+  },
+  {
+    "id": "31",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ridge Regression sử dụng hình phạt nào?",
+      "en": "What punishment does Ridge Regression use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "L1 (Giá trị tuyệt đối)",
+          "en": "L1 (Infinite Value)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "L2 (Bình phương hệ số)",
+          "en": "L2 (Communicatives)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không phạt",
+          "en": "No penalty"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "L0",
+          "en": "L0"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "L2 penalty",
+      "en": "L2 penalty"
+    }
+  },
+  {
+    "id": "32",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lasso Regression có đặc tính gì?",
+      "en": "What is the nature of Lasso Regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Triệt tiêu hệ số về 0",
+          "en": "Folk factoring to 0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giữ hệ số lớn",
+          "en": "Hold large factor"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng cho số",
+          "en": "Used only for numbers"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bao giờ về 0",
+          "en": "Never About 0"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tạo sparse model",
+      "en": "Create model"
+    }
+  },
+  {
+    "id": "33",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "'max_features' trong Random Forest giúp gì?",
+      "en": "What does 'max_features' in the Arborm Forest help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm tương quan giữa các cây",
+          "en": "Reduce the correlation between trees"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng Overfitting",
+          "en": "Increase Overfitting"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm tốc độ",
+          "en": "Reduce speed"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không giúp gì",
+          "en": "No help."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm tương quan",
+      "en": "Reduce correlation"
+    }
+  },
+  {
+    "id": "34",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "LightGBM dùng kỹ thuật gì để tăng tốc?",
+      "en": "LightGBM uses what techniques to accelerate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Histogram-based learning",
+          "en": "Histogram-based learning"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient descent",
+          "en": "Gradient descent"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Backpropagation",
+          "en": "Backpropagation"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SVD",
+          "en": "SVD"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gom bin dữ liệu",
+      "en": "Data Gom bin"
+    }
+  },
+  {
+    "id": "35",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Log Loss dùng cho bài toán?",
+      "en": "Log Loss for the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại",
+          "en": "Category"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm",
+          "en": "Gom Group"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số chiều",
+          "en": "Reduce dimensions"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa",
+          "en": "Normalise"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Log loss cho phân loại",
+      "en": "Log loss for Category"
+    }
+  },
+  {
+    "id": "36",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "ROC-AUC đo lường?",
+      "en": "ROC-AUUU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ chính xác",
+          "en": "accuracy"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khả năng phân tách (phân biệt) các lớp",
+          "en": "Classes' parody"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ",
+          "en": "Speed"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ trễ",
+          "en": "Lateness"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khả năng phân loại",
+      "en": "Classificationability"
+    }
+  },
+  {
+    "id": "37",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "SVM tìm kiếm ranh giới phân loại?",
+      "en": "SVM seeks classification boundaries?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có biên (margin) lớn nhất",
+          "en": "The largest (margin)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có biên nhỏ nhất",
+          "en": "There's the smallest border."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ngẫu nhiên",
+          "en": "Random"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đường cong",
+          "en": "Curve"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Max margin",
+      "en": "Max margin"
+    }
+  },
+  {
+    "id": "38",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả định cốt lõi của Naive Bayes?",
+      "en": "Naive Bayes' core assumption?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các feature độc lập",
+          "en": "Independent features"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các feature phụ thuộc",
+          "en": "Dependencies"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu chuẩn",
+          "en": "Standard Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu lớn",
+          "en": "Large Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tính độc lập",
+      "en": "Independentity"
+    }
+  },
+  {
+    "id": "39",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý nghĩa của 'n_estimators' trong Boosting?",
+      "en": "The meaning of 'n_estimators' in Boosting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng cây",
+          "en": "Number of trees"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tốc độ",
+          "en": "Speed"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ sâu",
+          "en": "Depth"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lớp",
+          "en": "Number of classes"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Số cây",
+      "en": "Number of trees"
+    }
+  },
+  {
+    "id": "40",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Ensemble hiệu quả?",
+      "en": "Why is Ensemble effective?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bù trừ sai số giữa các mô hình",
+          "en": "Compensation of the number among models"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học nhanh",
+          "en": "Learn Fast"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ít tốn bộ nhớ",
+          "en": "Small Memory Cost"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đơn giản",
+          "en": "Simple"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bù trừ sai số",
+      "en": "Compensation of Number"
+    }
+  }
+]

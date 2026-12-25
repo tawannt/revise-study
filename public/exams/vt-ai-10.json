@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 105,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lý thuyết thông tin (Information Theory) được phát triển bởi ai?",
+      "en": "Information theory (Information Theory) developed by whom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Alan Turing.",
+          "en": "Alan Turing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Claude Shannon.",
+          "en": "Claude Shannon."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "John von Neumann.",
+          "en": "John von Neumann."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Charles Babbage.",
+          "en": "Charles Babbage."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Claude Shannon được coi là cha đẻ của lý thuyết thông tin.",
+      "en": "Claude Shannon is considered the father of information theory."
+    }
+  },
+  {
+    "id": "2",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy thông tin (Information Entropy) đo lường điều gì?",
+      "en": "Entropy Information (Information Entropy) what measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lượng thông tin chứa trong một sự kiện ngẫu nhiên.",
+          "en": "The amount of information contained in a random event."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất xảy ra của một sự kiện.",
+          "en": "The probability of an event."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tần suất của một từ.",
+          "en": "The frequency of a word."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ phức tạp tính toán của một thuật toán.",
+          "en": "The Computation of an algorithm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Entropy thông tin đo lường lượng thông tin, hay độ không chắc chắn, chứa trong một biến ngẫu nhiên. Entropy càng cao, thông tin càng lớn.",
+      "en": "Entropy information measures the amount of information, or uncertainty, which contains in a random variable. Entropy the higher, the greater the information."
+    }
+  },
+  {
+    "id": "3",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy của một biến ngẫu nhiên rời rạc được tính bằng công thức nào?",
+      "en": "What formula is calculated by Entropy of a fragmented random variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "H(X) = ∑ᵢ P(xᵢ) log₂ P(xᵢ)",
+          "en": "H(X) = ∑ᵢ P(xᵢ) log₂ P(xᵢ)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "H(X) = −∑ᵢ P(xᵢ) log₂ P(xᵢ)",
+          "en": "H(X) = −∑ᵢ P(xᵢ) log₂ P(xᵢ)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "H(X) = ∏ᵢ P(xᵢ)",
+          "en": "H(X) = ∏ᵢ P(xᵢ)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "H(X) = ∑ᵢ P(xᵢ) / log₂ P(xᵢ)",
+          "en": "H(X) = ∑ᵢ P(xᵢ) / log₂ P(xᵢ)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Entropy là kỳ vọng của −log₂ P(x). Giá trị này không âm và bằng 0 với một kết quả chắc chắn.",
+      "en": "Entropy is the expectation of the MSNlog2 P(x). This value is not negative and is equal to 0 with a certain result."
+    }
+  },
+  {
+    "id": "4",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào một biến ngẫu nhiên có entropy cực đại?",
+      "en": "When does a random variable have a maximum entropy?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi tất cả các kết quả có xác suất bằng 0.",
+          "en": "When all the results are equal to 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi tất cả các kết quả có xác suất bằng nhau (phân phối đều).",
+          "en": "When all the results are equally likely (interpretive)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi chỉ có một kết quả có xác suất bằng 1.",
+          "en": "When there's only one outcome that has a probability of 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi nó tuân theo phân phối chuẩn.",
+          "en": "When it follows standard distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Entropy đạt cực đại khi tất cả các kết quả có xác suất bằng nhau, vì lúc đó độ không chắc chắn là cao nhất.",
+      "en": "Entropy peaked when all the results were equally likely, because then the uncertainty was at its highest."
+    }
+  },
+  {
+    "id": "5",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mutual Information (Thông tin tương hỗ) giữa hai biến ngẫu nhiên đo lường điều gì?",
+      "en": "Mutual Information (Responsibility) between two random variables measures what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lượng thông tin mà một biến cung cấp về biến còn lại.",
+          "en": "The amount of information a variable provides about the other variable."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tổng entropy của hai biến.",
+          "en": "The total entropy of the two variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng xác suất của hai biến.",
+          "en": "The total probability of two variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích của xác suất hai biến.",
+          "en": "The length of the probability of two variables."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mutual Information đo lường lượng thông tin mà một biến ngẫu nhiên cung cấp về biến còn lại.",
+      "en": "Mutual Information measures the amount of information that a random variable provides about the other variable."
+    }
+  },
+  {
+    "id": "6",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của nén dữ liệu (Data Compression) là gì?",
+      "en": "What is the goal of data compression (Data Comppression)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước dữ liệu.",
+          "en": "Increase data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm dung lượng lưu trữ mà không làm mất thông tin quan trọng.",
+          "en": "Reduced storage capacity without losing vital information."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ truyền dữ liệu.",
+          "en": "Accelerate transmission speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mã hóa dữ liệu để bảo mật.",
+          "en": "Data encoding for security."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mục tiêu của nén dữ liệu là giảm dung lượng lưu trữ hoặc băng thông cần thiết để truyền dữ liệu.",
+      "en": "The goal of the data compression is to reduce the capacity of storage or bandwidth needed to transmit data."
+    }
+  },
+  {
+    "id": "7",
+    "page": 106,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa nén không mất mát (Lossless Compression) và nén có mất mát (Lossy Compression) là gì?",
+      "en": "The main difference between lossless compression (Lossless Comppression) and compression has losses (Lossy Compression)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nén không mất mát nhanh hơn.",
+          "en": "There's no quicker loss."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nén không mất mát cho phép tái tạo dữ liệu gốc một cách chính xác.",
+          "en": "The zero loss allows for the accurate reconstruction of original data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén có mất mát hiệu quả hơn về không gian.",
+          "en": "There is a more efficient loss of space."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nén có mất mát chỉ dùng cho văn bản.",
+          "en": "There is loss only for text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nén không mất mát cho phép tái tạo dữ liệu gốc một cách chính xác sau khi giải nén, trong khi nén có mất mát không làm được điều này.",
+      "en": "The zero loss allowed for the accurate reconstruction of the original data after decompression, while compressions had losses failed to do this."
+    }
+  },
+  {
+    "id": "8",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán nào sau đây là một thuật toán nén không mất mát?",
+      "en": "Which of the following algorithms is a lossless compression algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "JPEG.",
+          "en": "JPEG."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "MP3.",
+          "en": "MP3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Huffman Coding.",
+          "en": "Huffman Coding."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "MPEG.",
+          "en": "MPEG."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mã hóa Huffman là một thuật toán nén không mất mát, thường được sử dụng trong các định dạng nén khác.",
+      "en": "Huffman encoding is a lossless compression algorithm, often used in other compression formats."
+    }
+  },
+  {
+    "id": "9",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mã hóa Huffman (Huffman Coding) hoạt động dựa trên nguyên tắc nào?",
+      "en": "Huffman encoding (Huffman Coding) operating on what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gán các mã ngắn hơn cho các ký tự có tần suất cao hơn.",
+          "en": "Assign shorter codes to higher-frequency characters."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gán các mã ngắn hơn cho các ký tự có tần suất thấp hơn.",
+          "en": "Assign shorter codes to lower-frequency characters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gán các mã có độ dài bằng nhau cho tất cả các ký tự.",
+          "en": "Assign the codes equal length to all characters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gán các mã ngẫu nhiên.",
+          "en": "Load the codes at random."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mã hóa Huffman gán các mã ngắn hơn cho các ký tự xuất hiện thường xuyên hơn và các mã dài hơn cho các ký tự hiếm gặp.",
+      "en": "Huffman encoding attaches shorter codes to characters that appear more frequently and longer codes for rare characters."
+    }
+  },
+  {
+    "id": "10",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Zlib là một thư viện nén dữ liệu phổ biến sử dụng thuật toán nào?",
+      "en": "Zlib is a popular data compression library using what algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "JPEG.",
+          "en": "JPEG."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huffman và LZ77.",
+          "en": "Huffman and LZ77."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "MP3.",
+          "en": "MP3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "MPEG.",
+          "en": "MPEG."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Zlib là một thư viện nén phổ biến, sử dụng kết hợp các thuật toán nén Huffman và LZ77.",
+      "en": "Zlib is a popular compression library, using combination of Huffman compression algorithms and LZ77."
+    }
+  },
+  {
+    "id": "11",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lý thuyết trò chơi (Game Theory) là lĩnh vực nghiên cứu gì?",
+      "en": "What field of research is game theory (Game Theory)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cách huấn luyện robot chơi game.",
+          "en": "How to train robots to play games."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình hóa các tương tác chiến lược giữa các tác nhân.",
+          "en": "Model strategic interactions between agents."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích các thuật toán tối ưu hóa.",
+          "en": "Analysis of optimization algorithms."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nghiên cứu các mô hình ngôn ngữ lớn.",
+          "en": "Study major language models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lý thuyết trò chơi là một lĩnh vực của toán học và kinh tế học, nghiên cứu các mô hình tương tác chiến lược giữa các tác nhân.",
+      "en": "Game theory is a field of mathematics and economics, studying strategic interactive models among agents."
+    }
+  },
+  {
+    "id": "12",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong lý thuyết trò chơi, Thế cân bằng Nash (Nash Equilibrium) là gì?",
+      "en": "In game theory, what is Nash Balance (Nash Equilibrium)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trạng thái mà không có tác nhân nào có thể cải thiện kết quả của mình bằng cách đơn phương thay đổi chiến lược.",
+          "en": "The state where no agent can improve his results by unilateral change of strategy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trạng thái mà mọi tác nhân đều có lợi.",
+          "en": "The state in which all agents benefit."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trạng thái mà tất cả các tác nhân đều thua cuộc.",
+          "en": "The state where all agents lose."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trạng thái mà tất cả các tác nhân đều hợp tác.",
+          "en": "The status in which all agents cooperate."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thế cân bằng Nash là một khái niệm cốt lõi trong lý thuyết trò chơi, mô tả một trạng thái ổn định mà không tác nhân nào có lợi khi đơn phương thay đổi chiến lược.",
+      "en": "Nash equilibrium is a core concept in game theory, describing a state of stability that no agent can be useful when unilateral change of strategy."
+    }
+  },
+  {
+    "id": "13",
+    "page": 107,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán AlphaGo của Google DeepMind sử dụng sự kết hợp của những kỹ thuật nào?",
+      "en": "Google's Alpha Go algorithm DeepMind uses what techniques incorporated?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính và lý thuyết thông tin.",
+          "en": "The linear regression and information theory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng nơ-ron sâu và lý thuyết trò chơi.",
+          "en": "Deep neurons network and game theory."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa Adam và nén dữ liệu.",
+          "en": "Exclusive Adam and compression of data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-means và phân phối chuẩn.",
+          "en": "K-means and standard distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AlphaGo kết hợp sức mạnh của mạng nơ-ron sâu để ước lượng giá trị vị trí và lý thuyết trò chơi thông qua tìm kiếm cây.",
+      "en": "Alpha Go combines the power of deep neural networks to estimate position values and game theory through tree search."
+    }
+  },
+  {
+    "id": "14",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học tăng cường đa tác nhân (Multi-Agent Reinforcement Learning) giải quyết vấn đề gì?",
+      "en": "Learning multi-sponsored learning (Multi-Agent Reinforcement Learning) solves what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học cách một tác nhân duy nhất tương tác với môi trường.",
+          "en": "Learning how a single agent interacts with the environment."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học cách nhiều tác nhân tương tác với nhau và với môi trường.",
+          "en": "Learn how many agents interact with each other and with the environment."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học cách tạo ra dữ liệu mới.",
+          "en": "Learning to create new data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học cách phân loại dữ liệu.",
+          "en": "Learn how to classify data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học tăng cường đa tác nhân giải quyết các bài toán phức tạp mà nhiều tác nhân tương tác với nhau và với môi trường để tối đa hóa phần thưởng.",
+      "en": "Learning to enhance multi-sponsor solving complex problems that many interact with each other and with the environment to maximize reward."
+    }
+  },
+  {
+    "id": "15",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán \"Dilemma của tù nhân\" (Prisoner's Dilemma) là một ví dụ nổi tiếng trong lĩnh vực nào?",
+      "en": "The \"Dilemma of the Prisoners\" problem (Prisoner's Dilemma) is a well-known example in what field?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lý thuyết thông tin.",
+          "en": "Information theory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lý thuyết trò chơi.",
+          "en": "Game theory."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén dữ liệu.",
+          "en": "Data data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "\"Dilemma của tù nhân\" là một ví dụ kinh điển trong lý thuyết trò chơi về sự hợp tác và cạnh tranh.",
+      "en": "\"Dilemma of the Prisoners\" is a classic example in game theory of cooperation and competition."
+    }
+  },
+  {
+    "id": "16",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học Transfer (Transfer Learning) là kỹ thuật gì?",
+      "en": "What is the technique of learning Tescarus (Team Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện một mô hình từ đầu.",
+          "en": "Training a model from the beginning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng một mô hình đã được huấn luyện trên một bài toán để giải quyết một bài toán tương tự khác.",
+          "en": "Using a model that has been trained on a problem to solve another similar problem."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học Transfer (học chuyển giao) là việc sử dụng kiến thức từ một mô hình đã được huấn luyện trên một bài toán lớn để giải quyết một bài toán tương tự nhỏ hơn.",
+      "en": "Learning the Tescartes is the use of knowledge from a model that has been trained on a large problem to solve a smaller similar problem."
+    }
+  },
+  {
+    "id": "17",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học một lần (One-Shot Learning) là gì?",
+      "en": "What's a once-school (One-Shot Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khả năng của mô hình để học từ một ví dụ duy nhất.",
+          "en": "The ability of models to learn from a single example."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện mô hình chỉ trong một epoch.",
+          "en": "Model training in a single epoch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học từ một tập dữ liệu lớn.",
+          "en": "Learning from a large data set."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học ngẫu nhiên.",
+          "en": "Random learning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học một lần là khả năng của một mô hình để học một khái niệm mới từ một hoặc rất ít ví dụ.",
+      "en": "Learning once was the possibility of a model to learn a new concept from one or very few examples."
+    }
+  },
+  {
+    "id": "18",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình hóa chủ đề (Topic Modeling) là một kỹ thuật học máy không giám sát được sử dụng để làm gì?",
+      "en": "The themeized modelification modeling is an unsupervised machine learning technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm ra các chủ đề ẩn trong một bộ sưu tập văn bản.",
+          "en": "Find the subject hidden in a collection of text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Topic Modeling là một kỹ thuật học không giám sát được sử dụng để tìm ra các chủ đề ẩn trong một bộ sưu tập văn bản.",
+      "en": "Topic Modeling is an unsupervised technique used to find hidden topics in a text collection."
+    }
+  },
+  {
+    "id": "19",
+    "page": 108,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học Meta (Meta-Learning) còn được gọi là gì?",
+      "en": "What's Meta-Meta-Learning called?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học cách học (learning to learn).",
+          "en": "Learning to Learn (learing to learn)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học một lần.",
+          "en": "Once."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học Meta (Meta-Learning) là một lĩnh vực nghiên cứu về các thuật toán có thể học cách học, cho phép chúng nhanh chóng thích nghi với các tác vụ mới.",
+      "en": "Meta learning (Meta-Learning) is a field of research in algorithms that can learn how to learn, allowing them to quickly adapt to new tasks."
+    }
+  },
+  {
+    "id": "20",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình ngôn ngữ lớn (LLMs) như GPT-3 và BERT được huấn luyện bằng phương pháp nào?",
+      "en": "What are the methods of language model (LLMs) such as GPT-3 and AZA trained by what method?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tự giám sát (Self-supervised learning).",
+          "en": "Self-revised Learning (Self-suppervised Learning)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các mô hình ngôn ngữ lớn như BERT và GPT được huấn luyện bằng phương pháp tự giám sát trên một lượng lớn dữ liệu không có nhãn.",
+      "en": "Large language models such as the ALS and GPT are trained by self-revised methods on large amounts of non-titled data."
+    }
+  },
+  {
+    "id": "21",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron đồ thị (Graph Neural Networks - GNNs) được thiết kế để xử lý dữ liệu nào?",
+      "en": "Graphic neuron Networks (Graph Neural Networks - GNNs) designed to process what data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu văn bản.",
+          "en": "Text Data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu hình ảnh.",
+          "en": "Image data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu có cấu trúc đồ thị.",
+          "en": "Data has graphal structures."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu chuỗi thời gian.",
+          "en": "Time series data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GNNs được thiết kế đặc biệt để xử lý dữ liệu có cấu trúc đồ thị, ví dụ: mạng xã hội, mạng lưới phân tử.",
+      "en": "GNNs are specifically designed to process data that has graphal structures, for example: social networks, molecular networks."
+    }
+  },
+  {
+    "id": "22",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống đề xuất (Recommendation Systems) thường sử dụng các kỹ thuật nào?",
+      "en": "What techniques does the proposed system (Recommendation Systems) typically use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại và hồi quy.",
+          "en": "Category and Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lọc cộng tác (Collaborative Filtering) và lọc dựa trên nội dung (Content-Based Filtering).",
+          "en": "Associated Filters (Collaborative Filtering) and filtering based on content (Content-Based Filtering)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa và nén dữ liệu.",
+          "en": "Exclusive and compression data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống đề xuất thường sử dụng Lọc cộng tác (dựa trên hành vi của người dùng tương tự) và lọc dựa trên nội dung (dựa trên các thuộc tính của sản phẩm).",
+      "en": "The proposed system typically uses the collaborative filter (due on similar user behaviour) and filters based on content (disaved on the properties of products)."
+    }
+  },
+  {
+    "id": "23",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích nhân tố (Factor Analysis) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "Element Analysis (Philips Analysis) is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm chiều dữ liệu bằng cách tìm ra các yếu tố ẩn.",
+          "en": "Reduce the data by finding hidden elements."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán.",
+          "en": "Probability."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích nhân tố là một kỹ thuật thống kê được sử dụng để giảm chiều dữ liệu bằng cách tìm ra các yếu tố ẩn giải thích sự tương quan giữa các biến.",
+      "en": "Elemental analysis is a statistical technique used to reduce data dimensions by finding key elements that explain the correlation between variables."
+    }
+  },
+  {
+    "id": "24",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thế hệ mới của mô hình GANs như StyleGAN2 có khả năng làm gì?",
+      "en": "What's the new generation of GANs models like StyleGAN2 capable of doing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại hình ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra hình ảnh có độ phân giải cao và chất lượng chân thực.",
+          "en": "Create high resolution images and genuine quality."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén hình ảnh.",
+          "en": "Photos."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xử lý văn bản.",
+          "en": "Processing text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các thế hệ GANs mới như StyleGAN2 có khả năng tạo ra hình ảnh chất lượng cao và cực kỳ chân thực, gần giống ảnh chụp.",
+      "en": "New generation GANs such as StyleGAN2 have the ability to create high quality images and extremely authentic, almost like photographs."
+    }
+  },
+  {
+    "id": "25",
+    "page": 109,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán AlphaZero của Google DeepMind đã cải tiến AlphaGo như thế nào?",
+      "en": "How has Google's AlphaZero AltronMind improved Alpha Go?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "AlphaZero tự học từ đầu bằng cách chơi với chính nó, không cần dữ liệu huấn luyện từ các ván đấu của con người.",
+          "en": "AlphaZero learned from the beginning by playing with itself, without training data from human games."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "AlphaZero sử dụng ít tham số hơn.",
+          "en": "AlphaZero uses fewer parameters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "AlphaZero học chậm hơn.",
+          "en": "AlphaZero learns slower."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "AlphaZero chỉ chơi một trò chơi duy nhất.",
+          "en": "AlphaZero only plays a single game."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AlphaZero là một cải tiến so với AlphaGo, nó tự học từ đầu mà không cần dữ liệu từ các ván đấu của con người.",
+      "en": "AlphaZero is an improvement compared to Alpha Go, it learns itself from the beginning without data from human games."
+    }
+  },
+  {
+    "id": "26",
+    "page": 110,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích cảm xúc (Sentiment Analysis) là một bài toán thuộc lĩnh vực nào?",
+      "en": "What is the domain of the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thị giác máy tính.",
+          "en": "Computer vision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên.",
+          "en": "Processing natural language."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lý thuyết trò chơi.",
+          "en": "Game theory."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nén dữ liệu.",
+          "en": "Data data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích cảm xúc là một bài toán cốt lõi trong lĩnh vực xử lý ngôn ngữ tự nhiên.",
+      "en": "Emotional analysis is a core problem in the field of natural language processing."
+    }
+  },
+  {
+    "id": "27",
+    "page": 110,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống nhúng (Embedded Systems) thường sử dụng các mô hình học máy nào?",
+      "en": "The embedded system (Embededed Systems) typically uses which machine learning models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các mô hình lớn, phức tạp.",
+          "en": "Big, complicated models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các mô hình nhỏ, được tối ưu hóa.",
+          "en": "Small models, optimized."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các mô hình không có trọng số.",
+          "en": "Models have no weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các mô hình chỉ dùng cho văn bản.",
+          "en": "Models are for text only."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống nhúng (ví dụ: trên các thiết bị IoT) thường sử dụng các mô hình nhỏ, nhẹ và được tối ưu hóa để phù hợp với tài nguyên hạn chế.",
+      "en": "The embedded system (e.g.: on IOT devices) typically uses small, light models and optimization to suit limited resources."
+    }
+  },
+  {
+    "id": "28",
+    "page": 110,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Các mô hình mã hóa (Encoders) trong các kiến trúc như VAE (Variational Autoencoder) có vai trò gì?",
+      "en": "What role does the encoded model (Encoders) in structures such as VAE (Variatic Autoencoder) play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tạo ra dữ liệu mới.",
+          "en": "Create new data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ánh xạ dữ liệu đầu vào thành một biểu diễn ẩn.",
+          "en": "Map input data into a hidden performance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch dữ liệu.",
+          "en": "Data translation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Encoder trong các kiến trúc như VAE có vai trò ánh xạ dữ liệu đầu vào (ví dụ: hình ảnh) thành một biểu diễn ẩn, thường là một vector.",
+      "en": "Lorr in such structures as VAE has the role of input data radiation (e.g.: Images) into a hidden performance, often a vector."
+    }
+  },
+  {
+    "id": "29",
+    "page": 110,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nén dữ liệu video như MPEG thường sử dụng kết hợp các kỹ thuật nào?",
+      "en": "What techniques does video data such as MPEG typically use incorporated?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nén không mất mát.",
+          "en": "No losses."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nén có mất mát, dự đoán chuyển động và mã hóa biến đổi.",
+          "en": "There are losses, predictions of motion and metabolisation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ mã hóa Huffman.",
+          "en": "Huffman encodes only."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ mã hóa entropy.",
+          "en": "Only entropy encoded."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nén dữ liệu video như MPEG sử dụng kết hợp nén có mất mát, dự đoán chuyển động để giảm các khung hình dư thừa và mã hóa biến đổi.",
+      "en": "Video data such as MPEG uses compression combinations with losses, predicting motion to reduce surplus frames and metabolisation."
+    }
+  },
+  {
+    "id": "30",
+    "page": 110,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đa dạng hóa mô hình (Model Ensembling) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "What is a technique used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm độ phức tạp của mô hình.",
+          "en": "Reduce the complexity of models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cải thiện hiệu suất dự đoán bằng cách kết hợp nhiều mô hình độc lập.",
+          "en": "Improve the predictive performance by combining multiple independent models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đa dạng hóa mô hình (Model Ensembling) là một kỹ thuật mạnh mẽ để cải thiện hiệu suất bằng cách kết hợp dự đoán của nhiều mô hình.",
+      "en": "Multiformation Model (Model Ensembling) is a powerful technique to improve performance by combining predictions of multiple models."
+    }
+  },
+  {
+    "id": "31",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đường cong ROC (Receiver Operating Characteristic) được sử dụng để đánh giá điều gì?",
+      "en": "The ROC Curve (Receiver Operating Characeristic) is used to assess what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ chính xác của mô hình hồi quy.",
+          "en": "The precision of the regression model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hiệu suất của mô hình phân loại nhị phân.",
+          "en": "The performance of the binary classification model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ huấn luyện.",
+          "en": "Training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ phức tạp của mô hình.",
+          "en": "The complexity of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đường cong ROC được sử dụng để đánh giá hiệu suất của mô hình phân loại nhị phân ở các ngưỡng khác nhau.",
+      "en": "The ROC curve is used to evaluate the performance of binary models at different thresholds."
+    }
+  },
+  {
+    "id": "32",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "AUC (Area Under the Curve) là một chỉ số được sử dụng để làm gì?",
+      "en": "AUC (Area Under the Curve) is a index used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường hiệu suất của mô hình hồi quy.",
+          "en": "The performance measurement of the regression model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo lường hiệu suất của mô hình phân loại nhị phân.",
+          "en": "The performance measurement of the binary classification model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo lường thời gian huấn luyện.",
+          "en": "Metrics of training time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đo lường số lượng tham số.",
+          "en": "Measure the parameter number."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AUC (Diện tích dưới đường cong) là một chỉ số tổng hợp đo lường hiệu suất của mô hình phân loại nhị phân, giá trị càng cao càng tốt.",
+      "en": "AUC (regulation below curve) is a composite measure of the performance of binary classification model, as high as possible."
+    }
+  },
+  {
+    "id": "33",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cross-validation là một kỹ thuật được sử dụng để làm gì?",
+      "en": "Cross-valition is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa dữ liệu.",
+          "en": "Normalise data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá mô hình một cách khách quan trên dữ liệu mới.",
+          "en": "A objective review of the model on new data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm overfitting.",
+          "en": "Reduced overfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-validation là một kỹ thuật đánh giá mô hình bằng cách chia dữ liệu thành nhiều phần, giúp mô hình được đánh giá khách quan hơn.",
+      "en": "Cross-valuation is a model assessment technique by dividing data into more parts, making the model more objectively rated."
+    }
+  },
+  {
+    "id": "34",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lỗi trung bình bình phương (Mean Squared Error - MSE) là hàm mất mát thường được sử dụng cho bài toán nào?",
+      "en": "The median error squared (Mean Squared Error - MSE) is the cost function commonly used for which problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MSE là hàm mất mát phổ biến nhất cho các bài toán hồi quy, đo lường trung bình của các sai số bình phương.",
+      "en": "MSE is the most common loss function for regression problems, an average measurement of the error squared."
+    }
+  },
+  {
+    "id": "35",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means là một thuật toán học không giám sát được sử dụng cho mục đích nào?",
+      "en": "K-means is an unsupervised learning algorithm used for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means là một thuật toán gom nhóm nổi tiếng, được sử dụng để phân chia dữ liệu thành các cụm.",
+      "en": "K-means is a famous grouping algorithm, used to divide data into clusters."
+    }
+  },
+  {
+    "id": "36",
+    "page": 111,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nén hình ảnh JPEG sử dụng kỹ thuật nào?",
+      "en": "What technology does a JPEG image use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mã hóa Huffman và phép biến đổi cosine rời rạc (Discrete Cosine Transform - DCT).",
+          "en": "Huffman encoding and fragmented metamorphosis (Discrete Cosine Transform - DCT)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa Huffman và nén không mất mát.",
+          "en": "Huffman encoding and compression without loss."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén có mất mát và mã hóa Huffman.",
+          "en": "There are losses and coded Huffman."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nén JPEG sử dụng kết hợp phép biến đổi cosine rời rạc (DCT) để chuyển đổi dữ liệu pixel sang miền tần số, sau đó áp dụng mã hóa Huffman.",
+      "en": "PT JPEG uses the sequential transgender dub (DDT) to convert https://www.vway data to frequency domain, then apply Huffman encoding."
+    }
+  },
+  {
+    "id": "37",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lý thuyết thông tin được ứng dụng trong các lĩnh vực nào?",
+      "en": "In what areas is information theory applied?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nén dữ liệu, mã hóa và truyền thông.",
+          "en": "Data data, encryption and media."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân tích văn bản.",
+          "en": "Text Analysis."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thị giác máy tính.",
+          "en": "Computer vision."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các mục trên đều đúng.",
+          "en": "All of these items are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lý thuyết thông tin có ứng dụng rộng rãi trong nhiều lĩnh vực, từ nén dữ liệu, mã hóa, truyền thông cho đến phân tích văn bản và học máy.",
+      "en": "Information theory has extensive applications in many areas, from data compression, encryption, media to text analysis and machine learning."
+    }
+  },
+  {
+    "id": "38",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình Encoder-Decoder là một kiến trúc mạng nơ-ron phổ biến trong các bài toán nào?",
+      "en": "What are some of the problems that Mahar-Decoder model is a popular neuronal network architecture?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuỗi sang chuỗi (Sequence-to-sequence) như dịch máy.",
+          "en": "String to String (Sequence-to-sequence) as machine translation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiến trúc Encoder-Decoder là tiêu chuẩn cho các bài toán chuỗi sang chuỗi, ví dụ như dịch máy hoặc tóm tắt văn bản.",
+      "en": "The Azer-Decoder architecture is the standard for sequence problems to the chain, such as machine translation or text summary."
+    }
+  },
+  {
+    "id": "39",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Generative Adversarial Networks (GANs) được sử dụng cho mục đích nào?",
+      "en": "Generative Adversarial Networks (GANs) used for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra dữ liệu mới.",
+          "en": "Create new data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GANs được sử dụng để tạo ra dữ liệu mới (ví dụ: hình ảnh, video, văn bản) mà không cần lập trình rõ ràng.",
+      "en": "GANs are used to create new data (e.g.: images, videos, texts) without explicit programming."
+    }
+  },
+  {
+    "id": "40",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron đối kháng tạo sinh (GANs) bao gồm hai thành phần chính nào?",
+      "en": "What two main components are included in the anti-producing neural network (GANs)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Generator và Discriminator.",
+          "en": "Generator and Discriminator."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder và Decoder.",
+          "en": "Brewer and Decoder."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Input và Output.",
+          "en": "Input and Output."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích chập và gộp.",
+          "en": "A short and a round."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GANs bao gồm hai mạng nơ-ron: Generator (mạng tạo sinh) để tạo dữ liệu giả và Discriminator (mạng phân biệt) để phân biệt dữ liệu thật và giả.",
+      "en": "The GANs include two neurons: Generator (subscription) to create fake data and Discriminators (distinguished) to distinguish real and fake data."
+    }
+  },
+  {
+    "id": "41",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy chéo (Cross-Entropy) là một hàm mất mát thường được sử dụng cho bài toán nào?",
+      "en": "Entropy Cross (Cross-Entropy) is a cost function commonly used for which problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-Entropy là hàm mất mát tiêu chuẩn cho các bài toán phân loại, đặc biệt là phân loại đa lớp.",
+      "en": "Cross-Entropy is the standard loss function for classification problems, especially multi-class classification."
+    }
+  },
+  {
+    "id": "42",
+    "page": 112,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-Nearest Neighbors (KNN) là một thuật toán học máy hoạt động như thế nào?",
+      "en": "K-Nearest Neighbors (KNN) is what an active machine learning algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán nhãn của một điểm dữ liệu mới dựa trên nhãn của K điểm dữ liệu gần nhất.",
+          "en": "The label forecast of a new data point based on K's most recent data point."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "KNN là một thuật toán phân loại đơn giản, dự đoán nhãn của một điểm mới dựa trên nhãn của K điểm lân cận nhất.",
+      "en": "KNN is a simple classification algorithm, which predicts the label of a new point based on the label of K's most adjacent point."
+    }
+  },
+  {
+    "id": "43",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nén dữ liệu là một phần của lĩnh vực nào?",
+      "en": "What is the domain of data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lý thuyết thông tin.",
+          "en": "Information theory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thống kê.",
+          "en": "Statistics."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Toán học.",
+          "en": "Mathematics."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nén dữ liệu là một lĩnh vực ứng dụng quan trọng của Lý thuyết thông tin.",
+      "en": "Data data data is an important field of applications of information theory."
+    }
+  },
+  {
+    "id": "44",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình Markov Hidden (HMM) được sử dụng trong lĩnh vực nào?",
+      "en": "What field of use is the Markov Hidden Model (HMM) used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhận dạng giọng nói và xử lý chuỗi thời gian.",
+          "en": "Voice recognition and time sequence processing."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình Markov Hidden (HMM) là một mô hình xác suất được sử dụng rộng rãi trong nhận dạng giọng nói, xử lý ngôn ngữ tự nhiên và phân tích chuỗi thời gian.",
+      "en": "The Markov Hidden Model (HMM) is a probability model that is widely used in voice identification, natural language processing and time-time sequence analysis."
+    }
+  },
+  {
+    "id": "45",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt (Activation Function) trong mạng nơ-ron có vai trò gì?",
+      "en": "What role does the active function (Activalation Function) play in the neurons network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giới thiệu phi tuyến tính.",
+          "en": "Non-linear introduction."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính toán lỗi của mô hình.",
+          "en": "Computing the model's error."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa đầu vào.",
+          "en": "Standard input."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm kích hoạt giúp giới thiệu tính phi tuyến tính vào mạng nơ- ron, cho phép mạng học các mối quan hệ phức tạp.",
+      "en": "The trigger function allows the non-linear introduction to the neuronal network, allowing the network to learn complex relationships."
+    }
+  },
+  {
+    "id": "46",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình ngôn ngữ lớn (LLMs) được sử dụng cho các bài toán nào?",
+      "en": "What problems does the big language model (LLMs) use for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán chuỗi thời gian.",
+          "en": "The time series predicts."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nén dữ liệu.",
+          "en": "Data data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tạo văn bản, dịch máy, hỏi-đáp.",
+          "en": "Create text, translate machine, ask questions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LLMs được sử dụng cho nhiều tác vụ liên quan đến ngôn ngữ như tạo văn bản, dịch máy, và hỏi-đáp.",
+      "en": "LLMs are used for many of the tasks related to language such as text, machine translation, and asking questions."
+    }
+  },
+  {
+    "id": "47",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lọc cộng tác (Collaborative Filtering) trong hệ thống đề xuất hoạt động dựa trên nguyên lý nào?",
+      "en": "Associated filter (Collaborative Filtering) in the proposed system operating on what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đề xuất sản phẩm dựa trên nội dung.",
+          "en": "The product proposal is content-based."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đề xuất sản phẩm dựa trên hành vi của những người dùng tương tự.",
+          "en": "The product proposal is based on the behavior of similar users."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dựa trên sở thích của người dùng.",
+          "en": "Based on user preference."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dựa trên giá sản phẩm.",
+          "en": "Based on product prices."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lọc cộng tác đề xuất sản phẩm cho người dùng A dựa trên sở thích của những người dùng tương tự A.",
+      "en": "Filters Associated Producer for User A based on the preference of similar users A."
+    }
+  },
+  {
+    "id": "48",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích thành phần độc lập (ICA) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "What is an independent composition analysis (ICA) a technique used to do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tách một hỗn hợp tín hiệu thành các nguồn độc lập.",
+          "en": "Split a signal mixture into independent sources."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ICA là một kỹ thuật thống kê được sử dụng để tách một hỗn hợp các tín hiệu thành các thành phần nguồn độc lập nhau.",
+      "en": "ICA is a statistical technique used to separate a mixture of signals into independent source components."
+    }
+  },
+  {
+    "id": "49",
+    "page": 113,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chính quy hóa (Regularization) trong học máy có vai trò gì?",
+      "en": "What is the role of computer learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình.",
+          "en": "Increase the complexity of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm overfitting bằng cách giới hạn độ phức tạp của mô hình.",
+          "en": "Reduced overfitting by limiting the complexity of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng dữ liệu.",
+          "en": "Reduced data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chính quy hóa là một kỹ thuật được sử dụng để giới hạn độ phức tạp của mô hình, giúp giảm overfitting và cải thiện khả năng tổng quát hóa.",
+      "en": "It's the discipline that is a technique used to limit the complexity of the model, to help reduce overfitting and improve generalization capabilities."
+    }
+  },
+  {
+    "id": "50",
+    "page": 114,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự kết hợp giữa học máy và lý thuyết thông tin mang lại lợi ích gì?",
+      "en": "What benefits come from the combination of machine learning and information theory?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp phát triển các thuật toán hiệu quả hơn, đặc biệt trong việc xử lý và nén dữ liệu.",
+          "en": "Helps develop more efficient algorithms, especially in data processing and compression."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giúp mô hình chỉ học các mối quan hệ tuyến tính.",
+          "en": "Help models learn only linear relationships."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm độ chính xác của mô hình.",
+          "en": "Reduce the accuracy of the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng chi phí tính toán.",
+          "en": "Increase the cost of calculations."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sự kết hợp giữa học máy và lý thuyết thông tin mang lại lợi ích trong việc phát triển các thuật toán hiệu quả hơn, đặc biệt trong việc xử lý và nén dữ liệu.",
+      "en": "The combination of machine learning and information theory benefits in developing more efficient algorithms, especially in processing and compression data."
+    }
+  }
+]

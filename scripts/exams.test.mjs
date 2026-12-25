@@ -40,3 +40,37 @@ test('a retry is graded only on its own items', () => {
   assert.equal(retry.end,33)
   assert.equal(percentage(retry),100)
 })
+
+import { optionOrder, progressFor, sampleBank } from '../src/app/exam-state.ts'
+const bank = ['math_for_ai','data_processing','new_technology'].flatMap(name =>
+  JSON.parse(readFileSync('public/question-bank/'+name+'.json','utf8')))
+
+test('sampling balances topics without replacement and reallocates exhausted topics', () => {
+  const input = [...bank.slice(0,1), ...bank.slice(50)]
+  const ids = sampleBank(input,11,true)
+  assert.equal(new Set(ids).size,11)
+  assert.deepEqual([0,1,6].map(i => input.filter(q => q.section === i && ids.includes(q.id)).length),[1,5,5])
+  assert.equal(sampleBank(input,999,false).length,input.length)
+  assert.deepEqual(sampleBank(bank,3,false,[bank[12].id, bank[57].id, bank[118].id]),[bank[12].id,bank[57].id,bank[118].id])
+})
+test('practice records only checks and timed runs only count after submission', () => {
+  const [q,b] = bank
+  const practice = {mode:'practice',start:1,ids:[q.id,b.id],checked:[q.id],checkedAt:{[q.id]:30},answers:{[q.id]:q.correctAnswers}}
+  const exam = {...practice,mode:'timed',start:2,checked:[],checkedAt:{},answers:{}}
+  const saved = progressFor(bank,[practice,exam])
+  assert.equal(saved[q.id].attempts,1)
+  assert.equal(saved[b.id],undefined)
+  const updated = progressFor(bank,[finish(exam,bank,20),practice])
+  assert.equal(updated[q.id].attempts,2)
+  assert.equal(updated[q.id].result,'right')
+  assert.equal(updated[b.id].result,'blank')
+})
+test('option order persists original answer IDs and skips dependent choices and figures', () => {
+  const q = bank[0]
+  const ref = {...q,id:'reference',prompt:{en:'Both A and B',vi:'Cả A và B'}}
+  const image = {...q,id:'diagram',images:[{}]}
+  const order = JSON.parse(JSON.stringify(optionOrder([q,ref,image])))
+  assert.deepEqual(Object.keys(order),[q.id])
+  assert.deepEqual([...order[q.id]].sort(),['A','B','C','D'])
+  assert.equal(outcome(q,{order,answers:{[q.id]:q.correctAnswers}}),'right')
+})

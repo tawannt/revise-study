@@ -1,0 +1,2856 @@
+[
+  {
+    "id": "dee_0001",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong khối Conv → BatchNorm → ReLU, BatchNorm chuẩn hóa đại lượng nào ở chế độ train?",
+      "en": "In a Conv → BatchNorm → ReLU block, what does BatchNorm normalize during training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đầu vào Conv theo từng mẫu bằng thống kê trên các kênh",
+          "en": "Conv inputs per sample using statistics across channels"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đầu ra Conv theo từng kênh bằng thống kê mini-batch, trước ReLU",
+          "en": "Conv outputs per channel using mini-batch statistics before ReLU"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đầu ra ReLU theo từng mẫu bằng thống kê trên các kênh",
+          "en": "ReLU outputs per sample using statistics across channels"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trọng số Conv theo từng kênh bằng thống kê mini-batch",
+          "en": "Conv weights per channel using mini-batch statistics"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "batch-normalization",
+      "neural-network",
+      "relu",
+      "training"
+    ],
+    "subcategory": "Core Concepts",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Với mỗi kênh, BatchNorm dùng thống kê trên lô và các vị trí không gian trước kích hoạt.",
+      "en": "For each channel, it uses statistics over the batch and spatial positions before activation."
+    }
+  },
+  {
+    "id": "dee_0002",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vai trò chính của hàm kích hoạt ReLU trong mạng nơ-ron là gì?",
+      "en": "What is the main role of the function that activates ReLU in the neural network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ép activation vào khoảng (0,1) bằng hàm sigmoid",
+          "en": "Force activalation at approximately 0 (0,1) with the function sigmoid"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuẩn hóa activation theo thống kê của từng mini-batch",
+          "en": "Standardized activalization according to the statistics of each mini-batch"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đưa tính phi tuyến vào mô hình",
+          "en": "Move non-linear into model"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ngẫu nhiên đặt một phần activation về 0 khi huấn luyện",
+          "en": "Randomly set part activalation about 0 when training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "relu",
+      "activation-function",
+      "nonlinearity"
+    ],
+    "subcategory": "Activation Functions",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chỉ giữ phần dương làm phép biến đổi không còn tuyến tính.",
+      "en": "Just holding the positive parts makes the transformation no longer linear."
+    }
+  },
+  {
+    "id": "dee_0003",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một hạn chế phổ biến của hàm sigmoid khi sử dụng trong các mạng rất sâu là gì?",
+      "en": "What is a common limitation of the sigmoid function when used in very deep networks?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đạo hàm rất nhỏ nhất khi đầu vào nằm gần 0",
+          "en": "The derivative is the smallest when the input is close to 0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đạo hàm bằng 0 với mọi đầu vào âm như ReLU",
+          "en": "The derivative is equal to 0 with all inputs as ReLU"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đạo hàm tăng vô hạn khi đầu vào xa 0",
+          "en": "The derivative increases indefinitely when the input is in the distance 0"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Có thể gây hiện tượng vanishing gradient khi đầu vào nằm trong vùng bão hòa",
+          "en": "Can cause plegasmal phenomena when inputs are located in a storm zone"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "sigmoid",
+      "vanishing-gradient",
+      "activation-function",
+      "saturation"
+    ],
+    "subcategory": "Activation Functions",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Ở hai vùng bão hòa, đạo hàm sigmoid tiến về 0.",
+      "en": "In two condensation zones, the derivative sigmoid advances to zero."
+    }
+  },
+  {
+    "id": "dee_0004",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân loại nhiều lớp mà mỗi mẫu chỉ thuộc đúng một lớp, Softmax thường được sử dụng để làm gì?",
+      "en": "In the multi-class classification problem that each sample is of just one grade, Softmax is often used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển logits thành phân phối xác suất trên các lớp",
+          "en": "Convert logits to distribution of probability on layers"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo các xác suất độc lập không cần có tổng bằng 1",
+          "en": "Create independent probability without a sum of 1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn chỉ số lớp có logit cao nhất bằng argmax",
+          "en": "Select the highest class index with argmax"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa logits về trung bình 0 và phương sai 1",
+          "en": "Normalise logits on an average of 0 and a variation 1"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "softmax",
+      "multiclass-classification",
+      "logits",
+      "probability"
+    ],
+    "subcategory": "Activation Functions",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Softmax chuẩn hóa các số mũ để tổng xác suất bằng 1.",
+      "en": "Softmax standardised the exponentials to sum up the probability by 1."
+    }
+  },
+  {
+    "id": "dee_0005",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng nn.BCEWithLogitsLoss trong PyTorch cho bài toán phân loại nhị phân, đầu ra của lớp cuối nên là gì?",
+      "en": "When using nn.BCEWithLanditsLoss in PyTorch for the binary classification problem, what should be the output of the last class?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị logits chưa qua sigmoid",
+          "en": "The logits value has not passed sigmoid"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất đã qua sigmoid bắt buộc",
+          "en": "The probability of having passed the forced sigmoid"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ số lớp sau argmax",
+          "en": "Post-class index argmax"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vector one-hot sau softmax",
+          "en": "Vector one-hot sau softmax"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "bce-with-logits",
+      "binary-classification",
+      "pytorch",
+      "logits"
+    ],
+    "subcategory": "Loss Functions",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hàm mất mát đã kết hợp sigmoid với binary cross-entropy để ổn định số học.",
+      "en": "Loss function has merged sigmoid with binary cross-entropy to stabilize arithmetic."
+    }
+  },
+  {
+    "id": "dee_0006",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng nn.CrossEntropyLoss trong PyTorch cho bài toán phân loại nhiều lớp, đầu vào dự đoán nên là gì?",
+      "en": "When using nn.CrossEntropyLoss in PyTorch for the multiple class classification problem, what should be the expected input?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Logits thô từ lớp cuối",
+          "en": "Raw Logistics from the last layer"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất sau Softmax",
+          "en": "Probability after Softmax"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị sau argmax",
+          "en": "Postal value argmax"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhãn ground truth",
+          "en": "Nhãn ground truth"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "cross-entropy",
+      "pytorch",
+      "logits",
+      "multiclass-classification"
+    ],
+    "subcategory": "Loss Functions",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "CrossEntropyLoss đã tính log-softmax bên trong.",
+      "en": "CrossEntroppyLoss has calculated log-softmax inside."
+    }
+  },
+  {
+    "id": "dee_0007",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một nơ-ron có hai đầu vào x1=2, x2=3, trọng số w1=4, w2=-1 và bias b=2. Nếu không áp dụng hàm kích hoạt, đầu ra của nơ-ron là bao nhiêu?",
+      "en": "A neuron has x1 = 2, x2 = 3, weights 4 and −1, and bias 2. What is its output without an activation function?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "7",
+          "en": "7"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "9",
+          "en": "9"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "11",
+          "en": "11"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 4.",
+          "en": "4 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "neuron",
+      "weighted-sum",
+      "bias",
+      "forward-pass"
+    ],
+    "subcategory": "Neural Networks",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Tổng có trọng số và bias là 2 × 4 − 3 + 2.",
+      "en": "The weighted sum plus bias is 2 × 4 − 3 + 2 = 7."
+    }
+  },
+  {
+    "id": "dee_0008",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Gradient Descent, các tham số của mô hình thường được cập nhật theo hướng nào?",
+      "en": "In the Descent Descent, how are models' parameters usually updated?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cộng learning rate nhân gradient vào tham số hiện tại",
+          "en": "Adding learning to multiply gradients into current parameter"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ngược hướng với gradient",
+          "en": "Opposite to Krist"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trừ learning rate nhân trị tuyệt đối gradient khỏi tham số",
+          "en": "Except learning to cure absolute multiplication from parameter"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trừ learning rate nhân gradient của bước trước khỏi tham số",
+          "en": "Except learnting rate times Krist of the previous step out of parameter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-descent",
+      "gradient",
+      "optimization",
+      "parameter-update"
+    ],
+    "subcategory": "Optimization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Gradient chỉ hướng tăng nhanh nhất cục bộ nên cần trừ đi một bước theo hướng đó.",
+      "en": "Sander points to the fastest increase in the locals, and needs to subtract a step that way."
+    }
+  },
+  {
+    "id": "dee_0009",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu learning rate quá lớn trong quá trình huấn luyện mạng nơ-ron, hiện tượng nào có khả năng xảy ra nhất?",
+      "en": "If learning rate is too large in the training of neurons' network, what is the most likely phenomenon?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bước cập nhật nhỏ hơn nên loss giảm rất chậm",
+          "en": "Smaller update steps should loss fall very slowly"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient được trung bình trên nhiều mẫu hơn trong một bước",
+          "en": "Sande is averaged on more samples in one step"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Loss có thể dao động mạnh và mô hình không hội tụ",
+          "en": "Loss can be highly fluctuated and non-convential models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient tự động bị chặn theo norm trước cập nhật",
+          "en": "AutoStates are blocked following norm before update"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "learning-rate",
+      "optimization",
+      "convergence",
+      "training"
+    ],
+    "subcategory": "Optimization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Bước quá dài dễ vượt qua đáy hàm mất mát.",
+      "en": "The step is too long to cross the bottom of the missing jaw."
+    }
+  },
+  {
+    "id": "dee_0010",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu batch size quá nhỏ, gradient trong quá trình huấn luyện thường có đặc điểm nào?",
+      "en": "If the batch size is too small, what is often characterized by the training process?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ít nhiễu hơn vì optimizer được cập nhật thường xuyên hơn",
+          "en": "Less noise due to opimiizer updates more often"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giống hệt full-batch gradient ở từng bước tối ưu",
+          "en": "Just like the full-batch Kutt at optimum steps."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có phương sai không đổi vì learning rate vẫn giữ nguyên",
+          "en": "There is constant variation because learning outte still holds"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhiễu hơn và có thể gây dao động trong quá trình tối ưu",
+          "en": "More oscillate and can cause vibrations in the optimization process"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "batch-size",
+      "gradient-noise",
+      "mini-batch",
+      "optimization"
+    ],
+    "subcategory": "Optimization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Ít mẫu hơn làm tăng phương sai ước lượng gradient.",
+      "en": "Fewer samples increase the error of the amount of Krist."
+    }
+  },
+  {
+    "id": "dee_0011",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm nổi bật của bộ tối ưu Adam là gì?",
+      "en": "What is the highlight of Adam's optimum?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kết hợp thông tin momentum và thích nghi learning rate cho từng tham số",
+          "en": "Fit momentum Info and Adapting Learning Rate for each parameter"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dùng trung bình động gradient như momentum SGD",
+          "en": "Use only average KSpat as momentum SGD"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng tổng bình phương gradient tích lũy như AdaGrad",
+          "en": "Only use the total square of Krist accumulates like AdaGrad"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng đường chéo Hessian chính xác tại mỗi bước",
+          "en": "Use the Hessian crossline precisely at each step"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "adam",
+      "adaptive-learning-rate",
+      "momentum",
+      "optimizer"
+    ],
+    "subcategory": "Optimization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Adam theo dõi trung bình trượt của gradient và bình phương gradient.",
+      "en": "Adam tracks the average skate of Krest and the median Grist."
+    }
+  },
+  {
+    "id": "dee_0012",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao việc khởi tạo tất cả trọng số trong một lớp ẩn bằng cùng giá trị 0 thường không phù hợp?",
+      "en": "Why is the creation of all the weight in one layer hidden equal to the same value 0 often inappropriate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mọi neuron nhận gradient khác nhau nhờ cùng trọng số bằng 0",
+          "en": "All neurons receive different data due to the same weight of zero."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các neuron có thể học các đặc trưng giống nhau do vấn đề đối xứng",
+          "en": "The neurons can learn the same characteristics due to the opposite problem."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mọi activation đều bằng 0 mãi dù có bias học được",
+          "en": "Every activalation is equal to zero, even if there's beer learning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lớp mất tính đối xứng vì các neuron được cập nhật độc lập",
+          "en": "The layer loses its asymmetricity because the neurons are updated independently"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "weight-initialization",
+      "symmetry-breaking",
+      "zero-initialization"
+    ],
+    "subcategory": "Weight Initialization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Khởi tạo giống nhau khiến các nơ-ron nhận cập nhật giống nhau và khó phá đối xứng.",
+      "en": "The same creation makes the neurons receive the same updates and are difficult to break down on."
+    }
+  },
+  {
+    "id": "dee_0013",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kaiming Initialization được thiết kế đặc biệt phù hợp với các mạng sử dụng loại hàm kích hoạt nào?",
+      "en": "Kaiming Colonialization is specifically designed to fit the network using what type of trigger jaws?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tanh với gain dành riêng cho mạng tuyến tính",
+          "en": "With the spikes dedicated to the linear network"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sigmoid khi activation thường nằm trong vùng bão hòa",
+          "en": "Sigmoid when activalation is typically located in the contiguous region"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "ReLU và các biến thể của ReLU",
+          "en": "ReLU and the variants of ReLU"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Softmax ở mỗi lớp ẩn với tổng activation bằng 1",
+          "en": "Softmax in each hidden layer with total activation by 1"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "kaiming-initialization",
+      "he-initialization",
+      "relu",
+      "weight-initialization"
+    ],
+    "subcategory": "Weight Initialization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Kaiming bù phần phương sai mất đi khi ReLU triệt tiêu đầu vào âm.",
+      "en": "Kaiming compensates for the variation lost when ReLU destroys its input into the sound."
+    }
+  },
+  {
+    "id": "dee_0014",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PyTorch, Batch Normalization hoạt động khác nhau giữa model.train() và model.eval() chủ yếu ở điểm nào?",
+      "en": "In PyTorch, Batch Normalization operates differently between model.n() and model. 1876(), what is the point?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cả train và eval đều dùng thống kê batch; eval chỉ tắt gradient",
+          "en": "Both mannan and Illeen use barch statistics; the agent only shut down"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Train dùng running statistics còn eval dùng thống kê batch hiện tại",
+          "en": "Xen uses runningstatistics and IMI using current ballet statistics"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả train và eval đều cập nhật running statistics như nhau",
+          "en": "Both the mann and the Valencia updates running the samestatistics"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ở chế độ train sử dụng thống kê của batch và cập nhật running statistics, còn eval sử dụng running statistics đã lưu",
+          "en": "In the male mode using the statistics of the batch and updated runningstatistics, the ICE uses runningstatistics"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "batch-normalization",
+      "train-mode",
+      "eval-mode",
+      "pytorch"
+    ],
+    "subcategory": "Normalization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Khi đánh giá, BatchNorm mặc định dùng thống kê tích lũy trong huấn luyện.",
+      "en": "When assessed, the default BatchNorm used the statistics accumulated in training."
+    }
+  },
+  {
+    "id": "dee_0015",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một ưu điểm của Layer Normalization so với Batch Normalization là gì?",
+      "en": "What's an advantage of Layer Normalization compared to Batch Normalization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không phụ thuộc trực tiếp vào thống kê của các mẫu khác trong cùng mini-batch",
+          "en": "No direct reliance on the statistics of other samples in the same mini-batch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng running mean toàn dataset để không lệ thuộc batch hiện tại",
+          "en": "Use full-dataset running to do not depend on current batch"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa từng kênh dựa trên toàn bộ mẫu trong mini-batch",
+          "en": "Normalise every channel based on the entire template in mini-batch"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng thống kê batch lúc train nhưng từng mẫu lúc eval",
+          "en": "Use the ballet stats at the time but sample-by-movies at the time of IMI"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "layer-normalization",
+      "batch-normalization",
+      "transformer",
+      "normalization"
+    ],
+    "subcategory": "Normalization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "LayerNorm tính thống kê bên trong từng mẫu.",
+      "en": "LayerNorm calculates the statistics inside each sample."
+    }
+  },
+  {
+    "id": "dee_0016",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dropout hoạt động như thế nào trong quá trình huấn luyện?",
+      "en": "How does Dropout operate during training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đặt ngẫu nhiên một phần gradient về 0 và giữ mask khi suy luận",
+          "en": "Sets random parts of Krist about 0 and holds mask when reasoning"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ngẫu nhiên vô hiệu hóa một phần các activation với xác suất xác định",
+          "en": "Randomly invalidates part of the activalation with definite probability"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Co mọi activation theo cùng hệ số cố định ở mỗi bước",
+          "en": "Coll all activalation according to the same fixed factor at each step"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại ngẫu nhiên nguyên lớp rồi giữ kiến trúc đó về sau",
+          "en": "The type of randomness that keeps the whole class and then holds it back."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "dropout",
+      "regularization",
+      "overfitting",
+      "training"
+    ],
+    "subcategory": "Regularization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mặt nạ ngẫu nhiên hạn chế sự phụ thuộc vào một nhóm nơ-ron cố định.",
+      "en": "Random masks limit reliance on a fixed group of neurons."
+    }
+  },
+  {
+    "id": "dee_0017",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Weight Decay thường được sử dụng với mục tiêu chính nào?",
+      "en": "With what primary objective do weight Deys often serve?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cắt norm gradient trước khi optimizer cập nhật",
+          "en": "Cut normdret before optinizer updates"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đặt ngẫu nhiên một phần trọng số về 0 ở mỗi minibatch",
+          "en": "Randomly set part weight to 0 at each minibatch"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hạn chế trọng số quá lớn và hỗ trợ giảm overfitting",
+          "en": "Limiting the weight to too large and supporting overfitting"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dừng huấn luyện khi validation loss không cải thiện",
+          "en": "Stoping Training When valition loss Does Not Improve"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "weight-decay",
+      "regularization",
+      "l2",
+      "overfitting"
+    ],
+    "subcategory": "Regularization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Co trọng số về 0 là một cách kiểm soát độ phức tạp.",
+      "en": "The weight of zero is a way to control complexity."
+    }
+  },
+  {
+    "id": "dee_0018",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Early Stopping thường quyết định dừng huấn luyện dựa trên thông tin nào?",
+      "en": "Early Stopping often decides to stop training on what information?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Training loss giảm liên tiếp qua nhiều epoch",
+          "en": "Training loss dropped continuously through multiple epoch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient norm thấp ở một minibatch đơn lẻ",
+          "en": "Sande norm low at a single minibatch"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Validation metric tốt hơn training metric trong một epoch",
+          "en": "Validation metric is better than mening metric in an epoch"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Validation loss hoặc một metric trên validation set không còn cải thiện",
+          "en": "Valdation losss or a metric on the valion set no longer improve"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "early-stopping",
+      "validation-loss",
+      "regularization",
+      "training"
+    ],
+    "subcategory": "Regularization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chỉ số xác thực phản ánh hiệu suất trên dữ liệu chưa dùng để cập nhật trọng số.",
+      "en": "The authentication index reflects performance on the data that is not used to update the weight."
+    }
+  },
+  {
+    "id": "dee_0019",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Training loss tiếp tục giảm nhưng validation loss bắt đầu tăng qua nhiều epoch. Điều này thường cho thấy hiện tượng nào?",
+      "en": "Training loss continues to decline but valion loss begins to rise through many epochs."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting",
+          "en": "Overfitting"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Underfitting vì cả training và validation loss đều tăng",
+          "en": "Underfitting because both mening and the valion loss are up"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Learning rate quá nhỏ vì cả hai loss đều giảm chậm",
+          "en": "Learning rate is too small as both losss slow down"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vanishing gradient vì training loss đã ngừng giảm",
+          "en": "Vanishing Krist because the manning loss has ceased to decline"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "overfitting",
+      "validation-loss",
+      "training-loss",
+      "diagnostics"
+    ],
+    "subcategory": "Training Diagnostics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Khoảng cách ngày càng lớn giữa hai tập cho thấy mô hình đang học cả nhiễu.",
+      "en": "The growing gap between the two episodes shows that the model is learning both noise."
+    }
+  },
+  {
+    "id": "dee_0020",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu cả training accuracy và validation accuracy đều thấp và không tăng đáng kể, nguyên nhân nào có khả năng nhất?",
+      "en": "If both the accurrency and the valion accuperation are both low and not significantly increased, what is the most likely cause?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting rõ rệt vì training accuracy cao hơn validation nhiều",
+          "en": "Overfitting is clearly due to the manning accuperation much higher than the valion"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình đang underfit dữ liệu",
+          "en": "The model is below data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Rò rỉ dữ liệu vì hai accuracy gần bằng nhau",
+          "en": "The data leaks because the two accuperacics are nearly equal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hội tụ tốt vì chênh lệch giữa hai accuracy nhỏ",
+          "en": "Good convergence due to the difference between the two small accupacy"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "underfitting",
+      "training",
+      "validation",
+      "diagnostics"
+    ],
+    "subcategory": "Training Diagnostics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Hiệu suất thấp ngay trên train cho thấy mô hình chưa khớp được quy luật.",
+      "en": "The low performance right on the satin shows that the model doesn't match the rules."
+    }
+  },
+  {
+    "id": "dee_0021",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân loại nhiều lớp bị mất cân bằng mạnh, lớp hiếm gần như không được mô hình dự đoán. Giải pháp nào hợp lý?",
+      "en": "In the class classification problem, which class is highly decomposed, the rare layer is almost unpredicted."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm class weight của lớp hiếm trong loss",
+          "en": "Reduces the class weight of rare classes in loss"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng weight decay cho tất cả tham số của mô hình",
+          "en": "Increase weight deyay for all parameters of the model"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng class weights trong hàm mất mát",
+          "en": "Use class weights in loss jaws"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Áp dụng label smoothing đều cho mọi lớp",
+          "en": "Apply the label smothing to all classes"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "class-imbalance",
+      "weighted-loss",
+      "cross-entropy",
+      "classification"
+    ],
+    "subcategory": "Loss Functions",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tăng chi phí dự đoán sai lớp hiếm giúp lớp đó đóng góp nhiều hơn.",
+      "en": "Increase the cost of mispredicting the rare layer helps that class contribute more."
+    }
+  },
+  {
+    "id": "dee_0022",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Clipping thường được sử dụng để xử lý vấn đề nào?",
+      "en": "What problem does the Clipping normally use for handling?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vanishing gradient khi truyền ngược qua nhiều lớp",
+          "en": "Vanishing Krist as passed back through several layers"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient nhiễu vì minibatch lấy quá ít mẫu",
+          "en": "Noised as minibatch retrieves too few samples"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gradient lệch vì nhãn lớp hiếm xuất hiện ít",
+          "en": "Flipped because rare layer labels appear few"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Exploding gradient",
+          "en": "Exploding gradient"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-clipping",
+      "exploding-gradient",
+      "training-stability"
+    ],
+    "subcategory": "Gradient Optimization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Giới hạn chuẩn gradient ngăn một bước cập nhật quá lớn.",
+      "en": "Standard limiting prevents a massive update."
+    }
+  },
+  {
+    "id": "dee_0023",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vanishing Gradient gây khó khăn cho việc huấn luyện mạng sâu vì lý do nào?",
+      "en": "What is the reason why Vanishing Squire makes it difficult for deep network training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gradient truyền về các lớp đầu trở nên rất nhỏ khiến trọng số cập nhật chậm",
+          "en": "The first layer transmission became very small, causing the load to slow down."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient truyền ngược tăng nhanh khiến lớp đầu cập nhật quá lớn",
+          "en": "X-State relays rapidly causing the first layer to update too much"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gradient giữ nguyên norm nhưng đổi dấu qua từng lớp",
+          "en": "Sander keeps the norm but changes the mark through layers"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient chỉ tồn tại ở lớp đầu mà không tới lớp đầu ra",
+          "en": "Sander only exists in the first layer without reaching the output layer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "vanishing-gradient",
+      "backpropagation",
+      "deep-network"
+    ],
+    "subcategory": "Gradient Optimization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhân nhiều đạo hàm nhỏ làm tín hiệu ở các lớp đầu suy giảm.",
+      "en": "Multi-tradition small derivatives make the signal in the precipitation classes."
+    }
+  },
+  {
+    "id": "dee_0024",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Residual Connection trong các mạng sâu giúp quá trình huấn luyện chủ yếu bằng cách nào?",
+      "en": "Residual Connection in deep networks helps the training process primarily how?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa activation bằng thống kê của mini-batch",
+          "en": "Standardized activalation using mini-batch statistics"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo đường truyền trực tiếp cho thông tin và gradient qua một số lớp",
+          "en": "Create live transmissions for information and gradients through several layers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chặn activation âm trước khi cộng với nhánh biến đổi",
+          "en": "Block activalation sound before adding modified branch"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ngắt gradient qua nhánh biến đổi để chỉ train nhánh identity",
+          "en": "Break through the modified branch to point to identity branch"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "residual-connection",
+      "skip-connection",
+      "gradient-flow",
+      "deep-network"
+    ],
+    "subcategory": "Network Architectures",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhánh đồng nhất tạo thêm một đường truyền gradient trực tiếp.",
+      "en": "The bronze Branch creates a live route to KSTAT."
+    }
+  },
+  {
+    "id": "dee_0025",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một mạng MLP phân loại nhị phân bằng BCEWithLogitsLoss, lớp đầu ra thường cần bao nhiêu logit cho mỗi mẫu?",
+      "en": "In an MLP network that classifies binary by BCEWith CorriotsLoss, how often does the output layer need logit for each sample?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2 logit cho mỗi mẫu trước softmax như khi dùng CrossEntropyLoss",
+          "en": "2 logit for each of the pre-max samples as using CrossEntropyLoss"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1 xác suất cho mỗi mẫu sau sigmoid như khi dùng BCELoss",
+          "en": "1 probability for each of the following sample sigmoids as when using BCELos"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2 xác suất cho mỗi mẫu sau softmax như đầu ra phân loại hai lớp",
+          "en": "2 The probability for each of the following template softmax as the output of the two classes"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "mlp",
+      "binary-classification",
+      "bce-with-logits",
+      "output-layer"
+    ],
+    "subcategory": "Neural Networks",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Một logit cùng sigmoid đủ xác định xác suất hai lớp bù nhau.",
+      "en": "A logit with sigmoid enough to determine the probability of two offset classes."
+    }
+  },
+  {
+    "id": "dee_0026",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Backpropagation được sử dụng để làm gì trong mạng nơ-ron?",
+      "en": "Backprogation is used for what in the neurons network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng từng đạo hàm bằng sai phân hữu hạn trên mọi tham số",
+          "en": "Equotes each derivative equal to the finite fraction on all parameters"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lan truyền activation từ đầu vào lên các lớp sau thêm một lần",
+          "en": "Transferd activalation from input to layers after another"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cập nhật tham số bằng gradient sau khi optimizer đã tính nó",
+          "en": "Updates the parameter with KSlot after optimizer has calculated it"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính gradient của loss đối với các tham số bằng quy tắc dây chuyền",
+          "en": "Computation of loss for parameters by chain rule"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "backpropagation",
+      "chain-rule",
+      "gradient",
+      "training"
+    ],
+    "subcategory": "Backpropagation",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Quy tắc dây chuyền truyền đạo hàm từ đầu ra về từng tham số.",
+      "en": "The chain rule is derivative from the top about each parameter."
+    }
+  },
+  {
+    "id": "dee_0027",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Embedding layer thường được sử dụng để làm gì?",
+      "en": "What is Embedding layer commonly used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ánh xạ các chỉ số rời rạc sang các vector liên tục có thể học",
+          "en": "Map of fragmented indicators to the continuous learning vectors"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tra cứu vector one-hot cố định cho mỗi token ID",
+          "en": "Find vector one-hot fixed for each token ID"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính softmax trên toàn vocabulary trước mỗi lần tra cứu",
+          "en": "Computing softmax on the entire vocabulary before each search"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lấy trung bình embedding của cả chuỗi rồi dùng chung cho từng ID",
+          "en": "Take the average embedding of the whole series and then share it with each ID."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "embedding",
+      "representation-learning",
+      "discrete-tokens",
+      "learnable-vector"
+    ],
+    "subcategory": "Representation Learning",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mỗi chỉ số chọn một hàng trong bảng vector có thể học.",
+      "en": "Each index selects a row from the vector table that can be learned."
+    }
+  },
+  {
+    "id": "dee_0028",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong RNN cơ bản, hidden state có vai trò chính nào?",
+      "en": "In the basic RNN, what is the primary role of hidden state?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lưu toàn bộ token trước đó để truy cập chính xác từng token",
+          "en": "Store whole token before to access exactly every token"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mang thông tin từ các bước thời gian trước sang bước hiện tại",
+          "en": "Bring information from previous time steps to the current step"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ mã hóa đầu vào hiện tại mà không nhận state bước trước",
+          "en": "Only enter the current head encoding without accepting state step ahead"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu gradient bước trước để cập nhật trọng số ở bước hiện tại",
+          "en": "Can not append message to mh folder: %s: %s"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "rnn",
+      "hidden-state",
+      "sequence-modeling"
+    ],
+    "subcategory": "Sequence Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Trạng thái ở bước hiện tại được tính từ đầu vào và trạng thái trước.",
+      "en": "The status at the current step is calculated from input and pre-imposition."
+    }
+  },
+  {
+    "id": "dee_0029",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "LSTM được phát triển chủ yếu để cải thiện hạn chế nào của RNN truyền thống?",
+      "en": "LSTM was developed primarily to improve what traditional RNNA restrictions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm chi phí xử lý tuần tự bằng cách tính mọi bước song song",
+          "en": "Reduce the cost of processing sequences by calculating all parallel steps"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tránh việc nén lịch sử chuỗi vào state có kích thước cố định",
+          "en": "Avoid compression of string history to a fixed-sized state"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khó học các phụ thuộc dài hạn do vanishing gradient",
+          "en": "Hard to learn long-term dependencies due to Lyskwyn Schott"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ nhu cầu chia sẻ tham số giữa các bước thời gian",
+          "en": "Remove the need to share parameters between time steps"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "lstm",
+      "rnn",
+      "long-term-dependency",
+      "vanishing-gradient"
+    ],
+    "subcategory": "Sequence Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đường trạng thái ô nhớ và các cổng giúp giữ tín hiệu qua nhiều bước.",
+      "en": "The memory status lines and ports help to keep the signal through several steps."
+    }
+  },
+  {
+    "id": "dee_0030",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong LSTM, Forget Gate có chức năng chính nào?",
+      "en": "In LSTM, what's the main function Fort Gate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chọn lượng candidate cell state mới để thêm vào",
+          "en": "Select the amount of candidate new state to add"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn lượng hidden state mới được xuất ra ngoài",
+          "en": "Select the new state number of hidden outputs"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn những trọng số mô hình được optimizer cập nhật",
+          "en": "Select the scale model updated opimistizer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quyết định phần thông tin nào của cell state cũ nên được giữ lại hoặc loại bỏ",
+          "en": "Decision which part of the old state information should be retained or removed"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "lstm",
+      "forget-gate",
+      "cell-state",
+      "sequence-modeling"
+    ],
+    "subcategory": "Sequence Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Cổng quên nhân trạng thái cũ với hệ số từ 0 đến 1.",
+      "en": "The gate forgets the old status with the number system from 0 to 1."
+    }
+  },
+  {
+    "id": "dee_0031",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cơ chế Attention cho phép mô hình thực hiện điều gì?",
+      "en": "What does the Atration mechanism allow models to accomplish?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gán mức độ quan trọng khác nhau cho các phần của đầu vào khi tạo biểu diễn",
+          "en": "Load different levels of importance to input parts when creating performances"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trộn các query theo mức tương thích giữa value và key",
+          "en": "Mix the sticks with a corresponding level between value and key"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa từng key theo thống kê của toàn mini-batch",
+          "en": "Normalise each key according to the statistics of all mini-batch"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn một value bằng argmax trước khi tính attention score",
+          "en": "Select a value with argmax before estimating atmotions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "attention",
+      "context",
+      "representation-learning"
+    ],
+    "subcategory": "Attention",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trọng số chú ý quyết định đóng góp của mỗi value.",
+      "en": "The focus of attention determines the decision of each value."
+    }
+  },
+  {
+    "id": "dee_0032",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Transformer cần Positional Encoding hoặc một cơ chế biểu diễn vị trí tương đương?",
+      "en": "Why does Transformer need Posilence Enstrate or a corresponding positioning mechanism?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Softmax attention luôn xóa nội dung ngữ nghĩa của embedding",
+          "en": "Softmax attention always erases the meaning content of embedding"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Self-attention cơ bản không tự chứa thông tin về thứ tự token",
+          "en": "Self-attation basically does not contain information about the order token"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phép chiếu Q, K, V không thể dùng chung chiều vector",
+          "en": "Q, K, V projections cannot be shared in vector dimensions"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Causal mask tự cung cấp đầy đủ vị trí cho mọi token",
+          "en": "Causal mask self-placed every token"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "transformer",
+      "positional-encoding",
+      "self-attention",
+      "sequence-order"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hoán vị token sẽ hoán vị đầu ra nếu không cung cấp thông tin vị trí.",
+      "en": "The token position will convert the output position if you do not provide location information."
+    }
+  },
+  {
+    "id": "dee_0033",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Multi-Head Attention có ưu điểm chính nào so với chỉ sử dụng một attention head?",
+      "en": "Multi-Head Atration has what main advantage compared to just using a head?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhân bản cùng ma trận attention thành nhiều bản giống nhau",
+          "en": "Clone the same matrix attention into multiple similar copies"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bỏ các phép chiếu Q, K, V và softmax trực tiếp embedding",
+          "en": "Remove Q, K, V and softmax projections directly embedding"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cho phép mô hình học nhiều kiểu quan hệ hoặc không gian biểu diễn khác nhau song song",
+          "en": "Allows modeling of multiple types of relationship or performance space different parallels"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Buộc mọi head dùng cùng trọng số attention cho mỗi token",
+          "en": "Force all heads to use the same weight attention for each token"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "multi-head-attention",
+      "transformer",
+      "self-attention"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi head có phép chiếu riêng nên có thể học quan hệ khác nhau.",
+      "en": "Each head has his own projection, so he can learn different relationships."
+    }
+  },
+  {
+    "id": "dee_0034",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Causal Mask trong mô hình ngôn ngữ tự hồi quy được sử dụng để làm gì?",
+      "en": "Causal Mask in the self-regulated language model used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ngăn mỗi token chú ý tới các token ở quá khứ",
+          "en": "Stop each token Pay Attention to the Past Token"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Che chính token hiện tại nhưng cho phép token tương lai",
+          "en": "Main token present but allows future token"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ che key là padding, không phụ thuộc thứ tự thời gian",
+          "en": "Just covering key is padding, no chronological dependency"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ngăn mỗi token chú ý tới các token nằm ở tương lai",
+          "en": "Stop each token from paying attention to the future tokens"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "causal-mask",
+      "autoregressive",
+      "transformer",
+      "attention"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mặt nạ đặt điểm chú ý đến tương lai về âm vô cực trước Softmax.",
+      "en": "The mask puts the attention to the infinite negative future ahead of Softmax."
+    }
+  },
+  {
+    "id": "dee_0035",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học tự giám sát, mục tiêu chính của Contrastive Learning là gì?",
+      "en": "In self-supervised learning, what is Contrastive Learning's main goal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đưa biểu diễn của các mẫu liên quan lại gần nhau và các mẫu không liên quan ra xa nhau",
+          "en": "Gives the templates' performances related to each other and the samples are unrelated to each other"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đẩy positive ra xa và kéo negative lại gần trong không gian latent",
+          "en": "Push the positive away and pull negative closer in latent space"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kéo mọi biểu diễn lại gần nhau bất kể quan hệ giữa mẫu",
+          "en": "Pull all performances together regardless of the middle sample relationship"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ tối ưu positive và bỏ hoàn toàn vai trò của negative",
+          "en": "Only positive optimum and give up the entire role of negative"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "contrastive-learning",
+      "self-supervised-learning",
+      "embedding",
+      "representation-learning"
+    ],
+    "subcategory": "Self-Supervised Learning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Các biến đổi của cùng mẫu tạo cặp dương để học sự bất biến.",
+      "en": "Variations of the same model create the pair to learn immovability."
+    }
+  },
+  {
+    "id": "dee_0036",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một contrastive loss kiểu InfoNCE, temperature quá nhỏ thường có tác động nào?",
+      "en": "In a contrastative loss infoNCE, what effect is often the small blip of the lubrature?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Làm softmax phẳng hơn khiến trọng số negative gần bằng nhau",
+          "en": "Making softmax flater makes the number of negatives nearly equal"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm phân phối similarity sau Softmax sắc nét hơn và nhấn mạnh mạnh hơn các khác biệt similarity",
+          "en": "Making distribution of similarity after Softmax more sharp and emphasis on the difference similarity"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không đổi softmax vì temperature chỉ nhân loss sau chuẩn hóa",
+          "en": "Do not switch softmax because of the laterature only multiply loss after standardization"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biến similarity thành khoảng cách Euclid trước softmax",
+          "en": "Turn similarity into the distance Euclid before softmax"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "infonce",
+      "temperature",
+      "contrastive-learning",
+      "softmax"
+    ],
+    "subcategory": "Self-Supervised Learning",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Chia logits cho nhiệt độ nhỏ làm chênh lệch tương đối lớn hơn.",
+      "en": "Splitting logits for small temperatures makes the difference relatively larger."
+    }
+  },
+  {
+    "id": "dee_0037",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Autoencoder cơ bản được huấn luyện với mục tiêu nào?",
+      "en": "What is the basic purpose of Autoencoder trained?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán nhãn lớp từ latent bằng supervised loss",
+          "en": "Expected class label from latent with supervised loss"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khớp latent với prior bằng KL mà không tái tạo đầu vào",
+          "en": "Match latent with prior using KL without regenerating inputs"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mã hóa đầu vào thành biểu diễn latent rồi tái tạo lại đầu vào",
+          "en": "Coded the input to perform latent and re-create the input"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân biệt mẫu thật với mẫu do generator tạo ra",
+          "en": "Distinguish the actual template from the template created by generator"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "autoencoder",
+      "encoder",
+      "decoder",
+      "reconstruction"
+    ],
+    "subcategory": "Autoencoders",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Sai số tái tạo so sánh đầu ra với chính đầu vào.",
+      "en": "Regenerative numbers compare output to input itself."
+    }
+  },
+  {
+    "id": "dee_0038",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm khác biệt quan trọng của Variational Autoencoder so với Autoencoder cơ bản là gì?",
+      "en": "What is the significant difference between Variatic Autoencoder and the basic Autoencoder?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Encoder xuất một latent xác định và chỉ học reconstruction loss",
+          "en": "Mahor comes up with a defined latent and only learns reconstruction loss"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Latent chỉ lấy từ prior, không phụ thuộc đầu vào khi train",
+          "en": "Latent only derives from the prior, not depending on the head when the mann"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Latent được chọn bằng argmax từ discriminator của GAN",
+          "en": "Latent was selected by the argmax from GAN's discriminator"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "VAE học một phân phối latent và cho phép lấy mẫu để sinh dữ liệu mới",
+          "en": "VAE learns a distribution of latent and allows samples to be taken to create new data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "vae",
+      "latent-distribution",
+      "generative-model",
+      "reparameterization"
+    ],
+    "subcategory": "Generative Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "VAE lấy mẫu từ phân phối ẩn và điều chuẩn nó về phân phối tiên nghiệm.",
+      "en": "VAE took samples from the hidden distribution and standardized it on pre-precise distribution."
+    }
+  },
+  {
+    "id": "dee_0039",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GAN gồm hai mạng chính nào?",
+      "en": "What two main networks does GAN include?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Generator và Discriminator",
+          "en": "Generator and Discriminator"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder và decoder trong một autoencoder tái tạo dữ liệu",
+          "en": "Matricor and decoder in a re-created autoencoder"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Denoiser và noise scheduler trong một diffusion model",
+          "en": "Denoiser and quise scheduler in a diffusion model"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Teacher và student trong một mô hình distillation",
+          "en": "Teacher and SAC in a distillation model"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "gan",
+      "generator",
+      "discriminator",
+      "generative-model"
+    ],
+    "subcategory": "Generative Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Một mạng sinh mẫu và mạng kia học phân biệt thật giả.",
+      "en": "One life model and the other life learn to distinguish real things."
+    }
+  },
+  {
+    "id": "dee_0040",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mode Collapse trong GAN mô tả hiện tượng nào?",
+      "en": "What phenomenon does Mode Cramer in GAN describe?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Generator tạo nhiều mẫu khác nhau nhưng đều nhiễu",
+          "en": "Generator makes a variety of samples but is all noise"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Generator chỉ sinh ra một số ít kiểu mẫu giống nhau và mất tính đa dạng",
+          "en": "Generator only produced a few identical models and lost diversity"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Generator chỉ ghi nhớ và sao chép từng mẫu huấn luyện",
+          "en": "Generator only remembers and archives the training samples"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Discriminator dự đoán xác suất gần 0,5 cho mọi mẫu",
+          "en": "Discriminator predicts probability near 0.5 for all samples"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "gan",
+      "mode-collapse",
+      "generator",
+      "training-instability"
+    ],
+    "subcategory": "Generative Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhiều mã ẩn khác nhau cho các đầu ra gần như giống nhau.",
+      "en": "Various hidden codes for the output are almost identical."
+    }
+  },
+  {
+    "id": "dee_0041",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Diffusion Model, mô hình thường học nhiệm vụ nào trong quá trình huấn luyện?",
+      "en": "What kind of mission does the model typically study during training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán nhãn lớp từ mẫu sạch ở mọi timestep",
+          "en": "The label predicts a clean sample in every heartestep"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tái tạo trực tiếp mẫu ở timestep trước bằng forward noising",
+          "en": "Remake the template directly in the heartestep first using forward voice-sing"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán hoặc loại bỏ nhiễu khỏi dữ liệu đã được thêm nhiễu",
+          "en": "The prediction or removal of noise from the data has been added noise"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng discriminator phân biệt mẫu thật và giả ở mỗi timestep",
+          "en": "Use discriminators to distinguish real and fake samples in each heartestep"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "diffusion",
+      "denoising",
+      "noise-prediction",
+      "generative-model"
+    ],
+    "subcategory": "Generative Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mạng học đảo ngược từng bước của quá trình thêm nhiễu.",
+      "en": "The network reversed every step of the process of adding noise."
+    }
+  },
+  {
+    "id": "dee_0042",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi fine-tune một mô hình pretrained lớn trên dataset nhỏ, chiến lược nào thường hợp lý hơn ở giai đoạn đầu?",
+      "en": "When fine-tune a large pre-eded model on small dataset, what strategy is more likely to be in the early stages?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng learning rate lớn và cập nhật toàn bộ lớp ngay từ đầu",
+          "en": "Use big rape learning and update the entire class from the start"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khởi tạo lại backbone ngẫu nhiên rồi chỉ giữ classifier",
+          "en": "Randomly re-created backbone only classifier"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cố định classifier mới và chỉ cập nhật embedding đầu vào",
+          "en": "Select New Classifier and Only Embedding input"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng learning rate tương đối nhỏ và có thể chỉ cập nhật một phần tham số",
+          "en": "Use learning relatively small rate and can only update a partial parameter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "fine-tuning",
+      "pretrained-model",
+      "learning-rate",
+      "transfer-learning"
+    ],
+    "subcategory": "Transfer Learning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Bước cập nhật nhỏ giúp bảo toàn biểu diễn đã học trước.",
+      "en": "A small update helps preserve the previous learning performance."
+    }
+  },
+  {
+    "id": "dee_0043",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý tưởng chính của LoRA khi fine-tune mô hình lớn là gì?",
+      "en": "What was LoRA's main idea when the fine-tune model was large?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ phần lớn trọng số gốc cố định và học các ma trận cập nhật hạng thấp",
+          "en": "Keeps most of the original weight fixed and learns low-class update matrices"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học ma trận cập nhật dense cùng kích thước và cập nhật cả trọng số gốc",
+          "en": "Learn the dense update matrix in the same size and update both original weights"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ học vector bias mới, không cập nhật phép chiếu tuyến tính",
+          "en": "Only new beer vectors, no linear projection updates"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ lượng tử hóa trọng số gốc rồi học scale lượng tử hóa",
+          "en": "Only quantumly turn to original weight and learn quantum scale."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "lora",
+      "peft",
+      "low-rank-adaptation",
+      "fine-tuning"
+    ],
+    "subcategory": "Parameter-Efficient Fine-Tuning",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Tích hai ma trận hạng thấp chỉ thêm ít tham số có thể học.",
+      "en": "Two low-class matrices only add few possible parameters."
+    }
+  },
+  {
+    "id": "dee_0044",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mixed Precision Training với FP16 hoặc BF16 được sử dụng chủ yếu nhằm mục đích gì?",
+      "en": "Maxed Precion Training with FP16 or BF16 was used primarily for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm số tham số học được mà vẫn giữ mọi tensor ở FP32",
+          "en": "Reduce the learning parameter that holds all tshaw at FP32"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm mức sử dụng bộ nhớ và tăng tốc tính toán trên phần cứng hỗ trợ",
+          "en": "Reduce memory usage and speed up calculations on supporting hardware"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ chính xác số học của mọi phép tính so với FP32",
+          "en": "Increase the arithmetic of all calculations compared to FP32"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ nhu cầu kiểm soát ổn định số học khi huấn luyện",
+          "en": "Remove the need for digital control when training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mixed-precision",
+      "fp16",
+      "bf16",
+      "memory-optimization"
+    ],
+    "subcategory": "Efficient Training",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Giảm số bit cho mỗi phần tử giúp tiết kiệm bộ nhớ và băng thông.",
+      "en": "Reduce bit numbers for each element that saves memory and bandwidth."
+    }
+  },
+  {
+    "id": "dee_0045",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Accumulation hữu ích nhất trong tình huống nào?",
+      "en": "In what situation is the most useful slidet of Accumulation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số mẫu trong mỗi minibatch để vừa GPU mà không đổi số bước",
+          "en": "Increase the number of samples in each minibatch to fit the GPU without changing the number of steps"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Optimizer cập nhật sau mỗi mẫu rồi lấy trung bình trọng số",
+          "en": "Optimizer updates after each sample and takes an average weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi GPU không đủ bộ nhớ cho batch size mong muốn",
+          "en": "When GPU doesn't have enough memory for desired batch size"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giữ activation của mọi minibatch trong bộ nhớ đến cuối epoch",
+          "en": "Keep activalation of all minibatch in memory to end epoch"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-accumulation",
+      "batch-size",
+      "gpu-memory",
+      "training"
+    ],
+    "subcategory": "Efficient Training",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Cộng dồn gradient qua các lô nhỏ trước khi cập nhật mô phỏng lô lớn hơn.",
+      "en": "Adding the crowd through small sections before updated the larger plot simulcast."
+    }
+  },
+  {
+    "id": "dee_0046",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Checkpointing giúp giảm mức sử dụng bộ nhớ khi huấn luyện bằng cách nào?",
+      "en": "How does the checkpointing help reduce memory use in training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lưu mọi activation ở độ chính xác cao hơn để backward nhanh hơn",
+          "en": "Save all activalation at higher accuracy to backward faster"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bỏ backward qua các lớp không được checkpoint",
+          "en": "Removebackward via Uncheckpoint Layers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tích lũy gradient qua nhiều minibatch trước mỗi optimizer step",
+          "en": "Controversy over multiple minibatchs before each opimizer step"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không lưu tất cả activation trung gian và tính lại một số activation trong backward pass",
+          "en": "Do not save all activalation intermediate and re-count some activalation in backward pass"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-checkpointing",
+      "activation-memory",
+      "recomputation",
+      "memory-optimization"
+    ],
+    "subcategory": "Efficient Training",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Tính lại một số activation khi lan truyền ngược để đổi thời gian lấy bộ nhớ.",
+      "en": "Recount some activalation as it spreads backwards to exchange time for memory."
+    }
+  },
+  {
+    "id": "dee_0047",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Knowledge Distillation thường được sử dụng để làm gì?",
+      "en": "What is often used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Truyền kiến thức từ một mô hình teacher lớn sang một mô hình student nhỏ hơn",
+          "en": "Transfer knowledge from a large teacher model to a smaller CBS model"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dùng nhãn cứng ban đầu, không dùng tín hiệu dự đoán từ teacher",
+          "en": "Only use the original hard label, not the predictor signal from teacher"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng gradient của student để cập nhật trực tiếp teacher",
+          "en": "Use the RSSent for teacher's live update"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sao chép mask dropout của teacher thay cho dự đoán của nó",
+          "en": "Copying the mask dropout of teacher instead of its predictions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "knowledge-distillation",
+      "teacher-student",
+      "model-compression"
+    ],
+    "subcategory": "Model Compression",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Phân phối mềm của mô hình giáo viên truyền cả quan hệ giữa các lớp.",
+      "en": "The soft distribution of the teacher model transmits relationships between classes."
+    }
+  },
+  {
+    "id": "dee_0048",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong kiến trúc sparse Mixture of Experts, router thường có nhiệm vụ gì?",
+      "en": "In the Scientology of Experts, what does the router normally have to do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Buộc mọi expert xử lý từng token rồi lấy trung bình output",
+          "en": "Force everything abover token and then take the median."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn một hoặc một số expert phù hợp để xử lý từng token hoặc mẫu đầu vào",
+          "en": "Select one or some suitable expert to process each token or input pattern"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính attention score giữa token hiện tại và mọi token quá khứ",
+          "en": "Compute present-token attention and all token past"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn expert dựa trên loss của từng expert trên validation set",
+          "en": "Select the losss based ess of each expert on valivation set"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mixture-of-experts",
+      "moe",
+      "router",
+      "sparse-activation"
+    ],
+    "subcategory": "Mixture of Experts",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Router chỉ kích hoạt một tập con chuyên gia cho mỗi token.",
+      "en": "Router only activates a subset of specialists for each token."
+    }
+  },
+  {
+    "id": "dee_0049",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quantization một mô hình từ FP32 xuống INT8 thường đem lại lợi ích nào?",
+      "en": "What are the benefits of Quantization a model from FP32 to INT8?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm bộ nhớ trọng số và tăng accuracy nhờ regularization",
+          "en": "Reduced weight memory and increased accuberation thanks to regularization"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giữ nguyên bộ nhớ trọng số vì số tham số không đổi",
+          "en": "Remain of the set of numeric weight memory as the parameter number is constant"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm dung lượng mô hình và có thể tăng tốc inference trên phần cứng phù hợp",
+          "en": "Reduce model capacity and can accelerate inference on appropriate hardware"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc trên mọi phần cứng, không cần kernel INT8",
+          "en": "Acceleration on all hardware, no need for kerril INT8"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "quantization",
+      "int8",
+      "model-compression",
+      "inference"
+    ],
+    "subcategory": "Model Compression",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "INT8 dùng một phần tư số bit của FP32 cho mỗi trọng số.",
+      "en": "INT8 uses a quarter of the bit number of FP32 for each of the weights."
+    }
+  },
+  {
+    "id": "dee_0050",
+    "page": 1,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý tưởng chính của FlashAttention là gì?",
+      "en": "What was FlashAtration's main idea?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bỏ ngẫu nhiên bớt key để tạo attention xấp xỉ thưa",
+          "en": "Randomly remove key to create attention approximately"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lưu đầy đủ ma trận attention ở bộ nhớ GPU toàn cục",
+          "en": "Saves full attention matrices in global GPU memory"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay softmax attention bằng phép chiếu tuyến tính theo token",
+          "en": "Replace softmax atmotion with linear projections according to to token"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính exact attention theo cách tối ưu truy cập bộ nhớ để giảm lượng đọc ghi giữa bộ nhớ GPU và các đơn vị tính toán",
+          "en": "Computing the memory attention in an optimum way to reduce the reading volume between the GPU memory and the computing units"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "flash-attention",
+      "attention",
+      "transformer",
+      "memory-efficiency"
+    ],
+    "subcategory": "Efficient Transformers",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Chia khối và tính Softmax trực tuyến giảm truy cập bộ nhớ ngoài.",
+      "en": "Split blocks and features Softmax online reduces external memory access."
+    }
+  }
+]

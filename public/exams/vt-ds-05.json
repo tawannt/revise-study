@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "1",
+    "page": 23,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong ma trận nhầm lẫn (Confusion Matrix), nếu mô hình dự báo là \"Positive\" nhưng thực tế là \"Negative\", đó là loại lỗi nào?",
+      "en": "In the confusion matrix (Confusion Matrix), if the predictive model is \"Positive\" but the reality is \"Negative\", what kind of error is that?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "False Negative (FN)",
+          "en": "False Negative (FN)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "False Positive (FP)",
+          "en": "False Positive (FP)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "True Positive (TP)",
+          "en": "True Positive (TP)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "True Negative (TN)",
+          "en": "True Negative (TN)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dự đoán dương khi nhãn thật âm là báo động giả.",
+      "en": "It's a false alarm when the real label is a good one."
+    }
+  },
+  {
+    "id": "2",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Precision tập trung trả lời câu hỏi nào?",
+      "en": "What question does Precion focus on answering?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trong số những trường hợp thực tế là Positive, mô hình dự báo đúng được bao nhiêu?",
+          "en": "Of the fact that Positive is the case, how good is the predictive model?"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trong số những trường hợp mô hình dự báo là Positive, có bao nhiêu trường hợp thực tế đúng là Positive?",
+          "en": "In the number of predictive models Positive, how many actual cases are Positive?"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ dự báo đúng tổng thể.",
+          "en": "The total forecast rate is correct."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ nhạy của mô hình.",
+          "en": "Model sensitivity."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Precision = TP/(TP+FP), mẫu số gồm mọi dự đoán dương.",
+      "en": "Precion = TP/(TP+FP), the denominator consists of all positive predictions."
+    }
+  },
+  {
+    "id": "3",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào bạn nên ưu tiên tối ưu hóa chỉ số Recall thay vì Precision?",
+      "en": "When should you optimize the Recall index instead of Precion?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi chi phí cho False Positive (FP) cao hơn False Negative (FN).",
+          "en": "When cost to False Positive (FP) higher than False Negative (FN)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi chi phí cho False Negative (FN) cao hơn False Positive (FP) (Ví dụ: Chẩn đoán bệnh ung thư, bỏ sót bệnh là thảm họa).",
+          "en": "When cost to False Negative (FN) higher than False Positive (FP) (Exclusive: Diagnostics, ignoring disease is a disaster)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dữ liệu cân bằng.",
+          "en": "When data is balanced."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dữ liệu quá ít.",
+          "en": "When the data's too low."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Recall giảm khi số dương thật bị bỏ sót tăng.",
+      "en": "Recall falls as the actual positive number is missed increases."
+    }
+  },
+  {
+    "id": "4",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-score là gì?",
+      "en": "What's F1-score?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình cộng của Precision và Recall.",
+          "en": "The combined average of Precion and Recall."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trung bình điều hòa (harmonic mean) của Precision và Recall, cân bằng giữa hai chỉ số.",
+          "en": "Average AC (harmonic meaning) of Precion and Recall, balance between the two indexes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ số đo lường độ chính xác của Regression.",
+          "en": "Regression's accuracy measurement index."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một kỹ thuật giảm chiều.",
+          "en": "A Dimension Engineering."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "F1 = 2PR/(P+R) nên một chỉ số thấp kéo điểm chung xuống.",
+      "en": "F1 = 2PR/(P+R) so a low index draws the common point down."
+    }
+  },
+  {
+    "id": "5",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đường cong ROC biểu diễn mối quan hệ giữa các chỉ số nào?",
+      "en": "The ROC curve represents the relationship between which indexes?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision và Recall.",
+          "en": "Precion and Recall."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "True Positive Rate (TPR) và False Positive Rate (FPR).",
+          "en": "True Positive Rate (TPR) and False Positive Rate (FPR)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Accuracy và Error Rate.",
+          "en": "Accuper and Error Rate."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "RMSE và MAE.",
+          "en": "RMSE and MAE."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi ngưỡng cho một cặp tỷ lệ báo động giả và tỷ lệ phát hiện đúng.",
+      "en": "Each threshold for a pair of fake alarm rates and the correct detection rate."
+    }
+  },
+  {
+    "id": "6",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Diện tích dưới đường cong ROC (ROC-AUC) có giá trị nằm trong khoảng nào?",
+      "en": "The area under the ROC Curve (ROC-AC) has a value in what range?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0 đến 1.",
+          "en": "0 to 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "-1 đến 1.",
+          "en": "- One to one."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0 đến 100.",
+          "en": "0 to 100."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không giới hạn.",
+          "en": "No limit."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Diện tích dưới đường cong trong hình vuông đơn vị nằm từ 0 đến 1.",
+      "en": "The area under the curve in the unit square is from 0 to 1."
+    }
+  },
+  {
+    "id": "7",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu ROC-AUC = 0.5, điều đó có nghĩa là gì?",
+      "en": "If ROC-AC = 0.5, what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình cực kỳ hoàn hảo.",
+          "en": "The model is extremely perfect."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không tốt hơn việc đoán ngẫu nhiên.",
+          "en": "Models are no better than random guesses."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình bị lỗi code.",
+          "en": "The model failed the code."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình bị overfitting.",
+          "en": "The model is overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AUC 0.5 tương ứng mức xếp hạng trung bình của lựa chọn ngẫu nhiên.",
+      "en": "AUC 0.5 corresponds to the average rating of random choice."
+    }
+  },
+  {
+    "id": "8",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Precision-Recall Curve\" thường được ưu tiên hơn ROC Curve trong trường hợp nào?",
+      "en": "\"Precision-Recell Curve\" is often preferred over ROC Curve in what case?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu cực kỳ mất cân bằng (Imbalanced data).",
+          "en": "When the data is extremely off balance (Imbalanced data)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi dữ liệu cân bằng.",
+          "en": "When data is balanced."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi có quá nhiều class.",
+          "en": "When there's too many classes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dùng Regression.",
+          "en": "When using Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đường PR cho thấy trực tiếp ảnh hưởng của báo nhầm lên lớp hiếm.",
+      "en": "The PR line shows that the impact of mistaken newspapers on rare classes is direct."
+    }
+  },
+  {
+    "id": "9",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ đo \"Accuracy\" sẽ trở nên vô dụng khi nào?",
+      "en": "When does the \"accubray\" measurement become useless?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu có class bị mất cân bằng trầm trọng (vd: 99% Negative, 1% Positive).",
+          "en": "When data has a class that is heavily off balance (vd: 99% Negitive, 1% Positive)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi tập dữ liệu quá lớn.",
+          "en": "When the data's too big."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi mô hình quá đơn giản.",
+          "en": "When the model is too simple."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dùng Cross-validation.",
+          "en": "When using Cross-valition."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ dự đoán lớp đa số cũng có thể đạt accuracy cao.",
+      "en": "Just predicting the majority class can also reach high accuperacy."
+    }
+  },
+  {
+    "id": "10",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Specificity\" là gì?",
+      "en": "What is \"Specificity\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tỷ lệ True Negative Rate (Số lượng dự báo Negative đúng / Tổng số Negative thực tế).",
+          "en": "The True Negative Rate ratio (Nigural Preservation Issue correct / Total Negative Facts)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ True Positive Rate.",
+          "en": "True Positive Rate."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ lỗi.",
+          "en": "Error rate."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Specificity = TN/(TN+FP), đo phần mẫu âm được xác định đúng.",
+      "en": "Specificity = TN/(TN+FP), measuring the sound sample is correctly identified."
+    }
+  },
+  {
+    "id": "11",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Log Loss (Cross-entropy Loss) đo lường điều gì?",
+      "en": "Log Loss (Cross-entropy Loss) What measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khoảng cách giữa nhãn thực tế và xác suất dự báo của mô hình.",
+          "en": "The distance between the actual label and the predictive probability of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng dòng dữ liệu.",
+          "en": "The number of data lines."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ phức tạp của thuật toán.",
+          "en": "The complexity of the algorithm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thời gian chạy của model.",
+          "en": "Model's running time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất gán cho nhãn thật càng nhỏ thì âm log của nó càng lớn.",
+      "en": "The smaller the label is, the bigger its log is."
+    }
+  },
+  {
+    "id": "12",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Mô hình có Accuracy là 99% luôn luôn là mô hình tốt?",
+      "en": "(Bob) What model has Accurora as 99 percent of the time as a good model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có.",
+          "en": "Yes."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không, vì nếu class bị mất cân bằng (99/1), việc dự báo tất cả là class chiếm đa số vẫn cho Accuracy 99% nhưng không có giá trị thực tế.",
+          "en": "No, because if the class is out of balance (99/1), forecasting all is the majority class still gives Accuusion 99% but has no real value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có, nếu dataset lớn.",
+          "en": "Yes, if the big dataset."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Có, nếu dùng Random Forest.",
+          "en": "Yes, if it's on the Forest."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nếu lớp đa số chiếm 99%, đoán mọi mẫu thuộc lớp đó cũng đạt 99%.",
+      "en": "If the majority were 99 percent, it would have been 99 percent expected that every sample of that class would also be available."
+    }
+  },
+  {
+    "id": "13",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chỉ số Cohen's Kappa được dùng để làm gì?",
+      "en": "What was Cohen's Kappa used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo độ tương đồng giữa hai bộ dự báo, có tính đến yếu tố đoán ngẫu nhiên.",
+          "en": "The same measurement between the two predictor sets, has to do with the random predictor factor."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay thế RMSE.",
+          "en": "Replace RMSE."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính giá trị trung bình.",
+          "en": "Average value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trực quan hóa dữ liệu.",
+          "en": "Data Visualisation."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kappa điều chỉnh tỷ lệ đồng thuận theo mức kỳ vọng do ngẫu nhiên.",
+      "en": "Kappa adjusts the rating of consensus to the expected rate by chance."
+    }
+  },
+  {
+    "id": "14",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "ngưỡng (Threshold) trong mô hình Logistic Regression mặc định là 0.5, nếu tăng ngưỡng lên 0.8 thì điều gì xảy ra?",
+      "en": "The threshold (Threshold) in the default Logistic Regression model is 0.5, if increased threshold to 0.8 what happens?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision tăng, Recall giảm.",
+          "en": "Precion increases, Recall falls."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Precision giảm, Recall tăng.",
+          "en": "Precion decreases, Recall increases."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không thay đổi.",
+          "en": "No change."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Accuracy tăng.",
+          "en": "Accuperation."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Tăng ngưỡng làm recall không tăng, nhưng precision không nhất thiết tăng trên mọi tập dữ liệu.",
+      "en": "Tăng ngưỡng làm recall không tăng, nhưng precision không nhất thiết tăng trên mọi tập dữ liệu."
+    },
+    "solution": {
+      "vi": "Ngưỡng cao làm giảm số dự đoán dương. Recall không tăng, precision thường tăng nhưng không được bảo đảm.",
+      "en": "High threshold reduces positive predictions. Recall does not rise, precision often increases but is not secured."
+    }
+  },
+  {
+    "id": "15",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Macro-average\" trong đa lớp (multi-class) nghĩa là gì?",
+      "en": "\"Macro-average\" in multi-class (multi-class) what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính trung bình chỉ số của từng class với trọng số bằng nhau.",
+          "en": "The average index of each class with equal weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính trung bình dựa trên số lượng mẫu của từng class.",
+          "en": "The average is based on the number of samples of each class."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ tính cho class chính.",
+          "en": "Only counts for the primary class."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ tính cho class thiểu số.",
+          "en": "Only counts for minority classes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Macro cho mỗi lớp trọng số như nhau dù số mẫu khác nhau.",
+      "en": "Macro gives each layer of the same weight though different samples."
+    }
+  },
+  {
+    "id": "16",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "MAE (Mean Absolute Error) có ưu điểm gì so với MSE (Mean Squared Error)?",
+      "en": "MAE (Mean Absolute Error) has what advantage compared to MSE (Mean Squared Error)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "MAE không chịu ảnh hưởng bởi các giá trị ngoại lai (outliers) nhiều như MSE.",
+          "en": "MAE is not influenced by foreign values as much as MSE."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "MAE luôn lớn hơn MSE.",
+          "en": "MAE is always bigger than MSE."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "MAE tính toán nhanh hơn.",
+          "en": "MAE calculates faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "MAE chỉ dùng cho dữ liệu âm.",
+          "en": "MAE is only used for audio data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sai số tuyệt đối tăng tuyến tính còn bình phương tăng nhanh hơn với lỗi lớn.",
+      "en": "Absolute error increases linear and squared increases faster with large errors."
+    }
+  },
+  {
+    "id": "17",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "MSE (Mean Squared Error) tính toán dựa trên gì?",
+      "en": "MSE (Mean Squared Error) on what basis?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình bình phương khoảng cách giữa dự báo và thực tế.",
+          "en": "The mean is the distance between forecast and reality."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Căn bậc hai của sai số.",
+          "en": "The square root of the error."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ phần trăm lỗi.",
+          "en": "The percentage of errors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khoảng cách tuyệt đối.",
+          "en": "Absolute distance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lấy trung bình của (y − ŷ)² trên các mẫu.",
+      "en": "Retrieved average of (yMRIA)2 on samples."
+    }
+  },
+  {
+    "id": "18",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chỉ số $R^2$ (R-squared) cho biết điều gì?",
+      "en": "What does the US$1.R. $2 (R-squared index) tell us?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tỷ lệ phương sai của biến mục tiêu được giải thích bởi mô hình.",
+          "en": "The error ratio of the target variable is explained by the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ chính xác tuyệt đối.",
+          "en": "Absolute accuracy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lỗi trung bình.",
+          "en": "Average error number."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ dốc của đường hồi quy.",
+          "en": "The slope of the regression line."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "R² so sánh tổng bình phương phần dư với biến thiên quanh trung bình.",
+      "en": "R2 compares the total squared surplus to the average celestial variable."
+    }
+  },
+  {
+    "id": "19",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu $R^2 = 1$, điều đó có nghĩa là gì?",
+      "en": "If the $2.R.2 = 0.0, what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình dự báo hoàn hảo.",
+          "en": "The perfect model of forecast."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình dự báo bằng giá trị trung bình.",
+          "en": "The predictive model is equal to the average value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình bị overfitting.",
+          "en": "The model is overfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình bị underfitting.",
+          "en": "The model is underfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi biến đích có phương sai dương, R² bằng 1 đòi hỏi tổng bình phương phần dư bằng 0.",
+      "en": "When the target variable has a positive variation, R2 is equal to 1 requires a total square of 0."
+    }
+  },
+  {
+    "id": "20",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Overfitting là hiện tượng gì?",
+      "en": "What is Overfitting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình học quá kỹ dữ liệu huấn luyện (train), dẫn đến sai số train rất thấp nhưng sai số kiểm thử (test) cao.",
+          "en": "The model is over-regulated with training data (test), leading to very low number error but poor test number (test) high."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình quá đơn giản, không học được gì.",
+          "en": "The model is too simple, nothing learned."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình chạy quá nhanh.",
+          "en": "Models run too fast."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình mất kết nối internet.",
+          "en": "The internet's loss model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình ghi nhớ cả chi tiết ngẫu nhiên của tập học nên dự đoán kém trên dữ liệu mới.",
+      "en": "The model remembers both the random details of learning, so it should be less predicted on new data."
+    }
+  },
+  {
+    "id": "21",
+    "page": 28,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"K-Fold Cross-Validation\" giúp ích gì?",
+      "en": "How does \"K-Fold Cross-Validation\" technology help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá mô hình một cách ổn định hơn bằng cách chia dữ liệu thành K phần và xoay vòng làm tập test, giảm rủi ro bias khi chia train-test đơn thuần.",
+          "en": "Đánh giá mô hình một cách ổn định hơn bằng cách chia dữ liệu thành K phần và xoay vòng làm tập test, giảm rủi ro bias khi chia train-test đơn thuần."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa dữ liệu rác.",
+          "en": "Delete waste data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tự động tune tham số.",
+          "en": "Auto tune parameter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi phần dữ liệu lần lượt được dùng để xác thực, giảm phụ thuộc một lần chia.",
+      "en": "Each one of the data turns up is used for verification, which reduces the one-piece dependency."
+    }
+  },
+  {
+    "id": "22",
+    "page": 28,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Vận dụng) Bạn thấy Training Loss giảm liên tục nhưng Validation Loss lại tăng. Đó là dấu hiệu của?",
+      "en": "You see the Training Loss dropping continuously but the Vaivation Loss rises again."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Convergence (Hội tụ).",
+          "en": "Convergence (Conservation)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Underfitting.",
+          "en": "Underfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu chuẩn.",
+          "en": "Standard data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lỗi huấn luyện giảm trong khi lỗi xác thực tăng là dấu hiệu học cả nhiễu.",
+      "en": "The training error decreases while the authentication error increases is a sign of both noise and noise."
+    }
+  },
+  {
+    "id": "23",
+    "page": 28,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Early Stopping thường được dùng để làm gì?",
+      "en": "Early Stopping is often used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ CPU.",
+          "en": "Increase CPU speed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ngừng huấn luyện khi Validation Loss bắt đầu có xu hướng tăng để tránh Overfitting.",
+          "en": "Stop training as Valodation Loss begins to tend to rise to avoid Overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các biến không quan trọng.",
+          "en": "Delete the variables that are not important."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để cho model chạy cho đến khi lỗi = 0.",
+          "en": "Let the model run until error = 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ngừng khi chỉ số xác thực không còn cải thiện giúp tránh huấn luyện quá lâu.",
+      "en": "Stopping when the authentication index no longer improves to avoid training too long."
+    }
+  },
+  {
+    "id": "24",
+    "page": 28,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điều gì xảy ra nếu dùng Cross-validation trên dữ liệu chuỗi thời gian (Time series)?",
+      "en": "What happens if you use Cross-valition on the Time series data (Time series)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bị lỗi nghiêm trọng vì vi phạm giả định dữ liệu độc lập (đánh giá tương lai bằng quá khứ là sai lầm).",
+          "en": "A serious error due to violation of the independent data assumption (the price of the future by the past is wrong)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hoàn toàn bình thường.",
+          "en": "It's perfectly normal."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình sẽ chạy cực nhanh.",
+          "en": "The model will run very fast."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dữ liệu theo thời gian cần giữ thứ tự để thông tin tương lai không lọt vào quá khứ.",
+      "en": "Data in time needs to keep order so future information doesn't get into the past."
+    }
+  },
+  {
+    "id": "25",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Regularization\" (L1/L2) giúp chống Overfitting bằng cách nào?",
+      "en": "\"Regularization\" (L1/L2) How does help fight Overfitting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thêm hình phạt vào hàm loss để ép các trọng số (weights) của mô hình nhỏ lại, giảm sự phức tạp.",
+          "en": "Add the penalty to the loss function to force the weights (weights) of the small model, reducing complexity."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng thêm dữ liệu train.",
+          "en": "Adding data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay đổi số lượng lớp (layers).",
+          "en": "Change class numbers (layers)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa các hàng dữ liệu nhiễu.",
+          "en": "Delete noise data rows."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hạng phạt làm việc dùng hệ số lớn trở nên tốn kém trong hàm mục tiêu.",
+      "en": "The work penalty class used large numbers became expensive in the target function."
+    }
+  },
+  {
+    "id": "26",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chỉ số RMSE (Root Mean Squared Error) có đơn vị là gì?",
+      "en": "RMSE index (Root Mean Squared Error) has what unit?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giống với đơn vị của biến mục tiêu (target).",
+          "en": "Like the unit of the target variable (target)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Là bình phương đơn vị của biến mục tiêu.",
+          "en": "Is the unit squared of target variable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không có đơn vị.",
+          "en": "No units."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Là phần trăm.",
+          "en": "It's a percentage."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lấy căn của sai số bình phương đưa đơn vị về cùng thang với y.",
+      "en": "Take the base of the error squared brings the unit back to the same scale as y."
+    }
+  },
+  {
+    "id": "27",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa Train-Test Split và Cross-validation?",
+      "en": "The main difference between Train-Test Split and Cross-valuation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cross-validation dùng toàn bộ dữ liệu để test, Train-test split thì không.",
+          "en": "Cross-valuation uses all data to test, Tron-test split not."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cross-validation cho cái nhìn toàn diện về độ ổn định của model trên các phần khác nhau của dữ liệu.",
+          "en": "Cross-valuation for the comprehensive view of the model's stability on different parts of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không có sự khác biệt.",
+          "en": "There's no difference."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Train-test split chính xác hơn.",
+          "en": "\"Ten-test split more accurate\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đổi lần lượt các phần xác thực cho phép ước lượng trên nhiều phép chia.",
+      "en": "Switching the authentication sections allows estimates on multiple splits."
+    }
+  },
+  {
+    "id": "28",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Nếu ROC-AUC trên tập Train là 0.99 và trên tập Test là 0.70, mô hình của bạn bị gì?",
+      "en": "(Bob) If ROC-AUC on Train is 0.99 and on the Test episode is 0.70, what's wrong with you?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vừa phải, bình thường.",
+          "en": "Right on, normal."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Overfitting nặng.",
+          "en": "Overfitting heavy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Underfitting.",
+          "en": "Underfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình hoàn hảo.",
+          "en": "Perfect model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AUC train cao nhưng test thấp cho thấy khả năng xếp hạng không tổng quát.",
+      "en": "AUC is tall but low test shows the ability to rank non-regulate."
+    }
+  },
+  {
+    "id": "29",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Hold-out set\" là gì?",
+      "en": "What's \"Held-out set\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập dữ liệu dùng để validation trong quá trình tinh chỉnh (tuning).",
+          "en": "Data album used for valion during refinements (tunning)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tập dữ liệu cuối cùng, hoàn toàn không được đụng tới cho đến khi mô hình đã chốt xong để đánh giá lần cuối.",
+          "en": "The last set of data, absolutely not to touch it until the model is closed for a final evaluation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tập dữ liệu huấn luyện.",
+          "en": "Training Data Album."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tập dữ liệu bị lỗi.",
+          "en": "The file failed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tập giữ riêng dùng để đánh giá độc lập sau khi chọn cấu hình.",
+      "en": "The set of separate items used for an independent rating after the configuration selection."
+    }
+  },
+  {
+    "id": "30",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Trong bài toán dự báo cước thuê bao, bạn dùng MAPE (Mean Absolute Percentage Error). Lỗi khi dự báo MAPE = 100% có ý nghĩa gì?",
+      "en": "(VDC) In the magazine's paper forecast, you use MAPE (Mean Absolute Percentage Error). What does it mean to be wrong to predict MAPE = 100%?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sai lệch trung bình bằng đúng giá trị thực tế.",
+          "en": "The average error is equal to the actual value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình dự báo bằng 0.",
+          "en": "The predictive model is equal to 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lỗi gấp đôi thực tế.",
+          "en": "Double reality error."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lỗi cực nhỏ.",
+          "en": "It's a very small error."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MAPE bằng 100% nghĩa là trung bình trị tuyệt đối của sai số tương đối bằng 1.",
+      "en": "MAPE is 100% meaning the absolute value of the error is equal to 1."
+    }
+  },
+  {
+    "id": "31",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Grid Search giúp gì cho việc đánh giá mô hình?",
+      "en": "What does Grid Search do for model assessment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra bộ tham số (hyperparameters) tối ưu nhất thông qua việc thử nghiệm hàng loạt kết hợp.",
+          "en": "Finding the parameter set (hyperparameters) best through mass testing incorporates."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa dữ liệu lỗi.",
+          "en": "Delete error data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ xử lý.",
+          "en": "Increase processing speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tự động vẽ đồ thị.",
+          "en": "Automatic graph."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Grid Search đánh giá các tổ hợp trong lưới bằng cùng một tiêu chí.",
+      "en": "Grid Search assesses the combinations in the net using the same criteria."
+    }
+  },
+  {
+    "id": "32",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Search khác gì với Grid Search?",
+      "en": "What's different about Grid Search?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Grid Search duyệt mọi trường hợp, Random Search chọn ngẫu nhiên, thường nhanh và hiệu quả hơn trong không gian tham số lớn.",
+          "en": "Grid Search reviews all cases, Random Selector, often faster and more efficient in large parameter space."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Random Search duyệt mọi trường hợp.",
+          "en": "Mohamm Search reviews every case."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Grid Search chạy nhanh hơn.",
+          "en": "Grid Search runs faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không khác gì nhau.",
+          "en": "It's no different."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Random Search chỉ lấy mẫu một số cấu hình trong không gian tìm kiếm.",
+      "en": "Mohamm Search just sampled some configurations in search space."
+    }
+  },
+  {
+    "id": "33",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Leave-One-Out Cross-Validation\" (LOOCV) là gì?",
+      "en": "\"Levene-One-Out Cross-Validation\" (LOOCV) What is it?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia dữ liệu thành 2 phần.",
+          "en": "Split the data into two parts."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mỗi lần train dùng n-1 mẫu, chỉ để lại 1 mẫu để test, lặp lại n lần. Rất chính xác nhưng tốn tài nguyên.",
+          "en": "Every time the male uses n-1 samples, he leaves only 1 sample to test, repeats n times. very accurate but costs resources."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Train trên toàn bộ dữ liệu.",
+          "en": "All over the data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng để test.",
+          "en": "It's not for testing."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Có n lượt, mỗi lượt đúng một quan sát được giữ lại để kiểm tra.",
+      "en": "There are n-rounds, each of which is exactly one observation held for inspection."
+    }
+  },
+  {
+    "id": "34",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao sau khi tuning tham số bằng Cross-validation, ta vẫn cần một tập Test riêng biệt?",
+      "en": "Why do we still need a separate Test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nếu không, kết quả đánh giá sẽ bị \"dính\" (data leakage) do thông tin từ validation đã được dùng để chọn tham số tốt nhất.",
+          "en": "Because if not, the rating results will be \"data leakage\" due to information from the vadidation which has been used to select the best parameter."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để làm đẹp báo cáo.",
+          "en": "For beauty report."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì quy định bắt buộc.",
+          "en": "Because of the regulations."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần thiết.",
+          "en": "Not necessary."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dùng cùng dữ liệu để chọn và báo cáo cấu hình tốt nhất làm kết quả lạc quan.",
+      "en": "Use the same data to select and the best configuration report for positive results."
+    }
+  },
+  {
+    "id": "35",
+    "page": 31,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Bias-Variance Tradeoff\" là gì?",
+      "en": "What's \"Bias-Variance Tradeoff\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự cân bằng giữa sai lệch mô hình (Bias) và độ nhạy của mô hình với dữ liệu train (Variance).",
+          "en": "The balance between the model error (Bias) and the model's sensitivity to the din data (Variance)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cân bằng giữa tiền lương và khối lượng công việc.",
+          "en": "Balance between wages and the amount of work."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cân bằng giữa RAM và CPU.",
+          "en": "Balance between RAM and CPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cân bằng giữa train và test.",
+          "en": "Balance between the mann and test."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình linh hoạt thường giảm sai lệch hệ thống nhưng nhạy hơn với mẫu học.",
+      "en": "The flexible model often reduces the system's deviation but is more sensitive to the sample."
+    }
+  },
+  {
+    "id": "36",
+    "page": 31,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để giảm Variance (giảm overfitting), ta thường làm gì?",
+      "en": "To reduce Variance (President overfiting), what do we usually do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp mô hình.",
+          "en": "Increase model complexity."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Regularization, dùng ít đặc trưng hơn hoặc tăng dữ liệu.",
+          "en": "Regirization, use less features or increase data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm dữ liệu.",
+          "en": "Less data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng thời gian train.",
+          "en": "More time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm độ phức tạp giúp mô hình ít thay đổi khi thay tập huấn luyện.",
+      "en": "Reduced complexity helps the model to make little changes when changing the training."
+    }
+  },
+  {
+    "id": "37",
+    "page": 31,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Một mô hình có độ chính xác 100% trên tập Training thì chắc chắn là tốt?",
+      "en": "(Bob) A 100% accuracy model on the Training episode is definitely good?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chắc chắn tốt.",
+          "en": "Certainly good."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Rất nghi ngờ là bị Overfitting (Data Leakage).",
+          "en": "Very suspicious of Overfitting (Data Leakage)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốt nhất trong các mô hình.",
+          "en": "Best in models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phải xem trên tập Train mới biết.",
+          "en": "It's on the episode that we know about."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ chính xác tuyệt đối trên tập học cần được đối chiếu với dữ liệu độc lập.",
+      "en": "Absolute accuracy on learning needs to be compared to independent data."
+    }
+  },
+  {
+    "id": "38",
+    "page": 31,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Mean Bias Error\" (MBE) là gì?",
+      "en": "What is \"Mean Bis Error\" (MBE)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sai số trung bình có hướng, cho biết mô hình thường xuyên dự báo cao hơn hay thấp hơn giá trị thực.",
+          "en": "The average error is directional, stating that the model regularly predicts higher or lower than the actual value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trung bình bình phương lỗi.",
+          "en": "Average error squared."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không tồn tại.",
+          "en": "Doesn't exist."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MBE giữ dấu của phần dư nên cho biết xu hướng dự đoán cao hoặc thấp.",
+      "en": "MBE retains the sign of the surplus, which indicates whether the trend is high or low."
+    }
+  },
+  {
+    "id": "39",
+    "page": 32,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao dùng Cross-validation khi dữ liệu ít là cực kỳ quan trọng?",
+      "en": "Why use Cross-valition when the data is less important?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp tận dụng tối đa dữ liệu để cả train và test đều đại diện tốt cho tổng thể.",
+          "en": "Helps to make the most of the data so that both male and testes represent the overall good."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng độ phân giải dữ liệu.",
+          "en": "Increase data resolution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không quan trọng.",
+          "en": "It doesn't matter."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để cho có lệ.",
+          "en": "For the sake of the rules."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Luân phiên phần xác thực tận dụng được nhiều dữ liệu học trong mỗi lần huấn luyện.",
+      "en": "The authentic version makes good use of a lot of data learned in each training session."
+    }
+  },
+  {
+    "id": "40",
+    "page": 32,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) Chỉ số quan trọng nhất khi đánh giá mô hình là gì?",
+      "en": "What's the most important index when you judge models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tùy thuộc vào business mục tiêu (ví dụ: cần Recall cao cho bài toán phát hiện gian lận cước Viettel).",
+          "en": "Depending on the target business (e.g.: high Recall needed for the Vittel card detection problem)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Luôn luôn là Accuracy.",
+          "en": "Always Accury."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn luôn là AUC.",
+          "en": "Always the AUC."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không chỉ số nào quan trọng.",
+          "en": "It's not an important index."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chi phí thực tế của từng loại sai lầm quyết định chỉ số cần ưu tiên.",
+      "en": "The actual cost of each kind of error determines the number of priorities."
+    }
+  }
+]

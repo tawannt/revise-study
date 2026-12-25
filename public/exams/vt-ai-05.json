@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron sâu (Deep Neural Network) khác gì so với mạng nơ-ron truyền thống?",
+      "en": "What's the difference between deep neurons (Deep Neural Network) and traditional neurons?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ có một lớp ẩn.",
+          "en": "There's only one hidden layer."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ít nơ-ron hơn.",
+          "en": "Less neurons."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có nhiều lớp ẩn hơn.",
+          "en": "There are more hidden layers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần hàm kích hoạt.",
+          "en": "Don't need the trigger jaws."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mạng nơ-ron sâu khác mạng nơ-ron truyền thống ở việc có nhiều lớp ẩn hơn. Điều này cho phép nó học các biểu diễn dữ liệu phức tạp hơn.",
+      "en": "The deep neurons network differs from the traditional neural network in having more hidden layers. This allows it to learn more complex data performances."
+    }
+  },
+  {
+    "id": "2",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt (Activation Function) có vai trò gì trong mạng nơ-ron?",
+      "en": "What role does the active function (Activalation Function) play in the neuronal network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính toán lỗi của mô hình.",
+          "en": "Computing the model's error."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giới thiệu phi tuyến tính vào mô hình.",
+          "en": "Unlinear Introduction to Model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biến đổi đầu vào thành dạng tuyến tính.",
+          "en": "Convert input to linear form."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm kích hoạt giúp mô hình học các mối quan hệ phi tuyến tính trong dữ liệu, một yếu tố quan trọng giúp mạng nơ-ron giải quyết các bài toán phức tạp.",
+      "en": "The trigger function helps model non-linear relationships in data, an important factor that helps the neural network solve complex problems."
+    }
+  },
+  {
+    "id": "3",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mạng nơ-ron, Batch Normalization được sử dụng để làm gì?",
+      "en": "In the neural network, Batch Normalization is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa đầu vào của mỗi lớp, giúp tăng tốc độ huấn luyện và ổn định mô hình.",
+          "en": "Normalizing the input of each layer, helps speed up training and stabilize models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ngăn chặn hiện tượng exploding gradient.",
+          "en": "Stops exploding Krest."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm overfitting.",
+          "en": "Reduced overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Batch Normalization chuẩn hóa đầu vào của mỗi lớp, giúp tăng tốc độ và ổn định quá trình huấn luyện bằng cách giảm sự thay đổi lớn trong phân phối dữ liệu đầu vào.",
+      "en": "Batch Normalization standardized input of each layer, which helps speed up and stabilize the training process by reducing major changes in input data distribution."
+    }
+  },
+  {
+    "id": "4",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Dropout trong mạng nơ-ron có vai trò gì?",
+      "en": "What's the role of the Dropout in the neural network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ngăn chặn overfitting bằng cách ngẫu nhiên \"tắt\" một số nơ-ron trong quá trình huấn luyện.",
+          "en": "Stop overfiting by randomly \"off\" some neurons during training."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng lớp.",
+          "en": "Reduced class numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa đầu vào.",
+          "en": "Standard input."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp Dropout hoạt động như một hình thức chính quy hóa (regularization), ngăn chặn overfitting bằng cách ngẫu nhiên \"tắt\" một số nơ-ron trong quá trình huấn luyện.",
+      "en": "The Dropout class acts as a formalized form (regularization), preventing overfitting by chance \"off\" some neurons during training."
+    }
+  },
+  {
+    "id": "5",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của hàm mất mát (Loss Function) là gì?",
+      "en": "What is the purpose of loss function (Loss Function)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường sự khác biệt giữa giá trị dự đoán và giá trị thực tế.",
+          "en": "Measuring the difference between predictive value and actual value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biểu diễn trọng số của mạng.",
+          "en": "Performing the weight of the network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác định số lượng tham số.",
+          "en": "Set the number of parameters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát đo lường mức độ sai khác giữa dự đoán của mô hình và giá trị thực tế, là tín hiệu cho thuật toán tối ưu hóa biết cần phải điều chỉnh như thế nào.",
+      "en": "The loss function measures another degree of error between the prediction of the model and the actual value, which is a signal to optimization algorithm knowing how to adjust."
+    }
+  },
+  {
+    "id": "6",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp tích chập (Convolutional Layer) trong CNN có vai trò chính là gì?",
+      "en": "What's the main role in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Áp dụng một bộ lọc để trích xuất đặc trưng cục bộ từ dữ liệu (ví dụ: cạnh, góc).",
+          "en": "Apply a filter to extract local specifications from data (e.g.: edge, corner)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm chiều dữ liệu đầu vào.",
+          "en": "Reduce input data length."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kết nối đầy đủ tất cả các nơ-ron với nhau.",
+          "en": "Connect all neurons to each other."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biến đổi dữ liệu thành dạng 1 chiều.",
+          "en": "Convert the data into one-dimensional."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp tích chập sử dụng một bộ lọc (kernel) để trượt qua dữ liệu, từ đó trích xuất các đặc trưng cục bộ như cạnh, góc, kết cấu.",
+      "en": "The treble layer uses a filter (kernel) to slide through data, from which extracts local features such as edges, angles, textures."
+    }
+  },
+  {
+    "id": "7",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Pooling trong CNN được sử dụng để làm gì?",
+      "en": "What's the Pooling Class in CNN used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước đặc trưng.",
+          "en": "Increase specification size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm kích thước đặc trưng và số lượng tham số.",
+          "en": "Reduced specification size and parameter number."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giới thiệu phi tuyến tính.",
+          "en": "Non-linear introduction."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ phân giải của ảnh.",
+          "en": "Increase image resolution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp Pooling giảm kích thước của bản đồ đặc trưng, từ đó giảm số lượng tham số và tính toán, giúp mô hình trở nên bất biến với sự dịch chuyển nhỏ của đặc trưng.",
+      "en": "The Pooling Class reduces the size of the specification map, from which it reduces the number of parameters and calculations, helping the model to become immutable with the small shift of the specification."
+    }
+  },
+  {
+    "id": "8",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt ReLU được sử dụng phổ biến trong CNN vì lý do nào?",
+      "en": "What was the reason why ReLU was widely used in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó phức tạp hơn Sigmoid.",
+          "en": "It's more complicated than Sigmoid."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó giải quyết một phần vấn đề vanishing gradient và tính toán nhanh.",
+          "en": "It solves part of the problem Lymsbury Schott and fast-calculation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó có miền giá trị từ 0 đến 1.",
+          "en": "It has a value domain from 0 to 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó luôn trả về giá trị dương.",
+          "en": "It always returns positive values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ReLU đơn giản và hiệu quả, giúp giải quyết một phần vấn đề vanishing gradient phổ biến trong các mạng sâu.",
+      "en": "ReLU is simple and effective, which helps solve a partial part of the kryptonite problem common in deep networks."
+    }
+  },
+  {
+    "id": "9",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron tích chập (CNN) được thiết kế đặc biệt để xử lý loại dữ liệu nào?",
+      "en": "What type of data is the missing neural network (CNN) specially designed to process?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu văn bản.",
+          "en": "Text Data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu âm thanh.",
+          "en": "Audio Data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu dạng bảng.",
+          "en": "Table-type data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu có cấu trúc lưới như hình ảnh.",
+          "en": "Data has a grid structure like the image."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CNN được thiết kế đặc biệt để xử lý dữ liệu có cấu trúc lưới như hình ảnh, vì nó tận dụng được các mối quan hệ không gian cục bộ.",
+      "en": "CNN was specifically designed to process net-like data, as it took advantage of local space relations."
+    }
+  },
+  {
+    "id": "10",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao CNN lại hiệu quả trong việc xử lý hình ảnh?",
+      "en": "Why is CNN effective in visual processing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó có khả năng chia sẻ trọng số và bất biến dịch chuyển.",
+          "en": "It has the ability to share weights and non-transition."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó không có lớp ẩn.",
+          "en": "It has no hidden layers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó yêu cầu ít dữ liệu hơn các mô hình khác.",
+          "en": "It requires less data than other models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó sử dụng các thuật toán hồi quy.",
+          "en": "It uses regression algorithms."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khả năng chia sẻ trọng số và bất biến dịch chuyển của CNN làm cho nó rất hiệu quả trong việc nhận dạng các đặc trưng bất kể vị trí của chúng trong ảnh.",
+      "en": "CNN's ability to share the weight and non-translative variations makes it very effective in identifying the features regardless of where they are in the image."
+    }
+  },
+  {
+    "id": "11",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron hồi quy (RNN) được thiết kế để xử lý loại dữ liệu nào?",
+      "en": "What kind of data is the remedial neural network (RNN) designed to process?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu ảnh.",
+          "en": "Photo Data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu chuỗi (như văn bản, chuỗi thời gian).",
+          "en": "String Data (such as text, time series)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu dạng bảng.",
+          "en": "Table-type data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu âm thanh.",
+          "en": "Audio Data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "RNN có một \"vòng lặp\" cho phép nó xử lý dữ liệu chuỗi (ví dụ: văn bản, chuỗi thời gian) bằng cách sử dụng thông tin từ các bước trước đó.",
+      "en": "RNN has a \"repeat\" that allows it to process sequence data (e.g.: text, timeline) using information from previous steps."
+    }
+  },
+  {
+    "id": "12",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề chính mà RNN truyền thống phải đối mặt khi xử lý chuỗi dài là gì?",
+      "en": "What is the main problem that traditional RNN faced when handling long sequences?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Exploding gradient và vanishing gradient.",
+          "en": "Exploding Köt and Lyshing Schott."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dễ tính toán.",
+          "en": "Easy to calculate."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thiếu dữ liệu. thống?",
+          "en": "Missing data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vấn đề vanishing/exploding gradient khiến RNN gặp khó khăn khi học các phụ thuộc dài hạn trong chuỗi dữ liệu.",
+      "en": "The Lympleshing/exploding Könt problem makes RNN difficult to learn long-term dependencies in the data chain."
+    }
+  },
+  {
+    "id": "13",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng LSTM (Long Short-Term Memory) giải quyết vấn đề nào của RNN truyền",
+      "en": "LSTM Network (Long Short-Term out) solves any of RNNA's problems"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vanishing gradient.",
+          "en": "Vanishing gradient."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Underfitting.",
+          "en": "Underfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu.",
+          "en": "Reduce data size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LSTM, với cấu trúc cổng đặc biệt, được thiết kế để giải quyết vấn đề vanishing gradient và có thể học các phụ thuộc dài hạn hiệu quả.",
+      "en": "LSTM, with special gate structure, was designed to solve the Lyskwyn Schott problem and can learn long-term dependencies effectively."
+    }
+  },
+  {
+    "id": "14",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thành phần cốt lõi của LSTM để duy trì \"bộ nhớ\" dài hạn là gì?",
+      "en": "What is the core component of LSTM to maintain long term memory?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cổng quên (Forget Gate).",
+          "en": "The Lost Gate (Forget Gate)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cổng đầu vào (Input Gate).",
+          "en": "Access port (Input Gate)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cổng đầu ra (Output Gate).",
+          "en": "Gateway Out (Output Gate)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các cổng trên.",
+          "en": "All upper gates."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các cổng quên, đầu vào và đầu ra trong LSTM hoạt động cùng nhau để kiểm soát luồng thông tin, giúp mạng lưu trữ và truy xuất thông tin trong một thời gian dài.",
+      "en": "The forgotten ports, inputs and outputs in LSTM work together to control the information stream, helping the network store and access information for a long time."
+    }
+  },
+  {
+    "id": "15",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt nào được sử dụng phổ biến trong các cổng của LSTM?",
+      "en": "What active function is commonly used in LSTM gates?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "ReLU.",
+          "en": "ReLU."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sigmoid.",
+          "en": "Sigmoid."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Softmax.",
+          "en": "Softmax."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tanh.",
+          "en": "Tanh."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm sigmoid thường được sử dụng trong các cổng của LSTM để tạo ra các giá trị trong khoảng [0, 1], hoạt động như một công tắc.",
+      "en": "The sigmoid function is often used in the gates of LSTM to create values in between [0, 1], acting as a switch."
+    }
+  },
+  {
+    "id": "16",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thị giác máy tính là lĩnh vực giải quyết các bài toán nào?",
+      "en": "What areas of problem solving are computer vision?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân tích hình ảnh và video.",
+          "en": "Image analysis and video."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán chuỗi thời gian.",
+          "en": "The time series predicts."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thị giác máy tính là lĩnh vực giải quyết các bài toán liên quan đến việc máy tính \"hiểu\" và phân tích hình ảnh, video.",
+      "en": "Computer vision is the field of problem solving related to computer \"community\" and visual analysis, video."
+    }
+  },
+  {
+    "id": "17",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân loại ảnh (Image Classification) là bài toán gì?",
+      "en": "What's the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra vị trí của một vật thể trong ảnh.",
+          "en": "Find the location of an object in the image."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gán một nhãn duy nhất cho toàn bộ bức ảnh.",
+          "en": "Assign a single label to the whole picture."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân đoạn các vật thể trong ảnh.",
+          "en": "Texting objects in the image."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhận dạng nhiều vật thể trong một ảnh.",
+          "en": "Identification of multiple objects in one image."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân loại ảnh là bài toán gán một nhãn duy nhất cho toàn bộ bức ảnh (ví dụ: \"chó\" hoặc \"mèo\").",
+      "en": "Image classification is the math that attaches a single label to the entire image (e.g.: \"dog\" or \"Lock\")."
+    }
+  },
+  {
+    "id": "18",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán Phát hiện đối tượng (Object Detection) khác gì so với phân loại ảnh?",
+      "en": "What is the difference between the subject detection problem (Odgtera Detection) and the photo category?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phát hiện đối tượng chỉ gán nhãn cho ảnh.",
+          "en": "The object detected only labelled for the image."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phát hiện đối tượng không gán nhãn cho ảnh.",
+          "en": "Found objects not labelled for images."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phát hiện đối tượng không chỉ gán nhãn mà còn tìm vị trí của các vật thể trong ảnh bằng hộp bao (bounding box).",
+          "en": "Detection object not only labelled but also sought the location of objects in the image using a sacked box (bound box)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phát hiện đối tượng chỉ dùng cho một vật thể duy nhất.",
+          "en": "The discovery of the object is used for only one object."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phát hiện đối tượng phức tạp hơn phân loại ảnh, nó không chỉ gán nhãn mà còn xác định vị trí của từng vật thể bằng các hộp bao (bounding boxes).",
+      "en": "Discovering the object is more complex than the classification of images, it not only labeles but also locates each object with the sacked boxes (bounding broo.)."
+    }
+  },
+  {
+    "id": "19",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình Yolo (You Only Look Once) nổi tiếng với ứng dụng nào?",
+      "en": "The Yolo Model (You Only Look Once) is known for what application?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhận dạng khuôn mặt.",
+          "en": "Face recognition."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phát hiện đối tượng theo thời gian thực.",
+          "en": "Objects detected in real time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân đoạn ngữ nghĩa.",
+          "en": "The linguistic segments."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "YOLO nổi tiếng với tốc độ xử lý nhanh, cho phép phát hiện đối tượng theo thời gian thực.",
+      "en": "YMCA is known for his speed of processing, allowing for real-time detection."
+    }
+  },
+  {
+    "id": "20",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân đoạn ngữ nghĩa (Semantic Segmentation) là bài toán gì?",
+      "en": "What is semantic segmentation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gán một nhãn duy nhất cho toàn bộ ảnh.",
+          "en": "Assign a single label to the entire image."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gán một nhãn cho từng pixel trong ảnh.",
+          "en": "Assign one label to each of the photos."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm vị trí của vật thể bằng hộp bao.",
+          "en": "Find the object's location in a sack box."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gán nhiều nhãn cho một vật thể.",
+          "en": "Loads of labels to an object."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân đoạn ngữ nghĩa là bài toán gán một nhãn cho từng pixel trong ảnh, từ đó tạo ra một mặt nạ phân đoạn chi tiết.",
+      "en": "The linguistic segment means that the math attaches one label to each oval in the image, from which comes a detailed segment mask."
+    }
+  },
+  {
+    "id": "21",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GAN (Generative Adversarial Network) bao gồm hai thành phần chính nào?",
+      "en": "GAN (Generative Adversarial Network) includes what two main components?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Generator và Classifier.",
+          "en": "Generator and Classifier."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder và Decoder.",
+          "en": "Brewer and Decoder."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Generator và Discriminator.",
+          "en": "Generator and Discriminator."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích chập và gộp.",
+          "en": "A short and a round."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GAN bao gồm một mạng tạo sinh (Generator) để tạo ra dữ liệu giả và một mạng phân biệt (Discriminator) để phân biệt dữ liệu thật và giả.",
+      "en": "GAN consists of a life-form (Generator) to create fake data and a separate network (Discriminator) to distinguish real and fake data."
+    }
+  },
+  {
+    "id": "22",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của mạng tạo sinh (Generator) trong GAN là gì?",
+      "en": "What is the purpose of the life net (Geneator) in GAN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra dữ liệu mới giống với dữ liệu huấn luyện.",
+          "en": "Create new data similar to training data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân biệt dữ liệu thật và giả.",
+          "en": "The real and fake data distinction."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nén dữ liệu.",
+          "en": "Data data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Generator cố gắng tạo ra dữ liệu giả đủ thuyết phục để đánh lừa Discriminator.",
+      "en": "Generator tries to create the hypothesis data convincing enough to fool Discriminator."
+    }
+  },
+  {
+    "id": "23",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của mạng phân biệt (Discriminator) trong GAN là gì?",
+      "en": "What is the purpose of the separate network (Discriminator) in GAN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tạo ra dữ liệu giả.",
+          "en": "Create fake data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân biệt dữ liệu thật và dữ liệu giả do Generator tạo ra.",
+          "en": "Separation of real data and fake data created by Generator."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén dữ liệu.",
+          "en": "Data data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Discriminator cố gắng phân biệt dữ liệu thật với dữ liệu giả do Generator tạo ra.",
+      "en": "Discriminator tries to distinguish real data from fake data created by Generator."
+    }
+  },
+  {
+    "id": "24",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Autoencoder là một loại mạng nơ-ron được sử dụng chủ yếu cho mục đích nào?",
+      "en": "Autoencoder is a type of neurons network used primarily for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén dữ liệu và giảm chiều.",
+          "en": "Packing data and reducing dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Autoencoder được sử dụng để nén dữ liệu (Encoder) và sau đó tái tạo lại dữ liệu đó (Decoder).",
+      "en": "Autoencoder is used to compress data (Encoder) and then recreate that data (Decoder)."
+    }
+  },
+  {
+    "id": "25",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một Autoencoder bao gồm hai phần chính là gì?",
+      "en": "What is a Autoencoder consisting of two main sections?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Generator và Discriminator.",
+          "en": "Generator and Discriminator."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder và Decoder.",
+          "en": "Brewer and Decoder."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Input và Output.",
+          "en": "Input and Output."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích chập và gộp.",
+          "en": "A short and a round."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một Autoencoder bao gồm hai phần chính: Encoder (mã hóa) và Decoder (giải mã).",
+      "en": "An Autoencoder consists of two main sections: Brewer (divide) and Decoder (distribution)."
+    }
+  },
+  {
+    "id": "26",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Transfer Learning là kỹ thuật gì?",
+      "en": "What's the technique?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện một mô hình từ đầu với dữ liệu mới.",
+          "en": "Training a model from the top with new data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng một mô hình đã được huấn luyện trước trên một tập dữ liệu lớn để giải quyết một bài toán tương tự khác.",
+          "en": "Using a pretrained model on a large data set to solve another similar problem."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch một ngôn ngữ sang ngôn ngữ khác.",
+          "en": "Translate one language into another."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Transfer Learning (học chuyển giao) là kỹ thuật sử dụng kiến thức từ một mô hình đã được huấn luyện cho một bài toán khác.",
+      "en": "Tronno Learning is the technique of using knowledge from a model that has been trained for another problem."
+    }
+  },
+  {
+    "id": "27",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lợi ích chính của Transfer Learning là gì?",
+      "en": "What is the main benefit of Tronn Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm thời gian và chi phí huấn luyện.",
+          "en": "Less time and training costs."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không cần dữ liệu mới.",
+          "en": "Model doesn't need new data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn cho độ chính xác cao hơn.",
+          "en": "Always for higher accuracy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần tính toán đạo hàm.",
+          "en": "There's no need to compute the derivative."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lợi ích chính của Transfer Learning là giảm đáng kể thời gian và chi phí huấn luyện.",
+      "en": "The main benefit of the Tronn Learning was to significantly reduce time and training costs."
+    }
+  },
+  {
+    "id": "28",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề Vanishing Gradient trong mạng nơ-ron sâu xảy ra khi nào?",
+      "en": "When did the issue of Vanishing Squire in the deep neural network occur?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát trở nên rất lớn.",
+          "en": "The slope of the loss function becomes very large."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát tiến về 0, làm cho việc cập nhật trọng số không hiệu quả.",
+          "en": "The slope of the loss function progresses towards 0, making the weight update ineffective."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các trọng số của mô hình tăng lên rất nhanh.",
+          "en": "The scale of the model rose very rapidly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình không thể hội tụ.",
+          "en": "Models cannot converge."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vanishing Gradient là hiện tượng đạo hàm của hàm mất mát trở nên rất nhỏ khi lan truyền ngược, làm cho việc cập nhật trọng số không hiệu quả.",
+      "en": "Vanishing Sport is the derivative phenomenon of the loss function becoming very small as it spreads backwards, making the weight update ineffective."
+    }
+  },
+  {
+    "id": "29",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề Exploding Gradient trong mạng nơ-ron sâu xảy ra khi nào?",
+      "en": "When did the Exploding Sander issue in the deep neural network occur?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát trở nên rất lớn.",
+          "en": "The slope of the loss function becomes very large."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ dốc của hàm mất mát tiến về 0.",
+          "en": "The slope of the loss function progresses to 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các trọng số của mô hình tiến về 0.",
+          "en": "The weight of the model approaches zero."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình không thể hội tụ.",
+          "en": "Models cannot converge."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Exploding Gradient là hiện tượng đạo hàm của hàm mất mát trở nên rất lớn, dẫn đến việc cập nhật trọng số không ổn định.",
+      "en": "Exploding slide is a derivative of the loss function becoming very large, resulting in an unstable number update."
+    }
+  },
+  {
+    "id": "30",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào giúp giải quyết một phần vấn đề Exploding Gradient?",
+      "en": "What technique helps solve part of the Exploding Sander problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Batch Normalization.",
+          "en": "Batch Normalization."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "ReLU.",
+          "en": "ReLU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gradient Clipping.",
+          "en": "Gradient Clipping."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dropout.",
+          "en": "Dropout."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Clipping là kỹ thuật giới hạn giá trị của gradient, giúp giải quyết vấn đề Exploding Gradient.",
+      "en": "Sport Clipping is the technique of limiting the value of Krist, which helps solve ExplodingSt problem."
+    }
+  },
+  {
+    "id": "31",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đơn vị hồi quy tích chập (Convolutional RNN) là sự kết hợp của kiến trúc nào?",
+      "en": "What is the combination of the short-lived recursive unit (Convoluntary RNN)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CNN và RNN.",
+          "en": "CNN and RNN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "CNN và GAN.",
+          "en": "CNN and GAN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "RNN và LSTM.",
+          "en": "RNN and LSTM."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "CNN và Autoencoder.",
+          "en": "CNN and Autoencoder."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Convolutional RNN là sự kết hợp của CNN (để trích xuất đặc trưng không gian) và RNN (để xử lý dữ liệu chuỗi).",
+      "en": "Convolution RNN is a combination of CNN (to extract space specifications) and RNN (to process sequence data)."
+    }
+  },
+  {
+    "id": "32",
+    "page": 53,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong CNN, tham số \"stride\" có ý nghĩa gì?",
+      "en": "In CNN, what does the \"stride\" parameter mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kích thước của bộ lọc.",
+          "en": "The size of the filter."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng bộ lọc.",
+          "en": "Number of filters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bước nhảy của bộ lọc khi trượt trên ma trận đầu vào.",
+          "en": "The step of the filter on slide on the input matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lớp của mạng.",
+          "en": "The number of classes of the network."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Stride là bước nhảy của bộ lọc khi nó trượt qua ma trận đầu vào.",
+      "en": "Stride is the leap of the filter when it slips through the input matrix."
+    }
+  },
+  {
+    "id": "33",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Attention Mechanism được phát triển để giải quyết vấn đề nào trong các mô hình chuỗi?",
+      "en": "What problem is developed to solve in sequence models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vanishing gradient.",
+          "en": "Vanishing gradient."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm thời gian huấn luyện.",
+          "en": "Less training time."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mất thông tin quan trọng ở các phần đầu của chuỗi dài.",
+          "en": "Loss of important information in the early sections of the long series."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số lượng tham số.",
+          "en": "Increase number of parameters."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Attention Mechanism được phát triển để giúp mô hình tập trung vào các phần quan trọng của chuỗi dài, giải quyết vấn đề mất thông tin.",
+      "en": "Atition McKeanism is developed to help the model focus on key parts of the long series, solving information loss problems."
+    }
+  },
+  {
+    "id": "34",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc Transformer được sử dụng chủ yếu cho lĩnh vực nào?",
+      "en": "In what areas is the Transformer architecture used primarily?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thị giác máy tính.",
+          "en": "Computer vision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên (NLP).",
+          "en": "Processing Natural Language (NLP)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu dạng bảng.",
+          "en": "Table-type data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuỗi thời gian.",
+          "en": "Time series."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiến trúc Transformer, với cơ chế tự chú ý (self-attention), đã tạo ra một cuộc cách mạng trong lĩnh vực xử lý ngôn ngữ tự nhiên.",
+      "en": "Transformer architecture, with self-interest mechanisms (self-attation), created a revolution in the field of natural language processing."
+    }
+  },
+  {
+    "id": "35",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron đồ thị (Graph Neural Network - GNN) được thiết kế để xử lý loại dữ liệu nào?",
+      "en": "What kind of data is it designed to handle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu ảnh.",
+          "en": "Photo Data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu văn bản.",
+          "en": "Text Data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu có cấu trúc đồ thị (ví dụ: mạng xã hội, phân tử).",
+          "en": "Data has graphal structure (e.g.: social networks, molecules)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu chuỗi thời gian.",
+          "en": "Time series data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GNN được thiết kế để xử lý dữ liệu có cấu trúc đồ thị, nơi các điểm (nodes) được kết nối với nhau.",
+      "en": "GNN was designed to process data that has graphal structures, where the points (nodes) are connected."
+    }
+  },
+  {
+    "id": "36",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Flatten trong CNN có vai trò gì?",
+      "en": "What's the role of Flatten in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biến đổi dữ liệu thành dạng một chiều.",
+          "en": "Convert the data into one-sided."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ tính toán.",
+          "en": "Acceleration speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số lượng đặc trưng.",
+          "en": "Increase the number of features."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp Flatten biến đổi ma trận đặc trưng 2D/3D thành một vector 1D để có thể đưa vào các lớp kết nối đầy đủ (Fully Connected Layers).",
+      "en": "Flatten class transforms the 2D/3D specification matrix into a 1D vector so that it can be inserted into full-held connections classes (Fully Connected Layers)."
+    }
+  },
+  {
+    "id": "37",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát Log Loss (Binary Cross-Entropy) thường được sử dụng cho bài toán nào?",
+      "en": "Loss function Log Loss (Binary Cross-Entropy) is often used for what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại nhị phân.",
+          "en": "The binary classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Binary Cross-Entropy là hàm mất mát tiêu chuẩn cho bài toán phân loại nhị phân, ví dụ: spam/không spam.",
+      "en": "Binary Cross-Entropy is a standard loss function for binary classification problem, for example: PAS/No GE."
+    }
+  },
+  {
+    "id": "38",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm Softmax thường được sử dụng ở lớp đầu ra của mô hình phân loại đa lớp để làm gì?",
+      "en": "The Softmax function is often used in the output layer of multi-class classification model for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trả về một giá trị duy nhất.",
+          "en": "Return to a single value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi đầu ra thành xác suất cho mỗi lớp, với tổng xác suất bằng 1.",
+          "en": "Transforming the output into probability for each layer, with a total probability equal to 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa mô hình.",
+          "en": "Exclusive models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax biến đổi vector đầu ra thành một vector xác suất, giúp dễ dàng diễn giải kết quả.",
+      "en": "Softmax transforms the output vector into a probability vector, making it easy to interpret results."
+    }
+  },
+  {
+    "id": "39",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật k-fold cross-validation có thể được áp dụng trong Deep Learning để làm gì?",
+      "en": "The k-fold cross-valition could be applied in Deep Learning for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá mô hình một cách khách quan trên dữ liệu mới.",
+          "en": "A objective review of the model on new data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm overfitting.",
+          "en": "Reduced overfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ các giá trị nhiễu.",
+          "en": "Remove noise values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-fold cross-validation giúp đánh giá mô hình một cách khách quan hơn bằng cách lặp lại quá trình huấn luyện và kiểm tra trên các tập dữ liệu khác nhau.",
+      "en": "K-fold cross-valition helps assess models more objectively by repeating training and testing on different data sets."
+    }
+  },
+  {
+    "id": "40",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa (Optimization) trong Deep Learning là gì?",
+      "en": "What is optimum (Octimization) in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá trình tính toán hàm mất mát.",
+          "en": "Loss function calculation process."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá trình tìm ra các tham số (trọng số và bias) tối ưu để mô hình có lỗi thấp nhất.",
+          "en": "The process of finding parameters (gravities and beers) optimum to model having the lowest error."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quá trình tiền xử lý dữ liệu.",
+          "en": "The preprocessing process."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quá trình đánh giá mô hình.",
+          "en": "Model assessment process."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tối ưu hóa là quá trình tìm ra các tham số (trọng số và bias) tốt nhất để mô hình đạt hiệu suất cao nhất.",
+      "en": "Exclusive is the process of finding the parameters (regulations and beer) best to the model that achieves the highest performance."
+    }
+  },
+  {
+    "id": "41",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây thường được sử dụng cho bài toán tạo ra văn bản (text generation)?",
+      "en": "What following model is often used for the problem of generating text (text genration)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CNN.",
+          "en": "CNN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "RNN (hoặc các biến thể như LSTM, GRU).",
+          "en": "RNN (or variants such as LSTM, GRU)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "RNN (và các biến thể như LSTM, GRU) là lựa chọn phổ biến nhất cho bài toán tạo văn bản nhờ khả năng xử lý chuỗi.",
+      "en": "RNN (and variants such as LSTM, GRU) are the most popular choice for text-making problem due to string processing."
+    }
+  },
+  {
+    "id": "42",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao hàm mất mát là một yếu tố quan trọng trong quá trình huấn luyện mạng nơ- ron?",
+      "en": "Why is loss function an important factor in the training of neurons' network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó xác định kiến trúc của mạng.",
+          "en": "It identifies the architecture of the network."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó cung cấp một tín hiệu lỗi cho thuật toán tối ưu hóa để cập nhật các tham số.",
+          "en": "It provides an error signal for optimization algorithm to update the parameters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó quyết định tốc độ huấn luyện.",
+          "en": "It determines the speed of training."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó giúp mô hình tránh overfitting.",
+          "en": "It helps to avoid overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát là cốt lõi của việc học, nó cung cấp thông tin cần thiết để thuật toán tối ưu hóa điều chỉnh các tham số.",
+      "en": "Loss function is at the core of learning, it provides information needed to optimize the parameters."
+    }
+  },
+  {
+    "id": "43",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khái niệm \"Epoch\" trong huấn luyện mạng nơ-ron có nghĩa là gì?",
+      "en": "What does the concept of \"Epoch\" in neuronal network training mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lần lặp lại của thuật toán.",
+          "en": "The serial number of the algorithm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một lần toàn bộ tập dữ liệu huấn luyện được truyền qua mạng.",
+          "en": "Once the entire training data set was transmitted through the network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước của mini-batch.",
+          "en": "The size of mini-batch."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng lớp của mạng.",
+          "en": "The number of classes of the network."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một Epoch là một lần toàn bộ tập dữ liệu huấn luyện được truyền qua mạng.",
+      "en": "An Epoch is once a whole set of training data passed through the network."
+    }
+  },
+  {
+    "id": "44",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Backpropagation được sử dụng để làm gì?",
+      "en": "What's the Backproagation algorithm used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính toán hàm mất mát.",
+          "en": "Computing loss function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính toán gradient của hàm mất mát.",
+          "en": "Computation of loss function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa mô hình.",
+          "en": "Exclusive models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Backpropagation là thuật toán chính được sử dụng để tính toán gradient của hàm mất mát, là cơ sở cho các thuật toán tối ưu hóa.",
+      "en": "Backprogation is the main algorithm used to compute the Sumit of the loss function, which is the basis for optimization algorithms."
+    }
+  },
+  {
+    "id": "45",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa (Optimizer) như Adam, SGD có vai trò gì?",
+      "en": "Exclusive (Octinizer) as Adam, SGD has what role?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính toán hàm mất mát.",
+          "en": "Computing loss function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cập nhật các trọng số của mô hình dựa trên gradient.",
+          "en": "Update the scale of the model based on KSIt."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tạo ra các đặc trưng mới.",
+          "en": "Create new features."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số lượng lớp.",
+          "en": "Increase class numbers."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các thuật toán tối ưu hóa (như Adam, SGD) sử dụng gradient đã tính toán để cập nhật các trọng số.",
+      "en": "The optimization algorithms (as Adam, SGD) used KSTAT calculated to update the weights."
+    }
+  },
+  {
+    "id": "46",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao GPU lại quan trọng cho Deep Learning?",
+      "en": "Why is GPU important to Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "GPU có khả năng xử lý song song, rất hiệu quả cho các phép toán ma trận trong Deep Learning.",
+          "en": "GPU is able to handle parallel processing, very effectively for matrix calculations in Deep Learning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GPU có bộ nhớ lớn hơn CPU.",
+          "en": "The GPU has a bigger memory than the CPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GPU hoạt động nhanh hơn CPU.",
+          "en": "The GPU works faster than the CPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GPU tiêu thụ ít điện năng hơn CPU.",
+          "en": "GPU consumes less power than CPU."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GPU có hàng ngàn lõi xử lý, rất hiệu quả cho các phép toán ma trận và vector song song, làm cho Deep Learning khả thi.",
+      "en": "GPU has thousands of core processing, very effective for parallel matrix and vector calculations, making Deep Learning possible."
+    }
+  },
+  {
+    "id": "47",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trọng số (Weights) và độ chệch (Bias) trong mạng nơ-ron là gì?",
+      "en": "What are the gravity (Weights) and the deflection (Bias) in the neurons network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hai loại hàm mất mát.",
+          "en": "Two types of missing jaw."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hai loại hàm kích hoạt.",
+          "en": "Two types of jaws activate."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các tham số của mô hình được tối ưu hóa trong quá trình huấn luyện.",
+          "en": "The model's parameters are optimized during training."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hai loại thuật toán tối ưu hóa.",
+          "en": "Two types of optimization algorithms."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số và độ chệch là các tham số của mô hình được tối ưu hóa trong quá trình huấn luyện để học mối quan hệ trong dữ liệu.",
+      "en": "Gravity and deflection are the parameters of models optimized during training to learn relationships in data."
+    }
+  },
+  {
+    "id": "48",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Regularization trong Deep Learning có vai trò gì?",
+      "en": "What role does Regiment play in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình.",
+          "en": "Increase the complexity of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm overfitting.",
+          "en": "Reduced overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng dữ liệu.",
+          "en": "Reduced data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Regularization (ví dụ: Dropout, L1/L2) giúp kiểm soát độ phức tạp của mô hình để tránh overfitting.",
+      "en": "Regirization (e.g.: Dropout, L1/L2) helps control the complexity of the model to avoid overfitting."
+    }
+  },
+  {
+    "id": "49",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân loại ảnh (Image Classification) là một bài toán thuộc loại học nào?",
+      "en": "Image classification (Image Classification) is a math of what kind?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học bán giám sát.",
+          "en": "Learning to sell surveillance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân loại ảnh là một bài toán học có giám sát vì nó yêu cầu dữ liệu có nhãn.",
+      "en": "Image classification is a supervised math problem because it requires labeled data."
+    }
+  },
+  {
+    "id": "50",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây thường được sử dụng cho bài toán phát hiện khuôn mặt (face detection)?",
+      "en": "What following model is often used for facial detection problems (face deformation)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "CNN.",
+          "en": "CNN."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Logistic Regression.",
+          "en": "Logistic Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CNN là kiến trúc phổ biến nhất cho các bài toán xử lý ảnh như phát hiện khuôn mặt.",
+      "en": "CNN is the most popular architecture for image processing problems such as face detection."
+    }
+  }
+]

@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mạng nơ-ron, chuẩn hóa lô (Batch Normalization) thường được đặt ở đâu?",
+      "en": "In the neural network, batch normalization (Batch Normalization) where is often placed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trước hàm kích hoạt ReLU và sau lớp tuyến tính (Linear)",
+          "en": "Before the jaws activate ReLU and after linear layer (Linear)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sau ReLU",
+          "en": "Sau ReLU"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sau lớp bỏ ngẫu nhiên (dropout)",
+          "en": "After Random dropout (dropout)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trước lớp đầu vào (input layer)",
+          "en": "Before input class (input layer)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong khối Conv–BatchNorm–ReLU, chuẩn hóa đầu ra tích chập trước phi tuyến.",
+      "en": "In the Conv–BatchNorm–ReLU, standardisation of outputs ahead of the non-commission."
+    }
+  },
+  {
+    "id": "2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thành phần nào sau đây là một tham số có thể học trong một lớp tích chập ?",
+      "en": "What component is the following a parameter that can be learned in a short grade?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kích thước của dữ liệu đầu vào",
+          "en": "The size of input data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các giá trị trong bộ lọc",
+          "en": "Values in Filter"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước bước nhảy",
+          "en": "Dance size"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kích thước padding",
+          "en": "padding size"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lan truyền ngược cập nhật hệ số bộ lọc.",
+      "en": "Transferd to update filters."
+    }
+  },
+  {
+    "id": "3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu mất mát (loss) không giảm sau 5 vòng lặp (epoch) đầu tiên dù tỷ lệ học là 0.001, bạn nên làm gì đầu tiên?",
+      "en": "If loss (los) does not fall after five loops (epoch) first though the rate of learning is 0.001, what should you do first?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dừng lại và chọn mô hình khác",
+          "en": "Stop and choose another model"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kiểm tra lại quy trình dữ liệu (data pipeline), tăng cường dữ liệu (augmentation) và bộ tối ưu",
+          "en": "Recheck data processes (data pipeline), enhance data (augment) and optimum sets"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tỷ lệ học lên 0.1",
+          "en": "Increase the rate of learning to 0.1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số lớp của mô hình",
+          "en": "Increase class number of models"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trước khi thay kiến trúc, cần kiểm tra dữ liệu, tiền xử lý và vòng huấn luyện.",
+      "en": "Before replacing architecture, the data check, preprocessing and training rounds required."
+    }
+  },
+  {
+    "id": "4",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hạn chế lớn nhất khi tinh chỉnh (fine-tune) toàn bộ mô hình GPT là gì?",
+      "en": "What's the largest limitation when you adjust (fine-tune) what is the entire GPT model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không dùng được tiếng Việt",
+          "en": "No English at all"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cần tài nguyên tính toán rất lớn",
+          "en": "It requires a very large calculation resource"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không dùng được API",
+          "en": "Cannot use API"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không sinh được ảnh",
+          "en": "No image could be born"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tinh chỉnh toàn bộ phải lưu gradient và trạng thái tối ưu cho mọi trọng số.",
+      "en": "Full adjustment has to save KSIt and optimum status for all weights."
+    }
+  },
+  {
+    "id": "5",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi muốn trích xuất đặc trưng (features) từ ResNet50, bạn nên làm gì?",
+      "en": "When you want to extract a feature (features) from ResNet50, what should you do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng bộ tối ưu Adam",
+          "en": "Use Adam's optimum set"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng đầu ra từ lớp gần cuối (ví dụ: avgpool, penultimate, …)",
+          "en": "Use output from the near-last layer (e.g.: avglool, penultimate, ...)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thêm nhiều lớp bỏ ngẫu nhiên (dropout)",
+          "en": "Add more random dropout classes (dropout)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thêm lớp kết nối đầy đủ siêu tốc (fully connected) mới",
+          "en": "Add new super-speed full connection layer (fully conscripted)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Pooling trước đầu phân loại giữ đặc trưng tổng quát của ảnh.",
+      "en": "Pooling before the classification holds the image's general features."
+    }
+  },
+  {
+    "id": "6",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho X_train là ma trận Bag-of-Words dạng float, y_train là nhãn 0/1. Trong PyTorch, chọn mô hình và hàm mất mát phù hợp cho phân loại cảm xúc nhị phân với một tầng tuyến tính. Mỗi bước tính loss, lan truyền ngược, cập nhật Adam rồi xóa gradient.",
+      "en": "For X_tun is the Bag-of-Words matrix in float form, y_n is the label 0/1. In PyTorch, select the pattern and jaw loss appropriate for binary emotional classification with a linear level. each step is loss, spreads backwards, updates Adam and erases the RSS."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Linear(d,1), squeeze, BCEWithLogitsLoss với nhãn float",
+          "en": "Linear(d,1), Wesqueeze, BCEWith CoritsLoss with the label float"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Linear(d,10), ReLU, Linear(10,2), NLLLoss trên logits",
+          "en": "Linear(d,10), ReLUL, Linear(10,2), NLLLoss on logits"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Linear(d,2), CrossEntropyLoss với nhãn lớp",
+          "en": "Linear(d,2), CrossEntropyLoss with class labels"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear(d,1), MSELoss với nhãn nguyên",
+          "en": "Linear(d,1), MSELos with the original label"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Cả A và C đều có thể phân loại nhị phân. A dùng một logit, C dùng hai logits với nhãn nguyên.",
+      "en": "Both A and C can classify binary. A uses a logit, C uses two logits with the original label."
+    },
+    "solution": {
+      "vi": "Một logit mỗi mẫu phù hợp với BCEWithLogitsLoss và nhãn float cùng kích thước.",
+      "en": "A logit each sample is consistent with BCEWithLortsLoss and the label float the same size."
+    }
+  },
+  {
+    "id": "7",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điều nào sau đây là ĐÚNG khi so sánh SVM (support vector machine) với k-NN?",
+      "en": "What is the following thing in comparison of SVM (support vector macine) with k-NN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cả hai phương pháp chỉ được sử dụng cho các bài toán phân loại (không phải hồi quy)",
+          "en": "Both methods are used only for classification problems (not regression)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện SVM có thể tốn kém về mặt tính toán, đặc biệt đối với các bộ dữ liệu lớn, trong khi huấn luyện k-NN không liên quan đến quy trình huấn luyện rõ ràng",
+          "en": "SVM training can be expensive in terms of calculation, especially for large data sets, while k-NN training is not related to clear training processes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "SVM luôn tốt hơn k-NN trên mọi tập dữ liệu",
+          "en": "SVM is always better than k-NN on every data set"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán của cả hai phương pháp đều chậm vì cả hai đều cần xử lý tất cả các mẫu dữ liệu huấn luyện để dự đoán mẫu dữ liệu mới",
+          "en": "Both methods' predictions are slow because both of them need to process all of the training data samples to predict new data samples"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SVM cần giải bài toán tối ưu, còn k-NN chủ yếu lưu dữ liệu khi học.",
+      "en": "SVM needs to solve the optimal problem, and k-NNN mainly saves data in school."
+    }
+  },
+  {
+    "id": "8",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đối với SVM (support vector machine) phi tuyến, để dự đoán, đáp án nào đúng.",
+      "en": "For SVM (support vector machine) non-linear, to predict, which is correct."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cần sử dụng cùng hàm chuyển đổi tương tự với giai đoạn huấn luyện",
+          "en": "Need to use the same conversion function similar to the training phase"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng một hàm chuyển đổi khác với giai đoạn huấn luyện",
+          "en": "Use a different conversion function from the training phase"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "SVM phi tuyến luôn tốt hơn SVM tuyến tính trong mọi tập dữ liệu",
+          "en": "The non-linear SVM is always better than the linear SVM in every data set."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần hàm chuyển đổi",
+          "en": "Do not need conversion function"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dự đoán phải dùng cùng ánh xạ đã xác định biên lúc huấn luyện.",
+      "en": "Expecting to use the same radiation that determined the border at training."
+    }
+  },
+  {
+    "id": "9",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng torchvision.models.resnet18(pretrained=True) trong PyTorch, mục đích chính là gì?",
+      "en": "When using torchvision.models.renet18(preed=Tree) in PyTorch, what is the main purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện mô hình từ đầu",
+          "en": "Model Training From the Start"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng kích thước lô (batch size)",
+          "en": "Increase logic size (batch size)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thử nghiệm mô hình mới",
+          "en": "New Model Test"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng trọng số huấn luyện trước (pre-trained weights) trên ImageNet để trích xuất đặc trưng",
+          "en": "Use previous training weight (pre-boyned weights) on ImageNet to extract specifications"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số ImageNet cung cấp đặc trưng khởi tạo đã học.",
+      "en": "Gravity ImageNet provides the learning initial features."
+    }
+  },
+  {
+    "id": "10",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "NMS cùng lớp với ngưỡng IoU 0.40. Các hộp có tọa độ (x1,y1,x2,y2) và độ tin cậy lần lượt là B1 (0,0,100,100) 0.95, B2 (10,10,90,90) 0.90, B3 (105,105,200,200) 0.85. Giữ lại hộp nào?",
+      "en": "NMS is in the same class as IOU threshold 0.40. The boxes have coordinates (x1,y1,x2,y2) and the overall trust is B1 (0,100,100) 0.95, B2 (10,10,90) 0.3, B3 (105,105,200)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "B1 và B2",
+          "en": "B1 and B2"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ B1",
+          "en": "Only B1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "B1 và B3",
+          "en": "B1 and B3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "B2 và B3",
+          "en": "B2 and B3"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "B1 có điểm cao nhất. IoU với B2 là 6400/10000 = 0.64 nên loại B2. B3 không giao B1.",
+      "en": "B1 has the highest score. IOU with B2 is 6400/10000 = 0.64 so type B2. B3 does not deliver B1."
+    }
+  },
+  {
+    "id": "11",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, phương thức nào dùng để lấy 5 dòng đầu tiên của DataFrame?",
+      "en": "In Pandas, what method is used to retrieve the first five lines of DataFrame?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.head()",
+          "en": "df.head()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.take(5)",
+          "en": "df.take(5)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.top()",
+          "en": "df.top()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.first(5)",
+          "en": "df.first(5)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "head mặc định trả về năm hàng đầu tiên.",
+      "en": "The default head is returning the first year."
+    }
+  },
+  {
+    "id": "12",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán học máy nào sau đây là phổ biến và hiệu quả, dựa trên ý tưởng bagging?",
+      "en": "What machine learning algorithm is popular and efficient, based on the idea of a batging?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "XGBoost",
+          "en": "XGBoost"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy tuyến tính (Linear Regression)",
+          "en": "linear Regression (Linear Regression)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cây quyết định (Decision Tree)",
+          "en": "Decision Tree (Decion Tree)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Rừng ngẫu nhiên (Random Forest)",
+          "en": "Random Forest (Random Forest)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Random Forest huấn luyện nhiều cây trên mẫu bootstrap rồi tổng hợp.",
+      "en": "Mittm Forest trains many trees on the bootstrap sample and synthesizes."
+    }
+  },
+  {
+    "id": "13",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào sau đây được sử dụng để giảm ảnh hưởng của nhiễu và ngoại lệ trong tập dữ liệu?",
+      "en": "What techniques are later used to reduce the effects of noise and exceptions in data volumes?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích thành phần chính (Principal Component Analysis - PCA)",
+          "en": "Proselysing the main component (Principal Component Analysis - PCA)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chính quy hóa (Regularization)",
+          "en": "Officialization (Regularization)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác thực chéo (Cross-validation)",
+          "en": "& Crosser authentication (Cross-valuation)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trích xuất đặc trưng (Feature extraction)",
+          "en": "Feature Publishing (Feature edition)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Chính quy hóa hạn chế khớp nhiễu nhưng không trực tiếp bảo đảm tính bền vững với ngoại lệ.",
+      "en": "It's the regulation that restricts noise joint but does not directly ensure sustainability with exceptions."
+    },
+    "solution": {
+      "vi": "Phạt độ phức tạp giúp tránh khớp các dao động ngẫu nhiên.",
+      "en": "Complication helps avoid matching random vibrations."
+    }
+  },
+  {
+    "id": "14",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong xử lý ngôn ngữ tự nhiên, đâu là thứ tự đúng của các bước xử lý cơ bản sau đây? - 1. Tách từ (Tokenization) - 2. Chuẩn hóa văn bản (Normalization) - 3. Rút gọn từ (Stemming) - 4. Gán nhãn từ loại (Part-of-speech tagging)",
+      "en": "In natural language processing, what is the correct order of these basic processing steps? -1. cup of word (Tokenization) - 2. The text standardization (Normalization) -3. Summary of words (Steming) -4, Label from Kind (Part-of-speech tagging)"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2 → 1 → 4 → 3",
+          "en": "2 → 1 → 4 → 3"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2 → 1 → 3 → 4",
+          "en": "2 → 1 → 3 → 4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1 → 3 → 2 → 4",
+          "en": "1 → 3 → 2 → 4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1 → 2 → 4 → 3",
+          "en": "1 → 2 → 4 → 3"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Thứ tự phụ thuộc quy trình NLP. Gán nhãn trước khi rút gọn giúp giữ thông tin hình thái.",
+      "en": "The order depends on the NLP process. Assign before being shortened helps keep the form information."
+    },
+    "solution": {
+      "vi": "Chuẩn hóa và tách từ tạo đầu vào, gán từ loại có thể cần hình thái gốc.",
+      "en": "Standardization and separation from the input input, attributed from the type that might need original form."
+    }
+  },
+  {
+    "id": "15",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao learning rate thích ứng lại hữu ích trong thực tế?",
+      "en": "Why is learning to adapt practically useful?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Làm mô hình huấn luyện ngẫu nhiên hơn",
+          "en": "Do more random training models"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tự động điều chỉnh tốc độ học theo tham số cụ thể",
+          "en": "Auto-adjusted the pace of learning in specific parameters"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tránh tràn số",
+          "en": "Avoid Excession"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hạn chế overfitting",
+          "en": "Overfitting Limit"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước riêng theo lịch sử gradient giúp thích ứng với thang đo từng tham số.",
+      "en": "The personal step in the history of Krist helps to adapt to the scale of each parameter."
+    }
+  },
+  {
+    "id": "16",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "An là một học sinh giỏi toán. Khi biết rằng các mô hình ngôn ngữ lớn (LLM) có thể giải được những bài toán phức tạp, An đã thử nghiệm nhưng kết quả không như mong đợi. Tuy nhiên, sau khi tìm hiểu và áp dụng kỹ thuật Chain-of-Thought, An nhận thấy mô hình bắt đầu giải đúng nhiều bài toán hơn. Vậy, kỹ thuật Chain-of-Thought là gì?",
+      "en": "An is a good student of mathematics. When he learns that major language models (LLM) can solve complex problems, Alex has tested but the results are not expected. However, after learning and applying the techniques Chain-of-Thought, An finds that the model begins to solve more correct problems."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Yêu cầu mô hình trả lời càng ngắn gọn càng tốt để tiết kiệm tài nguyên",
+          "en": "Ask for answers as briefly as possible to save resources"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện mô hình dự đoán từ tiếp theo bằng dữ liệu song ngữ",
+          "en": "Train predictive models from next using bilateral data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Yêu cầu mô hình sinh câu hỏi thay vì câu trả lời",
+          "en": "Ask for the model of the question instead of the answer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thúc đẩy mô hình giải bài toán bằng cách liệt kê từng bước suy luận trung gian",
+          "en": "Pushing the problem solver by listing each intermediate step of reasoning"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các kết quả trung gian hỗ trợ giải bài toán gồm nhiều phép suy luận.",
+      "en": "The intermediate results support the problem solvers include multiple reasonings."
+    }
+  },
+  {
+    "id": "17",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trọng số các thuộc tính trong k-NN được được thực hiện bằng:",
+      "en": "The number of attributes in k-NN is implemented with:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cập nhật giá trị thuộc tính của mẫu dữ liệu theo các trọng số khác nhau",
+          "en": "Update the properties value of the data template in different weights"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thuộc tính quan trọng hơn được thêm vào bởi trọng số lớn hơn",
+          "en": "The more important property is added by the greater number weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điều chỉnh phép tính khoảng cách bằng cách nhân từng thuộc tính với trọng số",
+          "en": "Adjust distance calculations by repeating each attribute with the weight"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một ma trận trọng số được sử dụng để tính toán các hàng xóm",
+          "en": "A numeric weight matrix used to calculate neighbors"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khoảng cách có trọng số làm mỗi đặc trưng đóng góp theo độ quan trọng.",
+      "en": "The distance has the weight of the number making each of the contributions in terms of importance."
+    }
+  },
+  {
+    "id": "18",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chúng ta muốn phân 7 điểm dữ liệu vào trong 3 cụm sử dụng thuật toán K-means (với khoảng cách Euclid). Giả sử rằng sau vòng lặp đầu tiên, các cụm C1, C2 và C3 chứa các điểm dữ liệu sau (trong không gian 2 chiều): C1 chứa 2 điểm dữ liệu: (0,6), (6,0); C2 chứa 3 điểm dữ liệu: (2,2), (4,4), (6,6); C3 chứa 2 điểm dữ liệu: (5,5), (7,7). Tâm của 3 cụm sẽ là?",
+      "en": "We want to divide 7 points of data into 3 clusters using K-means algorithm (with the Euclid distance). Suppose that after the first loop, clusters C1, C2 and C3 contain the following data points (in 2D): C1 contains 2 data points: (0,6), (0,2); C2 contain 3 data points: (2,2), (4, 6), 6); C3 contains 2 data points: (5,5), 3 (3), 3), 3)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "C1: (0,0), C2: (48,48), C3: (35,35)",
+          "en": "C1: (0,0), C2: (48,48), C3: (35,35)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "C1: (3,3), C2: (4,4), C3: (6,6)",
+          "en": "C1: (3,3), C2: (4,4), C3: (6,6)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "C1: (6,6), C2: (12,12), C3: (12,12)",
+          "en": "C1: (6,6), C2: (12,12), C3: (12,12)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "C1: (3,3), C2: (6,6), C3: (12,12)",
+          "en": "C1: (3,3), C2: (6,6), C3: (12,12)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lấy trung bình từng tọa độ trong ba nhóm được 3, 4 và 6 trên cả hai trục.",
+      "en": "Retrieved averages of each of the three groups to 3, 4 and 6 on both axes."
+    }
+  },
+  {
+    "id": "19",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GloVe là một phương pháp nhúng từ (word embedding). Phát biểu nào sau đây mô tả đúng cách mà nhúng từ GloVe được tạo ra?",
+      "en": "GloVe is a magnetic (word embedding) method. Which statement does the following properly describe that embedded from GloVe are created?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Được tạo ra trong quá trình dịch máy",
+          "en": "Created during machine translation"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng cơ chế chú ý (attention) để tạo vector",
+          "en": "Use attention mechanism (attention) to create vectors"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Được huấn luyện từ ma trận đồng xuất hiện (co-occurrence matrix) toàn cục",
+          "en": "Trained from bronze matrix appearances (co-occurrence matrix) global"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một dạng vector gồm các số 0 và một số 1 (one-hot vector)",
+          "en": "A type of vector consists of zeros and a number 1 (one-hot vector)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GloVe khai thác thống kê đồng xuất hiện của toàn bộ ngữ liệu.",
+      "en": "GloVe exploits the bronze statistics of the entire language."
+    }
+  },
+  {
+    "id": "20",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình BERT nhận đầu vào là gì?",
+      "en": "What's a model that takes the input?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vector ID, mặt nạ chú ý (attention mask), ID loại token",
+          "en": "Griffith ID, Attention Mask (attention mask), ID type token"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ văn bản thô (raw text)",
+          "en": "Raw text only (raw text)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cặp câu với nhúng (embedding)",
+          "en": "The sentence pair with embedded (embedding)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Từ rời rạc",
+          "en": "Thin Word"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ID xác định token, mặt nạ chỉ phần hợp lệ và ID loại phân biệt các đoạn.",
+      "en": "ID identified token, mask only valid segments and IDs distinguish segments."
+    }
+  },
+  {
+    "id": "21",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu muốn sử dụng GPT để sinh câu trả lời dựa trên một đoạn văn, mô hình nào phù hợp nhất?",
+      "en": "If you want to use GPT to give birth to answers based on a passage, which model is most relevant?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "BERT",
+          "en": "BERT"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GPT-2",
+          "en": "GPT-2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GPT-Neo",
+          "en": "GPT-Neo"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GPT-3.5 hoặc GPT-4 với gợi ý phù hợp",
+          "en": "GPT-3.5 or GPT-4 with appropriate suggestions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình sinh đã học làm theo chỉ dẫn phù hợp với hỏi đáp dựa trên đoạn văn.",
+      "en": "The student model has learned to follow instructions that fit the text-based response."
+    }
+  },
+  {
+    "id": "22",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu thêm bỏ ngẫu nhiên (dropout) vào mô hình nhưng độ chính xác kiểm tra (validation accuracy) giảm mạnh, bạn nên thử gì đầu tiên?",
+      "en": "If you add random drop (dropout) to the model but test accuracy (validation accupacy) down hard, what should you try first?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng bộ tối ưu khác",
+          "en": "Use a different optimum suit"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm xác suất bỏ ngẫu nhiên xuống nhỏ hơn",
+          "en": "Reduce the probability of dropping randomly down to smaller"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tắt bỏ ngẫu nhiên",
+          "en": "Disable Randomly"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng xác suất bỏ ngẫu nhiên lên 0.8",
+          "en": "Increase the probability of dropping by chance to 0.8"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm xác suất dropout giữ lại nhiều tín hiệu hơn khi đang điều chuẩn quá mạnh.",
+      "en": "Reduced dropout probability holds more signals when the standard is too strong."
+    }
+  },
+  {
+    "id": "23",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân loại văn bản, nếu mô hình học tốt các từ khóa rõ ràng nhưng không hiểu ngữ cảnh, phương pháp nào giúp cải thiện khả năng hiểu ngữ cảnh?",
+      "en": "In the problem of classification text, if the model is good at learning key words clearly but does not understand context, what method improves the ability to understand context?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm số chiều nhúng (embedding)",
+          "en": "Reduce embedded dimensions (embedding)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng mô hình dựa trên chú ý (attention-based) như BERT",
+          "en": "Use the attention-based model (attention-based) as a JPL"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển sang dùng TF-IDF",
+          "en": "Switch to TF-IDF"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bỏ nhúng (embedding), dùng vector gồm các số 0 và một số 1 (one-hot vector)",
+          "en": "Distinguished (embedding), using vectors consisting of zeros and a number 1 (one-hot vector)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Attention cho phép biểu diễn một từ phụ thuộc các từ xung quanh.",
+      "en": "Atition allows for performing a word depending on the words around."
+    }
+  },
+  {
+    "id": "24",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả sử rằng bạn sử dụng phương pháp 1-láng giềng gần nhất (1-NN) để dự đoán nhãn lớp cho dữ liệu 𝑥, dựa trên tập huấn luyện 𝐷 và thước đo khoảng cách 𝑑.1-NN sẽ đưa ra dự đoán nào cho 𝑥?",
+      "en": "Let's say that you use the closest 1-1-NA neighboring method to predict the class label for data x, based on training D and the measure of distance d.1-NNA would make what prediction for x?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "y* từ argmin d(x,y)",
+          "en": "y* from armin d(x,y)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "y* từ (a*,y*) = argmin d(x,a)",
+          "en": "y* words (a*,y*) = argmin d(x,a)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "a* từ (a*,y*) = argmin d(x,a)",
+          "en": "A* word (a*,y*) = argmin d(x,a)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "y* từ (a*,y*) = min d(x,a)",
+          "en": "y* the word (a*,y*) = min d(x,a)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chọn mẫu a gần x nhất rồi trả về nhãn y đi kèm.",
+      "en": "Select the closest a to x and return the y label with which it is attached."
+    }
+  },
+  {
+    "id": "25",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xét tập huấn luyện gồm 8 mẫu dưới đây. Mỗi mẫu được mô tả bằng 3 đặc trưng số (𝐹1, 𝐹2, 𝐹3) và thuộc về một trong ba lớp. ID F1 F2 F3 Lớp S1 2 2 0 Đỏ S2 1 3 1 Đỏ S3 0 2 2 Đỏ S4 8 7 7 Xanh dương S5 9 6 6 Xanh dương S6 7 7 8 Xanh dương S7 5 2 5 Xanh lá S8 6 1 4 Xanh lá Sử dụng thuật toán K-láng giềng gần nhất (k-NN) với khoảng cách Euclid và k = 3, lớp nào sẽ được dự đoán cho điểm truy vấn 𝑄 = (6,2,6)?",
+      "en": "Review of the training series consists of 8 samples below. Each template is described by 3 digital features (F1, F2, F3) and belongs to one of three classes. ID F1 F3 Class 2 0 Red S2 1 3 Red S3-1 Red S3 2 Red S4 8 7 Blue 7 Blue 6 Blue 7 7 Blue 7 7 7 Blue 5 5 Green 5 5 Green 5 Green S8 6 6 Green 4 Blue Using the nearest K-KOYB algorithm (k-CI) with the distance and k3, which class will be predicted for the Q=2,6)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xanh dương",
+          "en": "Blue"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đỏ",
+          "en": "Red"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xanh lá",
+          "en": "Green"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hòa thuật toán không thể quyết định",
+          "en": "The algorithm cannot decide"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai điểm S7 và S8 có bình phương khoảng cách 2 và 5, đều xanh lá và chiếm đa số.",
+      "en": "Two S7 and S8 points have a square distance of 2 and 5, both green and majority."
+    }
+  },
+  {
+    "id": "26",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hình dưới đây biểu thị bản đồ đặc trưng (feature map) thu được sau khi áp dụng một bộ lọc Conv2D lên ảnh đầu vào kích thước 128 × 128. Hãy cho biết bộ lọc này đang phát hiện đặc trưng gì nhất?",
+      "en": "The image below shows the specific map (feature Map) collected after applying a conv2D filter to the image in size 128 Octave 128. Please specify what features is this filter detecting most?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các mẫu bề mặt (texture patterns)",
+          "en": "The surface samples (texture patterns)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các đốm màu (color blobs)",
+          "en": "Blobscolor blobs"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các cạnh theo hướng kết hợp ngang và dọc (cross directional edges)",
+          "en": "Edges in a horizontal and vertical combination direction (cross direction edges)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "cạnh theo hướng ngang (horizontal edges)",
+          "en": "adjacent to horizontal (horizontal edges)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/voai/p6.png",
+        "caption": {
+          "vi": "Bản đồ đặc trưng",
+          "en": "Feature map"
+        }
+      }
+    ],
+    "solution": {
+      "vi": "Vệt sáng xuất hiện dọc theo cả hai trục của bản đồ đặc trưng.",
+      "en": "The luminary appears along both axes of the specific map."
+    }
+  },
+  {
+    "id": "27",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho đoạn mã dưới đây, kích thước của output_tensor là bao nhiêu?",
+      "en": "For the code below, what is the size of the agent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(1, 16, 16, 32)",
+          "en": "(1, 16, 16, 32)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(1, 16, 16, 3)",
+          "en": "(1, 16, 16, 3)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(1, 14, 14, 32)",
+          "en": "(1, 14, 14, 32)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(1, 32, 32, 32)",
+          "en": "(1, 32, 32, 32)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/voai/p7.png",
+        "caption": {
+          "vi": "Mã TensorFlow",
+          "en": "TensorFlow code"
+        }
+      }
+    ],
+    "solution": {
+      "vi": "Padding SAME với stride 2 cho 16 × 16, số kênh bằng 32 bộ lọc.",
+      "en": "Padding SAME with stride 2 for 16 Octave 16, channel number 32 filters."
+    }
+  },
+  {
+    "id": "28",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích chính của lấy mẫu phủ định (Negative Sampling) trong huấn luyện mô hình vectơ từ là gì?",
+      "en": "What's the main purpose of taking the negative sample (Negative Sampling) in training the vector from?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số lượng tham số của mô hình.",
+          "en": "Increase the parameter number of models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giúp mô hình sinh ra văn bản dài hơn và tự nhiên hơn.",
+          "en": "Helps the model produce longer and more natural text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giúp cải thiện độ chính xác mô hình.",
+          "en": "Helps improve the model accuracy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chi phí tính toán khi huấn luyện trên tập từ vựng lớn.",
+          "en": "Reduces the cost of calculations when training on large vocabulary practice."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ xét vài từ âm giúp giảm chi phí so với toàn bộ từ vựng.",
+      "en": "A mere review of a few vocal words helps reduce costs compared to the entire vocabulary."
+    }
+  },
+  {
+    "id": "29",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng bộ tối ưu Adam, nếu mất mát huấn luyện (training loss) ngừng giảm sớm (plateau), bạn nên thử gì tiếp theo?",
+      "en": "When using Adam's optimum set, if loss of training (manning loss) stops early (plateau), what should you try next?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đặt lại toàn bộ mô hình",
+          "en": "Reset the entire model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng kích thước lô (batch size)",
+          "en": "Increase logic size (batch size)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bỏ chuẩn hóa lô (BatchNorm)",
+          "en": "Discarding the logic (BatchNorm)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm tỷ lệ học (learning rate) hoặc thử lại với SGD",
+          "en": "Reduce the academic rate (learning rate) or try again with SGD"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm tốc độ học cho phép tinh chỉnh quanh vùng mà bước lớn không cải thiện thêm.",
+      "en": "Lessing the pace of learning allows for refinement around the region without further improvement in the big step."
+    }
+  },
+  {
+    "id": "30",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học tự giám sát (self-supervised learning) thường sử dụng phương pháp nào?",
+      "en": "Self-reviewed learning (sefif-suppervids Learning) often uses what methods?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đầu phân loại (classification head)",
+          "en": "Category Head (classification head)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân cụm (clustering)",
+          "en": "Composition (clustring)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng cường dữ liệu (augmentation) và mất mát đối lập (contrastive loss)",
+          "en": "Increase data (augment) and opposite loss (contrastrative loss)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gắn nhãn thủ công",
+          "en": "Manual Label"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai biến đổi cùng nguồn tạo cặp dương để học biểu diễn tương phản.",
+      "en": "Two variations with the same source of positive pairings to learn contrast performance."
+    }
+  },
+  {
+    "id": "31",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chuẩn hóa rất quan trọng đối với k-NN vì",
+      "en": "Standardization is important to k-NN because"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp tránh được vấn đề một thuộc tính có thể đóng vai trò quyết định, lấn át các thuộc tính khác.",
+          "en": "Help to avoid problems a attribute can play a decisive role, overcoming other attributes."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó biến đổi các giá trị thuộc tính thành phạm vi [0, 1] để dễ dàng tính toán.",
+          "en": "It transforms the attributes values into ranges [0, 1] to be easy to calculate."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó cho phép so sánh và phân tích có ý nghĩa giữa các biến.",
+          "en": "It allows comparisons and analysis to have meaning between variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó cần thiết để tính toán khoảng cách giữa các mẫu dữ liệu.",
+          "en": "It is necessary to calculate the distance between data samples."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đơn vị đo lớn làm tăng đóng góp vào khoảng cách một cách không mong muốn.",
+      "en": "The large measure unit increases contributions at unwanted distance."
+    }
+  },
+  {
+    "id": "32",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho bản đồ đặc trưng [[10,20,30,40],[50,60,70,80],[90,100,110,120],[130,140,150,160]]. Giá trị tại (0,0) sau Average Pooling cửa sổ 3 × 3, bước nhảy 2 là bao nhiêu?",
+      "en": "For specific maps [[10,20,30,40],[50,60,70,80],[90,100,110,120],[30,140,150,160]. value at (0) after Average Pooling Window 3, what is step 2?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "55",
+          "en": "55"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 5.",
+          "en": "5 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "70",
+          "en": "70"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 10.",
+          "en": "10 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "60",
+          "en": "60"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "50",
+          "en": "50"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 10.",
+          "en": "10 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tổng cửa sổ góc trên trái là 540, chia 9 được 60.",
+      "en": "The total upper left corner window is 540, divided 9 is 60."
+    }
+  },
+  {
+    "id": "33",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chương trình sau thực hiện: - Tải ResNet-50 pre-trained trên ImageNet. - Đóng băng toàn bộ các layer convolution. - Lấy output của lớp avgpool(shape(2048,1,1)) và flatten thành vector 2048. Bạn thiếu dòng nào dưới đây để trả về vec tơ đặc trưng (feature vector)?",
+      "en": "The following program implemented: - Download ResNet-50 pre-Boyned on ImageNet. - freeze all of the layer convolution. - Retrieve the level of avglool(shape(2048,1) and flatten to vector 2048. What line do you lack here to return specific vector (feature vector)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "features = model(x)",
+          "en": "features = model(x)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "features = model.layer4(x)",
+          "en": "features = model.layer4(x)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "features = model.avgpool(x)",
+          "en": "features = model.avgpool(x)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "features = x",
+          "en": "features = x"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/voai/p8.png",
+        "caption": {
+          "vi": "Trích xuất đặc trưng ResNet",
+          "en": "ResNet feature extraction"
+        }
+      }
+    ],
+    "solution": {
+      "vi": "Thay fc bằng Identity khiến model(x) trả về vector đã pooling và flatten.",
+      "en": "Replaced fc with Identity makes model(x) return to vector that has been pooling and flatten."
+    }
+  },
+  {
+    "id": "34",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bạn muốn sử dụng một mô hình Mạng Nơ-ron Tích chập (CNN) cho nhiệm vụ phân tích ảnh viễn thám (ảnh chụp từ vệ tinh, máy bay). Bạn có hai lựa chọn: - Huấn luyện từ đầu: Xây dựng và huấn luyện một mô hình CNN hoàn toàn mới chỉ sử dụng bộ dữ liệu ảnh viễn thám (giả sử có kích thước trung bình). - Tinh chỉnh (Fine-tuning): Lấy một mô hình CNN đã được huấn luyện trước trên một tập dữ liệu lớn gồm ảnh tự nhiên (ví dụ: ImageNet - ảnh chó, mèo, ô tô, v.v.) và điều chỉnh (tinh chỉnh) nó cho phù hợp với bộ dữ liệu ảnh viễn thám của bạn. So với việc huấn luyện mô hình từ đầu, phương pháp tinh chỉnh mang lại nhiều lợi ích. Tuy nhiên, điều nào dưới đây KHÔNG phải là một ưu điểm điển hình của việc tinh chỉnh trong tình huống này?",
+      "en": "You want to use a TSV-ron model (CNN) for the mission to analyze the probe image (the satellite photo, the plane). You have two options: Training from the beginning: Building and training an entirely new CNN model using only the sci-visory image data (symptomaticly medium size). - Adjusted it (Fine-tunning): Take a CNN model that has been trained ahead of a large data set of natural images (e. e.: ImageNet, cat, car, etc.) and (adjust for it to fit your field data with training.) From the first exercise, bringing back many benefits?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm nguy cơ quá khớp (overfitting) vì có ít tham số cần cập nhật",
+          "en": "Less risk match (overfiting) due to few parameters to update"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khắc phục được hoàn toàn được vấn đề về sự khác biệt giữa đặc điểm ảnh tự nhiên và ảnh viễn thám.",
+          "en": "Resolved the entire issue of the difference between natural-special features and fiction photos."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình hội tụ nhanh hơn do kế thừa trọng số đặc trưng cơ bản",
+          "en": "The faster convergence model is due to the basic number inheritance"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tận dụng đặc trưng cấp thấp tổng quát",
+          "en": "Use general low level specifications"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đặc trưng học trước có thể thích nghi nhưng không bảo đảm loại bỏ khác biệt miền.",
+      "en": "The previous school feature can adapt but do not ensure the removal of the domain differences."
+    }
+  },
+  {
+    "id": "35",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một bộ lọc hình vuông, mỗi cạnh của nó dài 𝑘 ô vuông. Bộ lọc này được dùng để quét qua một bức ảnh ban đầu có chiều ngang 𝑚 ô vuông và chiều dọc 𝑛 ô vuông (𝑚, 𝑛 > 𝑘). Mỗi lần quét, bộ lọc sẽ dịch chuyển đi 2 ô vuông theo cả chiều ngang lẫn chiều dọc. Quá trình quét này không thêm bất kỳ lớp đệm nào vào xung quanh ảnh gốc. Hỏi sau khi quét xong, bức ảnh kết quả (bản đồ đặc trưng đầu ra) sẽ có kích thước bao nhiêu ô vuông chiều ngang và bao nhiêu ô vuông chiều dọc?",
+      "en": "A square filter, each edge of it is k squares long. This filter is used to scan through an original square-to-modular and horizontal image (m, n/ k). Each scan, the filter moves 2 squares in both horizontal and horizontal. This scan does not add any buffer layers to around the original image. Ask after the scan is completed, the result (the head map) will have how many horizontal squares and how many horizontal squares will it measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(m/2,n/2)",
+          "en": "(m/2,n/2)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(⌊(m−k)/2⌋+1,⌊(n−k)/2⌋+1)",
+          "en": "(⌊(m−k)/2⌋+1,⌊(n−k)/2⌋+1)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "((m−k)/2+k,(n−k)/2+k)",
+          "en": "((m−k)/2+k,(n−k)/2+k)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "((m−k+1)/2,(n−k+1)/2)",
+          "en": "((m−k+1)/2,(n−k+1)/2)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi chiều có số vị trí hợp lệ bằng phần nguyên của (kích thước − k)/2 cộng 1.",
+      "en": "Mỗi chiều có số vị trí hợp lệ bằng phần nguyên của (kích thước − k)/2 cộng 1."
+    }
+  },
+  {
+    "id": "36",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi dùng ViT để phân loại ảnh, lớp cuối cùng thường là gì?",
+      "en": "When using the ViT to classify images, what is the last class usually?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khối chú ý (attention block)",
+          "en": "Attention block (atset block)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bỏ ngẫu nhiên (dropout)",
+          "en": "Random drop (dropout)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lớp kết nối đầy đủ (fully connected) và hàm Softmax",
+          "en": "Full Connect Layer (fully conscripted) and the Softmax Function"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "LSTM",
+          "en": "LSTM"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đầu phân loại tuyến tính ánh xạ biểu diễn ảnh sang logits rồi Softmax cho xác suất.",
+      "en": "The linearized radiology displays the image to logits and Softmax for probability."
+    }
+  },
+  {
+    "id": "37",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tính entropy H(Passed) theo bit từ sáu dòng (CGPA, ôn tập, qua môn) trong bảng [(H,T,T), (H,F,T), (M,T,F), (M,T,T), (L,F,F), (L,T,T)].",
+      "en": "Find the entropy of Passed in bits from the six records (CGPA, revised, passed) [(H,T,T), (H,F,T), (M,T,F), (M,T,T), (L,F,F), (L,T,T)]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.66",
+          "en": "0.66"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.26.",
+          "en": "0.26 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.92",
+          "en": "1.92"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.92",
+          "en": "0.92"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.32",
+          "en": "1.32"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.4.",
+          "en": "0.4 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bốn mẫu qua và hai mẫu trượt cho entropy −(2/3)log₂(2/3) − (1/3)log₂(1/3) ≈ 0.918.",
+      "en": "Four passes and two failures give −(2/3)log₂(2/3) − (1/3)log₂(1/3) ≈ 0.918."
+    }
+  },
+  {
+    "id": "38",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nhãn ảnh chó hoặc mèo là [0,1], dự đoán [0.3,0.7]. Tính cross-entropy với logarit tự nhiên.",
+      "en": "The dog or cat label is [0,1], predicted [0.170.7]. cross-entropy with Natural MTV."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.105",
+          "en": "0.105"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.252.",
+          "en": "0.252 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.247",
+          "en": "0.247"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.11.",
+          "en": "0.11 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.357",
+          "en": "0.357"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.713",
+          "en": "0.713"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.356.",
+          "en": "0.356 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ lớp mèo có nhãn 1 nên mất mát là −ln(0.7) ≈ 0.357.",
+      "en": "Only cat class has a label one, so loss is NPRln(0.7)."
+    }
+  },
+  {
+    "id": "39",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi tinh chỉnh (fine-tune) ResNet34, nếu suy luận (inference) chậm, bạn nên thử gì để tăng tốc độ?",
+      "en": "When refined (fine-tune) ResNet34, if reasoning (inference) is slow, what should you try to speed up?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển sang dùng mô hình nhỏ hơn như MobileNet",
+          "en": "Switch to a smaller model such as MobileNet"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thêm lớp bỏ ngẫu nhiên (dropout) vào suy luận",
+          "en": "Add random dropout class (dropout) to reasoning"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng số vòng lặp (epoch)",
+          "en": "Increase the loop number (epoch)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lớp (class)",
+          "en": "Reduce Layer Number (class)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiến trúc nhẹ giảm số phép tính trong mỗi lượt dự đoán.",
+      "en": "The lightweight architecture reduces the number of calculations in each given turn."
+    }
+  },
+  {
+    "id": "40",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện mạng nơ-ron đa tầng (MLP) bằng phương pháp tối ưu hóa theo lô nhỏ (mini-batch SGD), bạn cần làm gì sau mỗi vòng lặp (epoch) để đảm bảo mô hình học hiệu quả và tránh thiên lệch?",
+      "en": "When training multi-story neurons (MLP) using the optimization method in small volume (mini-batch SGD), what do you need to do after each loop (epoch) to ensure effective modeling and avoid bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xáo trộn dữ liệu (shuffle) huấn luyện",
+          "en": "Data Mix (shuffle) Training"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng toàn bộ dữ liệu (full-batch) để cập nhật trọng số",
+          "en": "Use whole data (full-batch) to update the number weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đặt lại trọng số về giá trị ban đầu",
+          "en": "Reset the number of values in the original value"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuyển sang sử dụng bộ tối ưu Adam",
+          "en": "Switch to the use of Adam's optimum suit"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xáo trộn tránh để cùng thứ tự mẫu chi phối các bước cập nhật liên tiếp.",
+      "en": "Defensive blend to the same order of order that governs consecutive updates."
+    }
+  },
+  {
+    "id": "41",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với Lấy mẫu phủ định (Negative Sampling) , các mẫu sẽ được chọn như thế nào?",
+      "en": "With the negative sample (Negative Sampling), how would the template be selected?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Là các từ có độ tương đồng ngữ nghĩa cao với từ mục tiêu.",
+          "en": "The words have a high synonym with the target word."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Là các từ gần nhất với từ ngữ cảnh trong văn bản.",
+          "en": "Is the closest words with contextual words in text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Là các từ có nhãn đúng trong tập huấn luyện.",
+          "en": "It's words with the right label in training."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Được chọn ngẫu nhiên từ toàn bộ từ vựng, thường theo một phân phối cố định.",
+          "en": "Randomly selected from the entire vocabulary, usually according to a fixed distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mẫu âm lấy từ phân phối nhiễu trên từ vựng để đối chiếu với cặp quan sát.",
+      "en": "The sound pattern derives from the noise distribution on vocabulary to match the observation pair."
+    }
+  },
+  {
+    "id": "42",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chạy K-Means 50 lần với cùng số cụm K và các tâm khởi tạo ngẫu nhiên khác nhau. Nên chọn kết quả nào khi không có nhãn?",
+      "en": "Run K-Means 50 times with the same number K cluster and different random urinals. What results should be selected without the label?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chọn lần có trung bình bình phương khoảng cách đến tâm được gán nhỏ nhất.",
+          "en": "Select the time with an average distance to the center assigned minimum."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn lần chạy thứ mấy cũng có thể tốt",
+          "en": "Picking a few runs can be good."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn chọn lần cuối cùng (thứ 50), vì lần này có khả năng đã hội tụ thành một giải pháp tốt",
+          "en": "Always select for the last time (50th), as this time it is likely to be converging into a good solution"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ có thể chọn khi có nhãn.",
+          "en": "The label can only be selected."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giữ K cố định cho phép so sánh trực tiếp tổng bình phương khoảng cách nội cụm.",
+      "en": "Keep K fixed allows direct comparison of the sum total square distance."
+    }
+  },
+  {
+    "id": "43",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong ResNet-18, chỉ mở khóa BasicBlock 4-2 gồm hai tích chập 3 × 3, mỗi lớp 512 kênh vào và ra. Tensor có kích thước (1,512,7,7) xuyên suốt khối. Bỏ qua bias, BatchNorm, ReLU và kết nối tắt. Với 2 FLOP cho mỗi MAC, khối có bao nhiêu tham số huấn luyện và FLOP?",
+      "en": "In ResNet-18, only unlocking BSCBlock 4-2 comprises two 3/20/3 in each class 512 channels in and out. Tonden is size (1,5176), across the block. Ignores, BatchNorm, ReLU and Disconnection. With 2 FLOP for each MUTA, how many training and FLOP parameters?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "11.7M; 1.8GFLOPs",
+          "en": "11.7M; 1.8GFLOPs"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4.7M; 0.46GFLOPs",
+          "en": "4.7M; 0.46GFLOPs"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.50M; 0.05GFLOPs",
+          "en": "0.50M; 0.05GFLOPs"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "8.4M; 0.82GFLOPs",
+          "en": "8.4M; 0.82GFLOPs"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai lớp có 2 × 9 × 512² = 4,718,592 trọng số. Nhân với 49 vị trí và 2 FLOP cho khoảng 0.462 GFLOP.",
+      "en": "Hai lớp có 2 × 9 × 512² = 4,718,592 trọng số. Nhân với 49 vị trí và 2 FLOP cho khoảng 0.462 GFLOP."
+    }
+  },
+  {
+    "id": "44",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tỷ lệ học thích ứng (adaptive learning rate) như AdaGrad, RMSProp, Adam giúp gì cho mô hình?",
+      "en": "Adaptive Learning rate (adaptive learning rape) like AdaGrad, RMSProp, how does Adam help the model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước mô hình",
+          "en": "Reduce model size"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng kích thước lô (batch size)",
+          "en": "Increase logic size (batch size)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số vòng lặp (epoch) cần thiết",
+          "en": "Reduce loop number (epoch) required"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tự động điều chỉnh tốc độ học cho từng tham số",
+          "en": "Auto-adjusted the learning rate for each parameter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thống kê gradient riêng cho mỗi tham số điều chỉnh độ lớn bước.",
+      "en": "The GState Statistics for each step-to-step adjustment parameter."
+    }
+  },
+  {
+    "id": "45",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong tối ưu hóa theo lô nhỏ (mini-batch SGD), nếu kích thước lô (batch size) quá nhỏ, hệ quả thường gặp là gì?",
+      "en": "In optimum by small lot (mini-batch SGD), if the size of the logic (batch size) is too small, what are the common consequences?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm thời gian huấn luyện",
+          "en": "Less Training Time"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient quá nhiễu, gây dao động",
+          "en": "Sande is too noisy, causing vibrations"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ chính xác tăng nhanh",
+          "en": "The precision increases rapidly"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng",
+          "en": "No influence"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ước lượng từ ít mẫu có phương sai cao hơn.",
+      "en": "The estimate is that from fewer samples there are higher errors."
+    }
+  },
+  {
+    "id": "46",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Những chiến lược nào có thể giúp giảm vấn đề quá khớp (overfitting) trong cây quyết định? - i. Giới hạn độ sâu tối đa của cây - ii. Áp đặt số lượng mẫu tối thiểu tại các nút lá - iii. Cắt tỉa cây (pruning) - iv. Đảm bảo mỗi nút lá chứa duy nhất một lớp",
+      "en": "What strategies may help reduce the problem of over-inflecting (overfiting) in decision trees? -i. Limits the maximum depth of trees - ii. Applying minimal numbers at the leaves - iii. trimping trees (pruning) -iv. ensures that each leaf node contains only one layer"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không có lựa chọn nào đúng",
+          "en": "There's no right choice."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tất cả",
+          "en": "All"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(i), (ii) và (iii)",
+          "en": "(i), (i) and (ii)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(i), (iii), (iv)",
+          "en": "(i), (iii), (iv)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giới hạn độ sâu, cỡ lá và cắt tỉa đều giảm độ phức tạp. Ép lá thuần có thể khớp nhiễu.",
+      "en": "The depth limit, leaf size and trimping are both down to complexity."
+    }
+  },
+  {
+    "id": "47",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một nơ-ron có 3 đầu vào với trọng số lần lượt là 1, 4 và 3, không có bias. Hàm truyền là hàm tuyến tính với hằng số tỷ lệ bằng 3. Các đầu vào lần lượt là 4, 8 và 5. Đầu ra sẽ là bao nhiêu?",
+      "en": "A neuron has three inputs with a turn weight of 1, 4 and 3, without beer.[citation needed] What's the output?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "162",
+          "en": "162"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 9.",
+          "en": "9 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "153",
+          "en": "153"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "139",
+          "en": "139"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 14.",
+          "en": "14 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "160",
+          "en": "160"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 7.",
+          "en": "7 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đầu ra bằng 3 × (4 × 1 + 8 × 4 + 5 × 3) = 153.",
+      "en": "Đầu ra bằng 3 × (4 × 1 + 8 × 4 + 5 × 3) = 153."
+    }
+  },
+  {
+    "id": "48",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient của 2x² − 3y² + 4y − 10 tại điểm (0,0) là gì?",
+      "en": "Find the gradient of 2x² − 3y² + 4y − 10 at (0,0)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1i + 10j",
+          "en": "1i + 10j"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2i - 3j",
+          "en": "2i - 3j"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "-3i + 4j",
+          "en": "-3i + 4j"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0i + 4j",
+          "en": "0i + 4j"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient là (4x,−6y+4), tại gốc bằng (0,4).",
+      "en": "Substitution into (4x,−6y+4) gives (0,4)."
+    }
+  },
+  {
+    "id": "49",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện mô hình phân loại nhiều lớp với tập dữ liệu mất cân bằng về nhãn lớp, nếu lớp hiếm (ít dữ liệu huấn luyện) gần như không được dự đoán, cách xử lý phù hợp là gì?",
+      "en": "When training classification models with classed data sets, if the class is rare (less training data) is almost unpredictable, what's the proper treatment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm số vòng lặp (epoch)",
+          "en": "Reduce loop number (epoch)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa lớp hiếm khỏi dữ liệu",
+          "en": "Delete rare layer from data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng bỏ ngẫu nhiên (dropout)",
+          "en": "Random dropout (dropout)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng hàm mất mát có trọng số",
+          "en": "Use loss function in weight"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tăng trọng số lớp hiếm khiến lỗi trên lớp này đóng góp nhiều hơn.",
+      "en": "Increasing the number of rare layers caused more contributing errors on this class."
+    }
+  },
+  {
+    "id": "50",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi tinh chỉnh (fine-tune) MobileNetV2 trên tập dữ liệu nhỏ, bước đầu tiên bạn nên làm là gì để tối ưu hóa hiệu suất?",
+      "en": "As you adjust (fine-tune) MobileNetV2 on the mini data set, what should be the first step you should take to optimize performance?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số lớp",
+          "en": "Increase Layer Number"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay toàn bộ mô hình",
+          "en": "Change the whole model"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đóng băng (freeze) các lớp đầu tiên",
+          "en": "Freeze (freeze) the first layers"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tỷ lệ học (learning rate)",
+          "en": "Increase Learning Rate (learning outte)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giữ backbone giúp hạn chế số tham số cần ước lượng trên tập nhỏ.",
+      "en": "Holdbackbone helps limit the parameter to the volume to be estimated."
+    }
+  },
+  {
+    "id": "51",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện bằng PyTorch, nếu GPU bị đầy bộ nhớ (Out-of-Memory - OOM), bạn nên thử gì đầu tiên?",
+      "en": "When training with PyTorch, if the GPU is filled with memory (Out-of-Marie - OOM), what should you try first?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển sang dùng CPU",
+          "en": "Switch to CPU"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thêm bỏ ngẫu nhiên (dropout)",
+          "en": "Add Random Out (dropout)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng mô hình lớn hơn",
+          "en": "Use bigger models"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm kích thước lô (batch size) hoặc dùng tích lũy gradient (gradient accumulation)",
+          "en": "Reduce logic size (batch size) or use archived Kreit (gradient accumulation)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lô nhỏ hơn cần lưu ít activation trong bộ nhớ GPU.",
+      "en": "The smaller box needs to be saved with less activalation in the GPU memory."
+    }
+  },
+  {
+    "id": "52",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào sau đây KHÔNG thuộc nhóm học có giám sát?",
+      "en": "What is the following method that is not part of the supervised academic group?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cây quyết định",
+          "en": "Decision Tree"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy tuyến tính với Ridge",
+          "en": "Line Regression with Ridge"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Naive Bayes",
+          "en": "Naive Bayes"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-means",
+          "en": "K-means"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-Means tìm cụm không cần nhãn.",
+      "en": "K-Means seek cluster without label."
+    }
+  },
+  {
+    "id": "53",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?",
+      "en": "What was the following statement about the nearest neighbouring academic award?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ được sử dụng cho bài toán hồi quy",
+          "en": "Only used for regression problems"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thuộc lớp bài toán học tham số",
+          "en": "Part of the parameter math class"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ được sử dụng cho bài toán phân loại",
+          "en": "Only used for classification problems"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Được sử dụng cho cả bài toán phân loại và bài toán hồi quy",
+          "en": "Used for both classification and regression problems"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "k-NN bỏ phiếu khi phân lớp và lấy trung bình khi hồi quy.",
+      "en": "The k-NNL votes when she's in class and gets an average on the regression."
+    }
+  },
+  {
+    "id": "54",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích chính của việc tăng cường dữ liệu trong huấn luyện mô hình học máy/học sâu là gì?",
+      "en": "What is the main purpose of increasing data in machine/deep modeling training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện mô hình",
+          "en": "Increase model training speed"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng tham số của mô hình",
+          "en": "Reduce the parameter number of models"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm kích thước vật lý của tập dữ liệu gốc",
+          "en": "Reduce the physical size of the original data set"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cải thiện khả năng tổng quát hóa của mô hình",
+          "en": "Improve the generalization of models"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Biến đổi bảo toàn nhãn giúp mô hình thích nghi với các ảnh chưa gặp.",
+      "en": "The label safety variant helps the model adapt to un-founded images."
+    }
+  },
+  {
+    "id": "55",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng BertTokenizer từ Hugging Face, điều nào sau đây đúng?",
+      "en": "When using Bert Tokenizer from Hugging Face, what is the following true?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bộ mã hóa không hỗ trợ lô (batch)",
+          "en": "The encoding does not support the logic (batch)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "tokenizer.encode_plus() trả về input_ids, attention_mask",
+          "en": "Tokenizer.encode_plus() returns to input_ids, attention_mask"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "BERT chỉ dùng cho tiếng Anh",
+          "en": "Actor is only used for English."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bộ mã hóa (tokenizer) không cần đệm (padding)",
+          "en": "Code (tokenizer) does not need buffers (padding)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "encode_plus trả về ID token và mặt nạ cho các vị trí hợp lệ.",
+      "en": "encode_plus returns ID token and masks for valid positions."
+    }
+  },
+  {
+    "id": "56",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dưới đây là một số lựa chọn để có thể thực hiện khi huấn luyện mạng nơ-ron. Đâu là trường hợp sẽ khiến mạng của bạn KHÓ đạt được độ chính xác cao trong tương lai?",
+      "en": "Here are some options that can be made when training neurons. What is the case where your network will achieve high accuracy in the future?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đảo ngẫu nhiên lại dữ liệu khi bắt đầu mỗi epoch",
+          "en": "Random island re-records data at the start of each epoch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khởi tạo tất cả bộ tham số bằng 0",
+          "en": "Launch all parameters at 0"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng momentum",
+          "en": "Use momentum"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng Dropout",
+          "en": "Use Dropout"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số giống nhau khiến nhiều nơ-ron học cùng đặc trưng.",
+      "en": "The same amount of gravity makes many neurons learn the same characteristics."
+    }
+  },
+  {
+    "id": "57",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mô hình SSD, hộp neo (anchor boxes) có vai trò gì?",
+      "en": "In the SSD model, what role does the anchor box (anchor bzio) play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Định nghĩa trước các tỷ lệ và kích thước hộp",
+          "en": "Define before ratios and size boxes"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm nhẹ mô hình",
+          "en": "Lighten the model"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm tăng số lớp",
+          "en": "Increase Layer Number"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ phân giải ảnh",
+          "en": "Increase image resolution"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hộp neo là mốc để hồi quy vị trí và kích thước vật thể.",
+      "en": "The anchor box is a landmark for resurgent position and object size."
+    }
+  },
+  {
+    "id": "58",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quan sát hai ma trận nhầm lẫn (Confusion Matrix) dưới đây, nhận định nào sau đây là chính xác nhất trong số các lựa chọn được đưa ra?",
+      "en": "Viewing two confusion matrices (Confusion Matrix) below, which of the following is the most accurate of the choices given?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình có dấu hiệu quá khớp (Overfiting)",
+          "en": "Models have a match signal (Overfiting)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình có dấu hiệu kém khớp (Underfitting).",
+          "en": "The model has a dissident (Underfitting) signature."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ chính xác trên tập kiểm thử và huấn luyện là gần như tương đương nhau.",
+          "en": "The precision on the test and training episode is almost equal."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sai số chỉ do phân bố lớp khác nhau giữa hai tập.",
+          "en": "The error was only due to the different class distribution between the two episodes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/voai/p11.png",
+        "caption": {
+          "vi": "Ma trận nhầm lẫn trên tập học và kiểm tra",
+          "en": "Train and test confusion matrices"
+        }
+      }
+    ],
+    "solution": {
+      "vi": "Ma trận train tập trung mạnh trên đường chéo, còn test có tỷ lệ nhầm cao hơn rõ rệt.",
+      "en": "The male matrix focuses heavily on the crossline, and the test has a higher rate of confusion than it clearly does."
+    }
+  },
+  {
+    "id": "59",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy cao có nghĩa là các phần phân chia trong thuật toán cây quyết định ID3 thì",
+      "en": "High Entropy means that the partitions in tree algorithm decided ID3 are"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thuần khiết (Pure): Các điểm dữ liệu ở mỗi nhánh của cây quyết định tập trung đa số vào một lớp",
+          "en": "Pure (Press): Data points in each branch of the tree decide to focus most on one layer"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không có ý nghĩa gì",
+          "en": "It doesn't make any sense."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không thuần khiết (Not pure): Các điểm dữ liệu ở mỗi nhánh của cây quyết định phân bố tương đối đều vào các lớp",
+          "en": "Not pure (Not pure): Data points at each branch of the tree decide relative distribution to the layers"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Có thể suy ra độ đo F1-score cao",
+          "en": "It could be deduced to a high F1-score measurement."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Entropy lớn khi xác suất các lớp phân bố đều hơn.",
+      "en": "Entropy is large when the probability of the layer distribution is more regular."
+    }
+  },
+  {
+    "id": "60",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích của việc thêm nhiễu Gaussian vào dữ liệu đầu vào khi huấn luyện là gì?",
+      "en": "What's the point of adding more Midland noise to input data when training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm số lớp cần thiết",
+          "en": "Reduce the required number of classes"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tính ổn định và khả năng chống nhiễu",
+          "en": "Increase Stability and Noise Anti-Limilation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm thời gian huấn luyện",
+          "en": "Less Training Time"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ chính xác",
+          "en": "Increase accuracy"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhiễu nhỏ giúp mô hình ổn định trước biến thiên đầu vào.",
+      "en": "Small oscillate helps the model stabilize ahead of the input variable."
+    }
+  },
+  {
+    "id": "61",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện mạng GAN, nếu bộ tạo (generator) tạo ra ảnh toàn màu xám, nguyên nhân có thể là gì?",
+      "en": "When training GAN Networks, if the creator (generator) creates the image in full grey, what might be the cause?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mất mát (loss) quá nhỏ",
+          "en": "Loss (loss) too small"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ học (learning rate) quá nhỏ",
+          "en": "The rate of learning (learning outte) is too small"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước lô (batch size) quá lớn",
+          "en": "The logic size (batch size) is too large"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mất cân bằng giữa bộ phân biệt (discriminator) và bộ tạo (generator)",
+          "en": "Loss of balance between the distinguishor (discriminator) and the creator (generator)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi hai mạng học mất cân bằng, tín hiệu cho bộ sinh có thể kém hữu ích.",
+      "en": "When two networks are off balance, the signal for the body may be less useful."
+    }
+  },
+  {
+    "id": "62",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân loại văn bản, nếu mô hình học tốt các từ khóa rõ ràng nhưng không hiểu ngữ cảnh, phương pháp nào giúp cải thiện khả năng hiểu ngữ cảnh?",
+      "en": "In the problem of classification text, if the model is good at learning key words clearly but does not understand context, what method improves the ability to understand context?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng mô hình dựa trên chú ý (attention-based) như BERT",
+          "en": "Use the attention-based model (attention-based) as a JPL"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bỏ nhúng (embedding), dùng vector gồm các số 0 và một số 1 (one-hot vector)",
+          "en": "Distinguished (embedding), using vectors consisting of zeros and a number 1 (one-hot vector)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển sang dùng TF-IDF",
+          "en": "Switch to TF-IDF"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số chiều nhúng (embedding)",
+          "en": "Reduce embedded dimensions (embedding)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Biểu diễn phụ thuộc ngữ cảnh cho phép phân biệt các nghĩa của cùng từ.",
+      "en": "The contextual expression allows for distinction of the meanings of the same word."
+    }
+  },
+  {
+    "id": "63",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu mô hình bị học quá mức (overfitting), phương pháp nào nên thử đầu tiên để giảm hiện tượng này?",
+      "en": "If the model is overlearned (overfitting), what should be the first method to try to reduce this phenomenon?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số vòng lặp (epoch)",
+          "en": "Increase the loop number (epoch)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thêm bỏ ngẫu nhiên (dropout) hoặc tăng suy giảm trọng số (weight decay)",
+          "en": "Add Random decommission (dropout) or increases weight reduction (weight deMarie)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tỷ lệ học (learning rate)",
+          "en": "Increase Learning Rate (learning outte)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm kích thước lô (batch size)",
+          "en": "Scaling logic size (batch size)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mặt nạ dropout hạn chế việc các nơ-ron phụ thuộc quá mức vào nhau.",
+      "en": "The dropout mask restricts the over-dependence of neurons to each other."
+    }
+  },
+  {
+    "id": "64",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện, nếu độ chính xác huấn luyện (training accuracy) tăng đều nhưng độ chính xác kiểm tra (validation accuracy) dao động mạnh và không cải thiện, nguyên nhân có thể là gì?",
+      "en": "When training, if the precision of training (song accuclubs) rises steadily but the accuracy of the test (valuation accupacy) flux and no improvement, what may be the cause?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học quá mức (overfitting) hoặc dữ liệu kiểm tra chưa được xáo trộn kỹ",
+          "en": "Overlearned (overfitting) or undisclosed test data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không sử dụng bỏ ngẫu nhiên (dropout)",
+          "en": "Unuse Random (dropout)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình quá nhỏ",
+          "en": "The model is too small"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số vòng lặp (epoch) quá ít",
+          "en": "The loop number (epoch) is too few"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tập train cải thiện trong khi validation đình trệ gợi ý quá khớp.",
+      "en": "The episode improves while the intermission suggests too much match."
+    }
+  },
+  {
+    "id": "65",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu chính khi tinh chỉnh (fine-tune) mô hình BERT cho bài toán phân loại văn bản là gì?",
+      "en": "What's the main goal of refinement (fine-tune) modeling the iTune for text classification problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tạo nhúng (embedding)",
+          "en": "Embedded (embedding)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay lớp cuối bằng một lớp phân loại",
+          "en": "Change the last layer with a classification layer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng mô hình sinh",
+          "en": "Use the biomodel"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo một bộ mã hóa (tokenizer) mới",
+          "en": "Create a new encoding (tokenizer)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đầu phân loại có số đầu ra bằng số nhãn mục tiêu.",
+      "en": "The classification head has the output number in the target number."
+    }
+  },
+  {
+    "id": "66",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu tỷ lệ học (learning rate) quá cao, điều gì có thể xảy ra trong quá trình huấn luyện?",
+      "en": "If the learning rate (learning outte) is too high, what can happen during training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình dao động và không hội tụ",
+          "en": "The model is oscillating and not converging."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng khả năng regularization",
+          "en": "Increase regularization"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hàm mất mát giảm đều đặn",
+          "en": "Loss function dropped steadily"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình hội tụ nhanh hơn",
+          "en": "A faster convergence model"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước cập nhật quá lớn có thể vượt qua cực tiểu nhiều lần.",
+      "en": "Too big an update can pass the urinary multiple times."
+    }
+  },
+  {
+    "id": "67",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt giữa tập kiểm tra (test set) và tập xác thực (validation set) là gì?",
+      "en": "What is the difference between the test episode (test set) and the empirical episode (validation set)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập xác thực là không cần thiết trong học máy.",
+          "en": "The authentication practice is not necessary in machine learning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tập xác thực dùng để điều chỉnh siêu tham số, còn tập kiểm tra dùng để đánh giá hiệu suất của mô hình.",
+          "en": "The authentication episode is used to adjust hyper-tags, while the test practice is used for assessing the model's performance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tập xác thực và tập kiểm tra là một.",
+          "en": "The practice of authentication and test practice is one."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tập xác thực dùng để đánh giá hiệu suất mô hình trong quá trình huấn luyện, trong khi tập kiểm tra dùng để đánh giá sau khi huấn luyện.",
+          "en": "The authentication episode is used to evaluate model performance during training, while the test practice is used for evaluation after training."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "B và D đều mô tả vai trò hợp lệ của tập xác thực và tập kiểm tra.",
+      "en": "B and D both describe the valid role of the practice of authenticity and the exercise of test."
+    },
+    "solution": {
+      "vi": "Validation hỗ trợ chọn tham số, test độc lập cho đánh giá cuối.",
+      "en": "Valdation supports parameter selection, independent testing for final ratings."
+    }
+  },
+  {
+    "id": "68",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Forest hồi quy gồm K cây có dự đoán Tᵢ(x). Hàm dự đoán của rừng là gì?",
+      "en": "The recursive Forest is composed of K Trees with predictions of Ti(x). What is the predicted function of forest?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "∑ᵢ Tᵢ(x)",
+          "en": "∑ᵢ Tᵢ(x)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "maxᵢ Tᵢ(x)",
+          "en": "maxᵢ Tᵢ(x)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "∏ᵢ Tᵢ(x)",
+          "en": "∏ᵢ Tᵢ(x)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(1/K) ∑ᵢ Tᵢ(x)",
+          "en": "(1/K) ∑ᵢ Tᵢ(x)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Rừng hồi quy lấy trung bình số học của K dự đoán.",
+      "en": "The refrigeration forest takes the average of K predicted arithmetic."
+    }
+  },
+  {
+    "id": "69",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để tải nhúng từ (embedding) Word2Vec đã được huấn luyện trước trong thư viện gensim, bạn sử dụng lệnh nào?",
+      "en": "To load the word (embedding) Word2Vec was pre-trained in the gensim library, what command do you use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "gensim.models.load(\"word2vec\")",
+          "en": "gensim.models.load(\"word2vec\")"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "import word2vec.load_model(path)",
+          "en": "import word2vec.load_model(path)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "KeyedVectors.load_word2vec_format(path)",
+          "en": "KeyedVectors.load_word2vec_format(path)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "spacy.load_word2vec(path)",
+          "en": "spacy.load_word2vec(path)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "KeyedVectors hỗ trợ nạp vector có sẵn ở định dạng Word2Vec.",
+      "en": "KeyedVortes supports loading vectors available in Word2Vec format."
+    }
+  },
+  {
+    "id": "70",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng câu lệnh nn.CrossEntropyLoss trong PyTorch, bạn nên đưa gì vào đối số đầu tiên?",
+      "en": "When using nn.CrossEntropyLoss command in PyTorch, what should you put into the first argument?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Logits do lớp cuối cùng của mạng tạo ra",
+          "en": "Logistics created by the last layer of the network"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vector gồm các số 0 và một số 1 (one-hot vector) biểu diễn các lớp mục tiêu",
+          "en": "Griffith consists of zeros and a number 1 (one-hot vector) performing target classes"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác suất thu được sau khi áp dụng softmax lên đầu ra của mạng",
+          "en": "The probability of acquisition after applying softmax to the network output"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Log-xác suất sau khi áp dụng log_softmax lên đầu ra của mạng",
+          "en": "Log-to-base after applying log_softmax to the network output"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CrossEntropyLoss đã bao gồm log-softmax nên nhận logits thô.",
+      "en": "CrossEntroppyLoss has included log-softmax so receive raw logits."
+    }
+  },
+  {
+    "id": "71",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong huấn luyện, nếu mất mát huấn luyện (training loss) giảm nhưng mất mát kiểm tra (validation loss) tăng, điều này cho thấy gì?",
+      "en": "In training, if the loss of training (song loss) decreases but the loss of tests (valuation loss) increases, what does this show?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình đang học quá mức (overfitting)",
+          "en": "The model is over-learning (overfitting)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình đang hội tụ",
+          "en": "The model is converging."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cần tăng tỷ lệ học (learning rate)",
+          "en": "Need to increase the learning rate (learning outte)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình học chưa đủ (underfitting)",
+          "en": "The geometry is not enough (underfitting)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai đường mất mát tách xa nhau cho thấy mô hình đang ghi nhớ dữ liệu học.",
+      "en": "The two loss lines separated indicate that the model is keeping data in mind."
+    }
+  },
+  {
+    "id": "72",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong các bài toán phân đoạn ảnh (image segmentation), một thách thức phổ biến là sự mất cân bằng nghiêm trọng giữa các lớp. Ví dụ, diện tích của đối tượng cần phân đoạn (lớp tiền cảnh - foreground) có thể rất nhỏ so với phần còn lại của ảnh (lớp hậu cảnh - background). Khi gặp tình huống mất cân bằng lớp như vậy, hàm mất mát (loss function) nào trong số các lựa chọn dưới đây thường được xem là hiệu quả hơn và được ưu tiên sử dụng thay cho hàm Cross-Entropy (CE) tiêu chuẩn?",
+      "en": "In the segmental problems (image setting), a common challenge is a serious imbalance between classes. For example, the size of the object needs segments (foreground) may be very small compared to the rest of the image (opportunes -backs -back-off-back-level imbalances). What loss function (loss funcation) of the following selections is generally considered more efficient and is preferred instead of Cross-EntropyCE functions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mean Squared Error (MSE)",
+          "en": "Mean Squared Error (MSE)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hinge Loss",
+          "en": "Hinge Loss"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "𝐿! Loss",
+          "en": "𝐿! Loss"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dice Loss hoặc Focal Loss",
+          "en": "Dice Loss or Focal Loss"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dice chú trọng mức chồng lấn, Focal giảm đóng góp của các mẫu dễ.",
+      "en": "Dice focuses on the level of her husband, Focal reduces the contribution of easy samples."
+    }
+  },
+  {
+    "id": "73",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ-ron ResNet sử dụng một kỹ thuật quan trọng gọi là kết nối tắt (skip connection) để giải quyết hiện tượng biến mất đạo hàm (Vanishing Gradient)trong quá trình huấn luyện. Dựa trên đoạn mã của khối identity_block dưới đây, hãy liệt kê các thành phần chính của khối theo đúng thứ tự xuất hiện và chỉ ra dòng mã thực hiện phép kết nối tắt.",
+      "en": "The ResNet web uses an important technique called a shortcut (skip connection) to resolve the loss of derivatives (Vanigansted) in training. Based on the code of the identity_block block below, list the main components of the block in the correct order of appearance and specify the code that executes the shortcut."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ba cặp Conv2D–BatchNorm–ReLU; kết nối tắt ở dòng ở dòng 8",
+          "en": "Three pair of Conv2D–BatchNorm–ReLU; shortcuts in line 8"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hai cặp Conv2D–BatchNorm–ReLU; kết nối tắt nằm trong BatchNorm ở dòng 11, 15, 19",
+          "en": "Two pair of Conv2D–BatchNorm–ReLU; the shortcut is in the BatchNorm line 11, 15, 19"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ba cặp Conv2D–BatchNorm–ReLU; Không có cơ chế kết nối tắt ở dòng",
+          "en": "Three pair of Conv2D–BatchNorm–ReLU; there are no shortcut connections mechanisms in the line"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ba cặp Conv2D–BatchNorm–ReLU; kết nối tắt ở dòng 21",
+          "en": "Three pair of Conv2D–BatchNorm–ReLU; shortcuts in line 21"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/voai/p13.png",
+        "caption": {
+          "vi": "Mã khối kết nối tắt",
+          "en": "Residual block code"
+        }
+      }
+    ],
+    "solution": {
+      "vi": "Dòng 21 cộng nhánh tắt vào đầu ra sau khối tích chập thứ ba.",
+      "en": "Line 21 plus branch off in the output behind the third block."
+    }
+  },
+  {
+    "id": "74",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mô hình Transformer, cơ chế chú ý (attention) giúp mô hình làm gì?",
+      "en": "In the Transformer Model, what does the attention mechanism do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tự động sinh từ tiếp theo",
+          "en": "Autostance Next Word"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tập trung vào phần quan trọng của câu khi tính toán",
+          "en": "Focus on the critical part of the sentence when calculating"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác định vị trí từ trong câu",
+          "en": "locate from the sentence"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa đầu vào",
+          "en": "Normalise input"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số chú ý làm nổi bật thông tin liên quan đến truy vấn.",
+      "en": "The focus of attention highlights information related to the interrogation."
+    }
+  },
+  {
+    "id": "75",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong U-Net, encoder_output và decoder_input sau upsampling có cùng chiều cao, chiều rộng và số kênh có thể khác nhau. Để ghép đặc trưng bằng kết nối tắt, dùng phép toán nào và theo chiều nào?",
+      "en": "In the U-Net, encoder_President and decoder_input aftersampling have the same height, width and number of channels that may be different. To fit the specification with a shortcut, using which math and in what direction?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phép nối (Concatenation) và axis dọc theo chiều batch",
+          "en": "Connection (Concatenation) and the axis along the direction barch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phép nối (Concatenation) và axis dọc theo chiều kênh (channel dimension)",
+          "en": "Connection (Concatenation) and the axis along channels (channel dimension)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phép cộng element-wise và axis không quan trọng",
+          "en": "The addition of element-type and the axis is not important"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phép nhân element-wise và axis không quan trọng",
+          "en": "Multiplication element-type and theaxis don't matter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nối theo kênh giữ cùng tọa độ không gian của hai nguồn đặc trưng.",
+      "en": "Connect to the channel that holds the same space coordinates of two specific sources."
+    }
+  },
+  {
+    "id": "76",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình ngôn ngữ lớn (Large Language Model - LLM) là gì?",
+      "en": "What is the large language model (Large Language Model - LLM)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một công cụ tìm kiếm dựa trên quy tắc",
+          "en": "A rule-based search engine"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một mô hình học sâu được huấn luyện trên lượng lớn dữ liệu văn bản để dự đoán từ tiếp theo trong một chuỗi",
+          "en": "A deep learning model is trained on a large amount of text data to predict the next word in a sequence"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một hệ thống học tăng cường chuyên cho bài toán xử lý ngôn ngữ",
+          "en": "An enhanced learning system for language processing problems"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một cơ sở dữ liệu ngữ nghĩa với các quan hệ giữa từ",
+          "en": "A linguistic database with middle-word connections"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LLM học phân phối token từ lượng văn bản lớn để dự đoán phần tiếp theo.",
+      "en": "LLM studied distribution token from large volume of text to predict the sequel."
+    }
+  },
+  {
+    "id": "77",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Stable Diffusion thuộc loại mô hình nào trong các lựa chọn sau?",
+      "en": "What type of model is Stetable Griffithsion in the following options?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bộ chuyển đổi (Transformer)",
+          "en": "Converter (Transformer)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình khuếch tán (Diffusion Model)",
+          "en": "Dissolute Model (Diffusion Model)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GAN",
+          "en": "GAN"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bộ mã hóa tự động (autoencoder)",
+          "en": "Auto encoding (auonencoder)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Stable Diffusion khử nhiễu dần trong không gian ẩn.",
+      "en": "Stable Griffithusion decommissions in hidden space."
+    }
+  },
+  {
+    "id": "78",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để áp dụng kỹ thuật dừng sớm (Early Stopping) trong huấn luyện, bạn cần theo dõi chỉ số nào để quyết định dừng huấn luyện?",
+      "en": "In order to apply the early stop technique (Elyll Stopping) in training, which index do you need to track to decide to stop training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mất mát kiểm tra (validation loss) hoặc độ chính xác kiểm tra (validation accuracy)",
+          "en": "Test loss (validation loss) or test accuracy (validation accuperation)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ học (learning rate)",
+          "en": "School rate (learning outte)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số vòng lặp (epoch count)",
+          "en": "Loop Number (epoch count)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mất mát huấn luyện (training loss)",
+          "en": "Training Loss (manning loss)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Theo dõi validation để phát hiện lúc khả năng tổng quát ngừng tăng.",
+      "en": "Tracking the valion to detect the time when generality stops increasing."
+    }
+  },
+  {
+    "id": "79",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lệnh nào dùng để chuyển mô hình sang GPU?",
+      "en": "What command is used to convert models into GPU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "model.gpu()",
+          "en": "model.gpu()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "model.to('cuda')",
+          "en": "model.to('cuda')"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "model.cuda.enable()",
+          "en": "model.cuda.enable()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "model.device('GPU')",
+          "en": "model.device('GPU')"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phương thức to chuyển các tham số và buffer của mô hình sang thiết bị CUDA.",
+      "en": "The large method moves the parameters and buffs of the model to the CUDA device."
+    }
+  },
+  {
+    "id": "80",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tính MSE với giá trị kỳ vọng [15,17,10,26,14,12,11,13] và giá trị thực tế [12,19,15,24,13,14,8,11].",
+      "en": "Find the MSE for expected values [15,17,10,26,14,12,11,13] and actual values [12,19,15,24,13,14,8,11]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "8.5",
+          "en": "8.5"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "6.5",
+          "en": "6.5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "5.5",
+          "en": "5.5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "7.5",
+          "en": "7.5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tổng bình phương sai số là 60. Chia 8 mẫu được 7.5.",
+      "en": "The squared errors sum to 60. Divide by 8."
+    }
+  },
+  {
+    "id": "81",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thư viện LangChain được sử dụng để làm gì?",
+      "en": "What was LangChain library used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích âm thanh",
+          "en": "Audio Analysis"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dịch máy",
+          "en": "Translate"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sinh văn bản ngẫu nhiên",
+          "en": "Random text delivery"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kết nối và xây dựng quy trình cho tác nhân ngôn ngữ lớn (LLM agent pipeline)",
+          "en": "Connect and construct the process for major language agent (LLM LDINC pipeline)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LangChain kết nối mô hình, dữ liệu và công cụ trong ứng dụng.",
+      "en": "LangChain connects the model, data and tools in the application."
+    }
+  },
+  {
+    "id": "82",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mô hình hồi quy logistic sử dụng scikit-learn, thuộc tính nào chứa trọng số đã học của mô hình?",
+      "en": "In the logistic regression model using scikit-learn, which property contains the learned weight of the model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "model.weights",
+          "en": "model.weights"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "model.intercept",
+          "en": "model.intercept"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "model.coefficients",
+          "en": "model.coefficients"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "model.coef_",
+          "en": "model.coef_"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Đề in model.coef thiếu dấu gạch dưới. Thuộc tính thực tế là model.coef_.",
+      "en": "Print Title Model.coef lacks underlines. is the actual property of model.coef_."
+    },
+    "solution": {
+      "vi": "Sau khi fit, trọng số được lưu tại coef_ và hệ số chặn ở intercept_.",
+      "en": "After fit, the weight is saved at coef_and the blocking factor at intercept_."
+    }
+  },
+  {
+    "id": "83",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một pixel thuộc cụm C1 có khoảng cách trung bình đến các điểm khác trong cụm là 0.35, đến C2 là 0.60 và đến C3 là 0.45. Tính hệ số Silhouette của pixel với b là khoảng cách trung bình nhỏ nhất đến cụm khác.",
+      "en": "A c1 cluster of C1 has a median distance to the other points in the cluster are 0.35, to C2 as 0.60 and to C3 as 0.45. Computing the Silhouette of Scots with b is the smallest average distance to the next cluster."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.0",
+          "en": "0.0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.222.",
+          "en": "0.222 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.222",
+          "en": "0.222"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.125.",
+          "en": "0.125."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.097.",
+          "en": "0.097 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.308",
+          "en": "0.308"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.086.",
+          "en": "0.086 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "b = min(0.60,0.45) = 0.45. Hệ số là (0.45−0.35)/0.45 ≈ 0.222.",
+      "en": "B = min(0.6).45)=0.45. The number is (0.45)0.35)/0.45°N 0-222."
+    }
+  },
+  {
+    "id": "84",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu khởi tạo trọng số (weight initialization) không phù hợp, hiện tượng nào có thể xảy ra trong quá trình huấn luyện?",
+      "en": "If starting the weight (weight volume) is inappropriate, what could happen during training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình học nhanh hơn",
+          "en": "The model is faster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không ảnh hưởng vì bộ tối ưu sẽ điều chỉnh",
+          "en": "No influence because the optimum set will adjust"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học quá mức nhẹ (overfitting)",
+          "en": "Overlearning Light (overfitting)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient biến mất (vanishing) hoặc nổ (exploding)",
+          "en": "Sander disappears (valining) or explosions (exploding)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khởi tạo sai thang đo làm gradient co hoặc tăng qua nhiều lớp.",
+      "en": "The false creation of the scale causes collapsion or increases through multiple layers."
+    }
+  },
+  {
+    "id": "85",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để đánh giá mô hình phân loại ảnh với các lớp không cân bằng, chỉ số nào nên dùng thay vì chỉ độ chính xác (accuracy)?",
+      "en": "To assess the model of the image classification with non-balanced layers, which indicators should be used instead of just accuracy (accucliff)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "AUC (Area Under the Curve)",
+          "en": "AUC (Area Under the Curve)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điểm F1 trung bình (Macro F1-score)",
+          "en": "F1 average (Macro F1-score)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "RMSE (Root mean square error)",
+          "en": "RMSE (Root mean square error)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ chính xác cao nhất (Top-1 accuracy)",
+          "en": "The highest accuracy (Top-1 accupacy)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Macro F1 cho các lớp trọng số bằng nhau. AUC cũng có thể hữu ích tùy mục tiêu.",
+      "en": "Macro F1 for equal weight classes.AU can also be useful depending on the goal."
+    },
+    "solution": {
+      "vi": "Macro F1 tính từng lớp rồi lấy trung bình không theo số mẫu.",
+      "en": "Macro F1 calculates each layer and takes the average out of samples."
+    }
+  },
+  {
+    "id": "86",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sau khi huấn luyện mô hình phân loại với độ chính xác 90%, khách hàng muốn triển khai thực tế. Việc cần làm tiếp theo là gì?",
+      "en": "After training the classification model with a 90 percent accuracy, customers want to deploy reality."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nén ảnh đầu vào",
+          "en": "Move head image in"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuyển mô hình sang TensorRT/ONNX để triển khai (deploy)",
+          "en": "Convert the model to TesinoRT/ONNX for deployment (deploy)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng thêm số vòng lặp (epoch) để đạt 95%",
+          "en": "Add the loop number (epoch) to reach 95%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay mô hình sang BERT",
+          "en": "Change the model to a JPL"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xuất mô hình sang định dạng triển khai giúp chạy trên môi trường đích.",
+      "en": "Export the model to the development format which helps to run on the target environment."
+    }
+  },
+  {
+    "id": "87",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi xử lý dữ liệu ảnh, nếu một số ảnh bị hỏng (không mở được), cách tốt nhất để xử lý khi huấn luyện là gì?",
+      "en": "When processing image data, if some images fail (unopenable), what is the best way to handle them when training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước lô (batch size) để bù lại",
+          "en": "Increase logic size (base size) to offset"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bỏ qua toàn bộ thư mục chứa ảnh đó",
+          "en": "Skip the entire directory containing the image"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bắt lỗi khi tải ảnh và bỏ qua ảnh bị hỏng",
+          "en": "Cannot initialise Evolution's mail component."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dừng toàn bộ huấn luyện",
+          "en": "Stop all training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xử lý ngoại lệ cho từng tệp giữ các ảnh hợp lệ và tránh làm gián đoạn cả lô.",
+      "en": "Deal exceptions for each file holding valid images and avoiding interruptions of the whole lot."
+    }
+  },
+  {
+    "id": "88",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PyTorch, để thêm lớp bỏ ngẫu nhiên (dropout) với xác suất 0.5 vào mạng nơ-ron, bạn sử dụng lệnh nào?",
+      "en": "In PyTorch, to add random dropout classes (dropout) with a probability of 0.5 on the neural network, which command do you use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "F.dropout(0.5)",
+          "en": "F.dropout(0.5)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "nn.dropout(0.5)",
+          "en": "nn.dropout(0.5)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "nn.Dropout(p=0.5)",
+          "en": "nn.Dropout(p=0.5)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "nn.Dropout2d(0.5)",
+          "en": "nn.Dropout2d(0.5)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "nn.Dropout dùng p làm xác suất vô hiệu hóa phần tử.",
+      "en": "nn.Dropout uses p as the probability of invalidating the element."
+    }
+  },
+  {
+    "id": "89",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hãy xem xét một công cụ phát hiện các gói tin chứa mối đe dọa trong trường hợp chỉ có một số lượng nhỏ gói là mối đe dọa. Yêu cầu là công cụ cần phát hiện các gói đe dọa mà không bỏ sót gói nào. Đâu là độ đo quan trọng nhất để đánh giá công cụ?",
+      "en": "Consider a tool that detects packages containing threats in case only a small package number is a threat. Requires is the tool to detect threatening packages without missing any packages. Which is the most important measure for tool assessment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Accuracy",
+          "en": "Accuracy"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "F1",
+          "en": "F1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Recall",
+          "en": "Recall"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Precision",
+          "en": "Precision"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Recall tính phần đối tượng thật sự dương đã được phát hiện.",
+      "en": "Recall calculated the actual positive object section has been discovered."
+    }
+  },
+  {
+    "id": "90",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào dưới đây mà việc chuẩn hóa các thuộc tính dữ liệu đầu vào không ảnh hưởng đến kết quả dự đoán?",
+      "en": "What is the following method in which the standardization of input data properties does not affect predictive results?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mạng nơ-ron (Neural Networks)",
+          "en": "neuron Network (Neural Networks)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cây quyết định",
+          "en": "Decision Tree"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Soft-margin SVM",
+          "en": "Soft-margin SVM"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "k-NN",
+          "en": "k-NN"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cây so sánh thứ tự với ngưỡng, chuẩn hóa tuyến tính tăng giữ nguyên thứ tự.",
+      "en": "The plant compares order to threshold, increasing linearization to hold the order."
+    }
+  },
+  {
+    "id": "91",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu huấn luyện của mô hình CBOW (Continuous Bag-of-Words) là gì?",
+      "en": "What's the goal of training of the CBOW model (Continous Bag-of-Words)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng toàn bộ văn bản để dự đoán một từ bất kỳ",
+          "en": "Use the entire text to predict a word any"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng vị trí của từ trong câu để dự đoán nghĩa của câu",
+          "en": "Use the word's position in sentence to predict the meaning of the sentence"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng các từ xung quanh để dự đoán từ trung tâm",
+          "en": "Use the surrounding words to predict from the centre"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng từ trung tâm để dự đoán các từ xung quanh",
+          "en": "Use from the centre to predict the words around"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CBOW dự đoán từ giữa dựa trên các từ ngữ cảnh.",
+      "en": "CBWOW predicts the middle word based on contextual words."
+    }
+  },
+  {
+    "id": "92",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu chính của phương pháp học tương phản (contrastive learning) trong lĩnh vực học tự giám sát (self-supervised learning) là gì?",
+      "en": "What is the main objective of contrasting learning method (contrastive learning) in self-reviewed learning field (self-suppervised learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tối thiểu hoá khoảng cách Euclidean giữa mọi cặp ảnh trong batch",
+          "en": "Minimise the Euclidean distance between all pairs of images in batch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khôi phục ảnh gốc từ ảnh đã bị thêm nhiễu Gaussian",
+          "en": "Restored original image from the image has been added to the Engelian noise"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đưa các ảnh được biến đổi từ cùng một ảnh gốc thông qua các phép biến đổi cơ bản tới gần nhau, đẩy các mẫu lấy từ các ảnh khác nhau xa nhau trên không gian biểu diễn (embedding space)",
+          "en": "Move the images modified from the same original image through basic transformations to each other, pushing the samples from different images on the performing space (embedding space)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tối ưu hoá hàm cross-entropy có nhãn đầy đủ",
+          "en": "optimum cross-entropy jaws with full label"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các góc nhìn cùng ảnh là cặp dương, ảnh khác cung cấp cặp âm.",
+      "en": "The same angle is the pair, the other picture provides the negative pair."
+    }
+  },
+  {
+    "id": "93",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm khác biệt chính giữa Stochastic Gradient Descent (SGD) và Mini-Batch Gradient Descent là gì?",
+      "en": "What is the main difference between Stochastic Descent (SGD) and Mini-Batch Descent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "SGD luôn hội tụ nhanh hơn",
+          "en": "The SGD has always been a faster convergence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mini-Batch Gradient Descent là một thuật toán hoàn toàn khác",
+          "en": "Mini-Batch Descent is a completely different algorithm"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "SGD không dùng được trong mạng nơ-ron",
+          "en": "SGD is not available in neurons network"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SGD cập nhật tham số sau mỗi mẫu dữ liệu, Mini-Batch thì sau một nhóm mẫu",
+          "en": "SGD updates parameters after each data sample, Mini-Batch after a template group"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SGD thuần cập nhật theo một mẫu, mini-batch lấy gradient từ nhóm mẫu.",
+      "en": "SGD updated according to a sample, mini-batch retrieved Krist from the sample group."
+    }
+  },
+  {
+    "id": "94",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho w1 = [0.8,0.6,0,0.2], w2 = [0.9,0.5,0.1,0.3], w3 = [1,0.1,0,0], w4 = [0,0.1,0.9,0.3]. Từ nào gần w1 nhất theo độ tương đồng cosine?",
+      "en": "For w1 =[0.00.6.6], w2 = [0.1.1.1.1.1], w3=[1.0.1], w4 = [0.1,0,0.0.1]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có nhiều hơn một từ gần nhất với w1",
+          "en": "There's more than one word closest to w1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "w3",
+          "en": "w3"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "w4",
+          "en": "w4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "w2",
+          "en": "w2"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "w2 có hướng gần w1 nhất, cosine xấp xỉ 0.98.",
+      "en": "The w2 has the closest direction to the w1, the sumptitude is approximately 0.98."
+    }
+  },
+  {
+    "id": "95",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng GAN bao gồm hai mạng chính nào?",
+      "en": "The GAN network consists of what two main networks?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bộ phát hiện (Detector) và Bộ phân đoạn (Segmentor)",
+          "en": "Detector (Detector) and Partition (Segmentor)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bộ chuyển đổi (Transformer) và Cơ chế chú ý (Attention)",
+          "en": "Converter (Transformer) and Attention Engine (Attition)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bộ mã hóa (Encoder) và Bộ giải mã (Decoder)",
+          "en": "Coder (Encoder) and Decoder (Decoder)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bộ tạo (Generator) và Bộ phân biệt (Discriminator)",
+          "en": "Maker (Geneator) and Distinguished Department (Discriminator)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bộ sinh tạo mẫu, bộ phân biệt đánh giá mẫu thật và mẫu giả.",
+      "en": "The prototyping kit, the distinguishor of the real specimen and fake samples."
+    }
+  },
+  {
+    "id": "96",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quá khớp (Overfitting) có thể do",
+      "en": "The match (Overfitting) may be due to"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lựa chọn mô hình không phù hợp",
+          "en": "Unsuited Model Selection"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ phức tạp của bài toán học",
+          "en": "The complexity of the math problem"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một lỗi nào đó trong quá trình huấn luyện",
+          "en": "Some kind of mistake in training"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nhiễu trong dữ liệu",
+          "en": "PyKaraoke in Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Nhiễu và việc chọn mô hình quá phức tạp đều có thể gây quá khớp.",
+      "en": "The Pythagoreans and the choice of too complex models can cause overcompensation."
+    },
+    "solution": {
+      "vi": "Mô hình đủ linh hoạt có thể khớp cả nhiễu trong mẫu học.",
+      "en": "The model is flexible enough to match the noise in the sample."
+    }
+  },
+  {
+    "id": "97",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện bộ mã hóa tự động (autoencoder), nếu ảnh đầu ra bị mờ, nguyên nhân có thể là gì?",
+      "en": "When training the autocode (autoencoder), if the output image is dimmed, what may be the cause?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bỏ ngẫu nhiên (dropout) quá thấp",
+          "en": "Random drop (dropout) too low"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bộ tối ưu sai",
+          "en": "Wrong optimum"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lớp ẩn quá nhỏ hoặc chính quy hóa (regularization) quá mạnh",
+          "en": "The hidden layer is too small or regularized (regularization) too strong"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kích thước lô (batch size) lớn",
+          "en": "Large size (Batch size)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nút thắt quá hẹp làm mất thông tin chi tiết cần để tái tạo.",
+      "en": "The knot is too narrow to lose the details needed to reproduce."
+    }
+  },
+  {
+    "id": "98",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình DALL·E có khả năng đặc biệt nào?",
+      "en": "What's the special possibility DALL·E model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân đoạn vật thể",
+          "en": "Object segments"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sinh ảnh từ mô tả văn bản",
+          "en": "Biomagine from text description"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén ảnh thành vector",
+          "en": "Pack Image to vector"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sinh mô tả từ ảnh",
+          "en": "Bioscription from Image"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình sinh ảnh dựa trên điều kiện là mô tả ngôn ngữ.",
+      "en": "The condition-based model of life is the language description."
+    }
+  },
+  {
+    "id": "99",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong xử lý ngôn ngữ tự nhiên (NLP), mục đích chính của việc loại bỏ từ dừng (stopword) khỏi văn bản là gì?",
+      "en": "In natural language processing (NLP), what is the main purpose of the removal of the ceaseout (stopword) from the text?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để giảm số lượng từ trong tập huấn luyện",
+          "en": "To reduce the number of words in training"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để tạo ra các câu hoàn chỉnh và rõ nghĩa hơn",
+          "en": "To create more complete and clear sentences"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để làm giảm độ phức tạp và tập trung vào các từ mang nội dung quan trọng",
+          "en": "To reduce complexity and focus on words that carry important content"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để giữ lại tất cả các từ giúp cải thiện độ chính xác",
+          "en": "To retain all words that improve accuracy"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Loại các từ quá phổ biến giúp tập trung biểu diễn vào từ mang nội dung.",
+      "en": "The type of words that are too common helps focus on the word for content."
+    }
+  },
+  {
+    "id": "100",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho các tham số của mô hình SVM (support vector machine) đã huấn luyện và bảng dữ liệu dưới đây, dự đoán cho chỉ số 0 là gì? Vector trọng số: 𝑤 = [2, −3] Độ lệch: 𝑏 = 1 Chỉ số X1 X2 0 1 2 1 -1 -1 2 -1 2 3 4 5",
+      "en": "For the parameters of the SVM model (support vector machine) trained and databoard below, what is the prediction for the 0 index? the weight of the number: w =[2, NPR3] the deflection: b = 1 X1 x2 0 1 - 1 - 2 - 2 - 3 3 4 5"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "không xác định được",
+          "en": "unknown"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "không phân loại",
+          "en": "unclassified"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "+1",
+          "en": "+1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "-1",
+          "en": "-1"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm quyết định bằng 2 × 1 − 3 × 2 + 1 = −3 nên nhãn là −1.",
+      "en": "The decision point is equal to 2/2/1.3/3 + 1 = 0-33 so the label should be MN1."
+    }
+  }
+]

@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 83,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một đồ thị (Graph) được định nghĩa là gì?",
+      "en": "What is a graph defined?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một tập hợp các nút (nodes) được kết nối bởi các cạnh (edges).",
+          "en": "A set of nodes connected by edges (edges)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một tập hợp các số.",
+          "en": "A set of numbers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một ma trận.",
+          "en": "A matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một danh sách các từ.",
+          "en": "A list of words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đồ thị là một cấu trúc dữ liệu gồm các nút (đỉnh) được kết nối bởi các cạnh.",
+      "en": "The graph is a data structure consisting of nodes (status) connected by edges."
+    }
+  },
+  {
+    "id": "2",
+    "page": 83,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một đồ thị vô hướng (Undirected Graph), các cạnh có đặc điểm gì?",
+      "en": "In a scalar graph (Undirected Memory), what features the edges?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ có một chiều.",
+          "en": "There's only one way."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có hai chiều và không có hướng cụ thể.",
+          "en": "There are two dimensions and there is no specific direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có trọng số.",
+          "en": "There's a weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có trọng số.",
+          "en": "No weight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong đồ thị vô hướng, các cạnh không có hướng, nghĩa là nếu có cạnh từ A đến B thì cũng có cạnh từ B đến A.",
+      "en": "In the scalar graph, the edges have no direction, which means that if there are edges from A to B then there are edges from B to A."
+    }
+  },
+  {
+    "id": "3",
+    "page": 83,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một đồ thị có hướng (Directed Graph), các cạnh có đặc điểm gì?",
+      "en": "In a directioned graph (Directed memory), what features the edges?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không có hướng.",
+          "en": "There's no direction."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ có một chiều, từ một nút này đến một nút khác.",
+          "en": "There is only one dimension, from one button to the other."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn có trọng số.",
+          "en": "There's always the weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Luôn không có trọng số.",
+          "en": "There's always no weight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong đồ thị có hướng, các cạnh có một chiều duy nhất, từ một nút này đến một nút khác.",
+      "en": "In the graph there is a direction, the edges have one dimension, from one button to the other."
+    }
+  },
+  {
+    "id": "4",
+    "page": 83,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trọng số (Weight) của một cạnh trong đồ thị biểu diễn điều gì?",
+      "en": "What does the weight (Weight) of a edges in the graph represent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chiều dài hoặc chi phí để di chuyển qua cạnh đó.",
+          "en": "The length or cost to move through that edge."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng nút được kết nối.",
+          "en": "The number of buttons is connected."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng cạnh.",
+          "en": "The number of edges."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại nút.",
+          "en": "The kind of button."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số của một cạnh thường biểu diễn chi phí, khoảng cách hoặc thời gian để đi từ nút này sang nút khác.",
+      "en": "The weight of one side often performs the cost, distance or time to go from one button to another."
+    }
+  },
+  {
+    "id": "5",
+    "page": 83,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một chu trình (Cycle) trong đồ thị là gì?",
+      "en": "What is a cycle in the graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một đường đi không có nút lặp lại.",
+          "en": "A path without repeaters."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một đường đi bắt đầu và kết thúc tại cùng một nút.",
+          "en": "A path begins and ends at the same button."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một cạnh có trọng số.",
+          "en": "One side has a weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một nút cô lập.",
+          "en": "An isolated button."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một chu trình là một đường đi trong đồ thị bắt đầu và kết thúc tại cùng một nút.",
+      "en": "A cycle is a path in the graph that begins and ends at the same button."
+    }
+  },
+  {
+    "id": "6",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận kề (Adjacency Matrix) được sử dụng để biểu diễn đồ thị như thế nào?",
+      "en": "How is the next matrix (Adjacency Matrix) used to graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một ma trận trong đó các hàng biểu diễn nút, các cột biểu diễn cạnh.",
+          "en": "A matrix in which the row performs the node, the column performs the edge."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một ma trận trong đó các phần tử (i,j) cho biết có cạnh nối từ nút i đến nút j hay không.",
+          "en": "A matrix in which the elements (i,j) indicate whether or not the edges connect from the i button to the j button."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một danh sách các nút và các cạnh.",
+          "en": "A list of buttons and edges."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một ma trận chỉ biểu diễn đồ thị vô hướng.",
+          "en": "A matrix that only graphs aimlessly."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận kề là một ma trận vuông trong đó phần tử ở hàng i và cột j cho biết có cạnh nối từ i đến j hay không.",
+      "en": "The next matrix is a square matrix in which the elements in row i and the j column indicate whether or not the edges are connected from i to j."
+    }
+  },
+  {
+    "id": "7",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Danh sách kề (Adjacency List) được sử dụng để biểu diễn đồ thị như thế nào?",
+      "en": "How is the adjacent list (Adjacency List) used to graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một ma trận.",
+          "en": "A matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một danh sách các nút, trong đó mỗi nút có một danh sách các nút kề của nó.",
+          "en": "A list of buttons, in which each nodes has a list of its adjacent nodes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một danh sách các cạnh.",
+          "en": "A list of edges."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một mảng.",
+          "en": "A piece."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Danh sách kề là một mảng hoặc danh sách các nút, trong đó mỗi nút có một danh sách riêng chứa các nút kề của nó.",
+      "en": "The adjacent list is a array or list of buttons, in which each nodes has a separate list containing its adjacent nodes."
+    }
+  },
+  {
+    "id": "8",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào nên sử dụng Ma trận kề để biểu diễn đồ thị?",
+      "en": "When should the next matrix be used to graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi đồ thị rất thưa (sparse).",
+          "en": "Khi đồ thị rất thưa (sparse)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi đồ thị rất dày (dense).",
+          "en": "When the graph is very thick (dense)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi đồ thị có rất nhiều nút.",
+          "en": "When the graph has a lot of buttons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi đồ thị vô hướng.",
+          "en": "When the graph is off-limits."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận kề phù hợp với đồ thị dày (nhiều cạnh) vì nó lưu trữ tất cả các cạnh một cách hiệu quả.",
+      "en": "The next matrix matches the thick graph (many edges) as it stores all edges effectively."
+    }
+  },
+  {
+    "id": "9",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào nên sử dụng Danh sách kề để biểu diễn đồ thị?",
+      "en": "When should the adjacent list be used to graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi đồ thị rất dày (dense).",
+          "en": "When the graph is very thick (dense)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi đồ thị rất thưa (sparse).",
+          "en": "Khi đồ thị rất thưa (sparse)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi cần kiểm tra nhanh sự tồn tại của một cạnh.",
+          "en": "When a quick test of the existence of an edge."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi đồ thị có ít nút.",
+          "en": "When the graph has few nodes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Danh sách kề phù hợp với đồ thị thưa (ít cạnh) vì nó chỉ lưu trữ các cạnh hiện có, giúp tiết kiệm bộ nhớ.",
+      "en": "The adjacent list matches the plot, sir (less edges) as it only stores the existing edges, which saves memory."
+    }
+  },
+  {
+    "id": "10",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đồ thị nào sau đây có thể được biểu diễn bằng cả Ma trận kề và Danh sách kề?",
+      "en": "What graph can be shown both in the next Matrix and in the next list?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đồ thị vô hướng.",
+          "en": "It's a scalar."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đồ thị có hướng.",
+          "en": "The graph is direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đồ thị có trọng số.",
+          "en": "The graph has a weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả ba loại trên.",
+          "en": "All three of them."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả Ma trận kề và Danh sách kề đều có thể biểu diễn được các loại đồ thị vô hướng, có hướng và có trọng số.",
+      "en": "Both the next Matrix and the next list can perform in all types of scalar, directional, and weighted graphs."
+    }
+  },
+  {
+    "id": "11",
+    "page": 84,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán BFS (Breadth-First Search) tìm kiếm trên đồ thị theo nguyên tắc nào?",
+      "en": "The BFS algorithm (Breadth-First Search) search on the graph according to what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm các nút ở gần nút xuất phát trước.",
+          "en": "The priority is to search for buttons near the first start button."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm các nút ở sâu nhất có thể.",
+          "en": "The priority is to find the buttons as deep as you can."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm nút có trọng số nhỏ nhất.",
+          "en": "Top priority search for nodes has the smallest weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm kiếm ngẫu nhiên.",
+          "en": "Random search."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BFS (tìm kiếm theo chiều rộng) ưu tiên thăm các nút ở gần nút xuất phát nhất trước, lớp theo lớp.",
+      "en": "BFS (search in width) priority visits the nodes at the first start button, class in class."
+    }
+  },
+  {
+    "id": "12",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán DFS (Depth-First Search) tìm kiếm trên đồ thị theo nguyên tắc nào?",
+      "en": "The DFS algorithm (Depth-First Search) search on the graph under what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm các nút ở gần nút xuất phát trước.",
+          "en": "The priority is to search for buttons near the first start button."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm các nút ở sâu nhất có thể trước khi quay lại.",
+          "en": "The priority is to find the buttons as deep as you can before you go back."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ưu tiên tìm kiếm nút có trọng số nhỏ nhất.",
+          "en": "Top priority search for nodes has the smallest weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm kiếm ngẫu nhiên.",
+          "en": "Random search."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DFS (tìm kiếm theo chiều sâu) ưu tiên đi sâu vào một nhánh của đồ thị càng xa càng tốt trước khi quay lại.",
+      "en": "DFS (find in depth) priority goes into a branch of the graph as far as possible before returning."
+    }
+  },
+  {
+    "id": "13",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán BFS thường được sử dụng để tìm kiếm điều gì?",
+      "en": "The BFS algorithm is often used to look for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đường đi dài nhất.",
+          "en": "The longest way."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đường đi ngắn nhất trong đồ thị không có trọng số.",
+          "en": "The shortest path in the graph has no weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chu trình.",
+          "en": "The cycle."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mở rộng một cây.",
+          "en": "Extend one."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BFS có thể tìm đường đi ngắn nhất trong đồ thị không có trọng số vì nó khám phá các nút theo thứ tự tăng dần về khoảng cách.",
+      "en": "BFS can find the shortest path in the graph without weight because it explores the buttons in order to increase in distance."
+    }
+  },
+  {
+    "id": "14",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán DFS thường được sử dụng để tìm kiếm điều gì?",
+      "en": "The DFS algorithm is often used to look for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đường đi ngắn nhất.",
+          "en": "Shortest route."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các thành phần liên thông trong đồ thị.",
+          "en": "Interdisciplinary components in the graph."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đường đi có trọng số nhỏ nhất.",
+          "en": "The road has the smallest weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chu trình.",
+          "en": "The cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DFS thường được sử dụng để tìm kiếm các thành phần liên thông, chu trình hoặc sắp xếp topo.",
+      "en": "DFS is often used to search for inter-translation components, cycle or arrangement topo."
+    }
+  },
+  {
+    "id": "15",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa BFS và DFS là cách chúng sử dụng cấu trúc dữ liệu nào?",
+      "en": "The main difference between BFS and DFS is what data structure are they using?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "BFS sử dụng hàng đợi (Queue), DFS sử dụng ngăn xếp (Stack).",
+          "en": "BFS uses queues (Quuee), DFS uses stacks (Stack)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "BFS sử dụng ngăn xếp, DFS sử dụng hàng đợi.",
+          "en": "BFS uses the stack, DFS uses the queue."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai đều sử dụng ngăn xếp.",
+          "en": "They both use the stack."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả hai đều sử dụng hàng đợi.",
+          "en": "Both use queues."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BFS sử dụng hàng đợi (Queue) để lưu trữ các nút sẽ được thăm, trong khi DFS sử dụng ngăn xếp (Stack).",
+      "en": "BFS uses queues (Quuee) to store buttons that will be visited, while DFS uses stacks (Stack)."
+    }
+  },
+  {
+    "id": "16",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Dijkstra được sử dụng để làm gì?",
+      "en": "What was the Djkstra algorithm used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất từ một nút nguồn đến tất cả các nút khác trong đồ thị có trọng số không âm.",
+          "en": "Finds the shortest path from a source button to all the other buttons in the graph with negative zero weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất trong đồ thị có trọng số âm.",
+          "en": "Find the shortest path in the graph with a negative weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm đường đi dài nhất.",
+          "en": "Find the longest way."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm kiếm tất cả các nút.",
+          "en": "Search all buttons."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Dijkstra tìm đường đi ngắn nhất từ một nút nguồn đến tất cả các nút khác trong đồ thị có trọng số không âm.",
+      "en": "The Djkstra algorithm seeks the shortest path from a source button to all other nodes in the graph with negative weight."
+    }
+  },
+  {
+    "id": "17",
+    "page": 85,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Bellman-Ford được sử dụng để làm gì?",
+      "en": "What's Bellman-Ford algorithm used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất trong đồ thị có trọng số không âm.",
+          "en": "Find the shortest path in the graph with negative zero weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất trong đồ thị có trọng số âm và phát hiện chu trình âm.",
+          "en": "Find the shortest path in the graph that has a negative weight and detects the cymatic cycle."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm đường đi dài nhất.",
+          "en": "Find the longest way."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm kiếm các thành phần liên thông.",
+          "en": "Search for interconnective components."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bellman-Ford là thuật toán có thể xử lý các cạnh có trọng số âm và phát hiện chu trình âm.",
+      "en": "Bellman-Ford is an algorithm that can process the edges with a negative weight and detect the cymatic cycle."
+    }
+  },
+  {
+    "id": "18",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Floyd-Warshall được sử dụng để làm gì?",
+      "en": "The Floyd-Warshall algorithm is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất từ một nút nguồn.",
+          "en": "Find the shortest route from a source button."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất giữa tất cả các cặp nút trong đồ thị.",
+          "en": "Find the shortest path between all the buttons in the graph."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phát hiện chu trình.",
+          "en": "The cycle detected."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm kiếm các thành phần liên thông.",
+          "en": "Search for interconnective components."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Floyd-Warshall là thuật toán tìm đường đi ngắn nhất giữa tất cả các cặp nút trong đồ thị.",
+      "en": "Floyd-Warshall is the shortest route search algorithm between all pair of buttons in the graph."
+    }
+  },
+  {
+    "id": "19",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Dijkstra không thể hoạt động đúng khi nào?",
+      "en": "When was the Djkstra algorithm unable to function properly?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi đồ thị có trọng số âm.",
+          "en": "When the graph has a negative weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi đồ thị có trọng số dương.",
+          "en": "When the graph has a positive weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi đồ thị có chu trình.",
+          "en": "When the graph has a cycle."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi đồ thị vô hướng.",
+          "en": "When the graph is off-limits."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Dijkstra không hoạt động đúng khi có trọng số âm vì nó có thể không tìm thấy đường đi tối ưu.",
+      "en": "The Djkstra algorithm does not function properly when it has a negative weight because it may not find the optimum path."
+    }
+  },
+  {
+    "id": "20",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ phức tạp thời gian của thuật toán Dijkstra với biểu diễn danh sách kề và hàng đợi ưu tiên là gì?",
+      "en": "What's the time complexity of the Djkstra algorithm with the adjacent list performance and the priority queue?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "O(V + E)",
+          "en": "O(V + E)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "O(V^2)",
+          "en": "O(V^2)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "O(E log V)",
+          "en": "O(E log V)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "O(V * E)",
+          "en": "O(V * E)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp của Dijkstra với danh sách kề và hàng đợi ưu tiên là O(ElogV).",
+      "en": "Djkstra's complexity with the adjacent list and priority queue is O(ElogV)."
+    }
+  },
+  {
+    "id": "21",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một cây bao trùm (Spanning Tree) của một đồ thị là gì?",
+      "en": "What is a sack (Spanning Tree) of a graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một cây con chứa tất cả các nút và một số cạnh của đồ thị.",
+          "en": "A sub tree contains all the buttons and some edges of the graph."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một cây con chứa tất cả các nút và tất cả các cạnh của đồ thị.",
+          "en": "A sub tree contains all the buttons and all the edges of the graph."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một đồ thị con không có chu trình.",
+          "en": "A sub graph has no cycle."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đường đi dài nhất.",
+          "en": "It's the longest way."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một cây bao trùm là một đồ thị con của đồ thị gốc, chứa tất cả các nút và là một cây (không có chu trình).",
+      "en": "A covered tree is a contour graph of the original graph, which contains all the nodes and is a tree (no cycle)."
+    }
+  },
+  {
+    "id": "22",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của thuật toán Cây bao trùm nhỏ nhất (Minimum Spanning Tree - MST) là gì?",
+      "en": "What's the goal of the smallest tree tree algorithm (Minimum Spaning Tree - MST)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm một cây bao trùm có tổng trọng số của các cạnh là lớn nhất.",
+          "en": "Find a sack with the sum of the edges to be the largest."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm một cây bao trùm có tổng trọng số của các cạnh là nhỏ nhất.",
+          "en": "Find a sack whose total weight of the edges is the smallest."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm một đường đi ngắn nhất.",
+          "en": "Find the shortest route."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm một chu trình.",
+          "en": "Find a cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mục tiêu của MST là tìm một cây bao trùm có tổng trọng số của các cạnh là nhỏ nhất.",
+      "en": "MST's goal is to find a covered sack whose total weight of the edges is the smallest."
+    }
+  },
+  {
+    "id": "23",
+    "page": 86,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai thuật toán nổi tiếng để tìm MST là gì?",
+      "en": "What are the two famous algorithms for finding MST?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dijkstra và Bellman-Ford.",
+          "en": "Drakstra and Bellman-Ford."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "BFS và DFS.",
+          "en": "BFS and DFS."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Prim và Kruskal.",
+          "en": "Prim and Kruskal."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Floyd-Warshall và A*.",
+          "en": "Floyd-Warshall and A."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Prim và Kruskal là hai thuật toán nổi tiếng để tìm MST.",
+      "en": "Prim and Kruskal are two well-known algorithms for finding MST."
+    }
+  },
+  {
+    "id": "24",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Prim bắt đầu bằng cách nào?",
+      "en": "How does the Prim algorithm begin?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bằng cách chọn một cạnh có trọng số nhỏ nhất.",
+          "en": "By selecting the smallest-weight side."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bằng cách chọn một nút ngẫu nhiên và mở rộng cây từ đó.",
+          "en": "By selecting a random button and expanding the tree from it."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bằng cách chọn tất cả các nút.",
+          "en": "By selecting all buttons."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bằng cách chọn một chu trình.",
+          "en": "By selecting a cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Prim bắt đầu từ một nút ngẫu nhiên và mở rộng cây bao trùm bằng cách thêm cạnh có trọng số nhỏ nhất.",
+      "en": "Prim algorithm begins from a random button and extends the covered tree by adding the smallest-weight edge."
+    }
+  },
+  {
+    "id": "25",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Kruskal hoạt động dựa trên nguyên lý nào?",
+      "en": "What is the principle of Kruskal's operation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sắp xếp các cạnh theo thứ tự trọng số tăng dần và thêm chúng vào cây nếu không tạo thành chu trình.",
+          "en": "Sort the edges in a progressive order of honor and add them to the trees if they do not form a cycle."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn một nút và mở rộng cây từ đó.",
+          "en": "Select a button and expand the tree from there."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn ngẫu nhiên các cạnh.",
+          "en": "Random selection of edges."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Duyệt qua tất cả các nút.",
+          "en": "Review all buttons."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Kruskal hoạt động bằng cách sắp xếp tất cả các cạnh theo thứ tự trọng số tăng dần và thêm vào cây nếu không tạo thành chu trình.",
+      "en": "The Kruskal algorithm operates by arranging all edges in order of increasing number weights and adding to the plant if it does not form a cycle."
+    }
+  },
+  {
+    "id": "26",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán \"Người bán hàng du lịch\" (Traveling Salesperson Problem - TSP) là gì?",
+      "en": "What's the \"Traveling Saleserson - TSP\" problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm một đường đi ngắn nhất giữa hai nút.",
+          "en": "Find the shortest route between two nodes."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm một chu trình Hamilton có tổng trọng số nhỏ nhất.",
+          "en": "Find a Hamilton cycle with the smallest weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm một cây bao trùm nhỏ nhất.",
+          "en": "Find the smallest sack."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm tất cả các thành phần liên thông.",
+          "en": "Search all inter-incorporated components."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "TSP là bài toán tìm một chu trình đi qua tất cả các nút đúng một lần với tổng trọng số nhỏ nhất.",
+      "en": "TSP is the problem of finding a cycle that passes through all of the right buttons once with the minimum weight."
+    }
+  },
+  {
+    "id": "27",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán luồng cực đại (Maximum Flow Problem) giải quyết vấn đề gì?",
+      "en": "What problem is solved by the polar flow problem (Maximum Flow Information)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất.",
+          "en": "Find the shortest route."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm lượng luồng cực đại có thể đi từ một nút nguồn đến một nút đích trong một mạng lưới.",
+          "en": "Finding the maximum flow can go from a source button to a target node in a network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm cây bao trùm.",
+          "en": "Look for the sack."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm chu trình.",
+          "en": "Find the cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bài toán luồng cực đại tìm lượng luồng lớn nhất có thể đi từ một nguồn đến một đích.",
+      "en": "The polar flow math seeks the largest amount of current that can go from a source to a goal."
+    }
+  },
+  {
+    "id": "28",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Các thành phần liên thông mạnh (Strongly Connected Components) được sử dụng trong đồ thị nào?",
+      "en": "The strong interdisciplinary components (Sinly Connected Componos) are used in what graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đồ thị vô hướng.",
+          "en": "It's a scalar."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đồ thị có hướng.",
+          "en": "The graph is direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đồ thị có trọng số.",
+          "en": "The graph has a weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đồ thị không có trọng số.",
+          "en": "The graph has no weight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các thành phần liên thông mạnh chỉ tồn tại trong đồ thị có hướng, nơi các nút trong một thành phần có thể đi đến nhau.",
+      "en": "Strong interinformation components exist only in direction graphs, where nodes within a component can go to each other."
+    }
+  },
+  {
+    "id": "29",
+    "page": 87,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán A* là một thuật toán tìm kiếm đường đi hiệu quả, nó kết hợp giữa những yếu tố nào?",
+      "en": "Algorithm A* is an algorithm that seeks efficient path, what factors does it combine?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chi phí đã đi và chi phí ước tính còn lại.",
+          "en": "The cost is gone and the estimated fee remains."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ chi phí đã đi.",
+          "en": "The cost is gone."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ chi phí ước tính còn lại.",
+          "en": "It's the only estimated cost."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ngẫu nhiên.",
+          "en": "Random."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán A* hiệu quả hơn Dijkstra vì nó kết hợp chi phí thực tế đã đi (g(n)) với chi phí ước tính còn lại (h(n)).",
+      "en": "Algorithm A* is more effective than Drakstra as it combines the actual cost of having gone (g(n)) at an estimated price remaining (h(n))."
+    }
+  },
+  {
+    "id": "30",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học máy trên đồ thị (Graph Machine Learning) là lĩnh vực nào?",
+      "en": "What is the field of learning on graphs (Graph Machine Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng đồ thị để giải quyết các bài toán học máy.",
+          "en": "Use graph to solve machine math."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng học máy để giải quyết các bài toán trên đồ thị.",
+          "en": "Use machine learning to solve problems on graphs."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng mạng nơ-ron để học các biểu diễn của đồ thị.",
+          "en": "Use the neural network to learn the graph's representations."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A, B, và C đều đúng.",
+          "en": "Both A, B, and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học máy trên đồ thị là một lĩnh vực mới, sử dụng học sâu (đặc biệt là GCN) để học biểu diễn của đồ thị.",
+      "en": "Learning machine on graph is a new field, using deep learning (especially GNC) to learn the graph's representation."
+    }
+  },
+  {
+    "id": "31",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một đồ thị phẳng (Planar Graph) là gì?",
+      "en": "What's a flat graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một đồ thị có thể vẽ trên một mặt phẳng mà không có hai cạnh nào cắt nhau.",
+          "en": "A graph can be drawn on a plane that no two edges intersect."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một đồ thị chỉ có một nút.",
+          "en": "One graph has only one button."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một đồ thị chỉ có một cạnh.",
+          "en": "A graph has only one edge."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đồ thị có trọng số âm.",
+          "en": "A graph with a negative weight."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đồ thị phẳng là đồ thị có thể vẽ trên một mặt phẳng mà không có cạnh nào cắt nhau.",
+      "en": "Flat graphs are graphs that can be drawn on a plane that no edges intersect."
+    }
+  },
+  {
+    "id": "32",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích mạng lưới xã hội (Social Network Analysis) thường sử dụng đồ thị để làm gì?",
+      "en": "Social Network Analysis (Social Network Analysis) often uses graphs for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra các người dùng có ảnh hưởng (influencers).",
+          "en": "Find influential users (influencers)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm ra các nhóm (communities) trong mạng.",
+          "en": "Find the groups (comRissies) in the network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cách thông tin lan truyền.",
+          "en": "Analysis of how information spreads."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tất cả các mục trên đều đúng.",
+          "en": "All of these items are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lý thuyết đồ thị được sử dụng rộng rãi trong phân tích mạng xã hội để tìm các mối quan hệ, nhóm và người có ảnh hưởng.",
+      "en": "Graphic theory is widely used in social networking analysis for finding relationships, groups and influential people."
+    }
+  },
+  {
+    "id": "33",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Google PageRank là một thuật toán dựa trên lý thuyết đồ thị được sử dụng để làm gì?",
+      "en": "Google PageRank is an algorithm based on the theory of graph theory used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sắp xếp các trang web dựa trên mức độ quan trọng.",
+          "en": "Organise websites based on an important level."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm kiếm hình ảnh.",
+          "en": "Search for images."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cảm xúc.",
+          "en": "Emotional analysis."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Google PageRank là một thuật toán dựa trên đồ thị để xếp hạng các trang web dựa trên mức độ liên kết và sự quan trọng của chúng.",
+      "en": "Google PageRank is a graph-based algorithm to rank websites based on their bond level and their importance."
+    }
+  },
+  {
+    "id": "34",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán tô màu đồ thị (Graph Coloring Problem) là gì?",
+      "en": "What's a graph coloring problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tô màu các nút sao cho hai nút kề nhau có màu khác nhau.",
+          "en": "Color the buttons in such a way that two adjacent nodes have different colors."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tô màu tất cả các nút.",
+          "en": "Color all buttons."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tô màu các cạnh.",
+          "en": "Color the edges."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tô màu các nút ngẫu nhiên.",
+          "en": "Color random nodes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bài toán tô màu đồ thị là gán màu cho các nút sao cho không có hai nút kề nhau nào có cùng màu.",
+      "en": "The graph colouring problem is to assign colours to buttons so that no two adjacent nodes have the same color."
+    }
+  },
+  {
+    "id": "35",
+    "page": 88,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đồ thị không gian (Spatial Graphs) thường được sử dụng trong lĩnh vực nào?",
+      "en": "In what areas is the space graph (Sparial Arbors) commonly used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên.",
+          "en": "Processing natural language."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hệ thống giao thông, bản đồ địa lý.",
+          "en": "Transportation Systems, Geological Maps."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cảm xúc.",
+          "en": "Emotional analysis."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đồ thị không gian thường được sử dụng trong các hệ thống giao thông, mạng lưới đường bộ, và bản đồ địa lý.",
+      "en": "Space graphs are commonly used in traffic systems, road networks, and geographical maps."
+    }
+  },
+  {
+    "id": "36",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Graph Convolutional Network (GCN) trong học sâu hoạt động như thế nào?",
+      "en": "How does the Arboric Convolutional Network in deep study work?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Áp dụng tích chập để xử lý dữ liệu hình ảnh.",
+          "en": "Applying a flash mark to process image data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Áp dụng tích chập để tổng hợp thông tin từ các nút lân cận.",
+          "en": "Applying the flashline to synthesize information from adjacent buttons."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Áp dụng tích chập cho dữ liệu văn bản.",
+          "en": "Applying abbreviation to text data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Áp dụng tích chập cho dữ liệu chuỗi thời gian.",
+          "en": "Applying abbreviation to the Time String Data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GCN (Mạng tích chập đồ thị) áp dụng các phép toán tích chập để tổng hợp thông tin từ các nút lân cận, giúp học các biểu diễn nút.",
+      "en": "GNN (GNC) uses flash-frequency calculations to synthesize information from adjacent nodes, helping to learn button performances."
+    }
+  },
+  {
+    "id": "37",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán A* hiệu quả hơn Dijkstra khi nào?",
+      "en": "When did the A* algorithm become more effective than the Djkstra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi đồ thị rất lớn và có thể sử dụng hàm ước lượng (heuristic) tốt.",
+          "en": "When the graph is very large and can use the quantitative function (heeuristic) well."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi đồ thị có trọng số âm.",
+          "en": "When the graph has a negative weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi đồ thị không có trọng số.",
+          "en": "When the graph has no weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi đồ thị rất nhỏ.",
+          "en": "When the graph is very small."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "A* hiệu quả hơn Dijkstra khi không gian tìm kiếm rất lớn và có một hàm ước lượng tốt.",
+      "en": "A* is more effective than Djörstra when space searches very large and has a good estimate function."
+    }
+  },
+  {
+    "id": "38",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề tìm chu trình (Cycle Detection) thường được giải quyết bằng thuật toán nào?",
+      "en": "The problem of finding the cycle (Cycle Detection) is often solved by what algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "BFS.",
+          "en": "BFS."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "DFS.",
+          "en": "DFS."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dijkstra.",
+          "en": "Dijkstra."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vấn đề tìm chu trình thường được giải quyết bằng DFS, bằng cách kiểm tra các nút đã được thăm trong quá trình đệ quy.",
+      "en": "The problem of finding the cycle is usually solved with DFS, by checking the nodes that have been visited during the recursive process."
+    }
+  },
+  {
+    "id": "39",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào một đồ thị được gọi là liên thông (Connected)?",
+      "en": "When does a graph come to be known as interconnection?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi có đường đi giữa tất cả các cặp nút.",
+          "en": "When there's a path between all the buttons."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi có chu trình.",
+          "en": "When there is a cycle."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi có trọng số âm.",
+          "en": "When there's a negative weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi nó là một cây.",
+          "en": "When it's a tree."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một đồ thị được gọi là liên thông khi có đường đi giữa mọi cặp nút.",
+      "en": "A graph is called interconnection when there's a path between all the nodes."
+    }
+  },
+  {
+    "id": "40",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống đề xuất (Recommendation Systems) có thể được mô hình hóa bằng đồ thị như thế nào?",
+      "en": "How can the proposed system (Recommendation Systems) be modeled using graphs?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nút là người dùng và sản phẩm, cạnh là sự tương tác.",
+          "en": "Buttons are users and products, adjacent to interaction."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nút là người dùng, cạnh là sản phẩm.",
+          "en": "Buttons are users, adjacent to products."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nút là sản phẩm, cạnh là người dùng.",
+          "en": "Buttons are products, adjacent to users."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nút là các đường đi, cạnh là các trọng số.",
+          "en": "Buttons are paths, adjacent to the weights."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống đề xuất có thể được mô hình hóa bằng đồ thị hai phía, với nút là người dùng và sản phẩm, và cạnh là sự tương tác (mua, đánh giá).",
+      "en": "The proposed system can be modeled by a bilateral graph, with node as user and product, and the adjacent is interaction (to buy, evaluate)."
+    }
+  },
+  {
+    "id": "41",
+    "page": 89,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán tìm kiếm theo chiều rộng (BFS) có thể được sử dụng để tìm kiếm đường đi ngắn nhất trong đồ thị có trọng số hay không?",
+      "en": "The search algorithm in width (BFS) can be used to search for the shortest path in the graph with a weight?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có, nhưng chỉ khi tất cả các trọng số đều dương.",
+          "en": "Yes, but only if all the weights are positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không, chỉ dùng cho đồ thị không có trọng số.",
+          "en": "No, it's only for graphs that have no weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có, trong mọi trường hợp.",
+          "en": "Yes, in every case."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không, nó không thể tìm đường đi ngắn nhất.",
+          "en": "No, it can't find the shortest route."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BFS chỉ tìm được đường đi ngắn nhất trong đồ thị không có trọng số.",
+      "en": "BFS only finds the shortest path in the graph without weight."
+    }
+  },
+  {
+    "id": "42",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một cây (Tree) trong lý thuyết đồ thị là gì?",
+      "en": "What is a tree in the theory of graph?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một đồ thị có chu trình.",
+          "en": "A chart with a cycle."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một đồ thị liên thông không có chu trình.",
+          "en": "An inter-transmituary graph without cycle."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một đồ thị có trọng số.",
+          "en": "A plot of weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đồ thị có hướng.",
+          "en": "A directional graph."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một cây là một đồ thị liên thông không có chu trình.",
+      "en": "One tree is a inter-translation graph that has no cycle."
+    }
+  },
+  {
+    "id": "43",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ phức tạp không gian của Ma trận kề là gì?",
+      "en": "What is the space complexity of the next Matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "O(V + E)",
+          "en": "O(V + E)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "O(E)",
+          "en": "O(E)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "O(V^2)",
+          "en": "O(V^2)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "O(V)",
+          "en": "O(V)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp không gian của ma trận kề là O(V2), vì nó cần một ma trận kích thước V×V.",
+      "en": "The space complexity of the adjacent matrix is O(V2), as it needs a VxV-sized matrix."
+    }
+  },
+  {
+    "id": "44",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ phức tạp không gian của Danh sách kề là gì?",
+      "en": "What is the space complexity of the adjacent list?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "O(V^2)",
+          "en": "O(V^2)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "O(V + E)",
+          "en": "O(V + E)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "O(V)",
+          "en": "O(V)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "O(E)",
+          "en": "O(E)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp không gian của danh sách kề là O(V+E) vì nó lưu trữ tất cả các nút và tất cả các cạnh.",
+      "en": "The space complexity of the adjacent list is O(V+E) because it stores all the buttons and all the edges."
+    }
+  },
+  {
+    "id": "45",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Kruskal ưu tiên điều gì khi xây dựng MST?",
+      "en": "What is the priority of Kruskal's algorithm in building MST?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các cạnh có trọng số lớn nhất.",
+          "en": "The edges have the greatest weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các cạnh có trọng số nhỏ nhất.",
+          "en": "The edges have the smallest weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các nút ở gần nhau.",
+          "en": "The buttons are close together."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các nút ở xa nhau.",
+          "en": "The buttons are far apart."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán Kruskal ưu tiên các cạnh có trọng số nhỏ nhất khi xây dựng MST.",
+      "en": "Kruskal algorithm prefers the smallest-weight edges when building MST."
+    }
+  },
+  {
+    "id": "46",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "PageRank hoạt động dựa trên ý tưởng rằng một trang web quan trọng nếu nó được liên kết bởi các trang web như thế nào?",
+      "en": "PageRank operates on the idea that an important website if it is linked by the websites?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các trang web không quan trọng.",
+          "en": "The websites don't matter."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các trang web quan trọng.",
+          "en": "Important websites."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các trang web có cùng chủ đề.",
+          "en": "The websites have the same theme."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các trang web mới.",
+          "en": "New websites."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PageRank hoạt động dựa trên ý tưởng rằng một trang web càng quan trọng nếu nó được liên kết bởi các trang web quan trọng khác.",
+      "en": "PageRank operates on the idea that a website is more important if it is linked by other important sites."
+    }
+  },
+  {
+    "id": "47",
+    "page": 90,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận tương quan có thể được xem như là một dạng biểu diễn đồ thị nào?",
+      "en": "What sort of graphic representation can the relative matrix be considered?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đồ thị vô hướng.",
+          "en": "It's a scalar."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đồ thị có hướng.",
+          "en": "The graph is direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đồ thị có trọng số.",
+          "en": "The graph has a weight."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận tương quan có thể được xem như là một ma trận kề của đồ thị vô hướng và có trọng số, với trọng số là giá trị tương quan.",
+      "en": "The associated matrix can be considered as a adjacent matrix of the scalar graph and has the weight of the number, with the weight of the mass being the relative value."
+    }
+  },
+  {
+    "id": "48",
+    "page": 91,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "BFS và DFS được sử dụng để tìm kiếm trên đồ thị có hướng hay vô hướng?",
+      "en": "BFS and DFS are used to search on directioned or aimless graphs?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ đồ thị vô hướng.",
+          "en": "It's a blind line."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ đồ thị có hướng.",
+          "en": "The graphs only have direction."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai.",
+          "en": "Both."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không phải cả hai.",
+          "en": "Not both."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BFS và DFS có thể được sử dụng để tìm kiếm trên cả đồ thị có hướng và vô hướng.",
+      "en": "BFS and DFS can be used to search on both directional and scalar graphs."
+    }
+  },
+  {
+    "id": "49",
+    "page": 91,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đường đi Hamilton (Hamiltonian Path) là một đường đi như thế nào?",
+      "en": "Hamilton's Way (Hamiltonian Path) is what kind of road?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một đường đi đi qua tất cả các nút của đồ thị đúng một lần.",
+          "en": "A path passes through all of the graph's buttons one time."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một đường đi ngắn nhất.",
+          "en": "A shortest route."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một đường đi dài nhất.",
+          "en": "It's the longest way."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một chu trình.",
+          "en": "A cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một đường đi Hamilton là một đường đi đi qua tất cả các nút của đồ thị đúng một lần.",
+      "en": "A Hamilton road is a path that passes through all the buttons of the graph just once."
+    }
+  },
+  {
+    "id": "50",
+    "page": 91,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích thành phần liên thông thường được sử dụng để làm gì?",
+      "en": "What is the common interim analysis used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia một đồ thị thành các đồ thị con không kết nối.",
+          "en": "Split a graph into non-linked sub graphs."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm đường đi ngắn nhất.",
+          "en": "Find the shortest route."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tô màu đồ thị.",
+          "en": "Color graphs."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm chu trình.",
+          "en": "Find the cycle."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích thành phần liên thông là quá trình chia một đồ thị thành các đồ thị con không kết nối với nhau.",
+      "en": "Analyzing the interdisciplinary component is the process of dividing a graph into non-connected sub-syms."
+    }
+  }
+]

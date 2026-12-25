@@ -25,12 +25,20 @@ The build regenerates `src/data/questions.json` from both Markdown files and exp
 
 Progress is stored in `localStorage` on the current browser only. Since the answer key ships in frontend assets, this app is for self-study and is not suitable for secure exams.
 
+## Question bank
+
+Open `/#bank` to practice any subset of 331 questions or generate a timed exam. Filter by topic, subtopic, tag, difficulty, text, latest result or flag. Empty topic and difficulty selections include all values. Timed samples draw without replacement in rounds across available topics. Prioritizing mistakes selects missed items first within each topic.
+
+The seven top-level `question_bank/*_improved.json` files were normalized into `public/question-bank/`. Topic order in `src/data/question-bank/catalog.json` determines the section index. Two disputed keys (ml_0002 and ml_0013) retain a note about the source and are excluded from scores. Per-item progress and flags use `revise-bank-v1`. The journal in `revise-custom-exams-v1` stores attempts and their original choice IDs. Practice counts when checked, timed work only after submission or expiry. The original 98-question dashboard remains separate.
+
 ## Exams
 
-Open `/#exams` or use **Exams** in the sidebar. The 11 papers contain 268 bilingual items, including 154 multiple-choice adaptations of written questions. Prompts are condensed for practice. Each item retains the source exercise identifier and the one-based PDF page of the question. Explanations include editorial reasoning and numerical work based on the supplied keys. Nine ambiguous or conflicting items include review notes and are excluded from scoring.
+Open `/#exams` or use **Exams** in the sidebar. The 35 fixed papers contain 1,378 items. The original 11 international papers have 268 items. Six PDFs in `practice/` add 24 papers, including ten Viettel AI Engineer mocks, ten Data Scientist mocks, AIO Module 4, two HUB papers and the Olympic AI qualifier. The AIO material is condensed into self-contained questions based on the supplied results. The HUB final includes two adapted written problems. Its clustering exercise uses the seven points visible in the source table.
+
+English translations of the new Vietnamese content are offline machine translations with selected manual corrections. Check technical wording against the Vietnamese text in the question panel. Suggested answers for papers without official solutions are editorial. Review notes flag disputed items that do not count toward the score. Solution text can be shared across a question, with additional option-specific explanations when available. The optional answer shuffle stores original option IDs, and keeps diagrams and choices that reference other labels in their original order.
 
 Practice reveals solutions on checking. Timed attempts use the original durations, allow revisions until submission, and use an absolute deadline. A closed browser grades expired attempts when Exams opens again. Each exact match earns one point. Misses and blanks earn zero, including unchecked practice selections when ending a session. This scoring differs from some PDF rubrics. Attempts and history use the separate browser key `revise-exams-v1`.
 
-The manifest lives in `src/data/exams/catalog.json`. Each corresponding `public/exams/<id>.json` is loaded on demand. The JSON files and extracted figures are the maintained content. The local PDFs in `Test/` are reference material and are not copied into the static export. Replacing a PDF does not update questions automatically.
+The manifest lives in `src/data/exams/catalog.json`. Each corresponding `public/exams/<id>.json` is loaded on demand. The JSON files and extracted figures are the maintained content. The local files in `Test/`, `practice/` and `question_bank/` are reference material and are not copied into the static export. Replacing a PDF does not update questions automatically.
 
 Run `npm run exams:check` to validate IDs, bilingual fields, figures, keys and counts. Run `npm test` with Node 22.17 or later for the scoring and selection tests. The production build runs content validation automatically.

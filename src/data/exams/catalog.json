@@ -1,5 +1,421 @@
 [
   {
+    "id": "vt-ai-01",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 1",
+      "en": "AI Engineer 2025 · Paper 1"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Nền tảng AI, ML và học sâu",
+        "en": "AI, ML and deep learning"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-02",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 2",
+      "en": "AI Engineer 2025 · Paper 2"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Thống kê, xác suất và toán cho AI",
+        "en": "Statistics, probability and math for AI"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-03",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 3",
+      "en": "AI Engineer 2025 · Paper 3"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Toán và thống kê nâng cao",
+        "en": "Advanced math and statistics"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-04",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 4",
+      "en": "AI Engineer 2025 · Paper 4"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Học máy cổ điển",
+        "en": "Classical machine learning"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-05",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 5",
+      "en": "AI Engineer 2025 · Paper 5"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Học sâu và thị giác máy tính",
+        "en": "Deep learning and computer vision"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-06",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 6",
+      "en": "AI Engineer 2025 · Paper 6"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Xử lý ngôn ngữ tự nhiên",
+        "en": "Natural language processing"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-07",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 7",
+      "en": "AI Engineer 2025 · Paper 7"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Tối ưu, học tăng cường và không giám sát",
+        "en": "Optimization, reinforcement and unsupervised learning"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-08",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 8",
+      "en": "AI Engineer 2025 · Paper 8"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Đồ thị và giải thuật",
+        "en": "Graphs and algorithms"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-09",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 9",
+      "en": "AI Engineer 2025 · Paper 9"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Xác suất và thống kê",
+        "en": "Probability and statistics"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ai-10",
+    "school": "Viettel",
+    "title": {
+      "vi": "AI Engineer 2025 · Đề 10",
+      "en": "AI Engineer 2025 · Paper 10"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Kỹ Sư AI vào Viettel 2025 - Tài Liệu Ôn Thi.pdf",
+    "sections": [
+      {
+        "vi": "Lý thuyết thông tin và nén dữ liệu",
+        "en": "Information theory and compression"
+      }
+    ],
+    "count": 50
+  },
+  {
+    "id": "vt-ds-01",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 1",
+      "en": "Data Scientist 2026 · Paper 1"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Toán cho khoa học dữ liệu",
+        "en": "Mathematics for data science"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-02",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 2",
+      "en": "Data Scientist 2026 · Paper 2"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Xử lý dữ liệu",
+        "en": "Data processing"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-03",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 3",
+      "en": "Data Scientist 2026 · Paper 3"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Học có giám sát",
+        "en": "Supervised learning"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-04",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 4",
+      "en": "Data Scientist 2026 · Paper 4"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Học không giám sát và giảm chiều",
+        "en": "Unsupervised learning and dimensionality reduction"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-05",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 5",
+      "en": "Data Scientist 2026 · Paper 5"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Đánh giá mô hình và kiểm định chéo",
+        "en": "Evaluation and cross-validation"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-06",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 6",
+      "en": "Data Scientist 2026 · Paper 6"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Học sâu",
+        "en": "Deep learning"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-07",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 7",
+      "en": "Data Scientist 2026 · Paper 7"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Xử lý ngôn ngữ tự nhiên",
+        "en": "Natural language processing"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-08",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 8",
+      "en": "Data Scientist 2026 · Paper 8"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Thị giác máy tính",
+        "en": "Computer vision"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-09",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 9",
+      "en": "Data Scientist 2026 · Paper 9"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Python và thư viện dữ liệu",
+        "en": "Python and data science libraries"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "vt-ds-10",
+    "school": "Viettel",
+    "title": {
+      "vi": "Data Scientist 2026 · Đề 10",
+      "en": "Data Scientist 2026 · Paper 10"
+    },
+    "minutes": 45,
+    "source": "Bộ 10 Đề Thi Thử Vị Trí DATA SCIENTIST Viettel Talent 2026.pdf",
+    "sections": [
+      {
+        "vi": "Ứng dụng và triển khai",
+        "en": "Applications and deployment"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "aio25-m04",
+    "school": "AI Vietnam",
+    "title": {
+      "vi": "AIO 2025 · Cuối Module 4",
+      "en": "AIO 2025 · Module 4 exam"
+    },
+    "minutes": 210,
+    "source": "AIO2025_Module4_Exam.pdf",
+    "sections": [
+      {
+        "vi": "Lý thuyết",
+        "en": "Theory"
+      },
+      {
+        "vi": "Thực hành",
+        "en": "Practical exercises"
+      }
+    ],
+    "count": 48
+  },
+  {
+    "id": "hub-mid-101",
+    "school": "HUB",
+    "title": {
+      "vi": "Học máy · Giữa kỳ · Mã 101",
+      "en": "Machine learning · Midterm 101"
+    },
+    "minutes": 60,
+    "source": "Đề thi giữa kỳ Học máy - Mã đề 101.pdf",
+    "sections": [
+      {
+        "vi": "Trắc nghiệm",
+        "en": "Multiple choice"
+      }
+    ],
+    "count": 40
+  },
+  {
+    "id": "hub-final-2024",
+    "school": "HUB",
+    "title": {
+      "vi": "Học máy · Cuối kỳ 2024",
+      "en": "Machine learning · Final 2024"
+    },
+    "minutes": 75,
+    "source": "Đề Thi Kết Thúc Học Phần Học Máy - DETHI CK Môn Học Máy 2024.pdf",
+    "sections": [
+      {
+        "vi": "Trắc nghiệm",
+        "en": "Multiple choice"
+      },
+      {
+        "vi": "Tự luận chuyển đổi",
+        "en": "Adapted written problems"
+      }
+    ],
+    "count": 22
+  },
+  {
+    "id": "voai-2025-006",
+    "school": "Olympic",
+    "title": {
+      "vi": "Olympic AI 2025 · Sơ loại · Mã 006",
+      "en": "AI Olympiad 2025 · Qualifier 006"
+    },
+    "minutes": 180,
+    "source": "Đề thi trắc nghiệm Vòng sơ loại Olympic Trí tuệ nhân tạo 2025.pdf",
+    "sections": [
+      {
+        "vi": "Trắc nghiệm",
+        "en": "Multiple choice"
+      }
+    ],
+    "count": 100
+  },
+  {
     "id": "uw26a",
     "school": "UW",
     "title": {

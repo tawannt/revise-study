@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import Markdown from './markdown'
+import topics from '@/data/question-bank/catalog.json'
 import Exams from './exams'
 import catalog from '@/data/exams/catalog.json'
 import {
@@ -56,7 +57,7 @@ type SavedState = {
   locale?: 'en' | 'vi'
   theme?: 'light' | 'dark'
 }
-type View = 'exams' | 'home' | 'quiz' | 'summary'
+type View = 'bank' | 'exams' | 'home' | 'quiz' | 'summary'
 
 const questions = questionData as Question[]
 const subjects = [...new Set(questions.map((question) => question.category))]
@@ -196,6 +197,7 @@ export default function HomePage() {
     } catch {
       localStorage.removeItem(STORAGE_KEY)
     }
+    if (window.location.hash === '#bank') setView('bank')
     if (window.location.hash === '#exams') setView('exams')
     setHydrated(true)
   }, [])
@@ -220,8 +222,8 @@ export default function HomePage() {
 
   useEffect(() => {
     if (!hydrated) return
-    if (view === 'exams') history.replaceState(null, '', '#exams')
-    else if (location.hash === '#exams') history.replaceState(null, '', location.pathname + location.search)
+    if (view === 'exams' || view === 'bank') history.replaceState(null, '', '#' + view)
+    else if (['#exams','#bank'].includes(location.hash)) history.replaceState(null, '', location.pathname + location.search)
     window.scrollTo(0, 0)
   }, [view, hydrated])
 
@@ -314,6 +316,8 @@ export default function HomePage() {
   const sessionReviewQuestions = sessionQuestions.filter((question) => question.reviewNote).length
   const totalSessionItems = sessionQuestions.length
   const firstUnansweredIndex = sessionIds.findIndex((id) => !answers[id])
+  const bankLabel = locale === 'vi' ? 'Ngân hàng câu hỏi' : 'Question Bank'
+  const bankCount = topics.reduce((sum, topic) => sum + topic.count, 0)
   const resumeIndex = firstUnansweredIndex === -1 ? Math.max(sessionIds.length - 1, 0) : firstUnansweredIndex
   const t = copy[locale]
 
@@ -327,6 +331,9 @@ export default function HomePage() {
         <div className="sidebar-caption">{t.studySpaceCaps}</div>
         <button className={`nav-item ${view === 'home' ? 'nav-item-active' : ''}`} onClick={() => { setView('home'); setSidebarOpen(false) }}>
           <BookOpen size={18} /><span>{t.overview}</span>
+        </button>
+        <button className={`nav-item ${view === 'bank' ? 'nav-item-active' : ''}`} onClick={() => { setView('bank'); setSidebarOpen(false) }}>
+          <Layers size={18} /><span>{bankLabel}</span><span className="nav-count">{bankCount}</span>
         </button>
         <button className={`nav-item ${view === 'exams' ? 'nav-item-active' : ''}`} onClick={() => { setView('exams'); setSidebarOpen(false) }}>
           <Files size={18} /><span>{locale === 'vi' ? 'Đề thi' : 'Exams'}</span><span className="nav-count">{catalog.length}</span>
@@ -357,7 +364,7 @@ export default function HomePage() {
       <main className="main-area">
         <header className="topbar">
           <button className="mobile-menu icon-button" onClick={() => setSidebarOpen(true)} aria-label={t.openMenu}><Menu size={20} /></button>
-          <div className="breadcrumb"><span>{t.studySpace}</span><ChevronRight size={14} /><strong>{view === 'quiz' ? displaySubject(activeQuestion?.category ?? '', locale) : view === 'summary' ? t.results : view === 'exams' ? (locale === 'vi' ? 'Đề thi' : 'Exams') : t.overview}</strong></div>
+          <div className="breadcrumb"><span>{t.studySpace}</span><ChevronRight size={14} /><strong>{view === 'quiz' ? displaySubject(activeQuestion?.category ?? '', locale) : view === 'summary' ? t.results : view === 'bank' ? bankLabel : view === 'exams' ? (locale === 'vi' ? 'Đề thi' : 'Exams') : t.overview}</strong></div>
           <div className="topbar-right">
             <span className="local-badge"><span className="local-dot" />{t.saved}</span>
             <button className="theme-toggle" onClick={() => setTheme((current) => current === 'light' ? 'dark' : 'light')} aria-label={t.switchTheme(theme === 'light' ? 'dark' : 'light')} title={t.switchTheme(theme === 'light' ? 'dark' : 'light')}>
@@ -367,7 +374,7 @@ export default function HomePage() {
           </div>
         </header>
 
-        {view === 'exams' && <Exams locale={locale} />}
+        {(view === 'exams' || view === 'bank') && <Exams key={view} bank={view === 'bank'} locale={locale} />}
 
         {view === 'home' && (
           <div className="page-content home-content">
@@ -384,7 +391,11 @@ export default function HomePage() {
               </div>
             </section>
 
-            <section className="stats-grid" aria-label={t.studyStats}>
+            <div className="exam-row shortcuts">
+              <button className="exam-outline" onClick={() => setView('bank')}><Layers size={16}/>{bankLabel} · {bankCount}<ArrowRight size={15}/></button>
+              <button className="exam-outline" onClick={() => setView('exams')}><Files size={16}/>{locale === 'vi' ? 'Đề thi' : 'Exams'} · {catalog.length}<ArrowRight size={15}/></button>
+            </div>
+            <section className="stats-grid"  aria-label={t.studyStats}>
               <div className="stat-card">
                 <div className="stat-icon stat-icon-blue"><BookOpen size={18} /></div>
                 <div className="stat-label">{t.total}</div>

@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 94,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xác suất (Probability) của một sự kiện là gì?",
+      "en": "What is the probability (Probability) of an event?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một số lớn hơn 1.",
+          "en": "Some are larger than 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một số nằm trong khoảng [0, 1] biểu thị khả năng xảy ra của sự kiện.",
+          "en": "Some are within range [0, 1] indicating the possibility of the event."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lần xảy ra của sự kiện.",
+          "en": "The number of occurrences of the event."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một số âm.",
+          "en": "Some negatives."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất là một số nằm trong khoảng từ 0 đến 1, biểu thị khả năng một sự kiện sẽ xảy ra. Giá trị 0 là không thể, 1 là chắc chắn.",
+      "en": "The probability is that some are within ranges of 0 to 1, indicating the possibility that an event will happen. the value 0 is impossible, 1 is certain."
+    }
+  },
+  {
+    "id": "2",
+    "page": 94,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép thử ngẫu nhiên là gì?",
+      "en": "What's a random test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một phép thử luôn cho kết quả giống nhau.",
+          "en": "A test is always the same."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một phép thử có kết quả không thể đoán trước được.",
+          "en": "A test with unpredictable results."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một phép thử có kết quả đã biết trước.",
+          "en": "A test with a precognised result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một phép thử chỉ có một kết quả.",
+          "en": "A test only has one result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phép thử ngẫu nhiên là một phép thử có kết quả không thể đoán trước được, chẳng hạn như tung một đồng xu.",
+      "en": "Random testing is a trial that results in unpredictable results, such as tossing a coin."
+    }
+  },
+  {
+    "id": "3",
+    "page": 94,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Không gian mẫu (Sample Space) của một phép thử là gì?",
+      "en": "What is the template space (Sample Space) of a test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập hợp tất cả các kết quả có thể xảy ra của phép thử.",
+          "en": "Gather all possible results of the trial."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một kết quả duy nhất.",
+          "en": "A single result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tập hợp các kết quả không thể xảy ra.",
+          "en": "Gather the results that can't happen."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tập hợp các sự kiện có xác suất bằng 1.",
+          "en": "The set of events has a probability equal to 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Không gian mẫu là tập hợp tất cả các kết quả có thể xảy ra của một phép thử, ví dụ: {Sấp, Ngửa} khi tung đồng xu.",
+      "en": "The template space is a set of all possible results of a trial, for example: [citation, tip] when tossing a coin."
+    }
+  },
+  {
+    "id": "4",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai sự kiện được gọi là độc lập (Independent Events) khi nào?",
+      "en": "When were two events called independence?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi chúng không thể xảy ra cùng lúc.",
+          "en": "When they can't happen at the same time."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi việc xảy ra của sự kiện này không ảnh hưởng đến xác suất xảy ra của sự kiện kia.",
+          "en": "When the event of one incident does not affect the probability of the other."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi chúng có xác suất bằng nhau.",
+          "en": "When they have equal probability."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi chúng xảy ra cùng lúc.",
+          "en": "When they happen at the same time."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai sự kiện độc lập khi sự xảy ra của sự kiện này không ảnh hưởng đến xác suất xảy ra của sự kiện kia.",
+      "en": "Two independent events when the event's event does not affect the probability of the other event."
+    }
+  },
+  {
+    "id": "5",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xác suất có điều kiện (Conditional Probability) của sự kiện A khi biết sự kiện B đã xảy ra được tính như thế nào?",
+      "en": "The conditional probability (Condivision Probability) of the A event when it learns how events B have been counted?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "P(A∣B)=P(A)∗P(B)",
+          "en": "P(A∣B)=P(A)∗P(B)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "P(A∣B)=P(A∩B)/P(B)",
+          "en": "P(A∣B)=P(A∩B)/P(B)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "P(A∣B)=P(A)+P(B)",
+          "en": "P(A∣B)=P(A)+P(B)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "P(A∣B)=P(B)/P(A∩B)",
+          "en": "P(A∣B)=P(B)/P(A∩B)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất có điều kiện của A khi biết B đã xảy ra được tính bằng công thức P(A∣B)=P(A∩B)/P(B).",
+      "en": "The conditional probability of A knowing that B has happened is calculated by the formula P(AIB)=P(AHB)/P(B)."
+    }
+  },
+  {
+    "id": "6",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Biến ngẫu nhiên (Random Variable) là gì?",
+      "en": "What is a random variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một hàm số gán một giá trị số cho mỗi kết quả của một phép thử ngẫu nhiên.",
+          "en": "A function attaches a number value to each of the results of a random trial."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một giá trị không đổi.",
+          "en": "A constant value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một tập hợp các sự kiện.",
+          "en": "A set of events."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một hàm mất mát.",
+          "en": "A missing jaw."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Biến ngẫu nhiên là một hàm số gán một giá trị số cho mỗi kết quả của một phép thử ngẫu nhiên.",
+      "en": "Random variables are a function that attaches a number value to each of the results of a random trial."
+    }
+  },
+  {
+    "id": "7",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỳ vọng (Expected Value) của một biến ngẫu nhiên là gì?",
+      "en": "What is the expectations (Efred Value) of a random variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị ngẫu nhiên nhất.",
+          "en": "The most random value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị trung bình của biến ngẫu nhiên.",
+          "en": "The median value of random variable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị có xác suất bằng 1.",
+          "en": "The value is equal to 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn của biến ngẫu nhiên.",
+          "en": "The standard deflection of random variable."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kỳ vọng là giá trị trung bình của biến ngẫu nhiên, được tính bằng tổng của các giá trị có thể có nhân với xác suất tương ứng của chúng.",
+      "en": "The expectations are the median value of random variables, which is calculated by the sum of possible values times their corresponding probability."
+    }
+  },
+  {
+    "id": "8",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương sai (Variance) của một biến ngẫu nhiên đo lường điều gì?",
+      "en": "The wrong direction (Variance) of a random variable measures what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị trung bình của nó.",
+          "en": "Its average value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ phân tán của các giá trị so với giá trị kỳ vọng.",
+          "en": "Distribution of values versus expected value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị lớn nhất của nó.",
+          "en": "Its greatest value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ chính xác của nó.",
+          "en": "Its accuracy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phương sai đo lường độ phân tán của các giá trị so với giá trị kỳ vọng (trung bình).",
+      "en": "The miscalculation measures the distribution of values compared to the expected value (altitude)."
+    }
+  },
+  {
+    "id": "9",
+    "page": 95,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối nhị thức (Binomial Distribution) được sử dụng để mô hình hóa điều gì?",
+      "en": "Binomial Distribution (Binomial Distriction) used to model what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lần thành công trong một loạt các phép thử độc lập với hai kết quả có thể xảy ra.",
+          "en": "The number of successful hits in a series of independent trials with two possible results."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các sự kiện liên tục.",
+          "en": "Continental events."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các sự kiện hiếm.",
+          "en": "The rare events."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các sự kiện phụ thuộc nhau.",
+          "en": "The events depend on each other."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối nhị thức mô hình hóa số lần thành công trong một chuỗi các phép thử Bernoulli độc lập.",
+      "en": "Distribution of binary modeling times success in a series of independent Bernoulli trials."
+    }
+  },
+  {
+    "id": "10",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối Poisson thường được sử dụng để mô hình hóa điều gì?",
+      "en": "Poisson distribution is often used to model what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lần thành công trong một loạt các phép thử.",
+          "en": "The number of successful hits in a series of tests."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thời gian chờ đợi giữa các sự kiện.",
+          "en": "The waiting time is between events."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lần một sự kiện xảy ra trong một khoảng thời gian cố định.",
+          "en": "Number of times an event occurs over a fixed period of time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các sự kiện liên tục.",
+          "en": "Continental events."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối Poisson được sử dụng để mô hình hóa số lần một sự kiện hiếm xảy ra trong một khoảng thời gian hoặc không gian cố định.",
+      "en": "Poisson distribution is used to model digital times a rare event occurs over a fixed interval or space."
+    }
+  },
+  {
+    "id": "11",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trung bình cộng (Mean) của một tập dữ liệu là gì?",
+      "en": "What is the average (Mean) of a data set?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị ở giữa khi dữ liệu được sắp xếp.",
+          "en": "The value in the middle when the data is arranged."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị xuất hiện nhiều nhất.",
+          "en": "The value appears the most."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng của tất cả các giá trị chia cho số lượng giá trị.",
+          "en": "Total of all values divided by the amount of values."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trung bình cộng là tổng tất cả các giá trị trong một tập dữ liệu chia cho số lượng giá trị.",
+      "en": "The total total value in a set of data divided by the amount of value."
+    }
+  },
+  {
+    "id": "12",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trung vị (Median) của một tập dữ liệu là gì?",
+      "en": "What's a data set's centrality?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị trung bình.",
+          "en": "Average value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị ở giữa khi dữ liệu được sắp xếp.",
+          "en": "The value in the middle when the data is arranged."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị xuất hiện nhiều nhất.",
+          "en": "The value appears the most."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trung vị là giá trị nằm ở giữa của một tập dữ liệu đã được sắp xếp.",
+      "en": "Control is the value in the middle of a set of already arranged data."
+    }
+  },
+  {
+    "id": "13",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ lệch chuẩn (Standard Deviation) đo lường điều gì?",
+      "en": "Standardity (Strand Deviation) What measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị trung bình.",
+          "en": "Average value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ phân tán của dữ liệu so với giá trị trung bình.",
+          "en": "The distribution of data versus the average value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tần suất xuất hiện.",
+          "en": "The frequency appears."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kích thước mẫu.",
+          "en": "Template size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ lệch chuẩn đo lường mức độ phân tán của dữ liệu so với giá trị trung bình.",
+      "en": "Standard deflection measures the extent of the distribution of data versus the average value."
+    }
+  },
+  {
+    "id": "14",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối chuẩn (Normal Distribution) có đặc điểm gì?",
+      "en": "What is characterized by standard distribution (Normal Districation)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hình dạng giống chuông, đối xứng.",
+          "en": "The shape is like a bell, symmetric."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không đối xứng.",
+          "en": "Non-symmetry."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ có giá trị dương.",
+          "en": "Only positive value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ có giá trị âm.",
+          "en": "Only negative values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối chuẩn (còn gọi là phân phối Gaussian) có hình dạng giống chuông và đối xứng.",
+      "en": "Phân phối chuẩn (còn gọi là phân phối Gaussian) có hình dạng giống chuông và đối xứng."
+    }
+  },
+  {
+    "id": "15",
+    "page": 96,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ số tương quan (Correlation Coefficient) của hai biến đo lường điều gì?",
+      "en": "The correlational factor (Correlation Coefficient) of what two variables?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mối quan hệ nhân quả giữa chúng.",
+          "en": "The human relations are exponential."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ mạnh và hướng của mối quan hệ tuyến tính giữa chúng.",
+          "en": "The strength and direction of the linear relationship between them."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trung bình của chúng.",
+          "en": "Their average."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phương sai của chúng.",
+          "en": "Their wrong direction."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ số tương quan đo lường độ mạnh và hướng của mối quan hệ tuyến tính giữa hai biến.",
+      "en": "The correlation factor measures the strength and direction of the linear relationship between the two variables."
+    }
+  },
+  {
+    "id": "16",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ước lượng điểm (Point Estimation) là gì?",
+      "en": "What is the estimate of points (Point Etimation)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng một tham số bằng một khoảng giá trị.",
+          "en": "The estimated parameter is equal to a value range."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ước lượng một tham số bằng một giá trị duy nhất.",
+          "en": "Estimating a parameter is equal to a single value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kiểm định giả thuyết.",
+          "en": "The hypothesis test."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân phối xác suất.",
+          "en": "Distribution of probability."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ước lượng điểm là việc ước lượng một tham số bằng một giá trị duy nhất.",
+      "en": "The estimate of the score is to estimate one parameter by a single value."
+    }
+  },
+  {
+    "id": "17",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khoảng tin cậy (Confidence Interval) là gì?",
+      "en": "What is the trust (Confidence Interval)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một giá trị duy nhất ước lượng một tham số.",
+          "en": "A single value estimates a parameter."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một khoảng giá trị mà chúng ta tin rằng tham số thực của tổng thể nằm trong đó với một xác suất nhất định.",
+          "en": "A range of values that we believe the actual parameter of the whole is in there with a certain probability."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một giá trị trung bình.",
+          "en": "An average value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khoảng tin cậy là một khoảng giá trị mà chúng ta tin rằng tham số thực của tổng thể nằm trong đó với một xác suất nhất định (độ tin cậy).",
+      "en": "The distance of trust is a value that we believe that the actual parameter of the whole is in there with a certain probability (trustability)."
+    }
+  },
+  {
+    "id": "18",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiểm định giả thuyết (Hypothesis Testing) được sử dụng để làm gì?",
+      "en": "The hypothesis test (Hypothes Testing) is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá trị tương lai.",
+          "en": "Achieving future value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá tính đúng đắn của một tuyên bố (giả thuyết) về một tổng thể.",
+          "en": "Evaluate the rightness of a statement (the hypothesis) on an overall."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ước lượng một tham số.",
+          "en": "An estimated parameter."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo ra một phân phối mới.",
+          "en": "Create a new distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiểm định giả thuyết là một quy trình thống kê để đánh giá tính đúng đắn của một tuyên bố về một tổng thể.",
+      "en": "The hypothesis test is a statistical process of assessing the correct nature of a statement about an overall."
+    }
+  },
+  {
+    "id": "19",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả thuyết không (Null Hypothesis - H0) trong kiểm định giả thuyết là gì?",
+      "en": "Theory of No (Null Hypothes - H0) in what hypothesis test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Luôn đúng.",
+          "en": "Always right."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Luôn sai.",
+          "en": "Always wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giả thuyết ban đầu, thường là không có hiệu ứng hoặc không có sự khác biệt.",
+          "en": "The original theory, usually without effect or no difference."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giả thuyết mà chúng ta muốn chứng minh.",
+          "en": "The theory that we want to prove."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả thuyết không (H0) là giả thuyết ban đầu, thường là không có hiệu ứng hoặc không có sự khác biệt.",
+      "en": "The theory of not (H0) is the original hypothesis, often without effect or no difference."
+    }
+  },
+  {
+    "id": "20",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giá trị P (P-value) trong kiểm định giả thuyết là gì?",
+      "en": "What is the value of P (P-value) in the hypothesis test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất của giả thuyết không.",
+          "en": "The probability of the theory is no."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất thu được một kết quả cực đoan như kết quả quan sát được, giả sử giả thuyết không là đúng.",
+          "en": "The probability of gaining an extreme result as observed results, assuming the hypothesis is not true."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước mẫu.",
+          "en": "Template size."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức ý nghĩa.",
+          "en": "The level of meaning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "P-value là xác suất thu được một kết quả cực đoan như kết quả quan sát được, giả sử giả thuyết không là đúng.",
+      "en": "P-value is the probability of obtaining an extreme result as observed results, assuming the hypothesis isn't true."
+    }
+  },
+  {
+    "id": "21",
+    "page": 97,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối đều (Uniform Distribution) là gì?",
+      "en": "What's the regular distribution (Uniform Distriction)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một phân phối mà tất cả các kết quả đều có xác suất bằng nhau.",
+          "en": "A distribution where all the results have equal probability."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một phân phối hình chuông.",
+          "en": "A bell-shaped distribution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một phân phối chỉ có hai kết quả.",
+          "en": "A distribution has only two results."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một phân phối chỉ có một kết quả.",
+          "en": "A distribution has only one result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong phân phối đều, tất cả các kết quả đều có xác suất xảy ra bằng nhau.",
+      "en": "In regular distribution, all the results have equal probability of happening."
+    }
+  },
+  {
+    "id": "22",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định lý giới hạn trung tâm (Central Limit Theorem) nói lên điều gì?",
+      "en": "What does the central limiting theorem (Central Actor Theorem) indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình mẫu luôn bằng trung bình tổng thể.",
+          "en": "The average sample is always equal to the overall average."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi kích thước mẫu đủ lớn, phân phối của trung bình mẫu sẽ xấp xỉ phân phối chuẩn.",
+          "en": "When the template size is large enough, the distribution of the template average will be approximately standard distribution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phương sai mẫu luôn bằng phương sai tổng thể.",
+          "en": "The variation is always equal to the overall error."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn luôn bằng 0.",
+          "en": "Standard deflection is always equal to 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định lý giới hạn trung tâm là một trong những định lý quan trọng nhất trong thống kê, nó nói rằng khi kích thước mẫu đủ lớn, phân phối của trung bình mẫu sẽ xấp xỉ phân phối chuẩn.",
+      "en": "The central limiting theorem is one of the most important theorems in statistics, it says that when sample size is large enough, the distribution of the average template will be approximately standard distribution."
+    }
+  },
+  {
+    "id": "23",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối chuẩn (Normal Distribution) được xác định bởi hai tham số nào?",
+      "en": "Standard distribution (Normal Districation) determined by what two parameters?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình và phương sai.",
+          "en": "Average and wrong."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kỳ vọng và độ lệch chuẩn.",
+          "en": "The expectations and the standard deviations."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước mẫu và số lần thành công.",
+          "en": "The template size and number of successful times."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lần thử và xác suất thành công.",
+          "en": "The number of tests and probabilitys were successful."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối chuẩn được xác định bởi trung bình (μ) và phương sai (σ2).",
+      "en": "The standard distribution is determined by the average (11) and the variation(12)."
+    }
+  },
+  {
+    "id": "24",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ tin cậy (Confidence Level) trong khoảng tin cậy biểu diễn điều gì?",
+      "en": "What does trust (ConfidenceLevel) in the measure of trust express?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khả năng mà khoảng tin cậy sẽ chứa giá trị tham số thực của tổng thể.",
+          "en": "The ability that the trust distance will contain the actual parameter value of the overall."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kích thước mẫu.",
+          "en": "Template size."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phương sai của mẫu.",
+          "en": "The wrong direction of the template."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ lệch chuẩn của mẫu.",
+          "en": "The template's standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ tin cậy là xác suất mà khoảng tin cậy sẽ chứa giá trị tham số thực của tổng thể.",
+      "en": "Trust is the probability that the distance of trust will contain the actual parameter value of the overall."
+    }
+  },
+  {
+    "id": "25",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiểm định Z (Z-test) được sử dụng khi nào?",
+      "en": "When was Z (Z-test) used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi kích thước mẫu nhỏ và phương sai tổng thể đã biết.",
+          "en": "When small template size and the overall error is known."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi kích thước mẫu lớn và phương sai tổng thể đã biết.",
+          "en": "When the large template size and the overall error is known."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi kích thước mẫu nhỏ và phương sai tổng thể chưa biết.",
+          "en": "When small template size and overall error unknown."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi kiểm định sự khác biệt giữa hai trung bình.",
+          "en": "When testing the difference between the two averages."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiểm định Z được sử dụng khi kích thước mẫu lớn và phương sai tổng thể đã biết.",
+      "en": "Check Z is used when the large template size and the overall error is known."
+    }
+  },
+  {
+    "id": "26",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối T-Student được sử dụng khi nào?",
+      "en": "When was the T-Student distribution used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi kích thước mẫu lớn.",
+          "en": "When the size is large."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi kích thước mẫu nhỏ và phương sai tổng thể chưa biết.",
+          "en": "When small template size and overall error unknown."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi phương sai tổng thể đã biết.",
+          "en": "When the overall variation is known."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi mô hình có nhiều tham số.",
+          "en": "When the model has many parameters."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối T-Student được sử dụng thay cho phân phối chuẩn khi kích thước mẫu nhỏ và phương sai tổng thể chưa biết.",
+      "en": "The T-Student distribution is used instead of standard distribution when the template size is small and the overall error is unknown."
+    }
+  },
+  {
+    "id": "27",
+    "page": 98,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mật độ xác suất (Probability Density Function - PDF) được sử dụng cho loại biến ngẫu nhiên nào?",
+      "en": "The probability density function (Probability Density Function - PDF) is used for what kind of random variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rời rạc.",
+          "en": "Split."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Liên tục.",
+          "en": "Continuously."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ có giá trị dương.",
+          "en": "Only positive value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ có giá trị âm.",
+          "en": "Only negative values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mật độ xác suất (PDF) được sử dụng cho biến ngẫu nhiên liên tục.",
+      "en": "The probability density function (PDF) is used for continuous random variables."
+    }
+  },
+  {
+    "id": "28",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm khối xác suất (Probability Mass Function - PMF) được sử dụng cho loại biến ngẫu nhiên nào?",
+      "en": "What kind of random variable is used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rời rạc.",
+          "en": "Split."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Liên tục.",
+          "en": "Continuously."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ có giá trị dương.",
+          "en": "Only positive value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ có giá trị âm.",
+          "en": "Only negative values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm khối xác suất (PMF) được sử dụng cho biến ngẫu nhiên rời rạc.",
+      "en": "The probability block function (PMF) is used for fragmented random variables."
+    }
+  },
+  {
+    "id": "29",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đồng phương sai (Covariance) giữa hai biến ngẫu nhiên đo lường điều gì?",
+      "en": "What are the odds of a mismatch between two random variables?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ mạnh của mối quan hệ nhân quả.",
+          "en": "The strength of the protagonistic relationship."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mối quan hệ tuyến tính giữa hai biến.",
+          "en": "The linear relationship between the two variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mối quan hệ phi tuyến tính.",
+          "en": "Non-linear relations."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tầm quan trọng của một biến.",
+          "en": "The importance of a variable."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hiệp phương sai đo lường mối quan hệ tuyến tính giữa hai biến ngẫu nhiên.",
+      "en": "The variation is measuring linear relations between two random variables."
+    }
+  },
+  {
+    "id": "30",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Q-Q Plot (Quantile-Quantile Plot) được sử dụng để làm gì?",
+      "en": "Q-Q Plot (Scientile-Scientile Plot) is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kiểm tra xem một tập dữ liệu có tuân theo một phân phối chuẩn hay không.",
+          "en": "Check if a data set adheres to a standard distribution."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính toán giá trị trung bình.",
+          "en": "Computing the average value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính toán phương sai.",
+          "en": "Miscalculation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vẽ đồ thị tương quan.",
+          "en": "Graphics."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Q-Q Plot là một công cụ đồ họa để kiểm tra xem một tập dữ liệu có tuân theo một phân phối chuẩn hay không.",
+      "en": "Q-Q Plot is a graphical tool to test whether a data set follows a standard distribution."
+    }
+  },
+  {
+    "id": "31",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sai lầm loại I (Type I Error) xảy ra khi nào?",
+      "en": "When did the Type I mistake happen?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bác bỏ giả thuyết không khi nó thực sự đúng.",
+          "en": "Reject the theory not when it's actually true."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không bác bỏ giả thuyết không khi nó thực sự sai.",
+          "en": "Not to dismiss the theory is not when it's really wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn luôn xảy ra.",
+          "en": "Always happens."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bao giờ xảy ra.",
+          "en": "It never happened."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sai lầm loại I xảy ra khi chúng ta bác bỏ giả thuyết không, nhưng nó thực sự là đúng.",
+      "en": "Type I error occurs when we reject the theory of no, but it is true."
+    }
+  },
+  {
+    "id": "32",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sai lầm loại II (Type II Error) xảy ra khi nào?",
+      "en": "Type II error (Type II Error) When did it happen?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bác bỏ giả thuyết không khi nó thực sự đúng.",
+          "en": "Reject the theory not when it's actually true."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không bác bỏ giả thuyết không khi nó thực sự sai.",
+          "en": "Not to dismiss the theory is not when it's really wrong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn luôn xảy ra.",
+          "en": "Always happens."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bao giờ xảy ra.",
+          "en": "It never happened."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sai lầm loại II xảy ra khi chúng ta không bác bỏ giả thuyết không, nhưng nó thực sự là sai.",
+      "en": "Type II error occurs when we don't reject the theory of no, but it's really wrong."
+    }
+  },
+  {
+    "id": "33",
+    "page": 99,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mức ý nghĩa (Significance Level - α) là xác suất tối đa của loại sai lầm nào?",
+      "en": "What is the maximum probability of error?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sai lầm loại I.",
+          "en": "Type I mistake."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sai lầm loại II.",
+          "en": "Type II mistake."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai.",
+          "en": "Both."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không phải cả hai.",
+          "en": "Not both."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mức ý nghĩa (α) là xác suất tối đa của sai lầm loại I mà chúng ta sẵn lòng chấp nhận.",
+      "en": "The level of meaning (12) is the maximum probability of a Type I error that we are willing to accept."
+    }
+  },
+  {
+    "id": "34",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ mạnh (Power) của một kiểm định thống kê là gì?",
+      "en": "What is the strength (Power) of a statistical test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất bác bỏ giả thuyết không khi nó thực sự sai.",
+          "en": "The probability of rejecting the hypothesis is not when it's really wrong."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất bác bỏ giả thuyết không khi nó thực sự đúng.",
+          "en": "The probability of rejecting the hypothesis is not when it's actually true."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác suất không bác bỏ giả thuyết không.",
+          "en": "The probability does not reject the theory of no."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức ý nghĩa.",
+          "en": "The level of meaning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ mạnh của một kiểm định là xác suất bác bỏ giả thuyết không khi nó thực sự là sai.",
+      "en": "The strength of a test is the probability of rejecting the hypothesis not when it's really wrong."
+    }
+  },
+  {
+    "id": "35",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giá trị P nhỏ hơn mức ý nghĩa (α) có ý nghĩa gì?",
+      "en": "What is the significance of the P value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bác bỏ giả thuyết không.",
+          "en": "Reject the theory of no."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không bác bỏ giả thuyết không.",
+          "en": "No denying the theory of no."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giả thuyết không là đúng.",
+          "en": "The theory is not true."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giả thuyết thay thế là sai.",
+          "en": "The alternative theory is false."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi P-value nhỏ hơn mức ý nghĩa, chúng ta có đủ bằng chứng để bác bỏ giả thuyết không.",
+      "en": "When P-value is smaller than the point, we have enough evidence to reject the hypothesis."
+    }
+  },
+  {
+    "id": "36",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ước lượng tham số trong học máy là gì?",
+      "en": "What are the parameters in machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá trình chọn mô hình.",
+          "en": "Model selection process."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá trình tìm ra các tham số (trọng số, bias) tối ưu của mô hình từ dữ liệu.",
+          "en": "The process of finding parameters (gravities, beer) optimizing models from data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quá trình tiền xử lý dữ liệu.",
+          "en": "The preprocessing process."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quá trình đánh giá mô hình.",
+          "en": "Model assessment process."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ước lượng tham số là quá trình tìm ra các trọng số và bias tối ưu của mô hình học máy.",
+      "en": "The parameter estimate is the process of finding the optimum weights and beer of machine learning models."
+    }
+  },
+  {
+    "id": "37",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát (Loss Function) trong học máy có thể được coi là một dạng của khái niệm nào trong thống kê?",
+      "en": "Loss Function (Loss Function) in machine learning can be considered a form of what concept in statistics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng điểm.",
+          "en": "The score is quantitative."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ước lượng khả năng cực đại (Maximum Likelihood Estimation).",
+          "en": "Extremism Estimation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trung vị.",
+          "en": "Secondary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phương sai.",
+          "en": "Fang's wrong."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát trong học máy thường được xây dựng dựa trên nguyên lý ước lượng khả năng cực đại.",
+      "en": "The loss function in machine learning is often built on the principle of estimate maximum capacity."
+    }
+  },
+  {
+    "id": "38",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bootstrap là một kỹ thuật thống kê được sử dụng để làm gì?",
+      "en": "Bootstrap is a statistical technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng một phân phối mẫu bằng cách lấy mẫu lại có thay thế từ dữ liệu gốc.",
+          "en": "The estimate of a sample distribution by taking samples is replaced by the original data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ước lượng một phân phối mẫu bằng cách lấy mẫu ngẫu nhiên.",
+          "en": "Estimating a sample distribution by taking a random sample."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bootstrap là kỹ thuật lấy mẫu lại từ dữ liệu gốc để ước lượng phân phối mẫu của một thống kê.",
+      "en": "Bootstrap is the technique to retake samples from original data to estimate the distribution of sample of a statistical."
+    }
+  },
+  {
+    "id": "39",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Regularization trong học máy liên quan đến khái niệm nào trong thống kê?",
+      "en": "What concept in statistics does Regiment in machine learning relate to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm độ chệch (bias).",
+          "en": "Reduce deflection (bias)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm phương sai (variance).",
+          "en": "Reduce the variation (variance)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình.",
+          "en": "Increase the complexity of the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ chính xác.",
+          "en": "Increase accuracy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Regularization (chính quy hóa) là một kỹ thuật được sử dụng để giảm phương sai của mô hình, giúp ngăn chặn overfitting.",
+      "en": "Regirization is a technique used to reduce the wrong direction of the model, which helps prevent overfitting."
+    }
+  },
+  {
+    "id": "40",
+    "page": 100,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích phương sai (ANOVA) là một kỹ thuật thống kê được sử dụng để làm gì?",
+      "en": "What is a costive variation (ANVA) used by statistics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "So sánh trung bình của hai nhóm.",
+          "en": "The average comparison of two groups."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "So sánh trung bình của nhiều hơn hai nhóm.",
+          "en": "The median comparison of more than two groups."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ANOVA là một kỹ thuật thống kê được sử dụng để so sánh trung bình của nhiều hơn hai nhóm.",
+      "en": "ANVA is a statistical technique used to compare the average of more than two groups."
+    }
+  },
+  {
+    "id": "41",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xác suất đồng thời (Joint Probability) của hai sự kiện A và B, P(A∩B), là gì?",
+      "en": "The same probability (Joint Probability) of two A and B events, P(AIB), what is it?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất xảy ra của A hoặc B.",
+          "en": "The probability of an A or B."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất xảy ra của cả A và B cùng lúc.",
+          "en": "The probability of both A and B happening at the same time."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác suất xảy ra của A biết B đã xảy ra.",
+          "en": "The probability of A knowing B happened."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xác suất xảy ra của B biết A đã xảy ra.",
+          "en": "The probability of B knowing A had happened."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất đồng thời của hai sự kiện A và B là xác suất cả hai xảy ra cùng lúc.",
+      "en": "The same probability of two events A and B are the probability that both occur simultaneously."
+    }
+  },
+  {
+    "id": "42",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Luật số lớn (Law of Large Numbers) nói lên điều gì?",
+      "en": "What does the law of large numbers (Law of Large Numbers) indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi số lần thử tăng, tần suất tương đối của một sự kiện sẽ tiến về xác suất thực của nó.",
+          "en": "As the number of tries increases, the relative frequency of an event will advance to its probability of reality."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi số lần thử tăng, xác suất sẽ tiến về 1.",
+          "en": "As the number of tries increases, the probability of going to 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi số lần thử tăng, xác suất sẽ tiến về 0.",
+          "en": "As the number of tries increases, the probability of going to zero."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi số lần thử tăng, độ lệch chuẩn sẽ tiến về vô cùng.",
+          "en": "As the number of attempts increases, the standard deviation will move towards infinite."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Luật số lớn nói rằng khi số lần thử tăng lên, tần suất tương đối của một sự kiện sẽ tiến về xác suất lý thuyết của nó.",
+      "en": "The big rule says that as the number of tries increases, the relative frequency of an event will advance on its theoretical probability."
+    }
+  },
+  {
+    "id": "43",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mô hình hồi quy tuyến tính, các giả định về phần dư (residuals) là gì?",
+      "en": "In linear regression models, what are the assumptions of surpluses?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các phần dư phải có phân phối chuẩn và phương sai không đổi.",
+          "en": "The surpluses must have constant distribution and error."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các phần dư phải lớn.",
+          "en": "The surpluses must be large."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các phần dư phải bằng 0.",
+          "en": "The surplus must equal zero."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các phần dư phải có phân phối đều.",
+          "en": "The surpluses must be equally distributed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một trong những giả định quan trọng trong hồi quy tuyến tính là các phần dư có phân phối chuẩn và phương sai không đổi.",
+      "en": "One of the important assumptions in linear regression is that surpluses have standard distribution and constant variation."
+    }
+  },
+  {
+    "id": "44",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiểm định Chi-squared (χ 2 -test) được sử dụng để kiểm tra điều gì?",
+      "en": "Chi-squared Test (Russ 2 -test) is used to test what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mối quan hệ giữa hai biến số.",
+          "en": "The relationship between the two variables."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự độc lập giữa hai biến phân loại.",
+          "en": "The independence between the two categories."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mối quan hệ tuyến tính.",
+          "en": "The linear relationship."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sự khác biệt giữa các trung bình.",
+          "en": "The difference between the mediums."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiểm định Chi-squared được sử dụng để kiểm tra sự độc lập giữa hai biến phân loại.",
+      "en": "The Chi-squared test was used to test the independence between two classification variables."
+    }
+  },
+  {
+    "id": "45",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ số hồi quy (Regression Coefficient) trong mô hình hồi quy tuyến tính biểu diễn điều gì?",
+      "en": "What does the regression factor (Regression Coefficient) in the linear regression model perform?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung bình của biến phụ thuộc.",
+          "en": "Average of dependency variable."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự thay đổi trong biến phụ thuộc khi biến độc lập thay đổi một đơn vị.",
+          "en": "Change in dependency variable when independent variable changes a unit."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kích thước mẫu.",
+          "en": "Template size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ số hồi quy biểu diễn mức độ thay đổi của biến phụ thuộc khi biến độc lập thay đổi một đơn vị.",
+      "en": "Recursive factor performs the level of change of dependency variable when independent variable changes a unit."
+    }
+  },
+  {
+    "id": "46",
+    "page": 101,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình hóa dự báo (Predictive Modeling) là một ứng dụng của thống kê nào?",
+      "en": "The predictive model (President Model) modeling is an application of which statistics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thống kê mô tả.",
+          "en": "Statistics described."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thống kê suy luận.",
+          "en": "Inference Statistics."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lý thuyết xác suất.",
+          "en": "Probability theory."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình hóa dự báo là một ứng dụng chính của thống kê suy luận, vì nó sử dụng dữ liệu mẫu để đưa ra kết luận về tổng thể.",
+      "en": "The predictive model is a major application of reasoning statistics, as it uses the template data to come up with conclusions about the overall."
+    }
+  },
+  {
+    "id": "47",
+    "page": 102,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quy tắc Bayes (Bayes' Rule) được sử dụng để làm gì?",
+      "en": "Bayes Rule (Bayes' Rule) used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính xác suất có điều kiện.",
+          "en": "Computing conditional probability."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính xác suất đồng thời.",
+          "en": "Computing probability simultaneously."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cập nhật niềm tin (xác suất) về một giả thuyết khi có bằng chứng mới.",
+          "en": "Update faith (permanent) on a hypothesis when new evidence arises."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kiểm định giả thuyết.",
+          "en": "The hypothesis test."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Quy tắc Bayes được sử dụng để cập nhật niềm tin về một giả thuyết khi có bằng chứng mới.",
+      "en": "Bayes' rule is used to update beliefs about a hypothesis when new evidence exists."
+    }
+  },
+  {
+    "id": "48",
+    "page": 102,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định lý Bayes có vai trò gì trong thuật toán Naive Bayes?",
+      "en": "What is the role of Bayes theorem in Naive Bayes algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó cung cấp một cách để tính xác suất có điều kiện của một lớp cho trước các đặc trưng.",
+          "en": "It provides a way to calculate the conditional probability of a layer given prior to the features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó giúp tối ưu hóa mô hình.",
+          "en": "It helps optimize models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó giúp mô hình không bị overfitting.",
+          "en": "It keeps the model from overfiting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó giúp mô hình gom nhóm dữ liệu.",
+          "en": "It helps the data grouping model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định lý Bayes là cốt lõi của thuật toán Naive Bayes, cung cấp cách tính xác suất có điều kiện của một lớp.",
+      "en": "Bayes' theorem is the core of Naive Bayes algorithm, which provides the conditional probability calculations of a class."
+    }
+  },
+  {
+    "id": "49",
+    "page": 102,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân phối log-normal được sử dụng để mô hình hóa biến ngẫu nhiên nào?",
+      "en": "What random transformation model is used to distribute log-normal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biến có giá trị âm.",
+          "en": "The variable has negative value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến có giá trị dương, với logarit của chúng tuân theo phân phối chuẩn.",
+          "en": "Turns out are positive, with their agent following standard distribution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biến có giá trị bằng 0.",
+          "en": "The variable has a value of 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biến có giá trị rời rạc.",
+          "en": "The variable has split value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân phối log-normal được sử dụng để mô hình hóa các biến có giá trị dương, với logarit của chúng tuân theo phân phối chuẩn.",
+      "en": "The log-normal distribution is used to model positive-value variables, with their diporama following standard distribution."
+    }
+  },
+  {
+    "id": "50",
+    "page": 102,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích hồi quy (Regression Analysis) là một kỹ thuật thống kê được sử dụng để làm gì?",
+      "en": "Recursive analysis (Regrestion Analysis) is a statistical technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ước tính mối quan hệ giữa một biến phụ thuộc và một hoặc nhiều biến độc lập.",
+          "en": "The estimate of the relationship between a dependency variable and one or more independent variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích hồi quy là một kỹ thuật thống kê để ước tính mối quan hệ giữa một biến phụ thuộc và các biến độc lập.",
+      "en": "Recursive analysis is a statistical technique to estimate the relationship between a dependency variable and independent variables."
+    }
+  }
+]

@@ -1,0 +1,3145 @@
+[
+  {
+    "id": "math_0001",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho hàm f(x, y) = 2x² - 3y² + 4y - 10. Gradient của hàm tại điểm (0, 0) là gì?",
+      "en": "For f(x,y) = 2x² − 3y² + 4y − 10, what is the gradient at (0,0)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(0, -4)",
+          "en": "(0, -4)"
+        },
+        "explanation": {
+          "vi": "Đạo hàm theo y của +4y là +4.",
+          "en": "The derivative of +4y with respect to y is +4."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(2, -3)",
+          "en": "(2, -3)"
+        },
+        "explanation": {
+          "vi": "Các hệ số của hai số hạng bậc hai chưa phải đạo hàm tại gốc.",
+          "en": "The quadratic coefficients are not the derivatives at the origin."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(4, 0)",
+          "en": "(4, 0)"
+        },
+        "explanation": {
+          "vi": "Thành phần đầu là đạo hàm theo x, bằng 0 tại gốc.",
+          "en": "The first component is the x derivative, zero at the origin."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(0, 4)",
+          "en": "(0, 4)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "gradient",
+      "partial-derivative",
+      "calculus",
+      "math"
+    ],
+    "subcategory": "Calculus and Gradients",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai đạo hàm riêng là 4x và −6y+4. Thế x=y=0.",
+      "en": "The partial derivatives are 4x and −6y + 4. Substitute x = y = 0."
+    }
+  },
+  {
+    "id": "math_0002",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho hàm f(x) = 3x² + 2x - 1. Giá trị đạo hàm f'(2) bằng bao nhiêu?",
+      "en": "For f(x) = 3x² + 2x − 1, what is f′(2)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "8",
+          "en": "8"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 6.",
+          "en": "6 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "12",
+          "en": "12"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "14",
+          "en": "14"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "16",
+          "en": "16"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "derivative",
+      "calculus",
+      "polynomial"
+    ],
+    "subcategory": "Calculus and Gradients",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đạo hàm là 6x+2, tại 2 được 14.",
+      "en": "The derivative is 6x + 2. At x = 2 this gives 14."
+    }
+  },
+  {
+    "id": "math_0003",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho f(x) = (2x + 1)². Giá trị f'(1) bằng bao nhiêu?",
+      "en": "If f(x) = (2x + 1)², what is f′(1)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 6.",
+          "en": "6 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "8",
+          "en": "8"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 4.",
+          "en": "4 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "12",
+          "en": "12"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "18",
+          "en": "18"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 6.",
+          "en": "6 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "chain-rule",
+      "derivative",
+      "calculus"
+    ],
+    "subcategory": "Calculus and Gradients",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Quy tắc dây chuyền cho 4(2x+1), tại 1 bằng 12.",
+      "en": "The chain rule gives 4(2x + 1), which equals 12 at x = 1."
+    }
+  },
+  {
+    "id": "math_0004",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho f(x, y) = x²y + 3y. Giá trị đạo hàm riêng ∂f/∂x tại điểm (2, 3) bằng bao nhiêu?",
+      "en": "For f(x,y) = x²y + 3y, evaluate ∂f/∂x at (2,3)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 6.",
+          "en": "6 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "9",
+          "en": "9"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 3.",
+          "en": "3 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "12",
+          "en": "12"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "15",
+          "en": "15"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 3.",
+          "en": "3 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "partial-derivative",
+      "multivariable-calculus",
+      "gradient"
+    ],
+    "subcategory": "Calculus and Gradients",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Giữ y cố định, đạo hàm theo x là 2xy = 12.",
+      "en": "Holding y constant gives 2xy = 12."
+    }
+  },
+  {
+    "id": "math_0005",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một tham số có giá trị hiện tại w = 2.0, gradient của loss theo w là 6 và learning rate là 0.1. Sau một bước Gradient Descent, giá trị mới của w là bao nhiêu?",
+      "en": "A parameter w starts at 2.0. The loss gradient is 6 and the learning rate is 0.1. What is w after one gradient descent step?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2.6",
+          "en": "2.6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.2.",
+          "en": "1.2 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.6",
+          "en": "1.6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.2.",
+          "en": "0.2 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "2.4",
+          "en": "2.4"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1.4",
+          "en": "1.4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-descent",
+      "learning-rate",
+      "optimization",
+      "parameter-update"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Trừ bước cập nhật 0.1 × 6 khỏi 2.",
+      "en": "Subtract 0.1 × 6 from 2."
+    }
+  },
+  {
+    "id": "math_0006",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho hai vector a = [1, 2, 3] và b = [4, 0, -1]. Tích vô hướng a·b bằng bao nhiêu?",
+      "en": "Find the dot product of a = [1,2,3] and b = [4,0,−1]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "-1",
+          "en": "-1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "dot-product",
+      "vector",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Nhân theo từng tọa độ rồi cộng được 4 + 0 − 3.",
+      "en": "Multiply corresponding entries and add them to get 4 + 0 − 3."
+    }
+  },
+  {
+    "id": "math_0007",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Độ dài L2 của vector v = [3, 4] bằng bao nhiêu?",
+      "en": "What is the L2 norm of v = [3,4]?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "25",
+          "en": "25"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 20.",
+          "en": "20 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "7",
+          "en": "7"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "l2-norm",
+      "vector-norm",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chuẩn Euclid bằng √(3²+4²).",
+      "en": "The length is √(3² + 4²) = 5."
+    }
+  },
+  {
+    "id": "math_0008",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu hai vector khác vector 0 trực giao với nhau, cosine similarity giữa chúng bằng bao nhiêu?",
+      "en": "What is the dot product of two nonzero orthogonal vectors?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "-1",
+          "en": "-1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "cosine-similarity",
+      "orthogonal-vectors",
+      "linear-algebra"
+    ],
+    "subcategory": "Vector Similarity",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Góc vuông có cosine bằng 0.",
+      "en": "The cosine of a right angle is zero."
+    }
+  },
+  {
+    "id": "math_0009",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận A có kích thước 2×3 và ma trận B có kích thước 3×4. Kích thước của tích AB là bao nhiêu?",
+      "en": "A has shape 2×3 and B has shape 3×4. What is the shape of AB?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2×3",
+          "en": "2×3"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "3×4",
+          "en": "3×4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "2×4",
+          "en": "2×4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "4×2",
+          "en": "4×2"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "matrix-multiplication",
+      "matrix-shape",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Hai chiều trong bằng 3 triệt tiêu, giữ hai chiều ngoài.",
+      "en": "The inner dimensions match. The result retains the two outer dimensions."
+    }
+  },
+  {
+    "id": "math_0010",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho vector cột x có kích thước 5×1. Vector chuyển vị xᵀ có kích thước nào?",
+      "en": "What is the shape of the transpose of a 5×1 column vector?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1×1",
+          "en": "1×1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "5×1",
+          "en": "5×1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "5×5",
+          "en": "5×5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1×5",
+          "en": "1×5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "transpose",
+      "vector",
+      "matrix-shape"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chuyển vị hoán đổi số hàng và cột.",
+      "en": "Transposition swaps rows and columns."
+    }
+  },
+  {
+    "id": "math_0011",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Định thức của ma trận [[2,1],[1,2]] bằng bao nhiêu?",
+      "en": "What is the determinant of [[2,1],[1,2]]?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "determinant",
+      "matrix",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Định thức bằng 2 × 2 − 1 × 1.",
+      "en": "For a 2×2 matrix, use ad − bc = 2 × 2 − 1 × 1."
+    }
+  },
+  {
+    "id": "math_0012",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với ma trận vuông A, điều kiện nào xác định một eigenvector v ứng với eigenvalue λ?",
+      "en": "Which condition identifies an eigenvector v of a square matrix A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Aᵀv = λv với v ≠ 0",
+          "en": "ATv = EDV with v 0101-0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Av = λv với v = 0",
+          "en": "Av=Nv with v = 0"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Av = v + λv với v ≠ 0",
+          "en": "Av = v + NIV with vRI 0"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Av = λv với v ≠ 0",
+          "en": "Av = λv với v ≠ 0"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "eigenvector",
+      "eigenvalue",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Vector riêng khác 0 chỉ bị nhân với một hệ số.",
+      "en": "An eigenvector is nonzero and is scaled by its eigenvalue under the transformation."
+    }
+  },
+  {
+    "id": "math_0013",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận đơn vị I kích thước 3×3 có rank bằng bao nhiêu?",
+      "en": "What is the rank of the 3×3 identity matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "9",
+          "en": "9"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 6.",
+          "en": "6 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "matrix-rank",
+      "identity-matrix",
+      "linear-algebra"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Ba cột đơn vị độc lập tuyến tính.",
+      "en": "All three columns are linearly independent."
+    }
+  },
+  {
+    "id": "math_0014",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lớp tuyến tính nhận vector 128 chiều và sinh vector 64 chiều. Nếu biểu diễn phép biến đổi dưới dạng y = Wx, kích thước phù hợp của W là gì?",
+      "en": "A linear layer maps 128 inputs to 64 outputs using y = Wx. What shape should W have?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "128×64",
+          "en": "128×64"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "64×64",
+          "en": "64×64"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "128×128",
+          "en": "128×128"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "64×128",
+          "en": "64×128"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "linear-layer",
+      "matrix-shape",
+      "linear-transformation"
+    ],
+    "subcategory": "Linear Algebra",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi đầu ra cần một hàng gồm 128 trọng số.",
+      "en": "Each of the 64 outputs requires 128 weights."
+    }
+  },
+  {
+    "id": "math_0015",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai vector a và b đã được chuẩn hóa L2 sao cho ||a||₂ = ||b||₂ = 1. Khi đó cosine similarity giữa chúng bằng đại lượng nào?",
+      "en": "If vectors a and b have unit L2 norm, what is their cosine similarity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bình phương khoảng cách Euclid giữa a và b",
+          "en": "Square distanced Euclid between a and b"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tích vô hướng a·b chia cho số chiều vector",
+          "en": "Undirected a·b divided by number of vector dimensions"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một nửa bình phương khoảng cách Euclid giữa a và b",
+          "en": "Half squared distanced Euclid between a and b"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích vô hướng a·b",
+          "en": "Aim for a·b"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "cosine-similarity",
+      "l2-normalization",
+      "dot-product",
+      "embedding"
+    ],
+    "subcategory": "Vector Similarity",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Sau chuẩn hóa, tích hai chuẩn ở mẫu số bằng 1.",
+      "en": "The product of their norms in the denominator is 1."
+    }
+  },
+  {
+    "id": "math_0016",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Biết P(A∩B) = 0.2 và P(B) = 0.5. Xác suất có điều kiện P(A|B) bằng bao nhiêu?",
+      "en": "Given P(A∩B) = 0.2 and P(B) = 0.5, find P(A given B)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.1",
+          "en": "0.1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.3.",
+          "en": "0.3 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.7",
+          "en": "0.7"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.3.",
+          "en": "0.3 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.1.",
+          "en": "0.1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.4",
+          "en": "0.4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "conditional-probability",
+      "probability",
+      "bayes"
+    ],
+    "subcategory": "Probability",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chia xác suất giao cho P(B), được 0.2/0.5.",
+      "en": "Divide the intersection probability by P(B) to obtain 0.2/0.5."
+    }
+  },
+  {
+    "id": "math_0017",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một bệnh có tỷ lệ mắc 1%. Xét nghiệm có độ nhạy 90% và tỷ lệ dương tính giả 5%. Nếu một người có kết quả dương tính, xác suất người đó thực sự mắc bệnh xấp xỉ bao nhiêu?",
+      "en": "A condition has 1% prevalence. A test has 90% sensitivity and a 5% false positive rate. What is the probability of the condition given a positive result?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.0%",
+          "en": "1.0%"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 14.4 điểm phần trăm.",
+          "en": "14.4 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "5.0%",
+          "en": "5.0%"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 10.4 điểm phần trăm.",
+          "en": "10.4 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "15.4%",
+          "en": "15.4%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "90.0%",
+          "en": "90.0%"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 74.6 điểm phần trăm.",
+          "en": "74.6 percentage points above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "bayes-theorem",
+      "conditional-probability",
+      "base-rate",
+      "probability"
+    ],
+    "subcategory": "Probability",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Theo Bayes, 0.009/(0.009 + 0.99 × 0.05) ≈ 0.154.",
+      "en": "Bayes’ rule gives 0.009/(0.009 + 0.99 × 0.05) ≈ 0.154."
+    }
+  },
+  {
+    "id": "math_0018",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giá trị kỳ vọng của một xúc xắc công bằng sáu mặt có các giá trị từ 1 đến 6 là bao nhiêu?",
+      "en": "What is the expected value of a fair six-sided die numbered 1 through 6?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.5.",
+          "en": "2.5 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3.5",
+          "en": "3.5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "expectation",
+      "random-variable",
+      "probability"
+    ],
+    "subcategory": "Probability",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Sáu mặt đồng xác suất nên kỳ vọng là 21/6.",
+      "en": "Each face has equal probability. The mean is 21/6."
+    }
+  },
+  {
+    "id": "math_0019",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một biến ngẫu nhiên Bernoulli có xác suất thành công p = 0.2. Phương sai của biến này bằng bao nhiêu?",
+      "en": "What is the variance of a Bernoulli random variable with p = 0.2?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.04",
+          "en": "0.04"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.12.",
+          "en": "0.12 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.80",
+          "en": "0.80"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.64.",
+          "en": "0.64 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.20",
+          "en": "0.20"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.04.",
+          "en": "0.04 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.16",
+          "en": "0.16"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "bernoulli",
+      "variance",
+      "probability"
+    ],
+    "subcategory": "Probability",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Phương sai Bernoulli là p(1−p) = 0.16.",
+      "en": "Use p(1−p) = 0.2 × 0.8."
+    }
+  },
+  {
+    "id": "math_0020",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai biến cố A và B độc lập với P(A)=0.3 và P(B)=0.4. P(A∩B) bằng bao nhiêu?",
+      "en": "A and B are independent with P(A) = 0.3 and P(B) = 0.4. Find P(A∩B)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.70",
+          "en": "0.70"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.58.",
+          "en": "0.58 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.30",
+          "en": "0.30"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.18.",
+          "en": "0.18 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.40",
+          "en": "0.40"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.28.",
+          "en": "0.28 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.12",
+          "en": "0.12"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "independence",
+      "joint-probability",
+      "probability"
+    ],
+    "subcategory": "Probability",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Độc lập cho phép nhân hai xác suất biên.",
+      "en": "Independence lets us multiply the two probabilities."
+    }
+  },
+  {
+    "id": "math_0021",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trung bình cộng của dãy số [2, 4, 6, 8] bằng bao nhiêu?",
+      "en": "Find the arithmetic mean of [2,4,6,8]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "20",
+          "en": "20"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 15.",
+          "en": "15 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mean",
+      "statistics",
+      "descriptive-statistics"
+    ],
+    "subcategory": "Statistics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Tổng bằng 20, chia đều cho 4.",
+      "en": "Divide the sum, 20, by 4."
+    }
+  },
+  {
+    "id": "math_0022",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trung vị của tập dữ liệu [1, 2, 10, 20, 100] là bao nhiêu?",
+      "en": "Find the median of [1,2,10,20,100]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 8.",
+          "en": "8 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "10",
+          "en": "10"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "20",
+          "en": "20"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 10.",
+          "en": "10 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "26.6",
+          "en": "26.6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 16.6.",
+          "en": "16.6 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "median",
+      "statistics",
+      "robust-statistics"
+    ],
+    "subcategory": "Statistics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Dãy đã sắp xếp có phần tử giữa bằng 10.",
+      "en": "The middle value in sorted order is 10."
+    }
+  },
+  {
+    "id": "math_0023",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xét hai giá trị [1, 3]. Nếu sử dụng phương sai tổng thể, phương sai của tập dữ liệu này bằng bao nhiêu?",
+      "en": "Find the population variance of [1,3]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 3.",
+          "en": "3 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "variance",
+      "statistics",
+      "calculation"
+    ],
+    "subcategory": "Statistics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai độ lệch so với trung bình 2 là −1 và 1, bình phương đều bằng 1.",
+      "en": "The deviations from 2 are −1 and 1. Both squared deviations equal 1."
+    }
+  },
+  {
+    "id": "math_0024",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu Cov(X,Y) > 0, kết luận nào phù hợp nhất về xu hướng biến thiên tuyến tính giữa X và Y?",
+      "en": "What does Cov(X,Y) > 0 suggest?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "X lớn hơn trung bình thường đi cùng Y lớn hơn trung bình",
+          "en": "X is larger than average with Y is greater than average"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "X lớn hơn trung bình thường đi cùng Y nhỏ hơn trung bình",
+          "en": "X is larger than average with Y is smaller than average"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "X và Y độc lập vì covariance khác 0",
+          "en": "X and Y are independent because other covariances are 0"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức liên hệ tuyến tính đã được chuẩn hóa về thang [-1,1]",
+          "en": "The linear contact level has been standardised on ladders [-1,1]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "covariance",
+      "statistics",
+      "relationship"
+    ],
+    "subcategory": "Statistics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Hiệp phương sai dương thể hiện các độ lệch thường cùng dấu.",
+      "en": "Deviations from the respective means tend to have the same sign."
+    }
+  },
+  {
+    "id": "math_0025",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ số tương quan Pearson r gần -1 cho biết điều gì về hai biến?",
+      "en": "What does a Pearson correlation close to −1 indicate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quan hệ tuyến tính dương mạnh",
+          "en": "Powerful linear relationship"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quan hệ tuyến tính âm mạnh",
+          "en": "The strong negative linear relationship"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quan hệ phi tuyến mạnh nhưng không có xu hướng tuyến tính",
+          "en": "The non-linear relationship is strong but has no linear bias"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ dốc hồi quy tuyến tính xấp xỉ -1 trong mọi đơn vị đo",
+          "en": "The slope of linear regression is approximately -1 in all units."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pearson-correlation",
+      "correlation",
+      "statistics"
+    ],
+    "subcategory": "Statistics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Dấu âm cho biết hai biến biến thiên ngược chiều, độ lớn gần 1 chỉ quan hệ tuyến tính mạnh.",
+      "en": "The negative sign indicates an inverse relation and the magnitude indicates a strong linear association."
+    }
+  },
+  {
+    "id": "math_0026",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Entropy Shannon của một biến Bernoulli công bằng với xác suất hai kết quả đều bằng 0.5 là bao nhiêu bit?",
+      "en": "What is the Shannon entropy in bits of a fair Bernoulli variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "entropy",
+      "shannon-entropy",
+      "information-theory"
+    ],
+    "subcategory": "Information Theory",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai kết quả đồng xác suất cho −log₂(0.5) = 1 bit.",
+      "en": "Two equally likely outcomes give −log₂(0.5) = 1 bit."
+    }
+  },
+  {
+    "id": "math_0027",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một mẫu có nhãn thật thuộc lớp thứ hai và mô hình dự đoán xác suất cho lớp này là 0.8. Cross-Entropy Loss của mẫu là -ln(0.8), xấp xỉ bằng bao nhiêu?",
+      "en": "The true class is class 2 and its predicted probability is 0.8. What is the approximate cross-entropy loss −ln(0.8)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.105",
+          "en": "0.105"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.118.",
+          "en": "0.118 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.223",
+          "en": "0.223"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.500",
+          "en": "0.500"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.277.",
+          "en": "0.277 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.800",
+          "en": "0.800"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.577.",
+          "en": "0.577 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "cross-entropy",
+      "log-loss",
+      "classification"
+    ],
+    "subcategory": "Information Theory",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Với nhãn one-hot, chỉ lớp đúng đóng góp −ln(0.8).",
+      "en": "Only the true class contributes to the one-hot loss, giving about 0.223."
+    }
+  },
+  {
+    "id": "math_0028",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với hai phân phối rời rạc P và Q có Q(x)>0 ở mọi điểm P(x)>0, phát biểu nào đúng về D_KL(P||Q)?",
+      "en": "For discrete P and Q with Q(x) > 0 wherever P(x) > 0, which property holds for D_KL(P ∥ Q)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "D_KL(P||Q) là khoảng cách đối xứng giữa P và Q",
+          "en": "D_KL(PLASS) is the symmetric distance between P and Q"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "D_KL(P||Q) không âm và bằng 0 khi P=Q",
+          "en": "D_KL(PIREGNQ) does not sound and equals 0 when P=Q"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "D_KL(P||Q) bằng entropy H(P) trừ entropy H(Q)",
+          "en": "D_KL(PISSIQ) is equal to entropy H(P) except the entropy H(Q)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "D_KL(P||Q) không đổi khi hoán đổi vai trò P và Q",
+          "en": "D_KL(PLASS) does not change when switching roles P and Q"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "kl-divergence",
+      "information-theory",
+      "probability-distribution"
+    ],
+    "subcategory": "Information Theory",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Bất đẳng thức Gibbs cho cận dưới 0, đạt được khi hai phân phối bằng nhau.",
+      "en": "Gibbs’ inequality gives a lower bound of zero, attained when the distributions coincide."
+    }
+  },
+  {
+    "id": "math_0029",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một language model có cross-entropy trung bình theo natural log bằng ln(4). Perplexity của mô hình bằng bao nhiêu?",
+      "en": "A language model has mean cross-entropy ln(4) in nats. What is its perplexity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "8",
+          "en": "8"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 4.",
+          "en": "4 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "16",
+          "en": "16"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 12.",
+          "en": "12 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "perplexity",
+      "cross-entropy",
+      "language-model",
+      "information-theory"
+    ],
+    "subcategory": "Information Theory",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Perplexity là exp của cross-entropy theo log tự nhiên, exp(ln 4) = 4.",
+      "en": "Exponentiate the mean loss to get exp(ln 4) = 4."
+    }
+  },
+  {
+    "id": "math_0030",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một node của cây quyết định có hai lớp với tỷ lệ 50% và 50%. Gini Impurity của node bằng bao nhiêu?",
+      "en": "A decision tree node has two classes in equal proportions. What is its Gini impurity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.25.",
+          "en": "0.25 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "gini-impurity",
+      "decision-tree",
+      "probability"
+    ],
+    "subcategory": "Information Theory",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Gini bằng 1 − 0.5² − 0.5².",
+      "en": "Compute 1 − 0.5² − 0.5²."
+    }
+  },
+  {
+    "id": "math_0031",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với hàm lồi trên một miền lồi, phát biểu nào đúng về cực tiểu cục bộ?",
+      "en": "What is true of a local minimum of a convex function on a convex domain?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mọi cực tiểu cục bộ đều là cực tiểu toàn cục",
+          "en": "All sub-subservatives are extremely global."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mọi cực tiểu cục bộ đều là cực tiểu toàn cục duy nhất",
+          "en": "All sub-subservatives are the only super-spectial."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mọi điểm có gradient bằng 0 đều là cực tiểu toàn cục duy nhất",
+          "en": "Every point that has a zero is the only sub-global."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cực tiểu cục bộ chỉ là toàn cục nếu hàm lồi nghiêm ngặt",
+          "en": "The local urinary is only universal if the jaw is strict"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "convexity",
+      "optimization",
+      "global-minimum"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nếu tồn tại giá trị nhỏ hơn, đoạn thẳng nối hai điểm sẽ cho giá trị nhỏ hơn ngay gần cực tiểu.",
+      "en": "A lower point would imply lower values arbitrarily close to the local minimum along the connecting segment."
+    }
+  },
+  {
+    "id": "math_0032",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Gradient Descent với momentum cổ điển, hướng cập nhật thường được tạo như thế nào?",
+      "en": "How is the update direction formed in classical gradient descent with momentum?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kết hợp gradient hiện tại với trung bình có quán tính của các gradient trước",
+          "en": "Current KSlot association with the earlier's advocacy average"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chia gradient hiện tại cho căn trung bình động của bình phương gradient",
+          "en": "Divide current for the average house of the GRT"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính gradient tại một điểm đi trước theo hướng vận tốc trước đó",
+          "en": "Computing at a front point in the previous velocity direction"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng đạo hàm bậc hai để hiệu chỉnh gradient hiện tại",
+          "en": "Use the square root derivative to edit current"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "momentum",
+      "gradient-descent",
+      "optimization"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Vận tốc cũ được giảm theo hệ số momentum rồi cộng với tín hiệu gradient mới.",
+      "en": "The previous velocity is scaled by the momentum coefficient and combined with the current gradient."
+    }
+  },
+  {
+    "id": "math_0033",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Gradient Descent trên một loss trơn gần cực tiểu, learning rate quá lớn có thể gây ra điều gì?",
+      "en": "What can happen if the learning rate is too high near a smooth loss minimum?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bước cập nhật vượt qua cực tiểu, gây dao động hoặc phân kỳ",
+          "en": "Update steps bypass the urinary, cause oscillation or polarization"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Loss giảm nhanh hơn ở mỗi bước do độ dài bước lớn hơn",
+          "en": "Loss fell faster at each step due to the greater length of steps"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quỹ đạo cập nhật giống với khi thêm momentum vào gradient",
+          "en": "The orbit updates the same as when adding momentum to Krist"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bước cập nhật nhỏ đi khi độ cong của loss tăng mà không cần điều chỉnh",
+          "en": "Small update steps as the curve of loss increases without adjustment"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "learning-rate",
+      "convergence",
+      "gradient-descent"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Bước quá dài có thể đưa tham số qua lại hai phía đáy hàm.",
+      "en": "A long step can repeatedly cross the minimum and cause oscillation or divergence."
+    }
+  },
+  {
+    "id": "math_0034",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với hàm f hai lần khả vi, phần tử hàng i cột j của Hessian H thường biểu diễn đại lượng nào?",
+      "en": "What does entry (i,j) of the Hessian of a twice differentiable function f represent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "∂²f/(∂xᵢ∂xⱼ)",
+          "en": "∂²f/(∂xᵢ∂xⱼ)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(∂f/∂xᵢ)(∂f/∂xⱼ)",
+          "en": "(∂f/∂xᵢ)(∂f/∂xⱼ)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "∂f/∂xᵢ + ∂f/∂xⱼ",
+          "en": "∂f/∂xᵢ + ∂f/∂xⱼ"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "∂²f/∂xᵢ² + ∂²f/∂xⱼ²",
+          "en": "∂²f/∂xᵢ² + ∂²f/∂xⱼ²"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "hessian",
+      "second-derivative",
+      "curvature",
+      "optimization"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hessian là ma trận đạo hàm của gradient.",
+      "en": "The Hessian is the Jacobian of the gradient."
+    }
+  },
+  {
+    "id": "math_0035",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So với L2 regularization, L1 regularization có xu hướng nào khi tối ưu trọng số?",
+      "en": "How does L1 regularization tend to affect weights compared with L2?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tạo nghiệm thưa hơn vì một số trọng số có thể bằng 0",
+          "en": "Create a masterier because some weights can equal 0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Co đều các trọng số nhưng hầu như không đưa chúng về đúng 0",
+          "en": "Co has all the weights but barely brings them back to zero."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phạt mạnh hơn các trọng số lớn theo bình phương độ lớn",
+          "en": "Stronger than large weights in large squared"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giữ nguyên nghiệm khi thay đổi hệ số regularization",
+          "en": "Hold the test on changing the regularization factor"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "l1-regularization",
+      "l2-regularization",
+      "sparsity",
+      "optimization"
+    ],
+    "subcategory": "Optimization Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Góc nhọn tại 0 của chuẩn L1 khuyến khích hệ số bằng 0.",
+      "en": "The kink in the L1 penalty at zero encourages exact zeros."
+    }
+  },
+  {
+    "id": "math_0036",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giá trị của hàm sigmoid σ(x) tại x=0 bằng bao nhiêu?",
+      "en": "What is σ(0) for the logistic sigmoid?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.5.",
+          "en": "1.5 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "sigmoid",
+      "activation-function",
+      "neural-network"
+    ],
+    "subcategory": "Neural Network Mathematics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Tại 0, exp(−x) = 1 nên sigmoid bằng 1/2.",
+      "en": "Since exp(0) = 1, the output is 1/(1+1)."
+    }
+  },
+  {
+    "id": "math_0037",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giá trị ReLU(-3) bằng bao nhiêu?",
+      "en": "Evaluate ReLU(−3)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "-3",
+          "en": "-3"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 3.",
+          "en": "3 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 3.",
+          "en": "3 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "relu",
+      "activation-function",
+      "neural-network"
+    ],
+    "subcategory": "Neural Network Mathematics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "ReLU lấy giá trị lớn hơn giữa đầu vào và 0.",
+      "en": "ReLU returns the larger of its input and zero."
+    }
+  },
+  {
+    "id": "math_0038",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với vector logits z, nếu cộng cùng một hằng số c vào từng phần tử trước Softmax, điều gì xảy ra?",
+      "en": "What happens to softmax probabilities if the same constant is added to every logit?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất không đổi vì thừa số eᶜ triệt tiêu khi chuẩn hóa",
+          "en": "The probability is constant due to an excess of ec to the standardization"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác suất tăng đều vì mỗi tử số được nhân với eᶜ",
+          "en": "The probability of increasing is that each of these particles is multiplied by ec."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác suất đổi như khi nhân từng logit với c",
+          "en": "The probability of switching as times logit with c"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thứ hạng logits giữ nguyên nhưng xác suất luôn sắc nét hơn",
+          "en": "The type of logits remains intact but the probability is always more sharp"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "softmax",
+      "logits",
+      "invariance",
+      "probability"
+    ],
+    "subcategory": "Neural Network Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Cả tử và mẫu Softmax đều được nhân với exp(c).",
+      "en": "Both numerator and denominator acquire the same positive factor exp(c)."
+    }
+  },
+  {
+    "id": "math_0039",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi tính Softmax cho các logits có độ lớn rất cao, phép biến đổi nào giữ nguyên xác suất và giảm nguy cơ overflow?",
+      "en": "How can softmax overflow be avoided without changing the probabilities?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trừ logit lớn nhất khỏi mọi logit trước khi lấy exponential",
+          "en": "Minus the largest logit from all logit before taking exponential"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chia mọi logit cho logit lớn nhất trước khi lấy exponential",
+          "en": "Split all logit for the largest logit before taking exponential"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trừ logit nhỏ nhất khỏi mọi logit trước khi lấy exponential",
+          "en": "Except for the smallest logit from all logit before taking exponential"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Clip từng exponential về 1 trước khi chuẩn hóa",
+          "en": "Clip used to expontialize on 1 before standardisation"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "softmax",
+      "numerical-stability",
+      "log-sum-exp",
+      "overflow"
+    ],
+    "subcategory": "Numerical Stability",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Đặt logit lớn nhất về 0 giúp mọi số mũ không vượt quá 1.",
+      "en": "Subtracting the maximum makes every exponential at most 1."
+    }
+  },
+  {
+    "id": "math_0040",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong scaled dot-product attention, vì sao score QKᵀ được chia cho √dₖ trước Softmax?",
+      "en": "Why divide QKᵀ by √dₖ before softmax in scaled dot-product attention?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ phương sai score ở mức vừa phải khi dₖ tăng, hạn chế Softmax bão hòa",
+          "en": "Keep the score error at moderate level as dk increases, limit Softmaxs at even"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuẩn hóa từng vector key về norm 1 để score trở thành cosine similarity",
+          "en": "Normalise each vector key about norm 1 to score become similarity"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Buộc mỗi hàng attention có tổng bằng 1 trước khi áp dụng Softmax",
+          "en": "Force each row to have a sum of 1 before applying Softmax"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số phần tử score theo chiều sequence trước khi chuẩn hóa",
+          "en": "Reduce the number of elements score in sequencies before standardization"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "scaled-dot-product-attention",
+      "attention",
+      "transformer",
+      "softmax"
+    ],
+    "subcategory": "Attention Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tổng nhiều tích có phương sai tăng theo số chiều. Chia cho căn số chiều giúp ổn định thang đo.",
+      "en": "The variance of the dot product grows with dimension. Scaling helps keep logits in a useful range."
+    }
+  },
+  {
+    "id": "math_0041",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong self-attention, Q và K đều có shape (n, dₖ), trong đó n là số token. Ma trận QKᵀ có shape nào?",
+      "en": "Q and K both have shape (n,dₖ) for n tokens. What is the shape of QKᵀ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(dₖ, dₖ)",
+          "en": "(dₖ, dₖ)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(n, dₖ)",
+          "en": "(n, dₖ)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(n, n)",
+          "en": "(n, n)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(dₖ, n)",
+          "en": "(dₖ, n)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "self-attention",
+      "matrix-shape",
+      "transformer",
+      "qk-product"
+    ],
+    "subcategory": "Attention Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi truy vấn được so sánh với toàn bộ n khóa.",
+      "en": "Each of the n queries is compared with all n keys."
+    }
+  },
+  {
+    "id": "math_0042",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lớp Linear có 128 đặc trưng đầu vào và 64 đặc trưng đầu ra, có sử dụng bias. Tổng số tham số có thể học của lớp là bao nhiêu?",
+      "en": "How many trainable parameters are in a linear layer with 128 inputs, 64 outputs and bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "8,192",
+          "en": "8,192"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "8,256",
+          "en": "8,256"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "12,288",
+          "en": "12,288"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "16,384",
+          "en": "16,384"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "linear-layer",
+      "parameter-count",
+      "bias",
+      "neural-network"
+    ],
+    "subcategory": "Parameter Counting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Có 128 × 64 trọng số và 64 bias.",
+      "en": "There are 128 × 64 weights and 64 biases."
+    }
+  },
+  {
+    "id": "math_0043",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lớp Conv2D có kernel 3×3, 32 kênh đầu vào và 64 kênh đầu ra. Bỏ qua bias. Tổng số tham số của lớp là bao nhiêu?",
+      "en": "A Conv2D layer has 3×3 kernels, 32 input channels and 64 output channels. How many parameters are there, ignoring bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "6,144",
+          "en": "6,144"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "9,216",
+          "en": "9,216"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "18,432",
+          "en": "18,432"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "36,864",
+          "en": "36,864"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "convolution",
+      "parameter-count",
+      "cnn",
+      "kernel"
+    ],
+    "subcategory": "Parameter Counting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Có 64 bộ lọc, mỗi bộ gồm 3 × 3 × 32 trọng số.",
+      "en": "Each of the 64 filters contains 3 × 3 × 32 weights."
+    }
+  },
+  {
+    "id": "math_0044",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lớp Linear thực hiện phép biến đổi từ vector 100 chiều sang vector 50 chiều cho một mẫu. Bỏ qua bias, lớp này cần bao nhiêu phép nhân trong forward pass?",
+      "en": "How many multiplications does one forward pass through a dense linear layer from 100 to 50 dimensions require for one sample, ignoring bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "150",
+          "en": "150"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "500",
+          "en": "500"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "5,000",
+          "en": "5,000"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "10,000",
+          "en": "10,000"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "linear-layer",
+      "matrix-multiplication",
+      "complexity",
+      "operations"
+    ],
+    "subcategory": "Computational Complexity",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi trong 50 đầu ra cần 100 phép nhân.",
+      "en": "Each of 50 outputs needs 100 multiplications."
+    }
+  },
+  {
+    "id": "math_0045",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khoảng cách Euclid giữa hai điểm A=(1,2) và B=(4,6) bằng bao nhiêu?",
+      "en": "Find the Euclidean distance between A = (1,2) and B = (4,6)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "7",
+          "en": "7"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "euclidean-distance",
+      "distance-metric",
+      "geometry"
+    ],
+    "subcategory": "Distance Metrics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Áp dụng định lý Pythagoras cho hai độ lệch 3 và 4.",
+      "en": "The coordinate differences are 3 and 4. Their Euclidean norm is 5."
+    }
+  },
+  {
+    "id": "math_0046",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai bounding box có diện tích phần giao bằng 20 và diện tích hợp bằng 80. Giá trị Intersection over Union (IoU) bằng bao nhiêu?",
+      "en": "Two boxes have intersection area 20 and union area 80. What is their IoU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.20",
+          "en": "0.20"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.05.",
+          "en": "0.05 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.40",
+          "en": "0.40"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.15.",
+          "en": "0.15 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.75",
+          "en": "0.75"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "iou",
+      "intersection-over-union",
+      "object-detection",
+      "geometry"
+    ],
+    "subcategory": "Computer Vision Mathematics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Chia diện tích giao cho diện tích hợp, 20/80.",
+      "en": "Divide 20 by 80."
+    }
+  },
+  {
+    "id": "math_0047",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một điểm có khoảng cách trung bình tới các điểm cùng cụm a(i)=0.3 và khoảng cách trung bình tới cụm lân cận gần nhất b(i)=0.5. Silhouette Coefficient của điểm này bằng bao nhiêu?",
+      "en": "For mean within-cluster distance a = 0.3 and nearest other-cluster distance b = 0.5, what is the silhouette coefficient?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.2",
+          "en": "0.2"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.2.",
+          "en": "0.2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.4",
+          "en": "0.4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.1.",
+          "en": "0.1 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.8",
+          "en": "0.8"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.4.",
+          "en": "0.4 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "silhouette-score",
+      "clustering",
+      "distance",
+      "calculation"
+    ],
+    "subcategory": "Clustering Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Silhouette = (0.5−0.3)/max(0.3,0.5).",
+      "en": "Use (0.5−0.3)/max(0.3,0.5)."
+    }
+  },
+  {
+    "id": "math_0048",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu các embedding truy vấn và ứng viên đều khác 0 và được L2-normalize, vì sao tìm kiếm bằng dot product tương đương xếp hạng bằng cosine similarity?",
+      "en": "For unit-length query and candidate embeddings, why does dot-product ranking match cosine ranking?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì dot product bằng cosine similarity khi cả hai norm bằng 1",
+          "en": "Because dot prods with chlorine similarity when both norm is equal to 1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì dot product bằng bình phương khoảng cách Euclid khi cả hai norm bằng 1",
+          "en": "Because dot prods is equal to squared distance Euclid when both norm is equal to 1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì L2-normalize làm mọi cặp embedding có cùng dot product",
+          "en": "Because L2-normalize does every pair of cobedding have the same dot prodex"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì cosine similarity trở thành tích các norm sau chuẩn hóa",
+          "en": "Because chlorine similarity becomes the post-regulated norm achievement"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "embedding",
+      "cosine-similarity",
+      "l2-normalization",
+      "dot-product"
+    ],
+    "subcategory": "Embedding Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai chuẩn đơn vị làm mẫu số của cosine bằng 1.",
+      "en": "Both vector norms equal 1, so cosine similarity equals the dot product."
+    }
+  },
+  {
+    "id": "math_0049",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giữ nguyên các similarity score trong InfoNCE và giảm temperature τ>0. Phân phối Softmax trên các score thường thay đổi thế nào?",
+      "en": "With fixed InfoNCE similarity scores, how does lowering the positive temperature affect the softmax distribution?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sắc nét hơn, ưu tiên mạnh hơn các score cao",
+          "en": "Sharper, higher priority than the high score"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phẳng hơn, chia đều hơn cho các score thấp",
+          "en": "More, more evenly divided by the lower scores"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ nguyên vì τ bị khử khi chuẩn hóa",
+          "en": "Giữ nguyên vì τ bị khử khi chuẩn hóa"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đảo thứ hạng vì phép chia cho τ đổi dấu score",
+          "en": "The first-class island because of its division of ‹ Change score marks"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "infonce",
+      "temperature",
+      "contrastive-learning",
+      "softmax"
+    ],
+    "subcategory": "Contrastive Learning Mathematics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhiệt độ thấp khuếch đại chênh lệch logits trước Softmax.",
+      "en": "A smaller temperature magnifies the score differences, concentrating mass on the largest scores."
+    }
+  },
+  {
+    "id": "math_0050",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lớp Linear có trọng số gốc kích thước 4096×4096. Khi áp dụng LoRA với rank r=8, bỏ qua bias và chỉ xét hai ma trận low-rank dùng để tạo cập nhật trọng số, số tham số LoRA cần học là bao nhiêu?",
+      "en": "A 4096×4096 linear layer uses a rank-8 LoRA update. How many trainable parameters do the two low-rank matrices add, excluding biases?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "32,768",
+          "en": "32,768"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "65,536",
+          "en": "65,536"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "131,072",
+          "en": "131,072"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "16,777,216",
+          "en": "16,777,216"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "lora",
+      "low-rank-adaptation",
+      "parameter-count",
+      "peft"
+    ],
+    "subcategory": "Parameter-Efficient Fine-Tuning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai ma trận thêm 4096 × 8 + 8 × 4096 tham số.",
+      "en": "The matrices contain 4096 × 8 + 8 × 4096 weights."
+    }
+  }
+]

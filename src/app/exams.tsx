@@ -1,26 +1,39 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, BookOpen, Clock3, Flag, Maximize2, X } from 'lucide-react'
-import catalog from '@/data/exams/catalog.json'
+import Bank, { readBank } from './bank'
+import topics from '@/data/question-bank/catalog.json'
+import exams from '@/data/exams/catalog.json'
 import Markdown from './markdown'
-import { choose, finish, outcome, percentage, toggle, type Attempt, type Item, type Journal, type Language, type Mode } from './exam-state'
+import { optionOrder, progressFor, type BankItem, choose, finish, outcome, percentage, toggle, type Attempt, type Item, type Journal, type Language, type Mode } from './exam-state'
 import './exams.css'
 
-const storage = 'revise-exams-v1'
-const focus = storage + '-open'
-const schools = ['UW', 'Stanford', 'TUM']
+const bankMeta = { id:'bank', title:{en:'Question Bank',vi:'Ngân hàng câu hỏi'}, school:'', source:'question_bank',
+  minutes:45, count:topics.reduce((n,t) => n+t.count,0), sections:topics.map(t => t.title) }
+const bankStorage = 'revise-bank-v1'
+const groups = ['Viettel', 'AI Vietnam', 'HUB', 'Olympic']
+function group(school: string) {
+  return !groups.includes(school) ? 'international' : ['HUB','Olympic'].includes(school) ? 'academic' : school
+}
 const durations = (ms: number) => {
   const s = Math.max(0, Math.ceil(ms / 1000))
   return [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(n => String(n).padStart(2, '0')).join(':')
 }
 async function readPaper(id: string): Promise<Item[]> {
+  if (id === 'bank') return readBank()
   const res = await fetch('/exams/' + id + '.json')
   if (!res.ok) throw Error()
   return res.json()
 }
 
-export default function Exams({ locale: l }: { locale: Language }) {
+export default function Exams({ locale: l, bank }: { locale: Language; bank: boolean }) {
+  const storage = bank ? 'revise-custom-exams-v1' : 'revise-exams-v1'
+  const focus = storage + '-open'
+  const catalog = bank ? [bankMeta] : exams
+  const [flags, setFlags] = useState<string[]>([])
+  const [mix, setMix] = useState(false)
+  const [collection, setCollection] = useState('')
   const t = (en: string, vi: string) => l === 'vi' ? vi : en
   const [log, setLog] = useState<Journal>({})
   const [current, setCurrent] = useState<Attempt>()
@@ -33,7 +46,7 @@ export default function Exams({ locale: l }: { locale: Language }) {
   const [now, setNow] = useState(0)
   const [zoom, setZoom] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
-  const library = t('Exams', 'Đề thi')
+  const library = bank ? bankMeta.title[l] : t('Exams', 'Đề thi')
   const practice = t('Practice', 'Luyện tập')
   const timed = t('Timed exam', 'Thi thử')
   const retry = t('Retry missed questions', 'Ôn câu sai và bỏ trống')
@@ -61,6 +74,10 @@ export default function Exams({ locale: l }: { locale: Language }) {
       let saved: Journal = {}
       let selection: [string, number] | undefined
       try {
+        if (bank) {
+          const marked = JSON.parse(localStorage.getItem(bankStorage) || '{}')?.flags
+          if (Array.isArray(marked)) setFlags(marked)
+        }
         const parsed = JSON.parse(localStorage.getItem(storage) || '{}')
         saved = Object.fromEntries(catalog.map(({ id }) => [id, parsed?.[id] ?? []]))
         selection = JSON.parse(sessionStorage.getItem(focus) || 'null')
@@ -71,13 +88,13 @@ export default function Exams({ locale: l }: { locale: Language }) {
           Array.isArray(r.flags) && Array.isArray(r.checked) && r.answers && typeof r.start === 'number')
         saved[id] = runs
         const chosen = runs.find(r => selection?.[0] === id && r.start === selection[1])
-        if (!chosen && !runs.some(r => !r.end && r.deadline && r.deadline <= Date.now())) continue
+        if (!bank && !chosen && !runs.some(r => !r.end && r.deadline && r.deadline <= Date.now())) continue
         try {
           const data = await readPaper(id)
           if (cancelled) return
           saved[id] = runs.map(r => !r.end && r.deadline && r.deadline <= Date.now() ? finish(r, data, Date.now()) : r)
-          if (chosen && chosen.ids.every(key => data.some(q => q.id === key))) setPaper(data)
-          else if (chosen) selection = undefined
+          if (chosen && !chosen.ids.every(key => data.some(q => q.id === key))) selection = undefined
+          if (bank || chosen) setPaper(data)
         } catch { if (!cancelled) setError(true); if (chosen) selection = undefined }
       }
       if (cancelled) return
@@ -88,6 +105,13 @@ export default function Exams({ locale: l }: { locale: Language }) {
     restore()
     return () => { cancelled = true }
   }, [])
+
+  const progress = useMemo(() => bank ? progressFor(paper, log.bank ?? []) : {}, [bank, paper, log.bank])
+  useEffect(() => {
+    if (!bank || busy || !paper.length) return
+    try { localStorage.setItem(bankStorage, JSON.stringify({flags, progress})) }
+    catch { setUnsaved(true) }
+  }, [bank, busy, paper, progress, flags])
 
   function save(run: Attempt) {
     const runs = log[run.exam] ?? []
@@ -126,16 +150,17 @@ export default function Exams({ locale: l }: { locale: Language }) {
     return () => { cancelled = true; clearTimeout(timer) }
   }, [log, busy, current, error])
 
-  async function open(id: string, mode: Mode, previous?: Attempt, subset?: string[]) {
+  async function open(id: string, mode: Mode, previous?: Attempt, subset?: string[], limit?: number, mixOptions = mix) {
     setBusy(true)
     setError(false)
     try {
-      const data = await readPaper(id)
+      const data = bank && paper.length ? paper : await readPaper(id)
       if (previous && previous.ids.some(key => !data.some(q => q.id === key))) throw Error('Paper version mismatch')
       const start = Date.now()
-      const minutes = catalog.find(e => e.id === id)!.minutes
+      const minutes = limit ?? catalog.find(e => e.id === id)!.minutes
       const run: Attempt = previous ?? {
         exam: id, mode, start, deadline: mode === 'timed' ? start + minutes * 60000 : undefined,
+        order: mixOptions ? optionOrder(data.filter(q => !subset || subset.includes(q.id))) : undefined,
         ids: subset ?? data.map(item => item.id), index: 0, answers: {}, checked: [], flags: [],
       }
       setPaper(data)
@@ -150,19 +175,42 @@ export default function Exams({ locale: l }: { locale: Language }) {
   const failure = error && <p role="alert">{t('Could not load the paper. Please try again.', 'Không tải được đề. Vui lòng thử lại.')}</p>
   const meta = catalog.find(e => e.id === current?.exam)
   if (!current || !meta) {
+    if (bank) return <div className="page-content exams">
+      {warning}{failure}
+      {paper.length ? <Bank locale={l} items={paper as BankItem[]} runs={log.bank ?? []} flags={flags} progress={progress}
+        start={(mode,ids,minutes,shuffle) => open('bank',mode,undefined,ids,minutes,shuffle)}
+        resume={run => open('bank',run.mode,run)}/> :
+        <button className="exam-outline" onClick={() => window.location.reload()}>{t('Reload','Tải lại')}</button>}
+    </div>
+    const schools = [['',t('All','Tất cả')],['Viettel','Viettel'],['AI Vietnam','AI Vietnam'],['academic',t('University & Olympic','Đại học & Olympic')],['international',t('International','Quốc tế')]]
+    const collections = [['vt-ai-', 'AI Engineer 2025'], ['vt-ds-', 'Data Scientist 2026']]
     const latest = catalog.map(e => log[e.id]?.find(r => r.end && r.mode === 'timed')).filter((r): r is Attempt => !!r)
     const total = latest.reduce((n, r) => n + (r.total ?? 0), 0)
     const points = latest.reduce((n, r) => n + (r.score ?? 0), 0)
     return <div className="page-content exams">
       {warning}{failure}
-      <div className="eyebrow">DEEP LEARNING</div>
+      <div className="eyebrow">AI &amp; ML</div>
       <h1>{library}</h1>
       <div className="exam-metrics">{[
         [catalog.length, library], [catalog.reduce((n, e) => n + e.count, 0), t('Questions', 'Câu hỏi')],
         [latest.length, t('Exams submitted', 'Đề đã thi')], [total ? Math.round(100 * points / total) + '%' : '—', t('Accuracy across latest attempts', 'Độ chính xác các lần thi gần nhất')],
       ].map(([n, title]) => <div key={title}><strong>{n}</strong>{title}</div>)}</div>
-      <div className="exam-row filters">{['', ...schools].map(s => <button key={s} aria-pressed={school === s} onClick={() => setSchool(s)}>{s || t('All schools', 'Tất cả')}</button>)}</div>
-      <div className="exam-grid">{catalog.filter(e => !school || school === e.school).map(e => {
+      <div className="exam-row filters">{schools.map(([s,name]) => <button key={s} aria-pressed={school === s} onClick={() => { setSchool(s); setCollection('') }}>{name}</button>)}</div>
+      <label className="exam-row mix-options"><input type="checkbox" checked={mix} onChange={() => setMix(!mix)}/>{t('Shuffle independent options on new attempts','Trộn đáp án độc lập cho lượt làm mới')}</label>
+      {collection && <button className="button-quiet" onClick={() => setCollection('')}><ArrowLeft size={15}/>{t('All collections','Tất cả bộ đề')}</button>}
+      <div className="exam-grid">
+        {!collection && (!school || school === 'Viettel') && collections.map(([prefix,name]) => {
+          const papers = catalog.filter(e => e.id.startsWith(prefix))
+          const submitted = papers.filter(e => log[e.id]?.some(r => r.end && r.mode === 'timed')).length
+          return <article className="exam-box" key={prefix}>
+            <b className="eyebrow">VIETTEL DIGITAL TALENT</b><h2>{name}</h2>
+            <p>{papers.length} {t('papers','đề')} × {papers[0]?.count} {t('questions','câu')} · 45 {t('min each','phút mỗi đề')}</p>
+            <small>{submitted}/{papers.length} {t('submitted','đề đã thi')}</small>
+            <progress max={papers.length} value={submitted}/>
+            <button className="exam-outline" onClick={() => setCollection(prefix)}>{t('View papers','Xem bộ đề')}<ArrowRight size={15}/></button>
+          </article>
+        })}
+        {catalog.filter(e => collection ? e.id.startsWith(collection) : e.school !== 'Viettel' && (!school || school === group(e.school))).map(e => {
         const runs = log[e.id] ?? []
         const study = runs.find(r => r.mode === 'practice')
         const test = runs.find(r => r.mode === 'timed' && !r.end)
@@ -170,7 +218,7 @@ export default function Exams({ locale: l }: { locale: Language }) {
         const done = study?.checked.length ?? 0
         const history = runs.filter(r => r.end || r.mode === 'retry')
         return <article className="exam-box" key={e.id}>
-          <div className="exam-row spread"><b className="eyebrow">{e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : 'Stanford University'}</b><span><Clock3 size={14}/> {e.minutes} {t('min','phút')}</span></div>
+          <div className="exam-row spread"><b className="eyebrow">{e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : e.school === 'Stanford' ? 'Stanford University' : e.school}</b><span><Clock3 size={14}/> {e.minutes} {t('min','phút')}</span></div>
           <h2>{e.title[l]}</h2>
           <p>{e.sections.map(s => s[l]).join(' · ')}</p>
           <div className="exam-row spread"><span>{done}/{e.count} {t('reviewed','câu đã ôn')}</span><span>{t('Best','Cao nhất')} {best.length ? Math.max(...best)+'%' : '—'}</span></div>
@@ -219,36 +267,51 @@ export default function Exams({ locale: l }: { locale: Language }) {
     <p>{scoring}</p>
     <div className="exam-row"><button className="button-primary" onClick={() => { change({index:0}); setReview(true) }}>{t('Review answers','Xem lại bài')}</button>
     {!!missed.length && <button className="exam-outline" onClick={() => open(run.exam,'retry',undefined,missed)}>{retry} ({missed.length})</button>}
-    <button className="exam-outline" onClick={() => {
+    {!bank && <button className="exam-outline" onClick={() => {
       const mode = testing ? 'timed' : 'practice'
       open(run.exam, mode, log[run.exam].find(r => r.mode === mode && !r.end))
-    }}>{t('Full paper','Làm cả đề')}</button></div>
+    }}>{t('Full paper','Làm cả đề')}</button>}</div>
   </div>
 
   const item = items[run.index]
   const picked = run.answers[item.id] ?? []
   const reveal = graded || (!testing && checked(item.id))
+  const localSource = bank || groups.includes(meta.school)
   const multi = item.type === 'multiple'
   const allowNone = multi && ['tum20','uw26a','uw26b'].includes(meta.id)
   const noneLabel = t('None of these','Không phương án nào đúng')
   const key = item.correctAnswers.length ? item.correctAnswers : ['none']
-  const marked = run.flags.includes(item.id)
+  const markedIds = bank ? flags : run.flags
+  const marked = markedIds.includes(item.id)
+  const order = run.order?.[item.id]
+  const letter = (id: string) => order ? String.fromCharCode(65 + order.indexOf(id)) : id
   const status = { right, wrong, blank, excluded }
-  const options = [...item.options.map(o => ({ id:o.id, text:o.text[l], reason:o.explanation[l] }))]
+  const attribution = bank ? t('Revise explanation based on the supplied key','Revise giải thích dựa theo khóa đáp án')
+    : ['HUB','Olympic'].includes(meta.school) ? t('Suggested solution by Revise','Lời giải tham khảo của Revise')
+    : t('Revise notes based on the supplied solutions','Revise biên soạn theo lời giải nguồn')
+  const options = [...item.options.map(o => ({ id:o.id, text:o.text[l], reason:o.explanation?.[l] }))]
+  if (order) options.sort((a,b) => order.indexOf(a.id) - order.indexOf(b.id))
   if (allowNone) options.push({id:'none', text:noneLabel, reason:item.correctAnswers.length ? t('At least one statement holds.','Có ít nhất một nhận định đúng.') : t('All statements fail.','Mọi nhận định đều sai.')})
   return <div className="page-content exams">
     {warning}{failure}{heading}
     <div className="exam-row spread exam-tools">
       <b>{meta.sections[item.section][l]} · {item.id}</b>
       {testing && !graded && <strong role="timer">{durations(run.deadline! - now)}</strong>}
-      <button className="exam-outline" aria-pressed={marked} onClick={() => change({flags: toggle(run.flags,item.id)})}><Flag size={14}/>{marked ? t('Flagged','Đã đánh dấu') : t('Flag','Đánh dấu')}</button>
+      <button className="exam-outline" aria-pressed={marked} onClick={() => bank ? setFlags(toggle(flags,item.id)) : change({flags: toggle(run.flags,item.id)})}><Flag size={14}/>{marked ? t('Flagged','Đã đánh dấu') : t('Flag','Đánh dấu')}</button>
     </div>
     <div className="quiz-layout">
       <article className="question-card">
         <div className="exam-row spread"><b>{run.index+1} / {items.length}</b><span>{multi ? t('Select all that apply','Chọn mọi đáp án đúng') : t('Single answer','Chọn một đáp án')}</span></div>
-        {item.reviewNote && <small>{excluded} · </small>}
+        {item.reviewNote && <small>{excluded} </small>}
+        {meta.id === 'aio25-m04' && <small>{t('Adapted from the module exam','Biên soạn lại từ đề cuối học phần')}</small>}
         {item.adapted && <small>{t('Adapted from free response','Chuyển từ tự luận')}</small>}
         <Markdown className="question-prompt">{item.prompt[l]}</Markdown>
+        {localSource && l === 'en' && <details className="exam-original" key={item.id}>
+          <summary>View Vietnamese original · English is machine-translated</summary>
+          <Markdown>{item.prompt.vi}</Markdown>
+          {options.map(o => <div key={o.id}><b>{letter(o.id)}.</b> {item.options.find(v => v.id === o.id)?.text.vi}</div>)}
+          {reveal && <Markdown>{item.solution?.vi ?? ''}</Markdown>}
+        </details>}
         {item.images.map(({src,caption}) => <figure key={src}>
           <button className="exam-image" onClick={() => { setZoom(src); dialog.current?.showModal() }} aria-label={t('Enlarge','Phóng to')+' · '+caption[l]}>
             <img alt={caption[l]} src={src}/><Maximize2 size={16}/>
@@ -260,24 +323,25 @@ export default function Exams({ locale: l }: { locale: Language }) {
           const active = picked.includes(o.id)
           const good = key.includes(o.id)
           return <button key={o.id} disabled={reveal} aria-pressed={active} className={`answer-option ${active ? 'option-selected' : ''} ${reveal ? 'option-locked '+(good?'option-correct':active?'option-incorrect':'') : ''}`} onClick={() => change({answers:{...run.answers,[item.id]:choose(item,picked,o.id)}})}>
-            <span className={'option-marker '+(active?'marker-active':'')}>{o.id === 'none' ? '∅' : o.id}</span>
-            <span className="option-content"><Markdown>{o.text}</Markdown>{reveal && <span className="exam-reason"><b>{good ? right : wrong}{active && t(' · Your choice',' · Bạn chọn')}</b><Markdown>{o.reason}</Markdown></span>}</span>
+            <span className={'option-marker '+(active?'marker-active':'')}>{o.id === 'none' ? '∅' : letter(o.id)}</span>
+            <span className="option-content"><Markdown>{o.text}</Markdown>{reveal && <span className="exam-reason"><b>{item.reviewNote ? (good ? t('Suggested','Tham khảo') : '') : good ? right : wrong}{order && ' · '+t('Original ','Gốc ')+o.id}{active && t(' · Your choice',' · Bạn chọn')}</b>{o.reason && <Markdown>{o.reason}</Markdown>}</span>}</span>
           </button>
         })}</div>
-        {reveal && <div className="exam-feedback" role="status"><strong>{status[outcome(item,run)]} · {t('Answer','Đáp án')} {key[0] === 'none' ? noneLabel : key.join(', ')}</strong>
+        {reveal && <div className="exam-feedback" role="status"><strong>{status[outcome(item,run)]} · {t('Answer','Đáp án')} {key[0] === 'none' ? noneLabel : key.map(letter).join(', ')}</strong>
+          {bank && <small>{t('Attempts','Số lần làm')} · {progress[item.id]?.attempts ?? 0}</small>}
           {item.reviewNote && <Markdown>{item.reviewNote[l]}</Markdown>}
-          {item.solution && !item.options.some(o => o.explanation[l] === item.solution?.[l]) && <Markdown>{item.solution[l]}</Markdown>}
-          <small>{t('Revise commentary based on the solution','Giải thích do Revise biên soạn theo lời giải')} · {meta.source} · {t('p.','trang')} {item.page}</small></div>}
+          {item.solution && !item.options.some(o => o.explanation?.[l] === item.solution?.[l]) && <Markdown>{item.solution[l]}</Markdown>}
+          <small>{attribution} · {bank ? topics[item.section].id+'_improved.json' : meta.source+' · '+t('p.','trang')+' '+item.page}</small></div>}
         <div className="exam-row spread question-actions">
           <button className="button-quiet" disabled={!run.index} onClick={() => change({index:run.index-1})}><ArrowLeft size={16}/>{t('Previous','Câu trước')}</button>
-          {!reveal && !testing && <button className="button-primary" disabled={!picked.length} onClick={() => change({checked:[...run.checked,item.id]})}>{t('Check answer','Kiểm tra')}</button>}
+          {!reveal && !testing && <button className="button-primary" disabled={!picked.length} onClick={() => change({checked:[...run.checked,item.id],checkedAt:{...run.checkedAt,[item.id]:Date.now()}})}>{t('Check answer','Kiểm tra')}</button>}
           {run.index+1 < items.length ? <button className="exam-outline" onClick={() => change({index:run.index+1})}>{t('Next','Câu sau')}<ArrowRight size={16}/></button> : (testing || reveal) && <button className="exam-outline" onClick={graded ? () => setReview(false) : submit}>{graded ? t('Results','Kết quả') : t('Finish','Kết thúc')}</button>}
         </div>
       </article>
       <aside className="exam-box exam-map">
         <strong>{graded ? t('Review','Xem lại') : t('Progress','Tiến độ')}</strong>
-        <div className="exam-numbers">{items.map((q,i) => <button key={q.id} aria-current={i === run.index ? 'step' : undefined} className={(graded || (!testing && checked(q.id)) ? outcome(q,run) : answered(q.id) ? 'filled' : '') + (run.flags.includes(q.id)?' flagged':'')} onClick={() => change({index:i})}>{i+1}</button>)}</div>
-        <small>{graded ? wrong+' · '+missed.length+' '+t('including blanks','kể cả câu bỏ trống') : t('Remaining','Còn lại')+' · '+pending} · {t('Flagged','Đánh dấu')} {run.flags.length}</small>
+        <div className="exam-numbers">{items.map((q,i) => <button key={q.id} aria-current={i === run.index ? 'step' : undefined} className={(graded || (!testing && checked(q.id)) ? outcome(q,run) : answered(q.id) ? 'filled' : '') + (markedIds.includes(q.id)?' flagged':'')} onClick={() => change({index:i})}>{i+1}</button>)}</div>
+        <small>{graded ? wrong+' · '+missed.length+' '+t('including blanks','kể cả câu bỏ trống') : t('Remaining','Còn lại')+' · '+pending} · {t('Flagged','Đánh dấu')} {items.filter(q => markedIds.includes(q.id)).length}</small>
         <button className="button-primary" onClick={graded ? () => setReview(false) : submit}>{graded ? t('Results','Kết quả') : testing ? t('Submit exam','Nộp bài') : t('Finish practice','Kết thúc ôn')}</button>
         <small>{scoring}</small>
       </aside>

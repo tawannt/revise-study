@@ -1,0 +1,1998 @@
+[
+  {
+    "id": "1",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích chính của Data Preprocessing là gì?",
+      "en": "What is Data Preprocessing's primary purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng kích thước dữ liệu.",
+          "en": "Increase data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm sạch và chuẩn bị dữ liệu cho mô hình.",
+          "en": "Clean up and prepare the data for the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng biến.",
+          "en": "Reduce the number of variables."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa bỏ hoàn toàn dữ liệu lỗi.",
+          "en": "Delete the error data completely."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Làm sạch là bước tiền đề để mô hình học chính xác.",
+      "en": "Cleaning is the forward step to the precise model of learning."
+    }
+  },
+  {
+    "id": "2",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào thường dùng để xử lý dữ liệu thiếu (missing values) bằng giá trị trung bình?",
+      "en": "What method is often used to process poor data (mising values) by median values?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mean Imputation.",
+          "en": "Mean Imputation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Drop rows.",
+          "en": "Drop rows."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "KNN Imputation.",
+          "en": "KNN Imputation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Constant filling.",
+          "en": "Constant filling."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mean Imputation thay thế giá trị thiếu bằng giá trị trung bình.",
+      "en": "Mean Imputation replaces the lack value with the average value."
+    }
+  },
+  {
+    "id": "3",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chuẩn hóa Min-Max Scaling đưa dữ liệu về khoảng nào?",
+      "en": "Min-Max Scaling standard, how much data does it take?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[-1, 1].",
+          "en": "[-1, 1]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[0, 1].",
+          "en": "[0, 1]."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[0, 100].",
+          "en": "[0, 100]."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không giới hạn.",
+          "en": "No limit."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Min-Max ép dữ liệu vào đoạn từ 0 đến 1.",
+      "en": "Min-Max squeezes the data into segments from 0 to 1."
+    }
+  },
+  {
+    "id": "4",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Z-score Standardization đưa dữ liệu về giá trị trung bình bằng bao nhiêu?",
+      "en": "Z-score Standardization gives the data what the average value is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "-1.",
+          "en": "-1."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "100.",
+          "en": "100."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 100.",
+          "en": "100 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Z-score đưa phân phối về trung bình 0, phương sai 1.",
+      "en": "Z-score brings distribution to an average of 0, the squared is wrong 1."
+    }
+  },
+  {
+    "id": "5",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một trong những phương pháp phát hiện outlier dựa trên khoảng tứ phân vị (IQR) là?",
+      "en": "One of the methods of detecting outlier is based on about four-inch (IQR) as?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vẽ Histogram.",
+          "en": "Paint Histogram."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Box Plot.",
+          "en": "Box Plot."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Scatter Plot.",
+          "en": "Scatter Plot."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bar Chart.",
+          "en": "Bar Chart."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Box plot hiển thị trực quan các giá trị nằm ngoài râu.",
+      "en": "Box Schiller displays intuitive values outside of the beard."
+    }
+  },
+  {
+    "id": "6",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Label Encoding thường dùng cho loại dữ liệu nào?",
+      "en": "What kind of data does Label Engrave normally use for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu phân loại có thứ tự (Ordinal).",
+          "en": "Classified data has order (Ordinal)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu số.",
+          "en": "Digital data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu không thứ tự (Nominal).",
+          "en": "Unordered Data (Nominal)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu thời gian.",
+          "en": "Time data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Label Encoding gán số theo thứ tự cho biến có thứ bậc.",
+      "en": "Label Enjection assigns the number in order for the variable to be ranked."
+    }
+  },
+  {
+    "id": "7",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "One-Hot Encoding gây ra vấn đề gì nếu số lượng category quá lớn?",
+      "en": "What's the problem with One-Hot Entort if the number is too large?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu bị thiếu.",
+          "en": "Data is missing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bùng nổ số chiều (Curse of Dimensionality).",
+          "en": "\"Curse of Dimensionity\"."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mất dữ liệu.",
+          "en": "Data loss."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bị ảnh hưởng.",
+          "en": "No interference."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "One-Hot khiến số chiều tăng vọt nếu có quá nhiều category.",
+      "en": "One-Hot causes the number of dimensions to skyrocket if there's too many genres."
+    }
+  },
+  {
+    "id": "8",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao phải xử lý outlier?",
+      "en": "Why handle outlier?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để làm đẹp dữ liệu.",
+          "en": "To beauty data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì outlier làm sai lệch kết quả mô hình.",
+          "en": "Because outlier misdirects the model's results."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để tăng tốc độ máy tính.",
+          "en": "To speed up the computer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để tăng số lượng bản ghi.",
+          "en": "To increase the number of logs."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Outlier có thể kéo lệch giá trị trung bình/trọng số của mô hình.",
+      "en": "Outliers can pull the average/number value of the model."
+    }
+  },
+  {
+    "id": "9",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu dữ liệu bị thiếu hoàn toàn ngẫu nhiên (MCAR), bạn nên làm gì?",
+      "en": "If the data is completely missing by accident (MCAR), what should you do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ có thể xóa.",
+          "en": "It can only be deleted."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thể dùng các kỹ thuật Imputation.",
+          "en": "You can use Imputation techniques."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không xử lý.",
+          "en": "Don't handle it."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay bằng 0.",
+          "en": "Change to 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MCAR (Missing Completely at Random) cho phép dùng kỹ thuật thống kê để điền.",
+      "en": "MCAR (Missing Completely at ZPM) allows use of statistical techniques to fill out."
+    }
+  },
+  {
+    "id": "10",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào xử lý dữ liệu thiếu dựa trên các hàng xóm gần nhất?",
+      "en": "What methods of handling poor data are based on the nearest neighbors?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Median Imputation.",
+          "en": "Median Imputation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mean Imputation.",
+          "en": "Mean Imputation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "KNN Imputation.",
+          "en": "KNN Imputation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Forward fill.",
+          "en": "Forward fill."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "KNN dựa vào khoảng cách của các điểm dữ liệu gần nhất.",
+      "en": "KNN is based on the distance of the closest data points."
+    }
+  },
+  {
+    "id": "11",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần Standardization cho mô hình khoảng cách như KNN hay SVM?",
+      "en": "Why does Standardization need a space model like KNN or SMM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để mô hình chạy nhanh hơn.",
+          "en": "To model run faster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì các biến có đơn vị khác nhau ảnh hưởng sai lệch đến khoảng cách.",
+          "en": "Because variables have different units that affect the distance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để mô hình dễ hiểu hơn.",
+          "en": "To make the model easier to understand."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần thiết.",
+          "en": "Not necessary."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các mô hình dựa trên khoảng cách rất nhạy cảm với thang đo.",
+      "en": "Models based on very sensitive distance to scale."
+    }
+  },
+  {
+    "id": "12",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Handle Outlier bằng Winsorization nghĩa là gì?",
+      "en": "What does Handle Outlier mean by Winsorization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa hết outlier.",
+          "en": "Delete all outliers."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giới hạn các giá trị cực biên bằng giá trị ngưỡng.",
+          "en": "Limit the border-to-the-final values by threshold value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay bằng trung bình.",
+          "en": "Change average."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không làm gì.",
+          "en": "Nothing."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Winsorization là giới hạn outlier bằng giá trị tại các phân vị nhất định.",
+      "en": "Winsorization is the offlier limit by value at certain divisions."
+    }
+  },
+  {
+    "id": "13",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào nên dùng Median Imputation thay vì Mean Imputation?",
+      "en": "When should the Median Imputation instead of Mean Imputation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu có phân phối chuẩn.",
+          "en": "When data has standard distribution."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi dữ liệu bị lệch (skewed) hoặc có nhiều outlier.",
+          "en": "When the data is distorted or there's more outlier."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dữ liệu dạng văn bản.",
+          "en": "When the data is text-shaped."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dữ liệu đầy đủ.",
+          "en": "When the data is complete."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Median (trung vị) ổn định hơn Mean khi dữ liệu bị lệch.",
+      "en": "Median (central) is more stable than Mean when the data is deflected."
+    }
+  },
+  {
+    "id": "14",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "One-Hot Encoding tạo ra thêm bao nhiêu cột cho biến có n category?",
+      "en": "One-Hot Engrave creates how many more columns for the variable that has nth?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "n cột.",
+          "en": "n columns."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "n-1 cột.",
+          "en": "n-1 column."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1 cột.",
+          "en": "One column."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "n+1 cột.",
+          "en": "n+1 columns."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "One-Hot tạo ra n cột cho n giá trị (nếu không bỏ bớt cột nào).",
+      "en": "One-Hot creates n columns for n values (if no column is removed)."
+    }
+  },
+  {
+    "id": "15",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ưu điểm của Standard Scaler so với Min-Max Scaler là gì?",
+      "en": "What's Standard Scaler's advantage over Min-Max Scaler?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không bị ảnh hưởng nhiều bởi outlier.",
+          "en": "Not much influenced by outlier."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu luôn dương.",
+          "en": "Data is positive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ nguyên giá trị gốc.",
+          "en": "Remaining original value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dễ tính toán hơn.",
+          "en": "It's easier to calculate."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Robust (Standard) ít nhạy cảm với outlier cực đoan hơn Min-Max.",
+      "en": "Robust (Sturgend) is less sensitive to outlier extremes than Min-Max."
+    }
+  },
+  {
+    "id": "16",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Binning\" dùng để làm gì?",
+      "en": "What's the \"Binning\" technique for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý thiếu dữ liệu.",
+          "en": "The processing lacks data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi biến liên tục thành biến phân loại (nhóm).",
+          "en": "Continuous Transformations to Categorization (2017)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mã hóa văn bản.",
+          "en": "Textcodes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa outlier.",
+          "en": "Clear outlier."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Binning chuyển biến liên tục thành nhóm (ví dụ: tuổi -> trẻ/già).",
+      "en": "Binning changes continuously into groups (e.g.: young—] young/50)."
+    }
+  },
+  {
+    "id": "17",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào nên sử dụng Log Transformation?",
+      "en": "When should the Log Transformation be used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu bị lệch trái hoặc phải nặng.",
+          "en": "When the data goes left or right hard."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi dữ liệu đã chuẩn hóa.",
+          "en": "When the data is standardized."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dữ liệu nhị phân.",
+          "en": "When binary data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bao giờ.",
+          "en": "Never."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Log transform giúp giảm độ lệch (skewness) của dữ liệu.",
+      "en": "Log transform helps to reduce the deflection of data."
+    }
+  },
+  {
+    "id": "18",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pipeline của Scikit-learn, bước Imputer đứng trước hay sau Scaler?",
+      "en": "In the Pipeline of Scikit-learn, the Imputer step stands before or after Scaler?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trước.",
+          "en": "First."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sau.",
+          "en": "Sau."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Song song.",
+          "en": "Song song."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không quan trọng.",
+          "en": "It doesn't matter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phải điền dữ liệu thiếu trước khi có thể tính toán chuẩn hóa.",
+      "en": "We need to fill out the missing data before we can calculate the standardization."
+    }
+  },
+  {
+    "id": "19",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dữ liệu phân loại \"Nominal\" khác \"Ordinal\" ở điểm nào?",
+      "en": "What's the other \"Nominal classification data\" in the other \"Ordinal\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không có thứ tự ưu tiên.",
+          "en": "No priorities."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thứ tự ưu tiên.",
+          "en": "There's priorities."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Là số.",
+          "en": "It's a number."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có gì khác.",
+          "en": "Nothing else."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nominal là phân loại không có thứ tự (ví dụ: màu sắc).",
+      "en": "Nominal is the category without order (e.g.: Color)."
+    }
+  },
+  {
+    "id": "20",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào dùng để giảm số chiều sau khi One-Hot Encoding quá nhiều?",
+      "en": "What method was used to reduce the number of dimensions after One-Hot Enscore was too much?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "PCA.",
+          "en": "PCA."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "KNN.",
+          "en": "KNN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mean.",
+          "en": "Mean."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA (Principal Component Analysis) dùng để nén số chiều.",
+      "en": "PCA (Principal Component Analysis) is used to compress the number of dimensions."
+    }
+  },
+  {
+    "id": "21",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu dữ liệu bị thiếu 90%, phương pháp tốt nhất là gì?",
+      "en": "If the data is 90 percent missing, what's the best method?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Imputation.",
+          "en": "Imputation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa cột.",
+          "en": "Clear the column."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ nguyên.",
+          "en": "Hold on."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay bằng 0.",
+          "en": "Change to 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thiếu quá nhiều (thường >50-70%) thì nên xóa cột vì dữ liệu không đáng tin.",
+      "en": "Missing too much (often >50-70%) the column should be deleted due to untrusted data."
+    }
+  },
+  {
+    "id": "22",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Target Encoding có rủi ro gì?",
+      "en": "What's the risk of Target Engrave?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá đơn giản.",
+          "en": "It's too simple."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Data Leakage (rò rỉ dữ liệu).",
+          "en": "Data Leakage (reported data)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không hiệu quả.",
+          "en": "It didn't work."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm mất dữ liệu.",
+          "en": "Lost the data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Target Encoding dễ gây rò rỉ thông tin biến mục tiêu vào biến đầu vào.",
+      "en": "Target Enjection is prone to leak information that turns the target into the input variable."
+    }
+  },
+  {
+    "id": "23",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "IQR được tính bằng?",
+      "en": "IQR is calculated by?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Q3 + Q1.",
+          "en": "Q3 + Q1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Q3 - Q1.",
+          "en": "Q3 - Q1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Max - Min.",
+          "en": "Max - Min."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mean * 2.",
+          "en": "Mean * 2."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "IQR = Q3 - Q1 (Phân vị thứ 75 trừ phân vị thứ 25).",
+      "en": "IQR = Q3 - Q1 (Phân vị thứ 75 trừ phân vị thứ 25)."
+    }
+  },
+  {
+    "id": "24",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào không nên dùng Min-Max Scaling?",
+      "en": "When should Min-Max Scaling not be used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi mô hình yêu cầu dữ liệu chuẩn hóa.",
+          "en": "When models require standardized data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi dữ liệu có outlier cực đoan.",
+          "en": "When the data has outlier radicals."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dữ liệu không có outlier.",
+          "en": "When the data doesn't have outlier."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi dữ liệu nhỏ.",
+          "en": "When the data is small."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Min-Max bị outlier \"bóp méo\" phạm vi dữ liệu gốc.",
+      "en": "Min-Max is outlier \"sweezed\" the original data range."
+    }
+  },
+  {
+    "id": "25",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mã hóa dữ liệu giúp ích gì cho mô hình Machine Learning?",
+      "en": "How does data encoding help the Machine Learning model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển đổi sang định dạng máy có thể hiểu được (số).",
+          "en": "Convert to a understood machine format (number)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm dữ liệu trông đẹp hơn.",
+          "en": "Makes the data look better."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm dung lượng.",
+          "en": "Reduce capacity."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Máy tính chỉ hiểu toán học (số), không hiểu chữ cái.",
+      "en": "Computers only understand mathematics (number), do not understand letters."
+    }
+  },
+  {
+    "id": "26",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong xử lý dữ liệu, \"Dummies\" thường liên quan đến?",
+      "en": "In data processing, \"Dumms\" are often involved?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "One-Hot Encoding.",
+          "en": "One-Hot Encoding."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Missing values.",
+          "en": "Missing values."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Outliers.",
+          "en": "Outliers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Scaling.",
+          "en": "Scaling."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dummies là thuật ngữ thường dùng thay thế cho One-Hot Encoding.",
+      "en": "Dummies is a term commonly used for One-Hot Engrave."
+    }
+  },
+  {
+    "id": "27",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp Imputation nào sau đây là mô hình hóa?",
+      "en": "What Imputation Method is the following modelification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mean.",
+          "en": "Mean."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Median.",
+          "en": "Median."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "MICE (Multivariate Imputation).",
+          "en": "MICE (Multivariate Imputation)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Constant.",
+          "en": "Constant."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MICE dự báo giá trị thiếu dựa trên mối quan hệ với các biến khác.",
+      "en": "MICE forecasts lack of value based on relationships with other variables."
+    }
+  },
+  {
+    "id": "28",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Outlier trong dữ liệu thời gian có thể được xử lý bằng cách?",
+      "en": "Outlier in time data can be processed by?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa hoàn toàn.",
+          "en": "Full deletion."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Interpolation (nội suy).",
+          "en": "Interpolation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay bằng 0.",
+          "en": "Change to 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay bằng tổng.",
+          "en": "Total replacement."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dữ liệu thời gian ưu tiên nội suy để giữ tính liên tục.",
+      "en": "The time data priority internal to keep constant."
+    }
+  },
+  {
+    "id": "29",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chuẩn hóa dữ liệu có làm thay đổi phân phối gốc không?",
+      "en": "Will standardisation of data change the original distribution?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Có, nhưng không làm thay đổi bản chất dữ liệu.",
+          "en": "Yes, but it doesn't change data nature."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không bao giờ.",
+          "en": "Never."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm dữ liệu trở thành phân phối chuẩn.",
+          "en": "Makes data become standard distribution."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không liên quan.",
+          "en": "It's unrelated."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nó thay đổi thang đo nhưng giữ nguyên cấu trúc phân phối.",
+      "en": "It changes the scale but retains the distribution structure."
+    }
+  },
+  {
+    "id": "30",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao One-Hot Encoding thường sử dụng 'drop='first'’?",
+      "en": "Why One-Hot Engrave often uses 'drop='first'?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để tránh đa cộng tuyến (Multicollinearity).",
+          "en": "To avoid multiple-line (Multicollis)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để tăng số lượng cột.",
+          "en": "To increase the number of columns."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để dữ liệu đẹp hơn.",
+          "en": "Make the data look better."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để làm mô hình nhanh hơn.",
+          "en": "To make models faster."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bỏ 1 cột để tránh cộng tuyến (nếu biết n-1 cột thì cột cuối là tất yếu).",
+      "en": "Remove 1 column to avoid a linear addition (if you know n-1 columns, the last column is inevitable)."
+    }
+  },
+  {
+    "id": "31",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp \"Z-score\" phát hiện outlier với ngưỡng thông thường là?",
+      "en": "The \"Z-score\" method found outlier with the common threshold is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "> 1.",
+          "en": "> 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "> 3.",
+          "en": "> 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "> 5.",
+          "en": "> 5."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "> 10.",
+          "en": "> 10."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Quy tắc 3 sigma (3 độ lệch chuẩn) là ngưỡng phổ biến.",
+      "en": "Rule 3 Griffith (3 Standard Displacement) is the popular threshold."
+    }
+  },
+  {
+    "id": "32",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu biến có quan hệ phi tuyến, xử lý dữ liệu nào phù hợp?",
+      "en": "If variables have non-linear connections, which data processing is relevant?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Polynomial Features.",
+          "en": "Polynomial Features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "One-Hot.",
+          "en": "One-Hot."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Drop.",
+          "en": "Drop."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mean.",
+          "en": "Mean."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Polynomial giúp mô hình bắt được các đường cong phức tạp.",
+      "en": "Polynomial helps the model capture complex curves."
+    }
+  },
+  {
+    "id": "33",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xử lý thiếu dữ liệu bằng \"Backfill\" là?",
+      "en": "What's the lack of data processing with \"Backfill\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng giá trị trước đó.",
+          "en": "Use previous values."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng giá trị tiếp theo.",
+          "en": "Use next value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng giá trị trung bình.",
+          "en": "Use average value."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng giá trị mặc định.",
+          "en": "Use default value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dữ liệu thời gian dùng giá trị ngay sau để điền cho dữ liệu thiếu.",
+      "en": "The time data uses the following value to fill out missing data."
+    }
+  },
+  {
+    "id": "34",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Việc làm sạch dữ liệu chiếm bao nhiêu % thời gian của Data Scientist?",
+      "en": "How much of Data Scientist's time is the data cleanup?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "10%.",
+          "en": "10%."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 70 điểm phần trăm.",
+          "en": "70 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "30%.",
+          "en": "30%."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 50 điểm phần trăm.",
+          "en": "50 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "80%.",
+          "en": "80%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "100%.",
+          "en": "100%."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 20 điểm phần trăm.",
+          "en": "20 percentage points above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Theo khảo sát thực tế, thời gian làm sạch chiếm phần lớn.",
+      "en": "According to the actual survey, the time for cleaning is largely involved."
+    }
+  },
+  {
+    "id": "35",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi One-Hot Encoding, cột \"Category\" có 3 giá trị A, B, C sẽ thành mấy cột (mặc định)?",
+      "en": "When One-Hot Enscore, the column of the \"TREE\" has three A's, B's, how many columns will C be?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2.",
+          "en": "2."
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.",
+          "en": "3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "4.",
+          "en": "4."
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Với 3 giá trị sẽ tạo 3 cột (nếu không dùng drop).",
+      "en": "With 3 values that will create 3 columns (if not used drop)."
+    }
+  },
+  {
+    "id": "36",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đặc điểm của Robust Scaler là?",
+      "en": "Robust Scaler's specification is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng Median và IQR.",
+          "en": "Use Median and IQR."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng Mean và Std.",
+          "en": "Use Mean and Std."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng Min và Max.",
+          "en": "Use Min and Max."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng gì.",
+          "en": "No use."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Robust dùng Median/IQR nên không bị outlier ảnh hưởng.",
+      "en": "Robust used Median/IQR, so no outlier influence."
+    }
+  },
+  {
+    "id": "37",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Multicollinearity\" (Đa cộng tuyến) là vấn đề khi?",
+      "en": "\"Multicollis\" (United Line) is the problem when?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhiều biến độc lập tương quan chặt chẽ với nhau.",
+          "en": "Many independent variations are closely related."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu bị thiếu.",
+          "en": "Data is missing."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Outlier quá nhiều.",
+          "en": "Outlier's too much."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu quá ít.",
+          "en": "The data's too little."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đa cộng tuyến gây nhiễu cho hệ số của các mô hình tuyến tính.",
+      "en": "Multi-lines that disturb the number of linear models."
+    }
+  },
+  {
+    "id": "38",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xử lý Outlier bằng cách cắt bỏ 1% giá trị hai đầu gọi là?",
+      "en": "Dealing Outlier by cutting off 1% of the two-headed value called?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trimming.",
+          "en": "Trimming."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Imputation.",
+          "en": "Imputation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Winsorization.",
+          "en": "Winsorization."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Scaling.",
+          "en": "Scaling."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trimming (cắt tỉa) là bỏ hẳn các giá trị cực biên.",
+      "en": "Trimming (cutting) is the complete removal of the border-final values."
+    }
+  },
+  {
+    "id": "39",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mã hóa \"Ordinal Encoding\" quan trọng nhất là?",
+      "en": "The most important \"Ordinal Entrepreneur\" encoding?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gán số thứ tự theo logic của biến.",
+          "en": "Assigns the order in logical terms of the variable."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ngẫu nhiên.",
+          "en": "Random."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Theo bảng chữ cái.",
+          "en": "According to the alphabet."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần theo logic.",
+          "en": "No logic."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ordinal phải gán theo logic (vd: Thấp<Trung bình<Cao -> 1<2<3).",
+      "en": "Ordinal must be attributed by logic (vd: Low (2017) High Average -> 1<2<3)."
+    }
+  },
+  {
+    "id": "40",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Việc kiểm tra dữ liệu thiếu bằng heatmap giúp gì?",
+      "en": "How does a lack of data test with heatmap help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhìn thấy vị trí và mật độ dữ liệu thiếu.",
+          "en": "Viewing the location and density of the data missing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm báo cáo đẹp.",
+          "en": "Make a nice report."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không giúp gì.",
+          "en": "It's not helping."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xử lý dữ liệu ngay lập tức.",
+          "en": "Data processing immediately."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Heatmap cho thấy các vùng \"trống\" rõ ràng nhất.",
+      "en": "Heatmap shows the most obvious \"temple\" regions."
+    }
+  }
+]

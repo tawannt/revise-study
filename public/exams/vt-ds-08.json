@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "1",
+    "page": 54,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép toán tích chập (Convolution) trong CNN có vai trò gì?",
+      "en": "What role does the compilation in CNN play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trích xuất các đặc trưng (features) như đường biên, cạnh, hình khối từ ảnh.",
+          "en": "Quoting features (features) such as the border, edge, block-shaped from the image."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng độ phân giải ảnh.",
+          "en": "Increase image resolution."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các điểm ảnh nhiễu.",
+          "en": "Delete noise pixels."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu trữ ảnh vào bộ nhớ.",
+          "en": "Store the image to memory."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trích xuất đặc trưng.",
+      "en": "\"Specific extract\"."
+    }
+  },
+  {
+    "id": "2",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tầng \"Pooling\" (ví dụ: Max Pooling) giúp ích gì cho mô hình?",
+      "en": "What does the \"Pooliing\" floor (e.g.: Max Pooling) do for models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước không gian (spatial dimensions) của ảnh, giảm số lượng tham số, tránh Overfitting.",
+          "en": "Reduces the space size (spatial dimensions) of the image, reduces the number of parameters, avoiding Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc độ đọc dữ liệu.",
+          "en": "Acceleration of data reading speed."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay thế tầng tích chập.",
+          "en": "Replace the trepture floor."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuyển ảnh màu thành ảnh đen trắng.",
+          "en": "Convert colour image to black and white image."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm chiều/Overfitting.",
+      "en": "Dimension/Overfitting."
+    }
+  },
+  {
+    "id": "3",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý nghĩa của tham số \"Stride\" trong tầng Convolution là gì?",
+      "en": "What is the significance of the \"Stride\" parameter in the Convolution level?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bước nhảy của cửa sổ lọc (filter) khi quét qua ảnh.",
+          "en": "Bước nhảy của cửa sổ lọc (filter) khi quét qua ảnh."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ sâu của ảnh.",
+          "en": "His depth."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng filter dùng.",
+          "en": "Số lượng filter dùng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kích thước padding.",
+          "en": "The size of padding."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước nhảy cửa sổ.",
+      "en": "The window jump."
+    }
+  },
+  {
+    "id": "4",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Padding\" (thường là 'same') được dùng để làm gì?",
+      "en": "\"Padding\" (often 'same') is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ nguyên kích thước ảnh đầu ra sau khi tích chập.",
+          "en": "Remaining the size of the output image after a flashup."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho ảnh mờ đi.",
+          "en": "Make him dim."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng thời gian train.",
+          "en": "More time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng cho ảnh màu.",
+          "en": "Only used for colour images."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giữ nguyên kích thước.",
+      "en": "Remain in size."
+    }
+  },
+  {
+    "id": "5",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao CNN hiệu quả hơn mạng Dense (Fully Connected) đối với ảnh?",
+      "en": "Why is CNN more efficient than Dense Network (Fully Connected) for him?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì CNN tận dụng được tính chất cục bộ (spatial locality) và chia sẻ trọng số (weight sharing).",
+          "en": "Because CNN makes the best use of locality (spatiality) and shares the weight (weight sharing)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì CNN chạy bằng CPU.",
+          "en": "Because CNN runs with CPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì CNN không cần dữ liệu nhiều.",
+          "en": "Because CNN doesn't need much data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì CNN dễ lập trình hơn.",
+          "en": "Because CNN is easier to program."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Locality & Weight sharing.",
+      "en": "Locality & Weight sharing."
+    }
+  },
+  {
+    "id": "6",
+    "page": 55,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt nào thường đi kèm sau tầng tích chập?",
+      "en": "What trigger function usually comes after the stint floor?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "ReLU.",
+          "en": "ReLU."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Softmax.",
+          "en": "Softmax."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sigmoid.",
+          "en": "Sigmoid."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear.",
+          "en": "Linear."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ReLU phổ biến nhất.",
+      "en": "ReLU is most common."
+    }
+  },
+  {
+    "id": "7",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc ResNet nổi tiếng vì kỹ thuật gì?",
+      "en": "What is the technology of ResNet architecture known for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Skip Connection (Residual Connection) giúp huấn luyện mạng rất sâu mà không bị triệt tiêu đạo hàm.",
+          "en": "Skip Connection (Residual Connection) helps to train the network very deep without deconstruction of the derivative."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng GPU khủng.",
+          "en": "Use a terrible GPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không cần hàm kích hoạt.",
+          "en": "Don't need the trigger jaws."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chạy trên trình duyệt.",
+          "en": "Run on the browser."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Skip connection chống triệt tiêu đạo hàm.",
+      "en": "Skip Connection anti-insolves the derivative."
+    }
+  },
+  {
+    "id": "8",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Receptive Field\" là gì?",
+      "en": "What's \"Receptive Field\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vùng diện tích trên ảnh đầu vào mà một nơ-ron ở tầng sau có thể \"nhìn thấy\".",
+          "en": "Area on input image that a neuron on the back floor can \"see\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng pixel.",
+          "en": "The number of abstinences."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tên của filter.",
+          "en": "Tên của filter."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một loại optimizer.",
+          "en": "Some kind of opimizer."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vùng ảnh nơ-ron nhìn thấy.",
+      "en": "The area of neurons visible."
+    }
+  },
+  {
+    "id": "9",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hiện tượng \"Weight Sharing\" trong CNN nghĩa là gì?",
+      "en": "What does \"Weight Sharing\" mean in CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một kernel (filter) duy nhất quét qua toàn bộ ảnh, dùng chung trọng số tại mọi vị trí.",
+          "en": "Một kernel (filter) duy nhất quét qua toàn bộ ảnh, dùng chung trọng số tại mọi vị trí."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các filter copy trọng số của nhau.",
+          "en": "The Griffiths copy each other's weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trọng số luôn bằng 0.",
+          "en": "The weight is always equal to 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có weight sharing.",
+          "en": "No weight sharing."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một kernel quét mọi vị trí.",
+      "en": "A kernell sweeps all positions."
+    }
+  },
+  {
+    "id": "10",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sau các tầng tích chập, dữ liệu thường được làm gì trước khi đưa vào tầng Dense?",
+      "en": "After the trepidations, what is often done before putting it into Dense level?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Flatten (làm phẳng thành vector).",
+          "en": "Flatten (which flats up to vector)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa bỏ.",
+          "en": "Deleted."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhân đôi.",
+          "en": "Double."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đổi định dạng thành file video.",
+          "en": "Change format to video file."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuyển feature map sang vector.",
+      "en": "Move feature Map to vector."
+    }
+  },
+  {
+    "id": "11",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc Inception (GoogLeNet) sử dụng kỹ thuật gì để giảm tham số?",
+      "en": "What technique does the Incetion Architecture (GoogLeNet) use to reduce parameters?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Inception modules với các kernel kích thước khác nhau ($1\\times1, 3\\times3, 5\\times5$) song song.",
+          "en": "Incertion modules with different sizes ($170times1, 3\\times3, 5\\times (2005) parallel."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dùng kernel $1\\times1$.",
+          "en": "Only used kerel $1\\times$1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không dùng kernel nào.",
+          "en": "No kerril."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng mạng RNN.",
+          "en": "Use RNN Network."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Inception dùng đa kernel song song.",
+      "en": "Incertion uses multiple kerril parallels."
+    }
+  },
+  {
+    "id": "12",
+    "page": 57,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kernel $1\\times1$ trong CNN dùng để làm gì?",
+      "en": "Kernel $1\\times $11 in CNN for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thay đổi số lượng kênh (depth) mà không thay đổi kích thước không gian, giảm chi phí tính toán.",
+          "en": "Change the number of channels (depth) without changing the space size, reducing the cost of computing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm mờ ảnh.",
+          "en": "Blur image."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ để trang trí.",
+          "en": "Just for decoration."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng kích thước ảnh.",
+          "en": "Increase image size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "1x1 giảm số kênh/tính toán.",
+      "en": "1x1 reduces channel/calculation number."
+    }
+  },
+  {
+    "id": "13",
+    "page": 57,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Data Augmentation\" là kỹ thuật gì?",
+      "en": "What is \"Data Augmentation\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xoay, lật, cắt, đổi độ sáng ảnh để tạo thêm dữ liệu huấn luyện, tăng tính tổng quát hóa.",
+          "en": "Spin, flip, cut, convert image brightness to create more training data, increase generalization."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa ảnh xấu.",
+          "en": "Delete bad photos."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tải ảnh từ Internet.",
+          "en": "Download photos from the Internet."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nén ảnh.",
+          "en": "Photography."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tăng dữ liệu huấn luyện.",
+      "en": "Increase training data."
+    }
+  },
+  {
+    "id": "14",
+    "page": 57,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dropout trong CNN thường đặt ở đâu?",
+      "en": "Where does Dropout in CNN usually sit?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ở các tầng Dense cuối cùng hoặc giữa các tầng ẩn để giảm Overfitting.",
+          "en": "In the last Dense floors or between hidden floors to reduce Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ở đầu vào.",
+          "en": "At the input."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ở đầu ra.",
+          "en": "It's in the output."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không được dùng Dropout.",
+          "en": "No Dropout."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm Overfitting ở tầng dense.",
+      "en": "Less Overfitting on the dense floor."
+    }
+  },
+  {
+    "id": "15",
+    "page": 57,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Batch Normalization\" giúp gì cho CNN?",
+      "en": "\"Batch Normalization\" What's the help for CNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ổn định phân phối đầu vào của mỗi tầng, giúp huấn luyện nhanh và ít nhạy cảm với khởi tạo trọng số.",
+          "en": "Settlement distributes input of each floor, helping to train quickly and less sensitive to the start of the weight."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm ảnh đẹp hơn.",
+          "en": "Make him look good."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng bộ nhớ.",
+          "en": "Increase memory."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay thế ReLU.",
+          "en": "Replace ReLU."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Batch norm ổn định huấn luyện.",
+      "en": "Batch norm settled coaching."
+    }
+  },
+  {
+    "id": "16",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bài toán Object Detection (Nhận diện đối tượng) yêu cầu kết quả là gì?",
+      "en": "The Ottawa Detriction Problem (Representing Objects) requires what result?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Class (nhãn) và Bounding Box (tọa độ hình chữ nhật bao quanh đối tượng).",
+          "en": "Class (subscription) and Bulling Box (strately-shaped coordinates surrounding the object)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ nhãn.",
+          "en": "Just the label."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ tọa độ.",
+          "en": "Coordinates only."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ảnh đã qua xử lý.",
+          "en": "He's gone through."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Class + Bounding Box.",
+      "en": "Class + Bounding Box."
+    }
+  },
+  {
+    "id": "17",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt giữa Object Detection và Image Classification là gì?",
+      "en": "What is the difference between Orphey Detection and Image Classification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Classification chỉ phân loại ảnh, Detection vừa phân loại vừa định vị đối tượng.",
+          "en": "Classification only classified the image, Detection just classified the object as well as located."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không khác nhau.",
+          "en": "No difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Detection dùng cho video, Classification dùng cho ảnh.",
+          "en": "Detection for video, Classification for image."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Detection không cần AI.",
+          "en": "Detection doesn't need AI."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Định vị vs Phân loại.",
+      "en": "Positioning vs Category."
+    }
+  },
+  {
+    "id": "18",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "YOLO (You Only Look Once) là thuật toán thuộc nhóm nào?",
+      "en": "YLT (You Only Look Once) is an algorithm in which group?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "One-stage detector (phát hiện đối tượng trong một lượt truyền duy nhất, rất nhanh).",
+          "en": "One-stage dectors (exploited object in a single, very fast transmission)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Two-stage detector.",
+          "en": "Two-stage detector."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Segmentor.",
+          "en": "Segmentor."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Classifier.",
+          "en": "Classifier."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "YOLO cực nhanh (one-stage).",
+      "en": "Yugo is extremely fast (one-stage)."
+    }
+  },
+  {
+    "id": "19",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Faster R-CNN là ví dụ của nhóm nào?",
+      "en": "Which group is Faster R-CN example?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Two-stage detector (R-CNN -> Region Proposal -> Classification).",
+          "en": "Two-stage detector (R-CNN -> Region Proposal -> Classification)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "One-stage detector.",
+          "en": "One-stage detector."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Autoencoder.",
+          "en": "Autoencoder."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GAN.",
+          "en": "GAN."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "R-CNN là dòng two-stage.",
+      "en": "R-CN is the 2-stage line."
+    }
+  },
+  {
+    "id": "20",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"IoU\" (Intersection over Union) được dùng để làm gì?",
+      "en": "\"IoU\" (Insection over Union) is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường độ chính xác của Bounding Box dự đoán so với Ground Truth (Diện tích giao / Diện tích hợp).",
+          "en": "The accuracy measurement of the Bulldering Box predicts versus Ground Truth (President / Integrating Side)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo độ sáng ảnh.",
+          "en": "Image brightness measurement."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo thời gian train.",
+          "en": "Meteor time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đo dung lượng file.",
+          "en": "Meteorize file."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "IoU đánh giá sự trùng khớp của box.",
+      "en": "IOU assesses box match."
+    }
+  },
+  {
+    "id": "21",
+    "page": 59,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Non-Maximum Suppression\" (NMS) dùng để:",
+      "en": "\"Non-Maximum Suppression\" (NMS) used to:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Loại bỏ các Bounding Box trùng lặp cho cùng một đối tượng, chỉ giữ lại box có độ tự tin cao nhất.",
+          "en": "Removes the repetitive Bulling Box for the same object, retaining only the highest confidence box."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng kích thước box.",
+          "en": "Increase box size."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa đối tượng.",
+          "en": "Delete Objects."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho box đẹp hơn.",
+          "en": "Make box look better."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NMS lọc box trùng lặp.",
+      "en": "The NMS filters match."
+    }
+  },
+  {
+    "id": "22",
+    "page": 59,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Semantic Segmentation là bài toán:",
+      "en": "Semantic Segmentation is the problem:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại từng pixel trong ảnh thuộc về lớp nào (ví dụ: pixel đường, pixel cây).",
+          "en": "Classifications of the Octature in the image belong to which class (e.g.: road level, tree base)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ vẽ hộp quanh đối tượng.",
+          "en": "Just draw boxes around the object."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ phân loại ảnh.",
+          "en": "Only classified images."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đếm số đối tượng.",
+          "en": "Count Objects."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Pixel-wise classification.",
+      "en": "Pixel-wise classification."
+    }
+  },
+  {
+    "id": "23",
+    "page": 59,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc nào cực kỳ phổ biến cho bài toán Semantic Segmentation?",
+      "en": "What is the extremely popular architecture for the Semantic Segimental problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "U-Net (kiến trúc hình chữ U với Encoder-Decoder và Skip Connections).",
+          "en": "U-Net (U-shaped structure with Brewer-Decoder and Skip Connections)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "ResNet.",
+          "en": "ResNet."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "YOLO.",
+          "en": "YOLO."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "AlexNet.",
+          "en": "AlexNet."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "U-Net là kinh điển.",
+      "en": "U-Net is classic."
+    }
+  },
+  {
+    "id": "24",
+    "page": 59,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Instance Segmentation khác Semantic Segmentation ở chỗ:",
+      "en": "Instance Seggation Other Semantic Segiment at Place:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Instance phân biệt được các thực thể cùng loại (ví dụ: xe 1, xe 2), Semantic chỉ phân loại lớp (xe).",
+          "en": "Instance distinguishes the same types (e.g.: car 1, car 2), Semantic only classification (car)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không khác nhau.",
+          "en": "No difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Instance nhanh hơn.",
+          "en": "Injection is faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Semantic dùng cho ảnh màu, Instance cho ảnh xám.",
+          "en": "Semantic is used for color images, Instance for grey images."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Instance tách đối tượng riêng biệt.",
+      "en": "Instance separates the object separately."
+    }
+  },
+  {
+    "id": "25",
+    "page": 59,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Mask R-CNN\" là kiến trúc dùng cho bài toán nào?",
+      "en": "\"Mask R-CN\" is the architecture used for what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Instance Segmentation (mở rộng của Faster R-CNN với thêm tầng mask).",
+          "en": "Instance Sugmentation (Explosion of Faster R-CN with additional mask floors)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Classification.",
+          "en": "Classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Image Captioning.",
+          "en": "Image Captioning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mask R-CNN cho instance.",
+      "en": "Mask R-CNN cho instance."
+    }
+  },
+  {
+    "id": "26",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao U-Net lại dùng Skip Connections?",
+      "en": "Why is U-Net using Skip Connections?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để kết hợp đặc trưng mức thấp (chi tiết) từ Encoder với đặc trưng mức cao (ngữ nghĩa) từ Decoder, giúp khôi phục chi tiết ảnh tốt hơn.",
+          "en": "To combine low level specifications (in detail) from Brewer with high-level specifications (intellectually) from Decoder, help restore better image details."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để làm mô hình đẹp hơn.",
+          "en": "To make the model look better."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để giảm số layer.",
+          "en": "To reduce class number."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để tiết kiệm GPU.",
+          "en": "To save GPU."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kết hợp chi tiết và ngữ nghĩa.",
+      "en": "Combination of details and meanings."
+    }
+  },
+  {
+    "id": "27",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Trong phân đoạn ảnh, số kênh (channels) của đầu ra mask thường bằng?",
+      "en": "(Bob) In segments of the image, channel numbers (channels) of mask output are typically equal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng lớp (classes) cần phân đoạn (trong trường hợp one-hot output).",
+          "en": "Class numbers (classes) need segments (in case one-hot-hot-size)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.",
+          "en": "1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.",
+          "en": "3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.",
+          "en": "0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "One-hot mask đầu ra.",
+      "en": "One-hot mask output."
+    }
+  },
+  {
+    "id": "28",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Anchors\" trong Object Detection dùng để làm gì?",
+      "en": "\"Anchors\" in Oregano Detection for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các hộp mẫu có kích thước/tỉ lệ khung hình cố định đặt rải rác trên ảnh để mô hình dự báo offset từ đó.",
+          "en": "The template boxes are size/size or htm the fixed frames set scattered over the image to model the forecast offset from there."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để neo giữ ảnh.",
+          "en": "To anchor him."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để khóa mô hình.",
+          "en": "To lock the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tên của layer.",
+          "en": "The name of the class."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khung mẫu cố định.",
+      "en": "Solid template frame."
+    }
+  },
+  {
+    "id": "29",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Backbone\" trong kiến trúc Object Detection là gì?",
+      "en": "What is \"Backbone\" in Oregano Detection architecture?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mạng CNN (như ResNet, VGG) dùng để trích xuất đặc trưng cơ bản từ ảnh.",
+          "en": "CNN Network (as ResNet, VGG) is used to extract fundamental features from images."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng dùng để vẽ box.",
+          "en": "The network used to draw box."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tên của database.",
+          "en": "The name of database."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không phải thành phần của mô hình.",
+          "en": "Not the composition of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Backbone lấy đặc trưng.",
+      "en": "Backbone takes features."
+    }
+  },
+  {
+    "id": "30",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Focal Loss\" thường được dùng trong YOLO/RetinaNet để:",
+      "en": "\"Focal Loss\" is typically used in YOU/RetinaNet to:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giải quyết vấn đề mất cân bằng giữa đối tượng và nền (Background) bằng cách tập trung học các mẫu khó.",
+          "en": "Solve the problem of disproportionately between subject and background (Background) by focusing on difficult samples."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho ảnh rõ hơn.",
+          "en": "Make him better."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc train.",
+          "en": "Accelerate."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm Overfitting.",
+          "en": "Less Overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Focal loss giúp học mẫu khó.",
+      "en": "Focal loss helps learn samples hard."
+    }
+  },
+  {
+    "id": "31",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Vận dụng) Nếu mô hình của bạn dự báo box rất chính xác nhưng sai nhãn, bạn cần cải thiện gì?",
+      "en": "If your model predicts box very accurately but wrong label, what do you need to improve?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng dữ liệu cho tầng phân loại (Classifier).",
+          "en": "Increase data for classification level (citation)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng dữ liệu cho tầng định vị (Regressor).",
+          "en": "Increase data for the navigation level (Regrest)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không cần làm gì.",
+          "en": "There's no need."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa mô hình.",
+          "en": "Delete the pattern."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Classifier sai thì tăng dữ liệu cho nó.",
+      "en": "Classifier wrong, increase the data for it."
+    }
+  },
+  {
+    "id": "32",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Công cụ (framework) nào phổ biến nhất cho Computer Vision hiện nay?",
+      "en": "What is the most popular tool for the current Computer Vision?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "PyTorch hoặc TensorFlow/Keras.",
+          "en": "PyTorch or TesinoFlow/Koras."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Pandas.",
+          "en": "Pandas."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Scikit-learn.",
+          "en": "Scikit-learn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Flask.",
+          "en": "Flask."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PyTorch/TensorFlow.",
+      "en": "PyTorch/TensorFlow."
+    }
+  },
+  {
+    "id": "33",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) CNN có chịu được ảnh bị xoay không?",
+      "en": "(Beatboxing) CNN can handle the shot being turned?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không tự nhiên, trừ khi dùng Data Augmentation hoặc kiến trúc đặc biệt (như Spatial Transformer Networks).",
+          "en": "Unnaturally, unless using Data Augmentation or Special Architecture (as Spatial Transformer Networks)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có, CNN luôn bất biến với phép xoay.",
+          "en": "Yes, CNN is immutable with rotation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ khi ảnh màu.",
+          "en": "Only if the image is coloured."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "CNN không dùng cho ảnh.",
+          "en": "CNN isn't for him."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CNN cần augmentation để kháng xoay.",
+      "en": "CNN needs augment for the anti-volume."
+    }
+  },
+  {
+    "id": "34",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Mean Average Precision\" (mAP) dùng để đánh giá:",
+      "en": "\"Mean Average Precion\" (mAP) used for evaluation:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hiệu năng của bài toán Object Detection/Segmentation dựa trên IoU và Recall/Precision.",
+          "en": "Performance of the Oort Detection/Segmentation based on IOU and Recall/Precision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Độ sáng ảnh.",
+          "en": "His brightness."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng pixel.",
+          "en": "The number of abstinences."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tốc độ train.",
+          "en": "Speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "mAP là chuẩn đánh giá detection.",
+      "en": "The mAP is a standard detection evaluation."
+    }
+  },
+  {
+    "id": "35",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc MobileNet được thiết kế để làm gì?",
+      "en": "What was MobileNet designed for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chạy trên thiết bị di động (mobile, IoT) nhờ kỹ thuật Depthwise Separable Convolution cực kỳ nhẹ.",
+          "en": "Running on mobile device (mobile, IOT) thanks to the technology Depthwise Separable Convolution extremely light."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chạy trên siêu máy tính.",
+          "en": "Run on super computer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để train lâu hơn.",
+          "en": "Take longer."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để vẽ box.",
+          "en": "To draw box."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MobileNet tối ưu cho thiết bị yếu.",
+      "en": "MobileNet optimum for weak equipment."
+    }
+  },
+  {
+    "id": "36",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Trong Semantic Segmentation, lỗi \"Boundary\" (biên đối tượng không mịn) thường được khắc phục bằng gì?",
+      "en": "(VDC) In Semantic Segment, the \"Boundary\" error (bison object) is often overcome with what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng CRF (Conditional Random Fields) hoặc kỹ thuật tinh chỉnh biên.",
+          "en": "Use CRF (Conservational Frem Fields) or mastering technique."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cắt bỏ biên.",
+          "en": "Cut the border."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ phân giải đầu vào.",
+          "en": "Increase input resolution."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa ảnh.",
+          "en": "Delete image."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CRF giúp biên mượt mà.",
+      "en": "CRF helps with the trimming."
+    }
+  },
+  {
+    "id": "37",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ảnh hưởng của \"Kernel Size\" lớn ($7\\times7, 11\\times11$) là gì?",
+      "en": "What's the effect of \"Kernel Sze\" large ($7\\times7, 11\\times11)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhìn được đặc trưng rộng hơn nhưng tốn chi phí tính toán cực lớn.",
+          "en": "It looks a little wider but it costs a lot more."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm ảnh mờ.",
+          "en": "Make the image dim."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm ảnh nét hơn.",
+          "en": "Makes the picture more sharp."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng.",
+          "en": "No influence."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kernel lớn tốn tài nguyên.",
+      "en": "Kernel grew large cost of resources."
+    }
+  },
+  {
+    "id": "38",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Transfer Learning\" trong Computer Vision giúp gì?",
+      "en": "How does the \"Targarning\" in Computer Vision help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng các model đã train sẵn (như ResNet trên ImageNet) để tinh chỉnh cho tác vụ mới với ít dữ liệu hơn.",
+          "en": "Use pre-prepared model (as ResNet on ImageNet) to refine new tasks with less data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tự động lấy ảnh từ máy khác.",
+          "en": "Automaticly get photos from another computer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển file ảnh.",
+          "en": "Move image file."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ nét ảnh.",
+          "en": "Increase image level."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dùng pretrained model.",
+      "en": "Use pre-disposition model."
+    }
+  },
+  {
+    "id": "39",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Max Pooling có trọng số cần học không?",
+      "en": "(Beatboxing) Max Pooling weights to learn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không (chỉ là phép tính chọn giá trị max).",
+          "en": "No (just the xx value selection)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có.",
+          "en": "Yes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tùy từng loại pool.",
+          "en": "Depending on the type of pool."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Có nếu dùng ReLU.",
+          "en": "If it's on ReLU."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Pooling không có trọng số học.",
+      "en": "Pooling doesn't have the weight of the math."
+    }
+  },
+  {
+    "id": "40",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) CV Engineer tại Viettel cần nhất kỹ năng gì?",
+      "en": "(key) CVV Engineer at Vittel needs what skills most?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hiểu sâu về cấu trúc mạng, biết cách tối ưu mô hình cho bài toán thực tế và xử lý dữ liệu ảnh bị nhiễu.",
+          "en": "Understanding the network structure, knowing how to optimize the model for real problems and processing the noiseed image data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biết dùng phần mềm chỉnh sửa ảnh.",
+          "en": "Could use image edit software."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ cần biết copy code trên mạng.",
+          "en": "Just know copy code online."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biết dùng Excel.",
+          "en": "You know how to use Excel."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kỹ năng thiết kế & tối ưu mạng.",
+      "en": "& Exclusive Design Skills."
+    }
+  }
+]

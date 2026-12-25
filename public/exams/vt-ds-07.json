@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "1",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Tokenization\" là quá trình gì?",
+      "en": "What's the process of \"Tokenization\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển đổi từ thành số.",
+          "en": "Convert from one to the next."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chia nhỏ văn bản thành các đơn vị nhỏ hơn (từ, cụm từ, hoặc ký tự).",
+          "en": "Split the text into smaller units (from, phrases, or characters)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các từ dừng (Stopwords).",
+          "en": "Delete the stop words (Stoptits)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuyển đổi từ in hoa sang in thường.",
+          "en": "Converts from flower print to plain print."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tách đơn vị.",
+      "en": "Unit division."
+    }
+  },
+  {
+    "id": "2",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích chính của việc xóa \"Stopwords\" (ví dụ: the, is, at) trong các bài toán NLP truyền thống là gì?",
+      "en": "The main purpose of erasing \"StopTech\" (e.g.: the, is, at) in traditional NLP problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu và loại bỏ các từ không mang nhiều ý nghĩa ngữ nghĩa.",
+          "en": "Reduced data size and removed words that are not very meaningful."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho văn bản dài hơn.",
+          "en": "Make the text longer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ chính xác của ngữ pháp.",
+          "en": "Increase the accuracy of grammar."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay thế bằng từ đồng nghĩa.",
+          "en": "Replaced with homologous words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm nhiễu dữ liệu.",
+      "en": "Reduce data noise."
+    }
+  },
+  {
+    "id": "3",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Word2Vec dựa trên giả định nào sau đây?",
+      "en": "What is the following assumption of Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Từ ngữ xuất hiện trong cùng một ngữ cảnh thường có ý nghĩa tương đương (Distributional Hypothesis).",
+          "en": "Words that appear in the same context often have equal meaning (Districtial Hypothes)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các từ có cùng số lượng chữ cái thì giống nhau.",
+          "en": "Words that have the same number of letters are similar."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các từ xuất hiện ở đầu câu là từ quan trọng nhất.",
+          "en": "The words that appear at the start of the sentence are the most important words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Từ điển là nguồn dữ liệu duy nhất.",
+          "en": "Dictionary is the only source of data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả thuyết phân phối.",
+      "en": "Distribution theory."
+    }
+  },
+  {
+    "id": "4",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai kiến trúc chính của Word2Vec là gì?",
+      "en": "What are the two main structures of Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CBOW (Context -> Target) và Skip-gram (Target -> Context).",
+          "en": "CBW (Context -> Target) and Skip-gram (Target -> Context)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder và Decoder.",
+          "en": "Brewer and Decoder."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Attention và Feed-forward.",
+          "en": "Atvision and Feed-Forward."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "RNN và LSTM.",
+          "en": "RNN and LSTM."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CBOW và Skip-gram.",
+      "en": "CBWO and Skip-gram."
+    }
+  },
+  {
+    "id": "5",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GloVe (Global Vectors) khác Word2Vec ở điểm nào?",
+      "en": "GloVe (Global Griffiths) Other Word2Vec at what point?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "GloVe sử dụng ma trận đồng xuất hiện (co-occurrence matrix) trên toàn bộ corpus.",
+          "en": "GloVe uses bronze matrix appearances (co-occurrence matrix) over the entire corpus."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GloVe chỉ chạy trên GPU.",
+          "en": "GloVe only runs on GPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GloVe không dùng vector.",
+          "en": "GloVe does not use vectors."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GloVe chỉ dùng cho tiếng Anh.",
+          "en": "GloVe is only used for English."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GloVe dùng ma trận co- occurence.",
+      "en": "GloVe uses the co-counsel matrix."
+    }
+  },
+  {
+    "id": "6",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Word Embeddings\" giúp máy tính hiểu được điều gì mà One-hot Encoding không làm được?",
+      "en": "\"Word Embeddings\" helped the computer understand what One-hot Entebbe could not do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khoảng cách ngữ nghĩa giữa các từ (ví dụ: king - man + woman ≈ queen).",
+          "en": "Khoảng cách ngữ nghĩa giữa các từ (ví dụ: king - man + woman ≈ queen)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cách viết chính tả.",
+          "en": "Spelling."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ dài của từ.",
+          "en": "The length of words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vị trí của từ trong từ điển.",
+          "en": "The location of the word in the dictionary."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khoảng cách ngữ nghĩa.",
+      "en": "The linguistic distance."
+    }
+  },
+  {
+    "id": "7",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Lemmatization\" khác \"Stemming\" như thế nào?",
+      "en": "How's the other \"Lemmatization\" technique?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lemmatization trả về dạng gốc từ điển (dictionary form), Stemming chỉ cắt đuôi từ một cách cơ học.",
+          "en": "Lemmatization returns to the original form of the dictionary (form), Stemming only cuts from mechanically."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Stemming thông minh hơn.",
+          "en": "Stemming is smarter."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lemmatization nhanh hơn.",
+          "en": "Lemmatization is faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Stemming luôn đúng ngữ pháp.",
+          "en": "Stemming is always the correct grammar."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lemma về gốc từ điển.",
+      "en": "Lemma about the dictionary's origin."
+    }
+  },
+  {
+    "id": "8",
+    "page": 46,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"N-grams\" trong NLP là gì?",
+      "en": "What is \"N-grams\" in the NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuỗi $n$ từ liên tiếp trong văn bản.",
+          "en": "US$$1 from continuously in text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một thuật toán phân loại.",
+          "en": "A classification algorithm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một thư viện Python.",
+          "en": "A Python Library."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tên của một mô hình dịch thuật.",
+          "en": "The name of a translation model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "N-gram là chuỗi $n$ từ.",
+      "en": "N-gram is the dollar chain from."
+    }
+  },
+  {
+    "id": "9",
+    "page": 46,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vectorization là quá trình:",
+      "en": "Griffithization is the process:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển đổi văn bản thành các vector số học để mô hình máy học có thể hiểu được.",
+          "en": "Convert the text into numeric vectors so that machine models can be understood."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vẽ biểu đồ vector.",
+          "en": "Draw vector charts."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nén file văn bản.",
+          "en": "File text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đọc hiểu nội dung văn bản.",
+          "en": "Read text content."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuyển văn bản thành số.",
+      "en": "Convert the text to a number."
+    }
+  },
+  {
+    "id": "10",
+    "page": 46,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Out-of-vocabulary\" (OOV) problem xảy ra khi nào?",
+      "en": "\"Out-of-vocabulary\" (OOV) When did the problem happen?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi từ xuất hiện trong tập test nhưng không nằm trong từ điển (vocab) được huấn luyện.",
+          "en": "When the word appears in the test episode but is not in the dictionary (vocab) trained."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi từ quá ngắn.",
+          "en": "When the words are too short."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi từ xuất hiện quá nhiều lần.",
+          "en": "When the word comes too many times."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi máy tính bị đầy bộ nhớ.",
+          "en": "When the computer is filled with memory."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "OOV: Từ mới không trong vocab.",
+      "en": "OVO: The new word is not in vocab."
+    }
+  },
+  {
+    "id": "11",
+    "page": 46,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "TF-IDF là gì?",
+      "en": "What's TF-IDF?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Term Frequency - Inverse Document Frequency, dùng để đánh giá mức độ quan trọng của từ trong văn bản.",
+          "en": "Term Frequency - Inverse Frequency, used to evaluate the importance of words in text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Total Frequency - Inverted Data Format.",
+          "en": "Total Frequency - Inverted Data Format."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán nén dữ liệu.",
+          "en": "Data compression algorithm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Công thức tính xác suất.",
+          "en": "The formula calculates probability."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đánh giá độ quan trọng từ.",
+      "en": "Evaluates the importance of the word."
+    }
+  },
+  {
+    "id": "12",
+    "page": 47,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý nghĩa của \"Inverse Document Frequency\" (IDF) trong TF-IDF là gì?",
+      "en": "What is the meaning of \"Inverse Frequency\" (IDF) in TF-IDF?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phạt các từ xuất hiện quá phổ biến (như \"the\", \"và\") vì chúng không mang tính đặc trưng.",
+          "en": "The sentences appear too common (as \"the\", \"and\") as they are not characteristic."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng điểm cho các từ xuất hiện nhiều.",
+          "en": "Increase points for words that appear a lot."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính độ dài văn bản.",
+          "en": "Computing text length."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa các từ hiếm.",
+          "en": "Delete rare words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phạt từ quá phổ biến.",
+      "en": "The words are too common."
+    }
+  },
+  {
+    "id": "13",
+    "page": 47,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Character-level tokenization\" có lợi thế gì?",
+      "en": "What's the advantage of \"Character-level tokenization\"?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý tốt các từ mới hoặc từ bị lỗi chính tả và tránh được vấn đề OOV.",
+          "en": "Deal well with new words or words with spelling errors and avoid OV problems."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhanh hơn Word-level.",
+          "en": "Faster than Word-level."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Luôn cho độ chính xác cao hơn.",
+          "en": "Always for higher accuracy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dễ cài đặt hơn.",
+          "en": "It's easier to install."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tránh OOV tốt.",
+      "en": "Avoid OVO good."
+    }
+  },
+  {
+    "id": "14",
+    "page": 47,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý nghĩa của \"Embedding Layer\" trong mạng thần kinh?",
+      "en": "What's the meaning of \"Embedding Layer\" in the neural network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ánh xạ các ID từ (indices) vào các vector số học có số chiều cố định.",
+          "en": "Map of the word IDs (indices) into the numeric vectors have fixed dimensions."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lưu trữ dữ liệu thô.",
+          "en": "Archive raw data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm sạch dữ liệu.",
+          "en": "Clean data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo ra từ mới.",
+          "en": "Create new words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ánh xạ index vào vector.",
+      "en": "Map index into vector."
+    }
+  },
+  {
+    "id": "15",
+    "page": 47,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Cosine Similarity\" dùng để làm gì trong NLP?",
+      "en": "\"Cosine Similarity\" for what in the NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo độ tương đồng về hướng giữa hai vector từ/văn bản.",
+          "en": "Similar measurement towards the two vectors from/13000 copies."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo độ dài câu.",
+          "en": "The length of the sentence."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo thời gian xử lý câu.",
+          "en": "Take time to process the sentence."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính độ lệch chuẩn.",
+          "en": "Standard deflection."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đo tương đồng hướng vector.",
+      "en": "A vector-directed equivalent."
+    }
+  },
+  {
+    "id": "16",
+    "page": 47,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc Transformer được giới thiệu lần đầu trong bài báo nổi tiếng nào?",
+      "en": "The Transformer Architecture was first introduced in what well-known article?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "\"Attention Is All You Need\".",
+          "en": "\"Attention Is All You Need\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "\"Deep Learning for NLP\".",
+          "en": "\"Deep Learning for NLP\"."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "\"Word2Vec Implementation\".",
+          "en": "\"Word2Vec Implementation\"."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "\"The Transformer Revolution\".",
+          "en": "\"The Transformer Revolution\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "\"Attention Is All You Need\".",
+      "en": "\"Attention Is All You Need\"."
+    }
+  },
+  {
+    "id": "17",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cơ chế \"Self-Attention\" giúp mô hình làm gì?",
+      "en": "What's the \"Self-Athletic\" mechanism for modeling?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhìn vào các từ khác trong cùng một câu để hiểu mối quan hệ ngữ nghĩa của từ hiện tại.",
+          "en": "Look at other words in the same sentence to understand the term's linguistic relationship."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học thuộc lòng từ điển.",
+          "en": "Memorize the dictionary."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ nhìn vào từ tiếp theo.",
+          "en": "Just look at the next word."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ train.",
+          "en": "Speed up."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhìn vào ngữ cảnh câu.",
+      "en": "Look at the context."
+    }
+  },
+  {
+    "id": "18",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Transformer có thể train song song tốt hơn RNN/LSTM?",
+      "en": "Why can Transformer be more parallel than RNN/LSTM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì không phụ thuộc vào thứ tự tuần tự (sequential) của các từ nhờ vào Positional Encoding.",
+          "en": "Because it does not depend on the sequence order of words that rely on Posilent Encisories."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó đơn giản hơn.",
+          "en": "Because it's simpler."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó không cần attention.",
+          "en": "Because it doesn't need attention."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó dùng GPU cũ.",
+          "en": "Because it uses old GPU."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Không cần xử lý tuần tự.",
+      "en": "Don't need to process the sequence."
+    }
+  },
+  {
+    "id": "19",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Positional Encoding\" trong Transformer có vai trò gì?",
+      "en": "What role does the \"Positional Entrepreneur\" in Transformer play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cung cấp thông tin về vị trí của từ trong câu vì kiến trúc này không xử lý tuần tự.",
+          "en": "Provides information on the position of the word in the sentence because the structure does not process the sequence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay đổi định dạng văn bản.",
+          "en": "Change text format."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mã hóa chữ in hoa.",
+          "en": "Mapping flower print codes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa từ dừng.",
+          "en": "Delete the pause."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mã hóa thứ tự câu.",
+      "en": "Coded the sentence."
+    }
+  },
+  {
+    "id": "20",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Multi-head Attention\" giúp mô hình:",
+      "en": "\"Multi-head Atvision\" helps model:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập trung vào các khía cạnh ngữ nghĩa khác nhau của cùng một từ cùng một lúc (ví dụ: mối quan hệ ngữ pháp, quan hệ từ vựng).",
+          "en": "Focus on the different meaning aspects of the same word (e.g.: grammar relationship, vocabulary relationship)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chạy mô hình trên nhiều CPU.",
+          "en": "Run models on multiple CPUs."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gấp đôi số từ.",
+          "en": "Double the words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho mô hình nhỏ hơn.",
+          "en": "Makes the model smaller."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đa khía cạnh ngữ nghĩa.",
+      "en": "Multifaces of meaning."
+    }
+  },
+  {
+    "id": "21",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "BERT (Bidirectional Encoder Representations from Transformers) là mô hình:",
+      "en": "Actor (Birditional Representations from Transformers) is the model:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Encoder-only, sử dụng cơ chế chú ý hai chiều.",
+          "en": "Brewer-only, using bilateral attention mechanisms."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Decoder-only, dùng cho tạo văn bản.",
+          "en": "Decoder-only, used for generating text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sequence-to-Sequence hoàn chỉnh.",
+          "en": "Sequence-to-Sequence Complete."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình học sâu dựa trên CNN.",
+          "en": "CNN deep-based geometry model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BERT là kiến trúc Encoder.",
+      "en": "Azerbaijan is a Mahér architecture."
+    }
+  },
+  {
+    "id": "22",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GPT (Generative Pre-trained Transformer) là mô hình:",
+      "en": "GPT (Generative Pre-Boyned Transformer) is the model:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Decoder-only, chuyên về tạo văn bản tự động.",
+          "en": "Decoder-only, specialised in automation of text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Encoder-only.",
+          "en": "Encoder-only."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng cơ chế RNN.",
+          "en": "Use the RNNI mechanism."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng Transformer.",
+          "en": "No Transformer."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GPT là kiến trúc Decoder.",
+      "en": "GPT is the Decoder Architecture."
+    }
+  },
+  {
+    "id": "23",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tokenization trong BERT sử dụng kỹ thuật gì để giải quyết OOV?",
+      "en": "Tokenization in the ACT uses what technique to solve OV?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "WordPiece (hoặc Byte Pair Encoding - BPE).",
+          "en": "WordPiece (or Orm Pair Enjection - BPE)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dùng Word-level.",
+          "en": "Just Word-level."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng Character-level.",
+          "en": "Only use Character-level."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không dùng tokenization.",
+          "en": "No tokenization."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "WordPiece/BPE xử lý OOV.",
+      "en": "WordPiece/BPE handles OV."
+    }
+  },
+  {
+    "id": "24",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Masked Language Modeling\" (MLM) trong BERT là gì?",
+      "en": "What is \"Masked Language Modeling\" (MLM) in the LPL?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Che đi một số từ trong câu và yêu cầu mô hình dự đoán từ bị che.",
+          "en": "Cover some of the words in the sentence and ask for predictive models of the hidden word."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa câu.",
+          "en": "Delete the sentence."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch câu sang ngôn ngữ khác.",
+          "en": "Translate the sentence to another language."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm từ đồng nghĩa.",
+          "en": "Look for homophobic words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MLM là bài toán self- supervised.",
+      "en": "MLM is the self- supervised problem."
+    }
+  },
+  {
+    "id": "25",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Next Sentence Prediction\" trong BERT giúp ích gì?",
+      "en": "What's the use of \"Next Sentence Preducation\" in the Actor?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hiểu mối quan hệ giữa hai câu (câu A có đứng trước câu B không).",
+          "en": "Understanding the relationship between two sentences (such as A before verse B)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo câu mới.",
+          "en": "Create a new line."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đếm từ.",
+          "en": "Count words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NSP hiểu quan hệ giữa 2 câu.",
+      "en": "NSP understands the relationship between two sentences."
+    }
+  },
+  {
+    "id": "26",
+    "page": 49,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cơ chế Attention lại quan trọng hơn các kỹ thuật cũ?",
+      "en": "Why is the Atration mechanism more important than the old techniques?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp mô hình nắm bắt sự phụ thuộc xa (long-range dependencies) mà không bị \"quên\" như RNN.",
+          "en": "Helps the model capture distant dependency (long-range dependencies) without being \"forget\" as RNNA."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó làm code ngắn hơn.",
+          "en": "It makes the code shorter."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó không cần dữ liệu.",
+          "en": "It doesn't need data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó tiết kiệm RAM.",
+          "en": "It saves RAM."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Attention xử lý long-range tốt.",
+      "en": "Atition handles long-range well."
+    }
+  },
+  {
+    "id": "27",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt lớn nhất giữa Pre-training và Fine-tuning?",
+      "en": "The biggest difference between Pre-Boying and Fine-tuning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Pre-training học kiến thức nền từ dữ liệu khổng lồ, Fine-tuning tinh chỉnh cho tác vụ cụ thể.",
+          "en": "Pre-Boyning learns background from massive data, Fine-tuning fine for specific tasks."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Pre-training chỉ dùng cho người mới.",
+          "en": "Pre-Boyning is only for new people."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Fine-tuning học từ đầu.",
+          "en": "Fine-tuning learns from the beginning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Pre-training là quá trình test.",
+          "en": "Pre-Boyning is the test process."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Fine-tuning cho task cụ thể.",
+      "en": "Fine-tuning for specificsk."
+    }
+  },
+  {
+    "id": "28",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Zero-shot learning\" trong NLP là gì?",
+      "en": "What's \"Zero-shot Learning\" in the NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình thực hiện tác vụ mà không cần huấn luyện trên bất kỳ dữ liệu ví dụ nào của tác vụ đó.",
+          "en": "The model performs tasks without training on any examples of the task."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không biết gì.",
+          "en": "Model doesn't know anything."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình bị lỗi.",
+          "en": "The model failed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Huấn luyện 0 giờ.",
+          "en": "\"Translating 0 Hour\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khả năng suy luận mới.",
+      "en": "New thinking ability."
+    }
+  },
+  {
+    "id": "29",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm yếu của Transformer khi xử lý câu rất dài là gì?",
+      "en": "What is Transformer's weakness when dealing with a very long sentence?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ phức tạp tính toán tăng theo bình phương độ dài câu ($O(n^2)$).",
+          "en": "Computing complexity increases by a long square of sentences ($O(n squared)$1.00."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không hỗ trợ tiếng Việt.",
+          "en": "No Vietnamese support."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không thể chạy trên GPU.",
+          "en": "Unable to run on GPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không lưu được dữ liệu.",
+          "en": "Could not save data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ phức tạp $O(n^2)$.",
+      "en": "US$0(naceae)."
+    }
+  },
+  {
+    "id": "30",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Beam Search\" trong quá trình tạo văn bản (Generation) giúp:",
+      "en": "\"Beam Search\" during text creation (PDF) helps:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm kiếm chuỗi từ có xác suất cao nhất bằng cách giữ lại top $k$ ứng viên tốt nhất thay vì tham lam chọn 1 từ.",
+          "en": "Search for the string of words that have the highest probability by retaining the top $1.000 best candidate instead of greedy selecting one word."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc độ xử lý.",
+          "en": "Increase processing speed."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn từ ngẫu nhiên.",
+          "en": "Random word selection."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa các từ lặp.",
+          "en": "Delete the repetition words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tìm chuỗi tốt nhất.",
+      "en": "Find the best series."
+    }
+  },
+  {
+    "id": "31",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Mô hình ngôn ngữ (Language Model) dự đoán điều gì?",
+      "en": "(Bob) What's the forecast of language models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất của từ tiếp theo dựa trên ngữ cảnh đứng trước nó.",
+          "en": "The probability of the next word is based on the context in front of it."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ý nghĩa của toàn bộ văn bản.",
+          "en": "The meaning of the entire text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch thuật.",
+          "en": "Translation."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại tài liệu.",
+          "en": "Documental classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất từ kế tiếp.",
+      "en": "The next probability."
+    }
+  },
+  {
+    "id": "32",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Temperature\" trong generation giúp kiểm soát gì?",
+      "en": "\"Temerature\" in what generation helps control?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính ngẫu nhiên (sáng tạo) của văn bản sinh ra (tăng temp -> đa dạng hơn, giảm temp -> an toàn hơn).",
+          "en": "Randomity (creative) of the text born (inflected - more diverse, reduced snout -> safer)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhiệt độ của GPU.",
+          "en": "The temperature of GPU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tốc độ đọc.",
+          "en": "Reading speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dung lượng file.",
+          "en": "File volume."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhiệt độ kiểm soát độ ngẫu nhiên.",
+      "en": "Temperatures control randomness."
+    }
+  },
+  {
+    "id": "33",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Vận dụng) Bạn cần phân loại email spam, mô hình nào hiệu quả nhất hiện nay?",
+      "en": "You need an email category, which model is most effective now?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Transformer (BERT/RoBERTa).",
+          "en": "Transformer (BERT/RoBERTa)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "RNN.",
+          "en": "RNN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bag-of-Words.",
+          "en": "Bag-of-Words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Word2Vec đơn thuần.",
+          "en": "Word2Vec was simple."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Transformer mạnh nhất hiện nay.",
+      "en": "Transformer's strongest at the moment."
+    }
+  },
+  {
+    "id": "34",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Tại sao BERT không tốt cho các bài toán tạo văn bản tự động (Generation)?",
+      "en": "(VDC) Why is ACT not good for automatic text-making problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì nó được thiết kế là mô hình Encoder, chỉ hiểu văn bản chứ không được huấn luyện để sinh văn bản tuần tự như Decoder.",
+          "en": "Because it was designed as the Meador Model, which understood text rather than trained to produce serial text like Decoder."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó quá nhỏ.",
+          "en": "Because it's too small."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó lỗi thời.",
+          "en": "Because it's obsolete."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó không có Attention.",
+          "en": "Because it doesn't have Atition."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Encoder không sinh văn bản.",
+      "en": "Matricor doesn't breed text."
+    }
+  },
+  {
+    "id": "35",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Chain-of-Thought\" (CoT) trong các mô hình LLM là gì?",
+      "en": "\"Chain-of-Thought\" (CoT) in LLM Models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kỹ thuật gợi ý mô hình suy luận từng bước (step-by-step) trước khi đưa ra kết quả cuối cùng.",
+          "en": "The technique suggests step-by-step models (sep-by-sep) before giving the final result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một loại kiến trúc mạng.",
+          "en": "Some kind of cyber architecture."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tên của thư viện.",
+          "en": "The name of the library."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cách copy dữ liệu.",
+          "en": "How to copy the data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "CoT giúp tư duy logic.",
+      "en": "CoT helps logic think."
+    }
+  },
+  {
+    "id": "36",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Embedding của từ \"ngân hàng\" trong câu \"gửi tiền ngân hàng\" và \"ngân hàng sông\" có giống nhau trong Word2Vec không?",
+      "en": "(Beatbox) Embedding of the word \"subscription\" in the phrase \"sent bank\" and \"subscription\" are the same in Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không, nó giống nhau vì Word2Vec là static embedding (1 từ chỉ có 1 vector).",
+          "en": "No, it's the same because Word2Vec is static embedding (from only 1 vector)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có, vì chúng cùng từ.",
+          "en": "Yes, because they're the same word."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tùy thuộc vào ngữ cảnh.",
+          "en": "Depending on the context."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Word2Vec không hỗ trợ từ đa nghĩa.",
+          "en": "Word2Vec does not support polyscopic terms."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Đáp án A trong nguồn tự mâu thuẫn. Cùng một từ trong Word2Vec dùng chung một vector tĩnh ở các ngữ cảnh khác nhau.",
+      "en": "The A's solution in the self-contradicted source. same word in Word2Vec uses the same static vector in different contexts."
+    },
+    "solution": {
+      "vi": "Word2Vec là static embedding.",
+      "en": "Word2Vec is static embedding."
+    }
+  },
+  {
+    "id": "37",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Contextual Embedding\" (như BERT) giải quyết vấn đề từ đa nghĩa như thế nào?",
+      "en": "\"Contextual Embedding\" (as a Beretta) solves the problem of polysynthetics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mỗi lần xuất hiện, từ được tạo vector dựa trên ngữ cảnh xung quanh nó.",
+          "en": "Every time it appears, the word is created by the contextal vector around it."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bằng cách nối thêm từ điển.",
+          "en": "By connecting the extra dictionary."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bằng cách xóa từ đa nghĩa.",
+          "en": "By erasing polysex words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng cho tiếng Anh.",
+          "en": "It's only for English."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dynamic contextual embedding.",
+      "en": "Dynamic contextual embedding."
+    }
+  },
+  {
+    "id": "38",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Perplexity\" trong đánh giá mô hình ngôn ngữ:",
+      "en": "\"Perplexity\" in language model rating:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường khả năng dự đoán của mô hình (càng thấp càng tốt).",
+          "en": "Measuring the model's predictability (as low as possible)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo độ chính xác.",
+          "en": "A precise measurement."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đo tốc độ train.",
+          "en": "A speed gauge."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đo độ dài từ.",
+          "en": "The length of the word."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thấp là tốt.",
+      "en": "Low is good."
+    }
+  },
+  {
+    "id": "39",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Hallucination\" (Ảo tưởng) trong LLM là hiện tượng gì?",
+      "en": "What is the phenomenon in LLM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình tự tin đưa ra thông tin sai sự thật hoặc không tồn tại.",
+          "en": "The confidence model gives false information or does not exist."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình không trả lời.",
+          "en": "The model didn't respond."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình bị treo.",
+          "en": "The model hangs."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình tạo ra văn bản quá ngắn.",
+          "en": "The model creates text too short."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Rủi ro lớn của LLM.",
+      "en": "The great risk of LLM."
+    }
+  },
+  {
+    "id": "40",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) Tại sao Transformer lại thay đổi cuộc chơi của NLP?",
+      "en": "(key) Why did Transformer change NLP's game?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khả năng học song song, cơ chế chú ý linh hoạt và khả năng tận dụng dữ liệu khổng lồ để học các đặc trưng ngôn ngữ mạnh mẽ.",
+          "en": "The ability to learn parallel learning, flexible attention mechanisms and the ability to use massive data to learn powerful linguistic features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì nó có nhiều tham số.",
+          "en": "Because it has many parameters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì nó dễ viết code.",
+          "en": "Because it's easy to write code."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì nó không cần dữ liệu.",
+          "en": "Because it doesn't need data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sự đột phá về kiến trúc.",
+      "en": "The architectural breakthrough."
+    }
+  }
+]

@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học máy không giám sát (Unsupervised Learning) là gì?",
+      "en": "What's Unsupervised Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học với dữ liệu đã được gán nhãn",
+          "en": "Learning with data has been labelled"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học với dữ liệu chưa được gán nhãn",
+          "en": "Learning with untitled data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học với một phần dữ liệu có nhãn",
+          "en": "Learn with part labeled data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học từ phản hồi của môi trường",
+          "en": "Learning From Environmental Response"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình phải tìm cấu trúc khi không có nhãn đích.",
+      "en": "The model must find structure without the target label."
+    }
+  },
+  {
+    "id": "2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học máy có giám sát (Supervised Learning), mục tiêu là gì?",
+      "en": "In machine learning being supervised (Supervised Learning), what's the target?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm các nhóm dữ liệu tương tự nhau",
+          "en": "Find similar data groups"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán nhãn của dữ liệu mới dựa trên tập dữ liệu đã gán nhãn",
+          "en": "The label of new data based on the labeled file"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa hàm mất mát",
+          "en": "Max. Loss Functions optimization"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cải thiện hiệu suất mô hình bằng cách thử và sai",
+          "en": "Improve model performance by trying and wrong"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các cặp đầu vào và nhãn đã biết giúp dự đoán nhãn cho mẫu mới.",
+      "en": "The input pairs and label already help to predict the label for the new template."
+    }
+  },
+  {
+    "id": "3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính, mục tiêu chính là gì?",
+      "en": "In linear regression, what's the primary target?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra hàm phi tuyến tính tốt nhất",
+          "en": "Find the best non-linear function"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm thiểu sai số giữa giá trị dự đoán và giá trị thực tế",
+          "en": "Minimise the number between the predicted value and the actual value"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm ra giá trị tối đa của hàm số",
+          "en": "Find the maximum value of the function"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu vào các nhóm",
+          "en": "Classify data into groups"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy chọn hệ số để giảm sai lệch giữa dự đoán và quan sát.",
+      "en": "Recurring the factor to reduce the error between prediction and observation."
+    }
+  },
+  {
+    "id": "4",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính đơn biến, khái niệm nào thể hiện giá trị dự đoán của mô hình khi biến độc lập có giá trị là 0?",
+      "en": "In unimproving linear regression, what concept shows the predictive value of models when independent variables are worth 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Intercept",
+          "en": "Intercept"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Coefficient",
+          "en": "Coefficient"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Slope",
+          "en": "Slope"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient",
+          "en": "Gradient"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi x bằng 0 thì số hạng chứa hệ số góc triệt tiêu, chỉ còn hệ số chặn.",
+      "en": "When x is equal to 0 then the number of classes containing the canceler angle, only the interception factor remains."
+    }
+  },
+  {
+    "id": "5",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thuật toán KNN, K là gì?",
+      "en": "In the KNN algorithm, what is K?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng thuộc tính",
+          "en": "Number of attributes"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng hàng xóm gần nhất được xem xét",
+          "en": "The nearest number of neighbors was considered"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng mẫu trong tập dữ liệu",
+          "en": "Number of templates in the data set"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng nhãn",
+          "en": "Number of labels"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K quyết định số mẫu gần nhất được dùng để bỏ phiếu.",
+      "en": "K decides the closest number of samples used to vote."
+    }
+  },
+  {
+    "id": "6",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khoảng cách nào sau đây thường được sử dụng trong KNN?",
+      "en": "What distance is here commonly used in KNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Manhattan",
+          "en": "Manhattan"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chebyshev",
+          "en": "Chebyshev"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Euclidean",
+          "en": "Euclidean"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hamming",
+          "en": "Hamming"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Bảng lựa chọn đánh dấu Euclidean, nhưng cả bốn khoảng cách đều có thể dùng tùy dữ liệu.",
+      "en": "The Euclidean Marking Table, but all four distances can be used data-based."
+    },
+    "solution": {
+      "vi": "Euclidean đo độ dài đoạn thẳng giữa hai điểm trong không gian đặc trưng.",
+      "en": "Euclidean measured the length of the line between the two points in the specific space."
+    }
+  },
+  {
+    "id": "7",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thuật toán K-Means, tâm cụm (centroid) là gì?",
+      "en": "In K-Means algorithm, what's a clustering center (centroid)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một điểm dữ liệu cụ thể",
+          "en": "A specific data point"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị trung bình của các điểm dữ liệu trong cụm",
+          "en": "Average value of data points in cluster"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điểm xa nhất trong cụm",
+          "en": "The Longest Point in the Group"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Điểm nằm ngoài cụm",
+          "en": "Points Beyond the Group"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tâm trung bình tối thiểu hóa tổng bình phương khoảng cách trong cụm.",
+      "en": "The averages minimized the sum of the distance in the cluster."
+    }
+  },
+  {
+    "id": "8",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào thuật toán K-Means dừng lại?",
+      "en": "When does K-Means algorithm stop?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi tất cả các điểm dữ liệu nằm trong một cụm.",
+          "en": "When all the data points are in a cluster."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi không còn sự thay đổi trong việc gán cụm của các điểm dữ liệu.",
+          "en": "When no more change in the clustering of data points."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi đạt số lần lặp tối đa.",
+          "en": "Upon reaching the maximum number of repetitions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C",
+          "en": "Both B and C"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dừng khi gán cụm ổn định hoặc đã dùng hết số vòng cho phép.",
+      "en": "Stop when the cluster is stable or has used up the full number of qualifying rounds."
+    }
+  },
+  {
+    "id": "9",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes giả định điều gì về các thuộc tính (features)?",
+      "en": "Naive Bayes assume what about the properties (features)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các thuộc tính phụ thuộc lẫn nhau",
+          "en": "Interdependences"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các thuộc tính độc lập lẫn nhau",
+          "en": "Independent Properties"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các thuộc tính phải là số",
+          "en": "The attributes must be number"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các thuộc tính phải là danh mục",
+          "en": "Properties must be item"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi đã biết lớp, Naive Bayes giả định các đặc trưng độc lập có điều kiện.",
+      "en": "Upon learning the class, Naive Bayes assumes conditions for independent features."
+    }
+  },
+  {
+    "id": "10",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes là một phương pháp phân loại dựa trên:",
+      "en": "Naive Bayes is a classification method based on:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Định lý Bayes",
+          "en": "Bayes theorem"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phương pháp bình phương tối thiểu",
+          "en": "Minimum Square Method"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán K-means",
+          "en": "K-means Algorithm"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mạng nơ ron",
+          "en": "neuronal network"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất hậu nghiệm tỷ lệ với tích tiên nghiệm và likelihood.",
+      "en": "The probability of post-optimal testing is proportional to the experimental and likelihood."
+    }
+  },
+  {
+    "id": "11",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của Gradient Descent là gì?",
+      "en": "What's the target of Descent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm cực đại của hàm số",
+          "en": "Find the maximum of function"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm cực tiểu của hàm số",
+          "en": "Find the minimum of the function"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm điểm dừng của hàm số",
+          "en": "Find numeric stops"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm giá trị trung bình của hàm số",
+          "en": "Find the average value of the function"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Di chuyển ngược gradient nhằm giảm giá trị hàm mục tiêu.",
+      "en": "Move backwards to reduce target function value."
+    }
+  },
+  {
+    "id": "12",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ số học (learning rate) trong Gradient Descent ảnh hưởng đến điều gì?",
+      "en": "The learning system (learning rate) in the Descent Descent has what effect?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tốc độ học của mô hình",
+          "en": "Model's Learning Speed"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng tham số",
+          "en": "Number of parameters"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kích thước của tập dữ liệu",
+          "en": "Data Album Size"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng lớp trong mạng nơ ron",
+          "en": "Number of layers in the neural network"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Learning rate nhân với gradient để xác định độ dài bước.",
+      "en": "Learning rate multiplied by Krist to determine the length of steps."
+    }
+  },
+  {
+    "id": "13",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Perceptron là một mô hình đơn giản của:",
+      "en": "Perceptron is a simple model of:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thuật toán K-means",
+          "en": "K-means Algorithm"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng nơ ron",
+          "en": "neuronal network"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy tuyến tính",
+          "en": "linear Regression"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Naive Bayes",
+          "en": "Naive Bayes"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Perceptron kết hợp các đầu vào có trọng số rồi áp dụng ngưỡng.",
+      "en": "Perceptron combines the weight-weight inputs and applies the threshold."
+    }
+  },
+  {
+    "id": "14",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt (activation function) trong Perceptron là gì?",
+      "en": "What is the active function (activalation funcation) in Perceptron?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hàm sigmoid",
+          "en": "Sigmoid Functions"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hàm ReLU",
+          "en": "ReLU Functions"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hàm bước (step function)/ Hàm dấu (sign function)",
+          "en": "step function (sep funcation)/sign function (sign funcation)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm tuyến tính",
+          "en": "linear function"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm bước đưa tổng có trọng số về một trong hai lớp.",
+      "en": "The overall step function has a weight of one of two layers."
+    }
+  },
+  {
+    "id": "15",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Logistic Regression được sử dụng cho:",
+      "en": "Logistic Regression is used for:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục",
+          "en": "Proximate Values"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán xác suất của biến nhị phân",
+          "en": "The probability of binary variables"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân cụm dữ liệu",
+          "en": "Data Partition"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán giá trị danh mục",
+          "en": "Expecting Entry Value"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sigmoid chuyển logit thành xác suất của lớp dương.",
+      "en": "Sigmoid converts logit into the probability of a positive layer."
+    }
+  },
+  {
+    "id": "16",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm sigmoid có dạng:",
+      "en": "Sigmoid function in shape:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1/(1+exp(−z))",
+          "en": "1/(1+exp(−z))"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "exp(z)/(1+exp(z))",
+          "en": "exp(z)/(1+exp(z))"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "z",
+          "en": "z"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1/z",
+          "en": "1/z"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Hai biểu thức A và B tương đương khi nhân cả tử và mẫu của A với exp(z).",
+      "en": "The two expressions A and B are equivalent to when multiplied both the death and sample of A with exp(z)."
+    },
+    "solution": {
+      "vi": "Chia cả tử và mẫu của exp(z)/(1+exp(z)) cho exp(z) thu được dạng sigmoid chuẩn.",
+      "en": "Split both the molecule and sample of exp(z)/(1+exp(z)) for exp(z) retrieved as standard sigmoid."
+    }
+  },
+  {
+    "id": "17",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Softmax Regression được sử dụng cho:",
+      "en": "Softmax Regression is used for:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại nhị phân",
+          "en": "Binary Category"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại đa lớp",
+          "en": "Multi-class classification"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy tuyến tính",
+          "en": "linear Regression"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân cụm dữ liệu",
+          "en": "Data Partition"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax cho một phân phối xác suất trên nhiều lớp loại trừ nhau.",
+      "en": "Softmax gives a probability distribution on multiple layers of elimination."
+    }
+  },
+  {
+    "id": "18",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm softmax chuyển đổi các giá trị đầu vào thành:",
+      "en": "The softmax function converts input values to:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác suất tổng bằng 1",
+          "en": "The total probability is equal to 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị nhị phân",
+          "en": "Binary Values"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị âm",
+          "en": "Negative Value"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giá trị tuyến tính",
+          "en": "linear value [u]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mọi số mũ đều dương và được chia cho cùng tổng.",
+      "en": "All the exponentials are positive and are divided by the same sum."
+    }
+  },
+  {
+    "id": "19",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ ron bao gồm các loại lớp nào?",
+      "en": "What kind of layers are included in neurons?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lớp đầu vào, lớp ẩn, lớp đầu ra",
+          "en": "Entering classes, hidden layers, output layers"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lớp nhị phân, lớp ẩn, lớp đầu ra",
+          "en": "Binary layer, hidden layer, output layer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lớp đầu vào, lớp nhị phân, lớp đầu ra",
+          "en": "Intrusive layer, binary layer, output layer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lớp đầu vào, lớp ẩn, lớp nhị phân",
+          "en": "Entering layer, hidden layer, binary layer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dữ liệu đi từ đầu vào qua các lớp ẩn đến dự đoán đầu ra.",
+      "en": "Data goes from input through hidden layers to predicted output."
+    }
+  },
+  {
+    "id": "20",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt ReLU có dạng:",
+      "en": "Deactivated Function ReLU in Format:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "max(0,x)",
+          "en": "max(0,x)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1/(1+exp(−x))",
+          "en": "1/(1+exp(−x))"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "x",
+          "en": "x"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "log(x)",
+          "en": "log(x)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ReLU giữ số dương và thay số âm bằng 0.",
+      "en": "ReLU holds positive numbers and replaces negative numbers with zero."
+    }
+  },
+  {
+    "id": "21",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học bán giám sát (Semi-supervised Learning) là gì?",
+      "en": "What's the semi-supervisor (Semi-suppervied Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học với tất cả dữ liệu có nhãn",
+          "en": "Learn with all labeled data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học với một phần dữ liệu có nhãn và một phần dữ liệu không nhãn",
+          "en": "Learn with part labeled data and partial untitled data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học với dữ liệu chưa gán nhãn",
+          "en": "Learn with untitled data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học từ phản hồi của môi trường",
+          "en": "Learning From Environmental Response"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học bán giám sát tận dụng nhãn của một phần dữ liệu cùng các mẫu chưa có nhãn.",
+      "en": "Learning to sell surveillance takes advantage of the label of a portion of the data with untitled patterns."
+    }
+  },
+  {
+    "id": "22",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học tăng cường (Reinforcement Learning) là gì?",
+      "en": "What's \"Reinforcement\" Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học từ dữ liệu gán nhãn",
+          "en": "Learn from label data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học từ dữ liệu không nhãn",
+          "en": "Learn From Untitled Data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học từ phản hồi (reward) của môi trường",
+          "en": "Learn from the feedback (reward) of the environment"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học từ dữ liệu vừa có nhãn vừa không nhãn",
+          "en": "Learn from data with both labels and labels"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phần thưởng cung cấp phản hồi cho hành động của tác nhân.",
+      "en": "The reward provides feedback for the agent's actions."
+    }
+  },
+  {
+    "id": "23",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính đa biến, số lượng biến độc lập là:",
+      "en": "In multi-variety linear regression, the number of independent variables is:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một",
+          "en": "One"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hai",
+          "en": "Hai"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhiều hơn một",
+          "en": "More Than One"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không xác định",
+          "en": "Unknown"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhiều biến dự báo cùng đóng góp vào một đầu ra.",
+      "en": "Many forecasts share a share in one output."
+    }
+  },
+  {
+    "id": "24",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp đánh giá hiệu suất của hồi quy tuyến tính là:",
+      "en": "The method of performance assessment of linear regression is:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision",
+          "en": "Precision"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall",
+          "en": "Recall"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mean Squared Error (MSE)",
+          "en": "Mean Squared Error (MSE)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "F1 Score",
+          "en": "F1 Score"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MSE đo trung bình bình phương sai lệch của biến liên tục.",
+      "en": "MSE averages the error squared of constant variable."
+    }
+  },
+  {
+    "id": "25",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong KNN, nếu chọn K quá nhỏ, kết quả có thể:",
+      "en": "In KNN, if KState is too small, the results can be:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá chậm",
+          "en": "Too slow."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dễ bị overfitting",
+          "en": "Easy overfitting"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dễ bị underfitting",
+          "en": "Easy underfitting"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không thay đổi",
+          "en": "Do Not Change"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K nhỏ làm một điểm nhiễu có thể chi phối quyết định.",
+      "en": "The small K makes a noise point that can govern decisions."
+    }
+  },
+  {
+    "id": "26",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-means, vấn đề nào sau đây thường gặp?",
+      "en": "In the K-means, what problem is common in the following?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khó chọn được số K phù hợp",
+          "en": "The K Number is hard to select"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khó tính toán khoảng cách",
+          "en": "It's hard to calculate distance"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không có vấn đề gì",
+          "en": "No problem."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần lặp lại",
+          "en": "No need to repeat"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K là tham số cần chọn trước, số nhóm tự nhiên thường chưa biết.",
+      "en": "K is the parameter to pre-select, the natural number of groups that are not known."
+    }
+  },
+  {
+    "id": "27",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes thường được sử dụng cho loại dữ liệu nào?",
+      "en": "Naive Bayes is often used for what type of data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu hình ảnh",
+          "en": "Image Data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu văn bản",
+          "en": "Text Data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu âm thanh",
+          "en": "Audio Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu thời gian thực",
+          "en": "Realtime Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Số lần xuất hiện từ là đặc trưng phù hợp với Multinomial Naive Bayes.",
+      "en": "The number of occurrences from the word is a characteristic that fits Multinomial Naive Bayes."
+    }
+  },
+  {
+    "id": "28",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent không hội tụ nếu:",
+      "en": "Descent Descent does not converge if:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hệ số học quá nhỏ",
+          "en": "The learning factor is too small"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hệ số học quá lớn",
+          "en": "The learning factor is too large"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng lớp trong mạng quá nhiều",
+          "en": "The number of classes in the network is too much."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Số lượng dữ liệu quá ít",
+          "en": "Too little data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước quá dài có thể vượt qua cực tiểu và gây phân kỳ.",
+      "en": "Too long steps can pass the urinary and cause tertiary."
+    }
+  },
+  {
+    "id": "29",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của thuật toán Perceptron là gì?",
+      "en": "What is the goal of Perceptron algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tối ưu hóa hàm phi tuyến",
+          "en": "Optimise non-linear functions"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm ra đường phân cách tuyến tính",
+          "en": "Find linear partitions"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân cụm dữ liệu",
+          "en": "Data Partition"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm xác suất của nhãn",
+          "en": "Find label probability"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dấu của tổng có trọng số xác định hai phía của một siêu phẳng.",
+      "en": "The total mark has a weight that identifies the two sides of a super flat."
+    }
+  },
+  {
+    "id": "30",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Logistic Regression sử dụng hàm mất mát nào?",
+      "en": "What loss function does Logistic Regression use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mean Squared Error",
+          "en": "Mean Squared Error"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cross-Entropy Loss",
+          "en": "Cross-Entropy Loss"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hinge Loss",
+          "en": "Hinge Loss"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Exponential Loss",
+          "en": "Exponential Loss"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Âm log likelihood của nhãn Bernoulli cho binary cross-entropy.",
+      "en": "The Bernoulli's log typement for binary cross-entropy."
+    }
+  },
+  {
+    "id": "31",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Softmax Regression thường được sử dụng trong:",
+      "en": "Softmax Regression is often used in:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bài toán hồi quy",
+          "en": "Recursive problem"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bài toán phân loại đa lớp",
+          "en": "Multi-class classification problem"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bài toán phân cụm",
+          "en": "Compositioning Article"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bài toán tối ưu",
+          "en": "Best problem"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax mở rộng hồi quy logistic sang nhiều lớp loại trừ nhau.",
+      "en": "Softmax extends the logistic regression to multiple class eliminations."
+    }
+  },
+  {
+    "id": "32",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng nơ ron nhiều lớp (deep neural networks) thường được gọi là:",
+      "en": "The multi-class neuronal network (edep neural phosphates) is commonly referred to as:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Shallow networks",
+          "en": "Shallow networks"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Deep networks",
+          "en": "Deep networks"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Single-layer networks",
+          "en": "Single-layer networks"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Simple networks",
+          "en": "Simple networks"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ sâu nói đến chuỗi nhiều tầng biến đổi đặc trưng.",
+      "en": "The depth refers to the multi-story variation chain."
+    }
+  },
+  {
+    "id": "33",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học không giám sát thường không có:",
+      "en": "Unsupervised Learning usually does not have:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nhãn cho dữ liệu",
+          "en": "Label for Data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thuật toán phân cụm",
+          "en": "Composition Algorithm"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán giảm chiều dữ liệu",
+          "en": "Data Dimension Algorithm"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu",
+          "en": "Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thuật toán tìm cấu trúc trực tiếp từ đầu vào khi thiếu nhãn đích.",
+      "en": "The algorithm finds the structure directly from input without the target label."
+    }
+  },
+  {
+    "id": "34",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính, kiểu dữ liệu đầu ra thường là gì?",
+      "en": "In linear regression, what kind of output data type is usually?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số thực",
+          "en": "Real Number"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số nguyên",
+          "en": "C_lose"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dạng danh mục",
+          "en": "File Formats"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu thời gian",
+          "en": "Time Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm tuyến tính có thể cho giá trị liên tục trên trục số thực.",
+      "en": "The linear function can be given constant value on the real number line."
+    }
+  },
+  {
+    "id": "35",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "KNN yêu cầu dữ liệu phải được:",
+      "en": "KNN requires data to be:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa thang đo đặc trưng",
+          "en": "Normalise specification scale"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không cần xử lý trước",
+          "en": "Don't need to process first"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ có giá trị số",
+          "en": "Only Value"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ có giá trị danh mục",
+          "en": "Only Entry Value"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuẩn hóa giúp tránh một biến có thang đo lớn lấn át khoảng cách.",
+      "en": "Standardization helps to avoid a variable with a large scale overreaching the distance."
+    }
+  },
+  {
+    "id": "36",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means có thể bị ảnh hưởng bởi:",
+      "en": "K-means can be affected by:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vị trí ban đầu của các tâm cụm",
+          "en": "The original position of the clustered cores"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng dữ liệu",
+          "en": "Data Count"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số lượng thuộc tính",
+          "en": "Number of attributes"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có đáp án đúng",
+          "en": "No Right Answers"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các tâm khởi tạo khác nhau có thể dẫn đến nghiệm cục bộ khác nhau.",
+      "en": "Different set of initials can lead to different local experiences."
+    }
+  },
+  {
+    "id": "37",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Naive Bayes có thể không hiệu quả nếu:",
+      "en": "Naive Bayes may not work if:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các thuộc tính phụ thuộc lẫn nhau",
+          "en": "Interdependences"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các thuộc tính độc lập lẫn nhau",
+          "en": "Independent Properties"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu lớn",
+          "en": "Large Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu ít",
+          "en": "Small Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tương quan mạnh giữa các biến trong cùng lớp làm sai giả định độc lập có điều kiện.",
+      "en": "The strong correlation between the variables in the same class makes false assumptions that independence is conditional."
+    }
+  },
+  {
+    "id": "38",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent cần tính toán:",
+      "en": "Sander Descent needs to calculate:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gradient của hàm mất mát",
+          "en": "Slides of the lost function"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị trung bình của hàm mất mát",
+          "en": "Average value of loss function"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng của các giá trị dữ liệu",
+          "en": "Total of Data Values"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích phân của hàm mất mát",
+          "en": "Decomposition of Lost Functions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đạo hàm theo các tham số cho hướng cập nhật để giảm mất mát.",
+      "en": "The derivative follows the parameters for update direction to reduce loss."
+    }
+  },
+  {
+    "id": "39",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Perceptron không hoạt động tốt với:",
+      "en": "Perceptron doesn't work well with:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dữ liệu phân tách tuyến tính",
+          "en": "The linear split data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dữ liệu không phân tách tuyến tính",
+          "en": "The data is non-linear."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu nhỏ",
+          "en": "Small Data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu lớn",
+          "en": "Large Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Một siêu phẳng không tách được hai lớp có biên phi tuyến như XOR.",
+      "en": "A super flat that can't separate two non-subscripted classes such as Melanthius."
+    }
+  },
+  {
+    "id": "40",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Logistic Regression có thể mở rộng cho phân loại đa lớp bằng:",
+      "en": "Logistic Regression can be extended for multi-class classification by:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Perceptron",
+          "en": "Perceptron"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SVM",
+          "en": "SVM"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Softmax Regression",
+          "en": "Softmax Regression"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Naive Bayes",
+          "en": "Naive Bayes"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Softmax chuẩn hóa nhiều logits thành xác suất các lớp.",
+      "en": "Softmax standardised multiple logits into the probability of layers."
+    }
+  }
+]

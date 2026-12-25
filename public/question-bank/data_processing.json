@@ -1,0 +1,2841 @@
+[
+  {
+    "id": "data_0001",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, lệnh nào trả về đúng 5 dòng đầu tiên của DataFrame df theo thứ tự hiện có?",
+      "en": "In Pandas, what orders returned exactly the first five lines of DataFrame df in existing order?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.tail()",
+          "en": "df.tail()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.head()",
+          "en": "df.head()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.sample(n=5)",
+          "en": "df.sample(n=5)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.nlargest(5, 'score')",
+          "en": "df.nlargest(5, 'score')"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "dataframe",
+      "head",
+      "python"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "head mặc định lấy năm hàng đầu.",
+      "en": "Head defaults for the top year."
+    }
+  },
+  {
+    "id": "data_0002",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với DataFrame df, biểu thức nào trả về tuple (số dòng, số cột)?",
+      "en": "With DataFrame df, what expression returns to tuple (line number, column number)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.size",
+          "en": "df.size"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.shape",
+          "en": "df.shape"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.ndim",
+          "en": "df.ndim"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.count()",
+          "en": "df.count()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "dataframe",
+      "shape"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "shape trả về cặp số hàng và số cột.",
+      "en": "Shape returned the pair of rows and the number of columns."
+    }
+  },
+  {
+    "id": "data_0003",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương thức nào của Pandas hiển thị kiểu dữ liệu, số giá trị non-null và mức dùng bộ nhớ theo cột?",
+      "en": "What method of Pandas displays data type, non-null value and the use of memory by column?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.describe()",
+          "en": "df.describe()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.dtypes",
+          "en": "df.dtypes"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.info()",
+          "en": "df.info()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.count()",
+          "en": "df.count()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "info",
+      "dtype",
+      "missing-values"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "info tóm tắt kiểu dữ liệu và số giá trị khác null.",
+      "en": "Data summary data type and other value number null."
+    }
+  },
+  {
+    "id": "data_0004",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với DataFrame có nhãn chỉ mục là số nguyên, điểm khác nhau cốt lõi giữa df.loc và df.iloc là gì?",
+      "en": "With DataFrame having the index label as a integer, what is the core difference between df.loc and df.iloc?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "loc chọn theo nhãn; iloc chọn theo vị trí nguyên",
+          "en": "loc select by label; iicoc select in integer position"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "loc chọn theo vị trí; iloc chọn theo nhãn",
+          "en": "loc selection in place; iicoc selects according to label"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "loc dùng nhãn dòng; iloc dùng nhãn cột",
+          "en": "loc uses line labels; iloc uses column label"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "loc và iloc đều chọn theo vị trí nguyên",
+          "en": "loc and iloc both select in place"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "loc",
+      "iloc",
+      "indexing"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhãn nguyên có thể khác vị trí đếm từ 0.",
+      "en": "The original label may differ from the counting position from zero."
+    }
+  },
+  {
+    "id": "data_0005",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, thao tác nào loại các dòng có ít nhất một giá trị thiếu?",
+      "en": "In Pandas, what kind of operation are lines that have at least one missing value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.dropna(how='any')",
+          "en": "df.dropna(how='any')"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.dropna(how='all')",
+          "en": "df.dropna(how='all')"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.dropna(axis=1, how='any')",
+          "en": "df.dropna(axis=1, how='any')"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.fillna(0)",
+          "en": "df.fillna(0)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "dropna",
+      "missing-values",
+      "data-cleaning"
+    ],
+    "subcategory": "Missing Data",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "how='any' loại hàng nếu ít nhất một cột bị thiếu.",
+      "en": "How='any's kind of good if at least one column is missing."
+    }
+  },
+  {
+    "id": "data_0006",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một cột số có giá trị thiếu và vài ngoại lệ rất lớn. Thống kê nào phù hợp nhất để điền khuyết nếu cần bền vững với ngoại lệ?",
+      "en": "A number column of missing value and some very large exceptions, which statistics are best suited to fill out the defect if it is to be sustainable with exceptions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trung vị của các giá trị quan sát",
+          "en": "The Center of Observed Values"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trung bình của các giá trị quan sát",
+          "en": "Average of observation values"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giá trị lớn nhất trong các giá trị quan sát",
+          "en": "The greatest value of observation values"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trung bình có trọng số theo tần suất",
+          "en": "Average with frequency"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "imputation",
+      "median",
+      "missing-values",
+      "outliers"
+    ],
+    "subcategory": "Missing Data",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Trung vị phụ thuộc thứ tự nên ít nhạy với độ lớn cực đoan.",
+      "en": "The order of sub-dependence should be less sensitive to extreme magnitude."
+    }
+  },
+  {
+    "id": "data_0007",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, lệnh nào trả về DataFrame sau khi bỏ các dòng trùng nhau theo mọi cột?",
+      "en": "In Pandas, what orders return DataFrame after removing the lines match in every column?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.duplicated(keep='first')",
+          "en": "df.duplicated(keep='first')"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.drop_duplicates(subset=['id'])",
+          "en": "df.drop_duplicates(subset=['id'])"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.dropna(how='any')",
+          "en": "df.dropna(how='any')"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.drop_duplicates(subset=None)",
+          "en": "df.drop_duplicates(subset=None)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "duplicates",
+      "drop-duplicates",
+      "data-cleaning"
+    ],
+    "subcategory": "Data Cleaning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "subset=None dùng toàn bộ cột để nhận diện bản ghi lặp.",
+      "en": "Subset= None uses the entire column to identify the loop."
+    }
+  },
+  {
+    "id": "data_0008",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với DataFrame df có department và salary, biểu thức nào tính lương trung bình riêng cho từng department?",
+      "en": "With DataFrame df having department and salary, what expression calculates the median wage for each of the departion?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.groupby('department')['salary'].sum()",
+          "en": "df.groupby('department')['salary'].sum()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.groupby('department')['salary'].mean()",
+          "en": "df.groupby('department')['salary'].mean()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['salary'].mean()",
+          "en": "df['salary'].mean()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.groupby('salary')['department'].count()",
+          "en": "df.groupby('salary')['department'].count()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "groupby",
+      "aggregation",
+      "mean"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nhóm theo phòng ban trước khi tính trung bình lương từng nhóm.",
+      "en": "The group follows the department before citing an average of each group's wages."
+    }
+  },
+  {
+    "id": "data_0009",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi ghép customers và orders theo customer_id, kiểu join nào chỉ giữ những khóa có ở cả hai bảng?",
+      "en": "When transplanting the touchers and orders according to the Contacter_id, what kind of join only holds the locks available at both tables?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Left join",
+          "en": "Left join"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Right join",
+          "en": "Right join"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Full outer join",
+          "en": "Full outer join"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Inner join",
+          "en": "Inner join"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "merge",
+      "inner-join",
+      "data-integration"
+    ],
+    "subcategory": "Data Integration",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Inner join chỉ giữ khóa khớp ở cả hai bảng.",
+      "en": "Inner join only holds the match lock on both tables."
+    }
+  },
+  {
+    "id": "data_0010",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai DataFrame có cùng các cột cần được ghép bằng cách nối thêm dòng. Biểu thức nào thực hiện việc đó?",
+      "en": "The two DataFrame has the same columns to be put together by adding lines. Which expression does that?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "pd.concat([df1, df2], axis=1)",
+          "en": "pd.concat([df1, df2], axis=1)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df1.join(df2)",
+          "en": "df1.join(df2)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df1.merge(df2)",
+          "en": "df1.merge(df2)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "pd.concat([df1, df2], axis=0)",
+          "en": "pd.concat([df1, df2], axis=0)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "concat",
+      "rows",
+      "data-integration"
+    ],
+    "subcategory": "Data Integration",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trục 0 ghép nối tiếp các hàng.",
+      "en": "The 0st axis connects the rows."
+    }
+  },
+  {
+    "id": "data_0011",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, lệnh nào sắp xếp các dòng của df theo giá trị cột score tăng dần?",
+      "en": "In Pandas, which command arranges the lines of df according to the increasing score column value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.sort_index()",
+          "en": "df.sort_index()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.sort_values('score')",
+          "en": "df.sort_values('score')"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['score'].rank()",
+          "en": "df['score'].rank()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.nlargest(5, 'score')",
+          "en": "df.nlargest(5, 'score')"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "sort-values",
+      "sorting"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "sort_values dùng giá trị cột làm khóa và mặc định tăng dần.",
+      "en": "sort_values uses the column value as lock and defaults to increase."
+    }
+  },
+  {
+    "id": "data_0012",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Muốn đếm số lần xuất hiện của từng giá trị trong Series df['category'], lệnh nào phù hợp?",
+      "en": "Want to count the number of occurrences of each value in the Series df['censor'], which commands fit?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df['category'].count()",
+          "en": "df['category'].count()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df['category'].nunique()",
+          "en": "df['category'].nunique()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['category'].value_counts()",
+          "en": "df['category'].value_counts()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.groupby('category').ngroups",
+          "en": "df.groupby('category').ngroups"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "value-counts",
+      "categorical-data"
+    ],
+    "subcategory": "Pandas",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "value_counts nhóm các giá trị giống nhau rồi đếm.",
+      "en": "value_counts group of same values and count them."
+    }
+  },
+  {
+    "id": "data_0013",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cột age chứa các chuỗi số nguyên hợp lệ và không có giá trị thiếu. Lệnh nào chuyển Series đó sang kiểu int?",
+      "en": "Column age contains valid integers and lack of value. Which command converts the Series to inttype?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df['age'].astype(str)",
+          "en": "df['age'].astype(str)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df['age'].astype(int)",
+          "en": "df['age'].astype(int)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['age'].astype(float)",
+          "en": "df['age'].astype(float)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df['age'].convert_dtypes()",
+          "en": "df['age'].convert_dtypes()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "astype",
+      "dtype",
+      "type-conversion"
+    ],
+    "subcategory": "Data Types",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "astype chuyển kiểu toàn cột theo kiểu đích.",
+      "en": "astype converts full column type in the target type."
+    }
+  },
+  {
+    "id": "data_0014",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cột timestamp chứa chuỗi ngày giờ như '2026-09-30 08:30:00'. Lệnh nào phân tích chuỗi thành giá trị datetime?",
+      "en": "Column Timestamp contains date sequences such as '2026-09-30 08:30:00'. Which command analyzes the sequence to date value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df['timestamp'].astype(str)",
+          "en": "df['timestamp'].astype(str)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "pd.to_datetime(df['timestamp'])",
+          "en": "pd.to_datetime(df['timestamp'])"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['timestamp'].str[:10]",
+          "en": "df['timestamp'].str[:10]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "pd.to_numeric(df['timestamp'])",
+          "en": "pd.to_numeric(df['timestamp'])"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "datetime",
+      "timestamp",
+      "to-datetime"
+    ],
+    "subcategory": "Datetime Processing",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "to_datetime phân tích chuỗi để hỗ trợ phép toán thời gian.",
+      "en": "to_datetime sequence analysis to support time calculations."
+    }
+  },
+  {
+    "id": "data_0015",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với phép toán số học trên mảng NumPy lớn, vì sao vectorization thường nhanh hơn vòng lặp Python trên từng phần tử?",
+      "en": "With arithmetic on large NumPy, why vectorization is often faster than the Python loop on each element?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các phần tử vẫn được lặp qua interpreter Python riêng lẻ sau khi vector hóa",
+          "en": "Elements are still repeated via separate Python interpreter after vectorification"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "NumPy tự chuyển mọi phép toán mảng sang thực thi trên GPU",
+          "en": "NumPy automatically converts all of the calculations to implementation on GPU"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vectorization luôn làm giảm bậc độ phức tạp của phép toán",
+          "en": "Griffithization always reduces the complexity of the math."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phần việc được thực thi trong mã tối ưu ở mức thấp, giảm overhead vòng lặp Python",
+          "en": "The part of the implementation in optimum code at low level, reduced overhead for Python loops"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "vectorization",
+      "numpy",
+      "pandas",
+      "performance"
+    ],
+    "subcategory": "Performance Optimization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Vector hóa chuyển vòng lặp vào mã biên dịch, giảm chi phí gọi Python.",
+      "en": "Griffith converts the loop into the compilation code, reducing its cost to Python."
+    }
+  },
+  {
+    "id": "data_0016",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho a có shape (100, 1) và b có shape (1, 20). Với phép cộng NumPy a + b, shape kết quả là gì?",
+      "en": "For a to have shape (100, 1) and b to have shape (1,20). with the addition of Numpy a + b, what's the result?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(100, 20), nhờ mở rộng tương thích theo từng chiều",
+          "en": "(100, 20), thanks to an alternate expansion in each direction"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(100, 1), vì shape của toán hạng bên trái được giữ",
+          "en": "(100, 1), as shape of the left division is held"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(1, 20), vì shape của toán hạng bên phải được giữ",
+          "en": "(1, 20), as shape of the right class is kept"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không hợp lệ vì hai mảng không có cùng shape",
+          "en": "Invalid because the two sections do not share the same shape"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "numpy",
+      "broadcasting",
+      "array",
+      "vectorization"
+    ],
+    "subcategory": "NumPy",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Broadcasting mở rộng các trục kích thước 1 cho khớp chiều tương ứng.",
+      "en": "Broadcasting extends the 1st-sized axes for corresponding matching matches."
+    }
+  },
+  {
+    "id": "data_0017",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với đặc trưng số x có độ lệch chuẩn khác 0, standardization kiểu z-score thường tính giá trị mới như thế nào?",
+      "en": "With the number of features x has another standard error of 0, what is the z-score model for sturgeonization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(x - mean) / standard deviation",
+          "en": "(x - mean) / standard deviation"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(x - min) / (max - min)",
+          "en": "(x - min) / (max - min)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "x / max(abs(x))",
+          "en": "x / max(abs(x))"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(x - median) / IQR",
+          "en": "(x - median) / IQR"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "standardization",
+      "standard-scaler",
+      "feature-scaling",
+      "normalization"
+    ],
+    "subcategory": "Feature Scaling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trừ trung bình để định tâm, chia độ lệch chuẩn để đổi thang.",
+      "en": "The average minus for contemplation, the standard deflection to switch ladders."
+    }
+  },
+  {
+    "id": "data_0018",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với Min-Max Scaling về [0,1] trên tập huấn luyện, giá trị x được biến đổi theo công thức nào?",
+      "en": "With Min-Max Scaling about [0,1] on training, the x value is transformed according to what formula?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(x - min) / (max - min)",
+          "en": "(x - min) / (max - min)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(x - mean) / standard deviation",
+          "en": "(x - mean) / standard deviation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(x - median) / IQR",
+          "en": "(x - median) / IQR"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "x / max(abs(x))",
+          "en": "x / max(abs(x))"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "min-max-scaling",
+      "normalization",
+      "feature-scaling"
+    ],
+    "subcategory": "Feature Scaling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trừ min rồi chia độ rộng khoảng để hai đầu mút thành 0 và 1.",
+      "en": "Minus min and divide the width to the two ends suck to 0 and 1."
+    }
+  },
+  {
+    "id": "data_0019",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với đặc trưng số có nhiều ngoại lệ lớn, scaler nào chuẩn hóa dựa trên trung vị và IQR thay vì mean và độ lệch chuẩn?",
+      "en": "With the number specifications of large exceptions, which scaler is standardized based on intermediate and IQR rather than mean and standard?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "StandardScaler",
+          "en": "StandardScaler"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "MinMaxScaler",
+          "en": "MinMaxScaler"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "RobustScaler",
+          "en": "RobustScaler"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "MaxAbsScaler",
+          "en": "MaxAbsScaler"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "robust-scaler",
+      "outliers",
+      "feature-scaling",
+      "median"
+    ],
+    "subcategory": "Feature Scaling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "RobustScaler dựa vào trung vị và khoảng tứ phân vị.",
+      "en": "RobustScaler is based on the center and about four quarters."
+    }
+  },
+  {
+    "id": "data_0020",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với biến màu sắc nominal không có thứ tự, cách mã hóa nào tạo cột chỉ báo riêng cho từng giá trị mà không áp đặt thứ bậc?",
+      "en": "With the nominal color variable without order, what encoding creates the column that only informs each value without placing the rank?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ordinal Encoding",
+          "en": "Ordinal Encoding"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "One-Hot Encoding",
+          "en": "One-Hot Encoding"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Frequency Encoding",
+          "en": "Frequency Encoding"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Target Encoding",
+          "en": "Target Encoding"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "one-hot-encoding",
+      "categorical-data",
+      "nominal-features"
+    ],
+    "subcategory": "Categorical Encoding",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mỗi màu có một cột chỉ báo nên không bị áp đặt thứ tự.",
+      "en": "Each color has a column that only informs, so no order is imposed."
+    }
+  },
+  {
+    "id": "data_0021",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Biến education có thứ tự THPT < Đại học < Thạc sĩ < Tiến sĩ. Cách mã hóa nào biểu diễn trực tiếp thứ tự này bằng mã số tăng dần?",
+      "en": "Transformed education has the order of THPT < University/Doctor. How does this code perform this order directly in increasing numbers?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "One-Hot Encoding với mỗi mức một cột",
+          "en": "One-Hot Enjection with each column"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ordinal Encoding với thứ tự mức được khai báo",
+          "en": "Ordinal Enjection with the rank given"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Frequency Encoding theo số lần xuất hiện",
+          "en": "Frequency Enjection by the number of appearances"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hashing Encoding vào chỉ số bucket",
+          "en": "Hashing Enjewebs on keyet index"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "ordinal-encoding",
+      "categorical-data",
+      "ordinal-features"
+    ],
+    "subcategory": "Categorical Encoding",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mã số tăng theo bậc học giữ được quan hệ thứ tự.",
+      "en": "The code increases in step level maintains the relationship."
+    }
+  },
+  {
+    "id": "data_0022",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao cần dành riêng test set trước khi huấn luyện và chọn mô hình?",
+      "en": "Why is it necessary to test the set before training and select the model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng khả năng tổng quát hóa trên dữ liệu chưa tham gia huấn luyện hay chọn mô hình",
+          "en": "estimated generalization of data not engaged in training or model selection"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điều chỉnh hyperparameter trực tiếp trên test set để chọn cấu hình tốt nhất",
+          "en": "Edit the hyperparameter directly on set test to select best configuration"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng test set để tính tham số chuẩn hóa trước khi fit mô hình",
+          "en": "Use test set to calculate standardization parameters before fit modeling"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bảo đảm phân phối test luôn giống hệt phân phối train trong tương lai",
+          "en": "The test distribution is always identical to the future male distribution"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "train-test-split",
+      "generalization",
+      "evaluation"
+    ],
+    "subcategory": "Dataset Splitting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Dữ liệu kiểm tra cần độc lập với mọi quyết định chọn mô hình.",
+      "en": "The test data needs to be independent of all decision-making models."
+    }
+  },
+  {
+    "id": "data_0023",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi chia tập phân loại có tỷ lệ lớp 95:5, phương pháp nào chủ đích giữ tỷ lệ lớp gần tương đương ở train và test?",
+      "en": "When dividing the category with a 95th grade ratio:5, what methods purposely hold the next class ratio equal to the genus and test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Random split không xét nhãn lớp",
+          "en": "Stammerm split does not look at class labels"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Stratified split theo nhãn lớp",
+          "en": "Stratified split in class label"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Group split theo mã người dùng",
+          "en": "Group split by user code"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Time-based split theo thời điểm ghi nhận",
+          "en": "Time-based split at the time of record"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "stratified-split",
+      "class-imbalance",
+      "train-test-split"
+    ],
+    "subcategory": "Dataset Splitting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Phân tầng duy trì gần đúng tỷ lệ lớp ở mỗi phần.",
+      "en": "The hierarchy maintains nearly the right class ratio in each section."
+    }
+  },
+  {
+    "id": "data_0024",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mean và độ lệch chuẩn được tính trên cả train lẫn test trước khi chuẩn hóa. Đánh giá test bị ảnh hưởng chủ yếu vì điều gì?",
+      "en": "Mean and the standard deviation are counted on both the malen and the test before the standardization."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thống kê của test đã tác động đến bước tiền xử lý dùng khi huấn luyện",
+          "en": "The test's statistics have affected the preprocession step used during training"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các nhãn test đã được dùng trực tiếp để cập nhật trọng số mô hình",
+          "en": "The test labels have been used directly to update the model's number weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình không còn nhận được bất kỳ dữ liệu nào từ train",
+          "en": "Model no longer received any data from the mannan"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tỷ lệ lớp trong test được giữ cố định sau phép chuẩn hóa",
+          "en": "Class ratio in test held fixed after standardisation"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "data-leakage",
+      "standardization",
+      "train-test-split"
+    ],
+    "subcategory": "Data Leakage",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Dùng cả tập kiểm tra để ước lượng thống kê làm rò rỉ thông tin.",
+      "en": "Use whole test episodes to estimate the data leaks."
+    }
+  },
+  {
+    "id": "data_0025",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong đánh giá bằng train, validation và test, quy trình fit StandardScaler nào tránh rò rỉ thông tin?",
+      "en": "In the boyic rating, the valion and test, what fit StandardScarer procedure avoids leaks?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Fit riêng trên từng tập; dùng mỗi scaler cho tập tương ứng",
+          "en": "Fit separately on each episode; use each scaler for the corresponding episode"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Fit trên train và validation; transform test bằng scaler đó",
+          "en": "Fit on the satin and the vadidation; transform tests with that scaler"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Fit trên train; dùng scaler đó transform validation và test",
+          "en": "Fit on the mann; use that scaler that transform valition and test"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Fit trên toàn bộ ba tập; sau đó transform từng tập",
+          "en": "Fit on all three episodes; then transform each episode"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "standard-scaler",
+      "data-leakage",
+      "fit-transform",
+      "preprocessing"
+    ],
+    "subcategory": "Data Leakage",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Chỉ học tham số trên train rồi áp dụng cùng phép biến đổi cho các tập khác.",
+      "en": "Only learn the parameter on the voland and apply the same transformation to other episodes."
+    }
+  },
+  {
+    "id": "data_0026",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi điền giá trị thiếu bằng median trước đánh giá test, median dùng cho cả train và test phải được ước lượng từ đâu?",
+      "en": "When median's lack of value before the test rating, what is the median used for both male and test is to be estimated from?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các giá trị quan sát trong train",
+          "en": "The value of observation in the genus"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các giá trị quan sát trong test",
+          "en": "Observed Values in Test"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các giá trị quan sát trong train và test gộp lại",
+          "en": "Surveying Values in Nin and Tests Mixed"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Median tính riêng trên từng tập sau khi chia",
+          "en": "Median personality on each episode after a split"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "imputation",
+      "median",
+      "data-leakage",
+      "train-set"
+    ],
+    "subcategory": "Missing Data",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trung vị dùng để điền cũng là tham số học từ dữ liệu.",
+      "en": "The center used to fill in is also the parameter learning from data."
+    }
+  },
+  {
+    "id": "data_0027",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong scikit-learn, cần chuẩn hóa cột số và one-hot encode cột phân loại trong cùng một bước tiền xử lý. Thành phần nào ghép hai phép biến đổi theo nhóm cột?",
+      "en": "In scikit-learn, the standardization of the number column and one-hot encode column classification in the same preprocessive step. which component binds the two transformations by the column group?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Pipeline",
+          "en": "Pipeline"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "FeatureUnion",
+          "en": "FeatureUnion"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "ColumnTransformer",
+          "en": "ColumnTransformer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SimpleImputer",
+          "en": "SimpleImputer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "column-transformer",
+      "scikit-learn",
+      "preprocessing",
+      "categorical-data"
+    ],
+    "subcategory": "Scikit-learn Preprocessing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "ColumnTransformer gắn phép biến đổi khác nhau cho từng nhóm cột.",
+      "en": "ColumnTransformer attached different transformations to each column group."
+    }
+  },
+  {
+    "id": "data_0028",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi dùng cross-validation trong scikit-learn, đặt imputer và estimator trong Pipeline giúp điều gì?",
+      "en": "When using cross-validation in scikit-learn, putting imper and estimator in Pipeline for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Imputer được fit một lần trên toàn bộ dữ liệu trước mọi fold",
+          "en": "Imputer is fit once on the entire data ahead of every block"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Estimator được fit trên cả train và validation của mỗi fold",
+          "en": "Estimator is fit on both the mann and the valition of each block"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Pipeline tự chọn hyperparameter tốt nhất mà không cần cơ chế tìm kiếm",
+          "en": "Pipeline chose the best hyperparameter without a search engine"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Imputer được fit riêng trên phần train của mỗi fold trước khi đánh giá fold đó",
+          "en": "Imputer is separately fit on the nin part of each block before assessing thatfold"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pipeline",
+      "scikit-learn",
+      "data-leakage",
+      "preprocessing"
+    ],
+    "subcategory": "Scikit-learn Preprocessing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Pipeline được fit lại trong từng fold để tách biệt phần xác thực.",
+      "en": "Pipeline is re-scheduled in each block to separate the authentic part."
+    }
+  },
+  {
+    "id": "data_0029",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo quy tắc Tukey 1.5×IQR với IQR = Q3 - Q1, khoảng hàng rào để gắn cờ ngoại lệ là gì?",
+      "en": "According to the Rule of Tukey 1.5xIQR with IQR = Q3 - Q1, what is the distance to attach the exception flag?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[Q1 - 1.5×IQR, Q3 + 1.5×IQR]",
+          "en": "[Q1 - 1.5×IQR, Q3 + 1.5×IQR]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[Q1 - 1.5×IQR, Q3 - 1.5×IQR]",
+          "en": "[Q1 - 1.5×IQR, Q3 - 1.5×IQR]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[Q1 + 1.5×IQR, Q3 + 1.5×IQR]",
+          "en": "[Q1 + 1.5×IQR, Q3 + 1.5×IQR]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[Q1 - 0.5×IQR, Q3 + 0.5×IQR]",
+          "en": "[Q1 - 0.5×IQR, Q3 + 0.5×IQR]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "iqr",
+      "outlier",
+      "quartile",
+      "data-cleaning"
+    ],
+    "subcategory": "Outlier Handling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai hàng rào Tukey mở rộng từ Q1 và Q3 ra mỗi phía 1.5 IQR.",
+      "en": "Two Tukey fences extended from Q1 and Q3 to each side 1.5 IQR."
+    }
+  },
+  {
+    "id": "data_0030",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Winsorization thường làm gì với giá trị nằm ngoài các percentile ngưỡng đã chọn?",
+      "en": "Winsorization often does what with values outside the selected percentile threshold?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa hẳn các dòng có giá trị vượt ngưỡng",
+          "en": "Clear lines with over-expression values"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay mọi giá trị vượt ngưỡng bằng median toàn cột",
+          "en": "Change all threshold values with full column"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa toàn cột bằng mean và độ lệch chuẩn",
+          "en": "Normalise whole columns in meaning and standard deflection"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay giá trị vượt ngưỡng bằng giá trị tại ngưỡng tương ứng",
+          "en": "Replace threshold value with values at the corresponding threshold"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "winsorization",
+      "outliers",
+      "percentile",
+      "data-cleaning"
+    ],
+    "subcategory": "Outlier Handling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Winsorization chặn giá trị cực đoan tại ngưỡng và giữ số hàng.",
+      "en": "Winsorization intercepts extreme value at the threshold and holds the number."
+    }
+  },
+  {
+    "id": "data_0031",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với đặc trưng x > 0 lệch phải mạnh, phép biến đổi nào biến tỷ số giữa hai giá trị thành chênh lệch cộng và thường nén đuôi phải?",
+      "en": "With the x- > 0 specifications strong right, what transformation converts the ratio between two values into the plus difference and typically compresses the right tail?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Z-score standardization",
+          "en": "Z-score standardization"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Min-Max Scaling",
+          "en": "Min-Max Scaling"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Log transformation",
+          "en": "Log transformation"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Linear rescaling bằng một hằng số",
+          "en": "Linear rescasting by a constant"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "log-transform",
+      "skewness",
+      "feature-transformation"
+    ],
+    "subcategory": "Feature Transformation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Log nén các giá trị lớn mạnh hơn các giá trị nhỏ.",
+      "en": "Log compression of large values stronger than small values."
+    }
+  },
+  {
+    "id": "data_0032",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nhân bản ngẫu nhiên mẫu lớp hiếm để cân bằng train set, rủi ro nào tăng vì mô hình gặp lặp lại cùng quan sát?",
+      "en": "When random clones rare layers for balance sn set, what risks increase due to the pattern of meeting again and again observing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm phương sai như khi có thêm nhiều mẫu lớp hiếm độc lập",
+          "en": "Reduce the variation as when there are more rare layers of independence"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Loại bỏ tự động nhiễu nhãn trong các mẫu lớp hiếm",
+          "en": "Remove automatic eye noise in rare layers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học quá sát các mẫu lớp hiếm được lặp",
+          "en": "Learning too closely the rare samples are repeated"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm mức tương quan giữa các bản sao của cùng một mẫu",
+          "en": "Reduce the correlation between copies of the same template"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "oversampling",
+      "class-imbalance",
+      "overfitting"
+    ],
+    "subcategory": "Imbalanced Data",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Sao chép hàng làm tăng tần suất nhưng không thêm thông tin độc lập.",
+      "en": "Replications increase frequency but do not add independent information."
+    }
+  },
+  {
+    "id": "data_0033",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với đánh giá bằng một holdout test set, nên áp dụng SMOTE theo thứ tự nào để tránh leakage?",
+      "en": "With an evaluation by a holdout test set, in what order should the SETE be applied to avoid leakage?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia train/test, rồi chỉ fit và resample trên train",
+          "en": "Splitt/test, then just fit and refple on the mann"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "SMOTE toàn bộ dữ liệu, rồi mới chia train/test",
+          "en": "TERTE Full data, then splits the gin/test"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chia train/test, rồi SMOTE riêng từng tập",
+          "en": "Splitter/test, then iTuneTE individually episodes"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chia train/test, rồi fit SMOTE trên test và áp dụng cho train",
+          "en": "Divided hun/test, then fitTE on test and applied to male"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "smote",
+      "class-imbalance",
+      "data-leakage",
+      "oversampling"
+    ],
+    "subcategory": "Imbalanced Data",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lấy mẫu lại trước khi chia có thể để bản sao lọt sang tập kiểm tra.",
+      "en": "Retrieve the sample before citing possible copies to the test episode."
+    }
+  },
+  {
+    "id": "data_0034",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Các chuỗi '  Alice ', 'alice', 'ALICE' cần được quy về cùng dạng để so khớp tên. Tổ hợp thao tác nào trực tiếp xử lý cả hai khác biệt?",
+      "en": "The sequence's Alice', 'alice', 'ALICE' needs to be attributed to the same form to match the name. What operation combination directly deals with both differences?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "strip khoảng trắng ngoài rồi giữ nguyên kiểu chữ",
+          "en": "Strip the white space and keep the word type"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "casefold chữ rồi giữ nguyên khoảng trắng ngoài",
+          "en": "\"Casefold and Keep White Out\"."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "chuẩn hóa Unicode NFC rồi giữ nguyên khoảng trắng và kiểu chữ",
+          "en": "standardization of the NEFC and then retaining white space and text type"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "strip khoảng trắng ngoài và casefold chữ",
+          "en": "strip around white and catefold word"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "string-cleaning",
+      "normalization",
+      "whitespace",
+      "case-folding"
+    ],
+    "subcategory": "Data Cleaning",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "strip bỏ khoảng trắng biên và casefold thống nhất cách viết hoa.",
+      "en": "strip removes border white and catefold unanimously writing capital."
+    }
+  },
+  {
+    "id": "data_0035",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với categorical feature có rất nhiều giá trị mới liên tục, feature hashing có lợi thế nào so với lập vocabulary tường minh?",
+      "en": "With Lucian feature having a lot of new values constantly, what advantage does feature hashing have over the construction of vocabulary walls?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tạo một chiều riêng bảo đảm không collision cho mỗi giá trị mới",
+          "en": "Create a separate dimension that guarantees no clision for each new value"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học embedding dày đặc bằng gradient cho từng giá trị",
+          "en": "Learn the thick embedding for each value"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ánh xạ vào số chiều cố định mà không phải lưu toàn bộ vocabulary",
+          "en": "Map on fixed dimensions without having to save the entire vocabulary"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gán mã theo tần suất quan sát mà vẫn giữ số chiều cố định",
+          "en": "Assigned at the rate of observation and still retain fixed dimensions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "feature-hashing",
+      "high-cardinality",
+      "categorical-data",
+      "sparse-features"
+    ],
+    "subcategory": "Feature Engineering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hàm băm đưa mọi hạng mục vào một số hữu hạn cột, có thể có va chạm.",
+      "en": "The slice function puts all categories into a limited number of columns, possibly collisions."
+    }
+  },
+  {
+    "id": "data_0036",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "One-hot encode một cột có hàng chục nghìn category tạo ma trận đặc trưng ra sao và nên lưu thế nào để tiết kiệm bộ nhớ?",
+      "en": "One-hot encode a column that has tens of thousands of different categories of how to make a specific matrix and how should it be saved to save memory?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chủ yếu là số 0; dùng dense representation",
+          "en": "It's mostly zero; it uses dense refitation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chủ yếu là số 1; dùng sparse representation",
+          "en": "It's mostly No. 1; it uses the DSVE refitation."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chủ yếu là số 1; dùng dense representation",
+          "en": "It's mostly number one; it uses dense refection."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chủ yếu là số 0; dùng sparse representation",
+          "en": "It's mostly zero; it's using the DSVE refit."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "sparse-matrix",
+      "one-hot-encoding",
+      "high-cardinality",
+      "memory"
+    ],
+    "subcategory": "Sparse Data",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi hàng chỉ kích hoạt một cột nên lưu các phần tử khác 0 tiết kiệm bộ nhớ.",
+      "en": "Each row activates only one column and keeps other elements 0 save memory."
+    }
+  },
+  {
+    "id": "data_0037",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So với CSV, đặc điểm nào của Parquet thường giúp truy vấn phân tích chỉ đọc vài cột hiệu quả hơn?",
+      "en": "Which of Parquet's features in comparison with the Herzog often helps quest of analysis read only a few more effective columns?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lưu theo hàng nên mỗi bản ghi được đọc nguyên khối",
+          "en": "Stored in rows, each log is read in whole block"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lưu theo cột nên có thể tránh đọc các cột không cần",
+          "en": "Save by column, and can avoid reading no columns"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lưu dưới dạng văn bản phân tách nên parse nhanh hơn",
+          "en": "Save as parse text, faster"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu mỗi dòng thành một tài liệu độc lập có chỉ mục",
+          "en": "Save each line as an indexed independent document"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "parquet",
+      "csv",
+      "columnar-storage",
+      "compression"
+    ],
+    "subcategory": "Data Formats",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Parquet lưu riêng từng cột nên truy vấn có thể đọc chọn lọc.",
+      "en": "Parquet saves each column separately so the quer can be read selection."
+    }
+  },
+  {
+    "id": "data_0038",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Truy vấn chỉ chọn 3 trong 100 cột của bảng Parquet. Tối ưu nào trực tiếp giảm lượng dữ liệu cột phải đọc?",
+      "en": "Query only selects 3 out of 100 columns of Parquet Table. What optimum directly reduces column data to read?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Predicate pushdown bỏ qua các hàng không thỏa điều kiện lọc",
+          "en": "Predicate pushdown ignores the filter conditioned airline"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Row-group pruning bỏ qua nhóm hàng theo thống kê min/max",
+          "en": "Row-group pruning skipping row group according to min/max statistics"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Projection pushdown bỏ qua 97 cột không được chọn",
+          "en": "Projection pushdown ignores 97 unselected columns"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dictionary encoding thay chuỗi lặp bằng mã ngắn",
+          "en": "Dictionary enjection replaces the loop with shortcode"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "parquet",
+      "column-pruning",
+      "columnar-storage",
+      "analytics"
+    ],
+    "subcategory": "Data Formats",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Đưa phép chọn cột xuống bước đọc tránh nạp các cột không cần.",
+      "en": "Allow column selection to read-downs avoid loading no columns."
+    }
+  },
+  {
+    "id": "data_0039",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Apache Arrow nổi bật nhờ định dạng nào phục vụ trao đổi dữ liệu hiệu quả giữa các hệ thống phân tích?",
+      "en": "The Apache Arrow is distinguished by what format serves to exchange effective data between analysis systems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Định dạng cột trong bộ nhớ với layout chung",
+          "en": "Column Formats in Memory with General layout"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Định dạng cột trên đĩa tối ưu cho lưu trữ lâu dài",
+          "en": "The column format on the optimum disk for long-term storage"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Định dạng văn bản phân tách cho trao đổi bảng",
+          "en": "The split text format for the table exchange"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Định dạng hàng trong bộ nhớ tối ưu cho cập nhật bản ghi",
+          "en": "Row format in optimum memory for log update"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "apache-arrow",
+      "columnar-memory",
+      "interoperability",
+      "zero-copy"
+    ],
+    "subcategory": "Modern Data Systems",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Arrow định nghĩa cách bố trí bộ nhớ theo cột để chia sẻ dữ liệu giữa công cụ.",
+      "en": "The Arrow defines the way memory layouts are by column to share data between tools."
+    }
+  },
+  {
+    "id": "data_0040",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Polars Lazy API, vì sao chuỗi thao tác thường được tối ưu trước khi chạy collect()?",
+      "en": "In Polars Lazy API, why is the operation sequence usually optimized before running collect()?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các bước tạo logical plan để optimizer đẩy lọc và chọn cột xuống sớm",
+          "en": "The steps make logical plan to optimizer push filter and select columns down early"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mỗi bước được thực thi ngay rồi optimizer viết lại kết quả đã có",
+          "en": "Each step was taken immediately and optinizer rewritten the results that were there"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ phép toán cuối được giữ lại còn các bước trước bị bỏ",
+          "en": "The last math only is retained and the previous steps are abandoned"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu được tự động sao chép thành nhiều bản để tránh lập plan",
+          "en": "Data is automatically copied into multiple copies to avoid planning"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "polars",
+      "lazy-execution",
+      "query-optimization",
+      "dataframe"
+    ],
+    "subcategory": "Modern DataFrames",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trì hoãn thực thi cho phép tối ưu cả chuỗi phép toán.",
+      "en": "Procrastination allows for optimization of the whole math chain."
+    }
+  },
+  {
+    "id": "data_0041",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong phân tích cục bộ, ưu điểm nào của DuckDB phù hợp khi cần SQL trên nhiều file Parquet?",
+      "en": "In local analysis, what advantage of DuckDB is appropriate when it comes to SQL on multiple Parquet files?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bắt buộc import toàn bộ file vào bảng thường trú trước khi truy vấn",
+          "en": "Forces the whole file to the normal table before queries"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ hỗ trợ SQL sau khi chuyển Parquet thành DataFrame Pandas",
+          "en": "SQL support only after switching Parquet to DataFrame Pandas"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Truy vấn trực tiếp file và chỉ đọc các phần cần thiết cho truy vấn",
+          "en": "Query the file directly and read only the required sections for queries"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Luôn đọc đủ mọi cột vào RAM trước khi thực hiện phép lọc",
+          "en": "Always read enough columns to RAM before performing the filter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "duckdb",
+      "sql",
+      "parquet",
+      "analytics"
+    ],
+    "subcategory": "Analytical Databases",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "DuckDB có thể quét tệp trực tiếp và đẩy bộ lọc xuống bước đọc.",
+      "en": "DuckDB can sweep the file directly and push the filter down the reading steps."
+    }
+  },
+  {
+    "id": "data_0042",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "CSV 80 GB lớn hơn RAM 16 GB. Với Pandas, cách nào cho phép tính tổng một cột mà không giữ toàn bộ bảng trong RAM?",
+      "en": "GRI 80 GB is larger than RAM 16 GB. With Pandas, how do you allow a column total to be calculated without keeping the entire table in RAM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng read_csv mặc định rồi mới gọi sum trên DataFrame",
+          "en": "Use the default_csv read and then call sum on DataFrame"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng memory_map=True và giữ toàn bộ DataFrame sau parse",
+          "en": "Use memory_map=Treue and retain the entire DataFrame after parse"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đọc theo chunksize và cộng tổng từng chunk",
+          "en": "Read it in chuksize and add up to chunk."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đọc head(1000), lấy tổng rồi nhân theo tỷ lệ số dòng",
+          "en": "Read Head(1000), take the total and multiply by number line ratio"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "chunking",
+      "pandas",
+      "large-dataset",
+      "memory"
+    ],
+    "subcategory": "Large-scale Processing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tổng toàn bộ bằng tổng các kết quả từng khối, không cần giữ mọi hàng trong RAM.",
+      "en": "The total is equal to the sum of the output by block, without having to keep all the rows in RAM."
+    }
+  },
+  {
+    "id": "data_0043",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cột country có 10 triệu dòng nhưng chỉ 20 giá trị khác nhau. Vì sao đổi từ object sang category thường tiết kiệm bộ nhớ?",
+      "en": "The country column has 10 million lines but only 20 different values."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nén từng chuỗi riêng trong mỗi ô mà không dùng bảng mã",
+          "en": "Pack individual sequences in each box without the encoding"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ lưu 20 chuỗi duy nhất mà không cần mã cho từng dòng",
+          "en": "Save only 20 strings without the code for each line"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ dài mã hóa của từng chuỗi để tránh trùng lặp",
+          "en": "Increase the length of the sequence to avoid a repeat"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu mã số cho từng dòng và bảng giá trị category dùng chung",
+          "en": "Save numeric codes for each line and common  Category Table"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pandas",
+      "categorical-dtype",
+      "memory-optimization",
+      "high-volume-data"
+    ],
+    "subcategory": "Memory Optimization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Kiểu category lưu bảng giá trị duy nhất và mã ngắn cho từng dòng.",
+      "en": "Category-type saves the only value sheet and shortcodes for each line."
+    }
+  },
+  {
+    "id": "data_0044",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong data pipeline, schema validation chủ yếu kiểm tra loại điều kiện nào trước khi dữ liệu đi tiếp?",
+      "en": "In data pipeline, what type of condition does a glagiation primarily test before data continues?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Độ chính xác dự đoán của mô hình trên mọi batch dữ liệu",
+          "en": "The predictive accuracy of the model on all three match data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kiểu cột, cột bắt buộc và các ràng buộc giá trị đã khai báo",
+          "en": "Column type, mandatory column and given value bindings"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mức thay đổi phân phối feature so với tập huấn luyện",
+          "en": "Feature distribution level compared to training."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quan hệ nhân quả giữa mọi cột đầu vào và nhãn",
+          "en": "Humanitarian relations between all input columns and labels"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "schema-validation",
+      "data-quality",
+      "validation",
+      "pipeline"
+    ],
+    "subcategory": "Data Quality",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Schema mô tả cấu trúc và điều kiện mà dữ liệu phải thỏa mãn.",
+      "en": "Schema describes the structure and conditions where data must be satisfied."
+    }
+  },
+  {
+    "id": "data_0045",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Data lineage trong hệ thống dữ liệu trả lời câu hỏi nào tốt nhất?",
+      "en": "Data lineage in the data system answers which of the best questions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một trường dữ liệu có bao nhiêu giá trị null ở batch hiện tại",
+          "en": "A data field has how much null value in current ball"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một trường dữ liệu có cùng phân phối với batch trước hay không",
+          "en": "Whether a data field is co-solved with the ballet first"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một trường dữ liệu có khớp kiểu khai báo trong schema hay không",
+          "en": "Does a data field match the type of declaration in schema"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một trường dữ liệu đến từ nguồn nào và qua các biến đổi nào",
+          "en": "What Sources and What Transformations a Data Field Comes From"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "data-lineage",
+      "data-governance",
+      "provenance",
+      "pipeline"
+    ],
+    "subcategory": "Data Governance",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lineage ghi nguồn và chuỗi biến đổi để truy vết dữ liệu.",
+      "en": "Lineage records source and variable sequences for data trace."
+    }
+  },
+  {
+    "id": "data_0046",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sau triển khai, phân phối feature age thay đổi so với lúc train; quan hệ giữa feature và nhãn chưa được xác định là đổi. Tên hiện tượng quan sát được là gì?",
+      "en": "After deployment, feature age distribution changes compared to the time of the neon; the relationship between feature and the undefined label is changed. What is the name of the observed phenomenon?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Concept drift của quan hệ age với nhãn",
+          "en": "Concept drift of age relationship with label"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Covariate drift của age",
+          "en": "Covarente drift of age"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Label shift của tỷ lệ các lớp mục tiêu",
+          "en": "Label shift of target class ratio"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Data leakage từ test sang quá trình train",
+          "en": "Data Iakage from test to process"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "data-drift",
+      "distribution-shift",
+      "monitoring",
+      "production"
+    ],
+    "subcategory": "Data Monitoring",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Sự thay đổi phân phối của biến đầu vào là thay đổi P(X).",
+      "en": "The distribution change of input variable is the P(X) change."
+    }
+  },
+  {
+    "id": "data_0047",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong stream processing, event time và processing time khác nhau ở điểm nào?",
+      "en": "In thestream Processing, event time and processing time in what different place?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Event time ghi lúc hệ thống xử lý; processing time ghi lúc sự kiện xảy ra",
+          "en": "Eventtime notes at the processing system; processing time notes when events occur"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cả hai đều là lúc sự kiện được ghi vào kho lưu trữ cuối",
+          "en": "Both were when the event was recorded to the last archive"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai đều được tính bằng thời gian chạy của toán tử xử lý",
+          "en": "Both were calculated by the running time of the processing of the math"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Event time ghi lúc sự kiện xảy ra; processing time ghi lúc hệ thống xử lý",
+          "en": "Eventtime notes when events occur; processing time saves at the processing system"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "streaming",
+      "event-time",
+      "processing-time",
+      "real-time-data"
+    ],
+    "subcategory": "Stream Processing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Sự kiện có thể đến muộn nên lúc xử lý khác lúc phát sinh.",
+      "en": "The event may be late, so the time of processing is different at birth."
+    }
+  },
+  {
+    "id": "data_0048",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Feature Store giúp giảm training-serving skew chủ yếu bằng cách nào?",
+      "en": "Feature Store helps to reduce the mening-serving ostensibly how mainly?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lưu version của model để train và inference dùng cùng trọng số",
+          "en": "Saves the model's version to genon and inference use the same weight"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính feature độc lập ở train và serving rồi lưu vào hai bảng riêng",
+          "en": "Counting feature independent in the Tan and the serving then saves on two separate tables"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ cùng tên cột ở train và serving dù logic tính feature khác nhau",
+          "en": "Keep the same column name in the genre and serving though logic different feature"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quản lý định nghĩa và phục vụ feature nhất quán cho train và inference",
+          "en": "Manage definitions and services of consistent feature for male and inference"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "feature-store",
+      "mlops",
+      "training-serving-skew",
+      "features"
+    ],
+    "subcategory": "Machine Learning Data Systems",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Dùng chung định nghĩa đặc trưng giúp hai giai đoạn tính nhất quán.",
+      "en": "Use of the general definition helps to make two consistent periods."
+    }
+  },
+  {
+    "id": "data_0049",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với hai embedding khác vector 0, tiền xử lý nào khiến dot product của chúng bằng cosine similarity ban đầu?",
+      "en": "With two other embeddings vector 0, what is the cost of their treatment using the original similarity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trừ mean từng chiều rồi giữ nguyên độ dài vector",
+          "en": "The minus is going to be in each direction, and then it's going to be the vector length."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuẩn hóa từng vector theo chuẩn L2 về độ dài 1",
+          "en": "Normalise each vector according to L2 standards of length 1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chia mỗi chiều cho độ lệch chuẩn của chiều đó",
+          "en": "Divide each dimension for the standard deflection of that dimension"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa từng vector theo chuẩn L1 về tổng trị tuyệt đối 1",
+          "en": "Normalise each vector according to L1 standard of absolute executive 1"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "embedding",
+      "l2-normalization",
+      "cosine-similarity",
+      "vector-search"
+    ],
+    "subcategory": "Vector Data Processing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Chia từng vector cho độ dài của nó để chuẩn bằng 1.",
+      "en": "Split each vector for its length to level 1."
+    }
+  },
+  {
+    "id": "data_0050",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Muốn tái tạo chính xác train/validation split trong lần chạy sau kể cả khi thứ tự file nguồn đổi, cách nào đáng tin cậy nhất?",
+      "en": "Want to accurately remake the hain/valilition splitt in the following run even when the source file order changes, which is most reliable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ lưu random seed nhưng không cố định thứ tự dữ liệu đầu vào",
+          "en": "Only saves the outputom seed but does not fixed the input data order"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ lưu tỷ lệ train/validation và chia ngẫu nhiên lần nữa",
+          "en": "Only saves male/validition and random splits again"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lưu danh sách ID của các mẫu thuộc từng split",
+          "en": "Save ID list of templates belonging to split"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ lưu số mẫu của từng split nhưng không lưu ID mẫu",
+          "en": "Only saves the template number of each split but does not save template ID"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "reproducibility",
+      "random-seed",
+      "dataset-split",
+      "experiment"
+    ],
+    "subcategory": "Reproducibility",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lưu ID từng tập giữ nguyên phép chia ngay cả khi thứ tự nguồn thay đổi.",
+      "en": "Saves the ID from each episode holding the integer split even when the source order changes."
+    }
+  }
+]

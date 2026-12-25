@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "NLP (Natural Language Processing) là lĩnh vực nghiên cứu gì?",
+      "en": "What field of research is NLP (Natural Language Processing)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý và phân tích hình ảnh và video.",
+          "en": "Processing and analyzing photos and videos."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xử lý và hiểu ngôn ngữ của con người.",
+          "en": "Treat and understand human language."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán chuỗi thời gian.",
+          "en": "The time series predicts."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NLP là một lĩnh vực của AI tập trung vào việc giúp máy tính hiểu, xử lý và tạo ra ngôn ngữ của con người.",
+      "en": "The NLP is an AI field that focuses on helping computers understand, process and create human language."
+    }
+  },
+  {
+    "id": "2",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tokenization là quá trình nào?",
+      "en": "What is Tokenization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích ngữ pháp của câu.",
+          "en": "The grammar analysis of the sentence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chia văn bản thành các đơn vị nhỏ (từ, cụm từ, ký tự).",
+          "en": "Split the text into small units (from, phrases, characters)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gán nhãn cho các từ.",
+          "en": "Label the words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tokenization là quá trình chia một văn bản thành các đơn vị nhỏ hơn, được gọi là token, có thể là từ, cụm từ hoặc ký tự.",
+      "en": "Tokenization is the process of dividing a text into smaller units, known as token, which may be words, phrases or characters."
+    }
+  },
+  {
+    "id": "3",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Stemming và Lemmatization đều có mục đích gì?",
+      "en": "What is the purpose of Stemming and Lemmatization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Loại bỏ các từ dừng (stop words).",
+          "en": "Loại bỏ các từ dừng (stop words)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đưa các từ về dạng gốc của chúng.",
+          "en": "Take the words back to their original form."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cú pháp câu.",
+          "en": "The grammar analysis."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biến đổi văn bản thành vector.",
+          "en": "Convert the text to vector."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Stemming và Lemmatization đều có mục đích đưa các từ về dạng gốc của chúng, giúp giảm kích thước từ vựng.",
+      "en": "Stemming and Lemmatization are both intended to bring the words back to their original form, which reduces vocabulary size."
+    }
+  },
+  {
+    "id": "4",
+    "page": 60,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Stop words là gì?",
+      "en": "What's a stop-up?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các từ quan trọng nhất trong văn bản.",
+          "en": "The most important words in the text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các từ có tần suất xuất hiện cao nhưng thường không mang nhiều ý nghĩa.",
+          "en": "Words with high frequency appear but often do not carry much meaning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các từ được viết hoa.",
+          "en": "The words are capitalized."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các từ hiếm gặp.",
+          "en": "The words are rare."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Stop words là các từ xuất hiện rất phổ biến nhưng thường không mang nhiều ý nghĩa ngữ pháp hay ngữ nghĩa, và thường được loại bỏ trong quá trình tiền xử lý.",
+      "en": "Stop words là các từ xuất hiện rất phổ biến nhưng thường không mang nhiều ý nghĩa ngữ pháp hay ngữ nghĩa, và thường được loại bỏ trong quá trình tiền xử lý."
+    }
+  },
+  {
+    "id": "5",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tf-Idf (Term Frequency-Inverse Document Frequency) được sử dụng để làm gì?",
+      "en": "Tf-Idf (Term Frequency-Inverse Frequency) is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đo lường tần suất xuất hiện của một từ trong văn bản.",
+          "en": "The measurement of the frequency appears of a word in the text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa từ thành vector số dựa trên tầm quan trọng của nó.",
+          "en": "Coded from to Digital vector based on its importance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Loại bỏ các từ dừng.",
+          "en": "Remove the pause words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân tích ngữ pháp.",
+          "en": "Parsing grammar."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tf-Idf là một kỹ thuật mã hóa từ thành vector số, đo lường mức độ quan trọng của một từ trong một văn bản so với toàn bộ ngữ liệu.",
+      "en": "Tf-Idf is a technique of encoded from to digital vector, measuring the importance of a word in one text compared to the whole material."
+    }
+  },
+  {
+    "id": "6",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Word Embeddings là gì?",
+      "en": "What's Word Embeddings?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một bảng tra cứu các từ.",
+          "en": "A panel of words."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biểu diễn các từ dưới dạng vector số trong một không gian đa chiều.",
+          "en": "Perform words in the number vector form in a multi-dimensional space."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một tập hợp các từ dừng.",
+          "en": "A set of pause words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một kỹ thuật phân tích ngữ pháp.",
+          "en": "A grammar analysis technique."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Word Embeddings là một kỹ thuật biểu diễn các từ dưới dạng vector số thực trong một không gian đa chiều, giúp máy tính có thể xử lý được.",
+      "en": "Word Embeddings is a technique that performs words in the form of real vectors in a multi-dimensional space, enabling computers to process them."
+    }
+  },
+  {
+    "id": "7",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lợi ích chính của Word Embeddings là gì?",
+      "en": "What is the main benefit of Word Embeddings?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước văn bản.",
+          "en": "Reduce text size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nắm bắt được ngữ nghĩa và mối quan hệ giữa các từ.",
+          "en": "Catching the term and the relationship between words."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ tokenization.",
+          "en": "Increase speed tokenization."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ các lỗi chính tả.",
+          "en": "Remove Spellings."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lợi ích chính của Word Embeddings là nắm bắt được mối quan hệ ngữ nghĩa giữa các từ: các từ có ngữ nghĩa tương đồng sẽ có vector gần nhau trong không gian vector.",
+      "en": "The main benefit of Word Embeddings is to capture the linguistic relationship between words: words that have similar meaning will have vectors close together in vector space."
+    }
+  },
+  {
+    "id": "8",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây là một mô hình Word Embedding nổi tiếng?",
+      "en": "What is the following model of a famous Word Embedding model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Word2Vec.",
+          "en": "Word2Vec."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Support Vector Machines.",
+          "en": "Support Vector Machines."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Word2Vec là một trong những mô hình Word Embedding nổi tiếng nhất, bao gồm hai kiến trúc chính là CBOW và Skip-gram.",
+      "en": "Word2Vec is one of the most famous Word Embedding models, including two major structures are CBW and Skip-gram."
+    }
+  },
+  {
+    "id": "9",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Word2Vec sử dụng kiến trúc nào?",
+      "en": "What architecture does Word2Vec use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cây quyết định.",
+          "en": "The decision tree."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng nơ-ron có hai lớp đơn giản.",
+          "en": "The neurons network has two simple layers."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mạng nơ-ron tích chập.",
+          "en": "The neurons network is short-lived."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mạng nơ-ron hồi quy.",
+          "en": "Recursive neurons network."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Word2Vec sử dụng một mạng nơ-ron hai lớp đơn giản để học các vector từ.",
+      "en": "Word2Vec uses a simple two-class neural network to learn vectors from."
+    }
+  },
+  {
+    "id": "10",
+    "page": 61,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GloVe (Global Vectors for Word Representation) khác gì so với Word2Vec?",
+      "en": "GloVe (Global Griffiths for Word Representation) How is it different from Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "GloVe sử dụng thông tin thống kê toàn cục của ngữ liệu.",
+          "en": "GloVe uses the global statistical information of the language."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GloVe chỉ dựa trên thông tin cục bộ.",
+          "en": "GloVe is based only on local information."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GloVe chỉ dùng cho tiếng Anh.",
+          "en": "GloVe is only used for English."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GloVe là một mô hình phân loại.",
+          "en": "GloVe is a classification model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GloVe khác Word2Vec ở chỗ nó sử dụng thông tin thống kê toàn cục của ngữ liệu (ma trận đồng xuất hiện) để học các vector từ, trong khi Word2Vec chỉ dựa trên thông tin cục bộ.",
+      "en": "GloVe Other Word2Vec is where it uses the global statistics of the material (the same matrix appearance) to learn vectors from, while Word2Vec is based solely on local information."
+    }
+  },
+  {
+    "id": "11",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Mạng nơ-ron hồi quy (RNN) lại phù hợp cho các bài toán NLP?",
+      "en": "Why is the RNNA recursive web suitable for NLP problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó có thể xử lý dữ liệu không có thứ tự.",
+          "en": "It can process unordered data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó có khả năng xử lý chuỗi dữ liệu và lưu trữ thông tin về ngữ cảnh.",
+          "en": "It has the ability to process data sequences and store context information."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó được thiết kế cho dữ liệu ảnh.",
+          "en": "It's designed for photo data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó luôn nhanh hơn các mô hình khác.",
+          "en": "It's always faster than other models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "RNN phù hợp với NLP vì cấu trúc lặp lại của nó cho phép xử lý dữ liệu chuỗi và lưu giữ thông tin về ngữ cảnh.",
+      "en": "RNN matches NLP as its repetitive structure allows for sequence data processing and storage of contextual information."
+    }
+  },
+  {
+    "id": "12",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng LSTM giải quyết vấn đề nào của RNN truyền thống?",
+      "en": "The LSTM Network solves what traditional RNN issue?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vanishing Gradient.",
+          "en": "Vanishing Gradient."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Underfitting.",
+          "en": "Underfitting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Exploding Gradient.",
+          "en": "Exploding Gradient."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LSTM là một biến thể của RNN, được thiết kế với các cổng đặc biệt để giải quyết vấn đề Vanishing Gradient, giúp nó học được các phụ thuộc dài hạn.",
+      "en": "LSTM is a variant of RNN, designed with special ports to solve the Vanishing Waters problem, helping it learn long-term dependencies."
+    }
+  },
+  {
+    "id": "13",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mạng GRU (Gated Recurrent Unit) khác gì so với LSTM?",
+      "en": "What's the difference between GRU (Gated Revision Unit) and LSTM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "GRU phức tạp hơn LSTM.",
+          "en": "GRU is more complicated than LSTM."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GRU sử dụng ít cổng hơn LSTM và thường nhanh hơn.",
+          "en": "GRU uses fewer gates than LSTM and is usually faster."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GRU chỉ dùng cho văn bản tiếng Anh.",
+          "en": "GRU is used only for English text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "GRU không có khả năng lưu trữ bộ nhớ.",
+          "en": "GRU is unable to store memory."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GRU đơn giản hơn LSTM, chỉ sử dụng hai cổng (cổng cập nhật và cổng thiết lập lại), thường nhanh hơn và cần ít tham số hơn.",
+      "en": "GRU is simpler than LSTM, using only two ports (reported and re-established port), often faster and requires less parameters."
+    }
+  },
+  {
+    "id": "14",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân loại văn bản (Text Classification) là một bài toán gì?",
+      "en": "What is the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích ngữ pháp.",
+          "en": "Parsing grammar."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gán một hoặc nhiều nhãn cho một văn bản.",
+          "en": "Assign one or more labels to one text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo ra văn bản mới.",
+          "en": "Create new text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân loại văn bản là bài toán gán một hoặc nhiều nhãn cho một đoạn văn bản.",
+      "en": "Text classification is an article assigned one or more labels for a text."
+    }
+  },
+  {
+    "id": "15",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đối với bài toán dịch máy, kiến trúc nào sau đây được sử dụng phổ biến nhất trước khi có sự xuất hiện của Transformer?",
+      "en": "For machine translation problems, which of the following structures was most widely used before Transformer's appearance?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Encoder-Decoder với RNN.",
+          "en": "Brewer-Decoder with RNN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "CNN.",
+          "en": "CNN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cây quyết định.",
+          "en": "The decision tree."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trước khi có Transformer, kiến trúc Encoder-Decoder dựa trên RNN là tiêu chuẩn cho bài toán dịch máy.",
+      "en": "Prior to Transformer, the Mehr-Decoder architecture based on RNN is standard for machine translation problem."
+    }
+  },
+  {
+    "id": "16",
+    "page": 62,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc Transformer được giới thiệu trong bài báo nổi tiếng nào?",
+      "en": "In what well-known article was the Transformer Architecture introduced?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "AlexNet.",
+          "en": "AlexNet."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Attention Is All You Need.",
+          "en": "Attention Is All You Need."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "The Unreasonable Effectiveness of Recurrent Neural Networks.",
+          "en": "The Unreasonable Effectiveness of Recurrent Neural Networks."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Word2Vec.",
+          "en": "Word2Vec."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kiến trúc Transformer được giới thiệu trong bài báo mang tính cách mạng \"Attention Is All You Need\" vào năm 2017.",
+      "en": "The Transformer Architecture was introduced in the revolutionary article \"Atition Is All You Need\" in 2017."
+    }
+  },
+  {
+    "id": "17",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thành phần cốt lõi của Transformer là gì?",
+      "en": "What is Transformer's core ingredient?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tích chập.",
+          "en": "Shut up."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cơ chế tự chú ý (Self-Attention).",
+          "en": "Self-interest (Self-Attition)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vòng lặp hồi quy.",
+          "en": "Recursive loop."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cổng bộ nhớ.",
+          "en": "Memory portal."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Thành phần cốt lõi của Transformer là cơ chế tự chú ý (Self- Attention), cho phép mô hình tính toán mối quan hệ giữa các từ trong cùng một câu.",
+      "en": "Transformer's core component is the self-interest mechanism (Self-Attention), which allows models to calculate relationships between words in the same sentence."
+    }
+  },
+  {
+    "id": "18",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cơ chế chú ý (Attention Mechanism) trong Transformer có vai trò gì?",
+      "en": "What is the role of the attention mechanism (Attition McKeanism) in Transformer?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp mô hình chỉ tập trung vào một phần nhỏ của câu.",
+          "en": "Helps the model focus only on a small part of the sentence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giúp mô hình xác định mức độ quan trọng của các từ khác nhau trong câu khi xử lý một từ.",
+          "en": "Helps the model determine the importance of different words in sentences when handling a word."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm kích thước vector.",
+          "en": "Reduce vector size."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số lượng tham số.",
+          "en": "Increase number of parameters."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cơ chế chú ý giúp mô hình xác định mức độ quan trọng của các từ khác nhau trong câu khi xử lý một từ.",
+      "en": "The attention mechanism helps the model determine the importance of different words in sentences when handling a word."
+    }
+  },
+  {
+    "id": "19",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "BERT (Bidirectional Encoder Representations from Transformers) là một mô hình được huấn luyện theo phương pháp nào?",
+      "en": "Arbor (Birdirectional Representations from Transformers) is a model trained according to what method?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện để dự đoán từ tiếp theo.",
+          "en": "Training to predict the next word."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện để dự đoán từ bị che (masked) trong câu.",
+          "en": "Training to predict the word veiled (masked) in sentence."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Huấn luyện để dịch một ngôn ngữ sang ngôn ngữ khác.",
+          "en": "Training to translate one language into another."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Huấn luyện trên các tác vụ phân loại.",
+          "en": "Training on classification tasks."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BERT được huấn luyện theo phương pháp tự giám sát, trong đó nó học cách dự đoán các từ đã bị che (masked) trong một câu.",
+      "en": "The Azerbaijan is trained in self-revised methods, in which it learns to predict the hidden words (masked) in a sentence."
+    }
+  },
+  {
+    "id": "20",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GPT (Generative Pre-trained Transformer) được thiết kế để làm gì?",
+      "en": "GPT (Generative Pre-Boyned Transformer) is designed for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra văn bản theo dạng hồi quy (từ trái sang phải).",
+          "en": "Create text in regression format (from left to right)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán từ bị che.",
+          "en": "The word is clouded."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GPT là một mô hình ngôn ngữ lớn được thiết kế để tạo ra văn bản theo dạng hồi quy, tức là dự đoán từng từ một dựa trên các từ đã được tạo ra trước đó.",
+      "en": "The GPT is a large language model designed to create text in recursive form, i.e. predicting each word based on words that have been created earlier."
+    }
+  },
+  {
+    "id": "21",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích cảm xúc (Sentiment Analysis) là bài toán gì?",
+      "en": "What's the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại một văn bản là tích cực, tiêu cực hay trung lập.",
+          "en": "Classifying a text is positive, negative or neutral."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân tích ngữ pháp.",
+          "en": "Parsing grammar."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích cảm xúc là bài toán phân loại một văn bản là tích cực, tiêu cực hay trung lập.",
+      "en": "Emotional analysis is the math that classifies a text as positive, negative or neutral."
+    }
+  },
+  {
+    "id": "22",
+    "page": 63,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nhận dạng thực thể có tên (Named Entity Recognition - NER) là bài toán gì?",
+      "en": "What is the identity of the entity with the name (Named Entity Recreation - NER)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra các danh từ trong câu.",
+          "en": "Find the nouns in the sentence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác định và phân loại các thực thể có tên (như người, tổ chức, địa điểm) trong văn bản.",
+          "en": "Locate and classify entities with names (such as people, organisations, locations) in text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cảm xúc của văn bản.",
+          "en": "An emotional analysis of the text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NER xác định và phân loại các thực thể như tên người, tổ chức, địa điểm, ngày tháng, v.v.",
+      "en": "NER identifys and classifies entities as human names, organisations, locations, dates, etc."
+    }
+  },
+  {
+    "id": "23",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống hỏi-đáp (Question-Answering System) được thiết kế để làm gì?",
+      "en": "The question system (Question-Answering System) is designed for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán câu hỏi của người dùng.",
+          "en": "Expected users' questions."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo ra văn bản trả lời cho một câu hỏi dựa trên một ngữ cảnh.",
+          "en": "Creating text answers to a question based on a context."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đánh giá chất lượng của câu hỏi.",
+          "en": "Quality assessment of the question."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch câu hỏi.",
+          "en": "Translate the question."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống hỏi-đáp nhận một câu hỏi và một đoạn văn bản, sau đó trích xuất hoặc tạo ra câu trả lời phù hợp.",
+      "en": "The question-taking system takes a question and a text, then extracts or creates the right answer."
+    }
+  },
+  {
+    "id": "24",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tóm tắt văn bản (Text Summarization) có hai loại chính là gì?",
+      "en": "What are the two main categories of text summarys (Game Summarization)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy và phân loại.",
+          "en": "Recursive and classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trích rút (Extractive) và Tóm tắt (Abstractive).",
+          "en": "Quoted (Effective) and Summary (Abstrative)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có giám sát và không giám sát.",
+          "en": "There's surveillance and no surveillance."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một chiều và hai chiều.",
+          "en": "One-dimensional and two-way."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tóm tắt trích rút (Extractive) chọn các câu quan trọng nhất từ văn bản gốc, trong khi Tóm tắt tổng hợp (Abstractive) tạo ra các câu mới.",
+      "en": "The summary of the excerpt (Effective) selects the most important sentences from the original text, while the summary summary (Abstrative) creates new sentences."
+    }
+  },
+  {
+    "id": "25",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dịch máy (Machine Translation) được coi là một bài toán thuộc loại nào?",
+      "en": "The translation of the machine (Machine Translation) is considered a problem of what kind?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuỗi sang chuỗi (Sequence-to-sequence).",
+          "en": "String to String (Sequence-to-sequence)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dịch máy là một bài toán chuỗi sang chuỗi (sequence-to- sequence), nơi mô hình nhận một chuỗi (câu) và tạo ra một chuỗi (câu) khác.",
+      "en": "Translate the machine is a sequence to the sequence (sequence-to-sequence), where the model takes a sequence (the line) and creates another sequence (the series)."
+    }
+  },
+  {
+    "id": "26",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Subword Tokenization như BPE (Byte-Pair Encoding) được sử dụng để làm gì?",
+      "en": "Subword Tokenization as BPE (Byte-Pair Enprecedentural) is used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước từ vựng và xử lý hiệu quả các từ hiếm.",
+          "en": "Reduces vocabulary size and effectively handles rare words."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng kích thước từ vựng.",
+          "en": "Increase vocabulary size."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ dùng cho các ngôn ngữ châu Á.",
+          "en": "It's only for Asian languages."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ các từ dừng.",
+          "en": "Remove the pause words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Subword Tokenization giúp xử lý hiệu quả các từ hiếm và giảm kích thước từ vựng bằng cách chia từ thành các đơn vị nhỏ hơn.",
+      "en": "Subword Tokenization helps effectively process rare words and reduces vocabulary size by dividing them into smaller units."
+    }
+  },
+  {
+    "id": "27",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Token Type Embeddings trong BERT được sử dụng để làm gì?",
+      "en": "Token Type Embeddings in the ACT are used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biểu diễn loại câu của một token (ví dụ: câu đầu tiên hay câu thứ hai).",
+          "en": "Perform the type of sentence of a token (e.g.: first sentence or second verse)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biểu diễn vị trí của một token.",
+          "en": "Performing the position of a token."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biểu diễn ngữ nghĩa của một token.",
+          "en": "The interpretation of a token."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biểu diễn ngữ pháp của một token.",
+          "en": "The grammar representation of a token."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Token Type Embeddings được sử dụng để phân biệt các câu đầu vào trong các tác vụ như hỏi-đáp hoặc so khớp cặp câu.",
+      "en": "Token Type Embeddings is used to distinguish early sentences into tasks such as asking questions or matching sentences."
+    }
+  },
+  {
+    "id": "28",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vị trí nhúng (Positional Embeddings) trong kiến trúc Transformer có vai trò gì?",
+      "en": "What role does the embedded position (Posion Embeddings) in Transformer Architecture play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nắm bắt được ngữ nghĩa của từ.",
+          "en": "Catching the meaning of the word."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biểu diễn vị trí của các từ trong một chuỗi, vì Transformer không có cơ chế tuần tự.",
+          "en": "Performing the position of words in a sequence, as Transformer has no serial mechanism."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nắm bắt được ngữ pháp của câu.",
+          "en": "Catching your grammar."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng cho tiếng Anh.",
+          "en": "It's only for English."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Transformer không có cơ chế xử lý tuần tự, vì vậy Positional Embeddings được thêm vào để cung cấp thông tin về vị trí của các từ.",
+      "en": "Transformer does not have the sequence processing mechanism, so Posilent Embeddings is added to provide information about the position of the words."
+    }
+  },
+  {
+    "id": "29",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát Cross-Entropy thường được sử dụng cho bài toán nào trong NLP?",
+      "en": "The Cross-Entropy loss function is often used for what problem in NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-Entropy là hàm mất mát tiêu chuẩn cho các bài toán phân loại trong NLP.",
+      "en": "Cross-Entropy is the standard loss function for classification problems in NLP."
+    }
+  },
+  {
+    "id": "30",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống đánh giá BLEU thường được sử dụng để đánh giá chất lượng của bài toán nào?",
+      "en": "The BLEU rating system is often used to assess the quality of what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân tích cảm xúc.",
+          "en": "Emotional analysis."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "BLEU (Bilingual Evaluation Understudy) là một chỉ số được sử dụng rộng rãi để đánh giá chất lượng của bản dịch máy.",
+      "en": "BLEU (Billingual Evaluation Understudy) is a index used extensively to assess the quality of the machine translation."
+    }
+  },
+  {
+    "id": "31",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây thường được sử dụng để giải quyết bài toán phát hiện chủ đề (Topic Modeling) trong học không giám sát?",
+      "en": "What following model is often used to solve the subject detection problem (Topic Model) in non-supervised learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Latent Dirichlet Allocation (LDA).",
+          "en": "Latent Dirichlet Allocation (LDA)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LDA (Latent Dirichlet Allocation) là một trong những thuật toán phổ biến nhất để phát hiện các chủ đề ẩn trong một bộ sưu tập văn bản.",
+      "en": "LDA (Latent Dirichlet Allocration) is one of the most popular algorithms to detect hidden themes in a text collection."
+    }
+  },
+  {
+    "id": "32",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Xử lý văn bản (Text Preprocessing) là bước quan trọng vì lý do nào?",
+      "en": "Text processing (Donnell Preprocessing) is an important step for what reason?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó làm cho mô hình phức tạp hơn.",
+          "en": "It makes models more complicated."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó giúp chuyển đổi dữ liệu văn bản thô thành định dạng mà mô hình có thể hiểu và xử lý.",
+          "en": "It helps convert raw text data into formats that models can understand and process."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó chỉ dành cho tiếng Anh.",
+          "en": "It's only for English."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó giảm độ chính xác của mô hình.",
+          "en": "It reduces the accuracy of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tiền xử lý là bước quan trọng để chuyển đổi văn bản thô thành định dạng mà mô hình học máy có thể hiểu và xử lý.",
+      "en": "The processing money is an important step to convert raw text into a format in which machine learning models can be understood and processed."
+    }
+  },
+  {
+    "id": "33",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Word Embeddings được tạo ra dựa trên giả thuyết nào?",
+      "en": "On what theory was Word Embeddings created?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các từ có cùng độ dài thì có cùng ngữ nghĩa.",
+          "en": "Words of the same length have the same meaning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các từ xuất hiện gần nhau có xu hướng mang ý nghĩa tương đồng.",
+          "en": "Words that appear close to each other tend to be of equal significance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các từ xuất hiện ngẫu nhiên.",
+          "en": "Words appear at random."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các từ có tần suất cao thì quan trọng.",
+          "en": "Words with high frequency are important."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả thuyết của Word Embeddings là \"các từ xuất hiện trong cùng một ngữ cảnh có xu hướng có ý nghĩa tương tự.\"",
+      "en": "Word Embeddings' hypothesis is \"the words that appear in the same context tend to have similar meaning.\""
+    }
+  },
+  {
+    "id": "34",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi huấn luyện một mô hình ngôn ngữ lớn (LLM), bài toán nào thường được sử dụng?",
+      "en": "When training a large language model (LLM), what problem is often used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tự giám sát (Self-supervised learning).",
+          "en": "Self-supervised (Self-suppervised Learning)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các mô hình ngôn ngữ lớn như BERT và GPT được huấn luyện bằng phương pháp tự giám sát trên một lượng lớn dữ liệu không có nhãn.",
+      "en": "Large language models such as the ALS and GPT are trained by self-revised methods on large amounts of non-titled data."
+    }
+  },
+  {
+    "id": "35",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Attention Mechanism được phát triển để giải quyết vấn đề nào trong các mô hình chuỗi (như RNN Encoder-Decoder)?",
+      "en": "What problem was developed in the sequence models (as RNN Brewer-Decoder)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình quên thông tin từ các phần đầu của chuỗi dài.",
+          "en": "The model forgot information from the early sections of the long series."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giải quyết vấn đề Vanishing Gradient.",
+          "en": "Solved the Vanishing Sande problem."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Attention Mechanism được phát triển để giải quyết vấn đề mô hình quên thông tin từ các phần đầu của chuỗi dài trong kiến trúc Encoder-Decoder.",
+      "en": "Atition McKeanism was developed to solve the problem of forget-in-the-news model from the early sections of the long series in the Mehr-Decoder architecture."
+    }
+  },
+  {
+    "id": "36",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp embedding trong mạng nơ-ron cho NLP có vai trò gì?",
+      "en": "What's the role of the embedding class in the neuronal network for the NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tích chập văn bản.",
+          "en": "Text short."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ánh xạ các chỉ số của từ vựng thành các vector dày đặc.",
+          "en": "Maps of vocabulary indexes into dense vectors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm các từ.",
+          "en": "Group of words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại các từ.",
+          "en": "Classify words."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lớp embedding trong mạng nơ-ron ánh xạ chỉ số của từ vựng thành vector mật độ cao (dense vectors), là bước đầu tiên để chuyển đổi văn bản thành dạng số.",
+      "en": "The embedding class in the firing-light neural network of vocabulary to high density vector (dense vectors), is the first step to convert text into digital form."
+    }
+  },
+  {
+    "id": "37",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Zero-shot Learning là gì?",
+      "en": "What's Zero-shot Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khả năng của mô hình để học từ một tập dữ liệu rất nhỏ.",
+          "en": "The ability of models to learn from a very small data set."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khả năng của mô hình để giải quyết một bài toán mà nó chưa từng được huấn luyện.",
+          "en": "The ability of the model to solve a problem that it has never been trained for."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khả năng của mô hình để dự đoán giá trị 0.",
+          "en": "The ability of models to predict value of 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khả năng của mô hình để phân loại văn bản.",
+          "en": "The ability of the model to classify text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Zero-shot Learning là khả năng của mô hình để thực hiện một tác vụ mà nó chưa từng được huấn luyện, dựa trên kiến thức đã học từ các tác vụ liên quan.",
+      "en": "Zero-shot Learning is the ability of models to perform a task that it has never been trained, based on knowledge learned from related tasks."
+    }
+  },
+  {
+    "id": "38",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Fine-tuning một mô hình ngôn ngữ lớn (LLM) là gì?",
+      "en": "Fine-tuning a large language model (LLM) what is?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện một mô hình từ đầu.",
+          "en": "Training a model from the beginning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điều chỉnh các trọng số của một mô hình đã được huấn luyện trước trên một tập dữ liệu mới nhỏ hơn.",
+          "en": "Adjusting the weights of a pre-trained model on a smaller new set of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng một mô hình đã được huấn luyện sẵn mà không thay đổi gì.",
+          "en": "Using a trained model without changing anything."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số của mô hình.",
+          "en": "Reduces the parameter of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Fine-tuning là quá trình điều chỉnh một mô hình đã được huấn luyện trước trên một tập dữ liệu mới nhỏ hơn để phù hợp với một tác vụ cụ thể.",
+      "en": "Fine-tuning is the process of adjusting a pre-trained model on a smaller new set of data to fit a specific task."
+    }
+  },
+  {
+    "id": "39",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp Positional Encoding trong Transformer có tác dụng gì?",
+      "en": "What's the effect of Posilation Engrave in Transformer?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mã hóa vị trí của các từ.",
+          "en": "Coded the positions of the words."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Loại bỏ các từ dừng.",
+          "en": "Remove the pause words."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay thế lớp hồi quy.",
+          "en": "Replace the recursive class."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Positional Encoding mã hóa thông tin về vị trí tương đối và tuyệt đối của các từ trong một chuỗi, là một yếu tố quan trọng trong Transformer.",
+      "en": "Positation Enjection encodes information about the relative and absolute position of words in a series, which is an important factor in Transformer."
+    }
+  },
+  {
+    "id": "40",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một bài toán dịch máy, mô hình Encoder có nhiệm vụ gì?",
+      "en": "In a machine translation problem, what's the mission of the Meador model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dịch câu.",
+          "en": "Translation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa câu đầu vào thành một biểu diễn vector.",
+          "en": "Coded the entry sentence into a vector performer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tạo ra câu đầu ra.",
+          "en": "Make up the first sentence."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại câu.",
+          "en": "The sentence classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong một bài toán dịch máy, Encoder có nhiệm vụ mã hóa câu đầu vào thành một biểu diễn vector ngữ cảnh duy nhất.",
+      "en": "In a machine translation problem, Meer was tasked with encoded the first sentence into a single context vector display."
+    }
+  },
+  {
+    "id": "41",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Semantic Analysis trong NLP đề cập đến điều gì?",
+      "en": "What does Semantic Analysis in the NLP refer to?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích ngữ pháp của câu.",
+          "en": "The grammar analysis of the sentence."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân tích ý nghĩa của ngôn ngữ.",
+          "en": "Analysis of the Meaning of Language."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích cấu trúc của câu.",
+          "en": "Analysis of the sentence's structure."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích ngữ nghĩa (Semantic Analysis) tập trung vào việc hiểu ý nghĩa của ngôn ngữ.",
+      "en": "The linguistic analysis (Semantic Analysis) focuses on understanding the meaning of language."
+    }
+  },
+  {
+    "id": "42",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình ngôn ngữ (Language Model) được sử dụng để làm gì?",
+      "en": "What's the language model used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán từ tiếp theo trong một chuỗi.",
+          "en": "Expected the next word in a series."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy.",
+          "en": "I'm moving."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mô hình ngôn ngữ là một mô hình xác suất được sử dụng để dự đoán từ tiếp theo trong một chuỗi.",
+      "en": "The language model is a probability model used to predict the next word in a sequence."
+    }
+  },
+  {
+    "id": "43",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tokenizer trong NLP có vai trò gì?",
+      "en": "What role does Tokenizer in the NLP play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tách văn bản thành các token.",
+          "en": "Split the text into tokens."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa các token thành vector số.",
+          "en": "Convert the tokens into digital vectors."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xử lý các giá trị bị thiếu.",
+          "en": "Deal with missing values."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa văn bản.",
+          "en": "Standard text culture."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tokenizer là công cụ có nhiệm vụ tách văn bản thành các token.",
+      "en": "Tokenizer is a task tool that separates text into tokens."
+    }
+  },
+  {
+    "id": "44",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao hồi quy tuyến tính (Linear Regression) không phù hợp cho các bài toán NLP như phân loại văn bản?",
+      "en": "Why is linear regression (Linar Regression) not suitable for NLP problems such as text classification?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó quá phức tạp.",
+          "en": "It's too complicated."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó chỉ xử lý dữ liệu liên tục.",
+          "en": "It just processs data continuously."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó không thể nắm bắt được các mối quan hệ phi tuyến tính và ngữ nghĩa trong văn bản.",
+          "en": "It cannot capture non-linear relationships and meanings in text."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó quá đơn giản.",
+          "en": "It's too simple."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính không phù hợp cho NLP vì nó không thể nắm bắt được các mối quan hệ ngữ nghĩa phi tuyến tính trong văn bản.",
+      "en": "The linear regression is not suitable for the NLP because it cannot capture non-linear linguistic relationships in text."
+    }
+  },
+  {
+    "id": "45",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sentiment Analysis là một bài toán thuộc loại nào?",
+      "en": "What kind of problem is Sentiment Analysis?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích cảm xúc là một bài toán phân loại vì nó gán một nhãn rời rạc (tích cực, tiêu cực) cho một văn bản.",
+      "en": "Emotional analysis is a categorization problem because it attaches a fragmented label (substant, negative) to a text."
+    }
+  },
+  {
+    "id": "46",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong BERT, cơ chế tự chú ý (self-attention) hoạt động như thế nào?",
+      "en": "In the Actor, how does the self-interest mechanism (self-attation) operate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó chỉ chú ý đến các từ liền kề.",
+          "en": "It only pays attention to the adjacent words."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó chú ý đến các từ theo trình tự.",
+          "en": "It pays attention to the words in sequence."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó cho phép mỗi từ trong câu tính toán mối quan hệ với tất cả các từ khác.",
+          "en": "It allows each word in the sentence to compute relationships with all other words."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó chỉ chú ý đến các từ xuất hiện trước.",
+          "en": "It only notices the words that appear before."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong BERT, cơ chế tự chú ý cho phép mỗi từ trong câu tính toán mối quan hệ với tất cả các từ khác, không bị giới hạn bởi thứ tự.",
+      "en": "In the agent, the self-interest mechanism allows each word in the sentence to calculate relations with all other words, without being limited by order."
+    }
+  },
+  {
+    "id": "47",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trích xuất thông tin (Information Extraction) là bài toán gì?",
+      "en": "What's the problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lấy thông tin từ một cơ sở dữ liệu.",
+          "en": "Retrieved information from a database."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trích xuất thông tin có cấu trúc từ văn bản không có cấu trúc.",
+          "en": "Quoting structured information from unconstructed text."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt văn bản.",
+          "en": "Text Summary."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch văn bản.",
+          "en": "Translate text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trích xuất thông tin là quá trình lấy ra các thông tin có cấu trúc (ví dụ: tên, ngày tháng, địa điểm) từ văn bản không có cấu trúc.",
+      "en": "Quoting information is the process of extracting structural information (e.g.: names, dates, locations) from unconstructed text."
+    }
+  },
+  {
+    "id": "48",
+    "page": 68,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một mô hình ngôn ngữ lớn được huấn luyện trên một lượng dữ liệu văn bản rất lớn, đây là ví dụ của loại học nào?",
+      "en": "A large language model trained on a very large amount of text data, which is the example of what type of learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tự giám sát.",
+          "en": "Self-revised Learning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học bán giám sát.",
+          "en": "Learning to sell surveillance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Huấn luyện LLM trên một lượng dữ liệu không có nhãn để học các quy tắc ngôn ngữ là một ví dụ của học tự giám sát.",
+      "en": "The LLM training on a amount of unlabeled data to learn language rules is an example of self-revised learning."
+    }
+  },
+  {
+    "id": "49",
+    "page": 68,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích cú pháp (Syntax Analysis) là bài toán gì?",
+      "en": "The grammar analysis (Syntax Analysis) is what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích ý nghĩa của văn bản.",
+          "en": "Analysis of the Meaning of the Text."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân tích cấu trúc ngữ pháp của câu.",
+          "en": "Analysis of the grammar structure of the sentence."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại văn bản.",
+          "en": "Text classification."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo ra văn bản.",
+          "en": "Create text."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích cú pháp (Syntax Analysis) tập trung vào việc phân tích cấu trúc ngữ pháp của một câu.",
+      "en": "The grammar analysis (Syntax Analysis) focuses on the analysis of the grammar structure of a sentence."
+    }
+  },
+  {
+    "id": "50",
+    "page": 68,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa NLP và NLU (Natural Language Understanding) là gì?",
+      "en": "What is the main difference between NLP and NLU (Natural Language Understanding)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "NLP chỉ tập trung vào xử lý ngôn ngữ, NLU tập trung vào việc hiểu ý nghĩa.",
+          "en": "The NLP focuses only on language processing, the NLU focuses on understanding meaning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chúng là hai khái niệm hoàn toàn giống nhau.",
+          "en": "They are two completely identical concepts."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "NLP chỉ dùng cho tiếng Anh, NLU dùng cho các ngôn ngữ khác.",
+          "en": "NLP is only used for English, NLU for other languages."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "NLU là một nhánh của NLP.",
+          "en": "NLU is a branch of the NLP."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "NLP tập trung vào cả việc xử lý (processing) và hiểu (understanding) ngôn ngữ, trong đó NLU là một nhánh chuyên sâu hơn của NLP, tập trung vào việc hiểu ý nghĩa.",
+      "en": "The NLP focuses both on processing (processing) and understands (understanding) language, in which the NLU is a deeper branch of NLP, focused on understanding meaning."
+    }
+  }
+]

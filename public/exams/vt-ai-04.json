@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của hồi quy tuyến tính (Linear Regression) là gì?",
+      "en": "What is the goal of linear regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại dữ liệu thành các nhóm.",
+          "en": "Classify data into groups."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán một giá trị liên tục bằng cách tìm ra mối quan hệ tuyến tính giữa các biến.",
+          "en": "A constant value predicted by finding linear relationships between variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm các điểm dữ liệu.",
+          "en": "Group of data points."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính được sử dụng để dự đoán một giá trị liên tục bằng cách tìm ra một đường thẳng (hoặc siêu phẳng) phù hợp nhất với dữ liệu.",
+      "en": "The linear regression is used to predict a constant value by finding a straight line (or super flat) that fits best with data."
+    }
+  },
+  {
+    "id": "2",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính, hàm mất mát (Loss Function) phổ biến nhất là gì?",
+      "en": "In linear regression, what is the most common loss function?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Binary Cross-Entropy.",
+          "en": "Binary Cross-Entropy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mean Squared Error (MSE).",
+          "en": "Mean Squared Error (MSE)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Log Loss.",
+          "en": "Log Loss."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hinge Loss.",
+          "en": "Hinge Loss."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "MSE (Mean Squared Error) đo lường trung bình của bình phương các sai số giữa giá trị dự đoán và giá trị thực tế, là hàm mất mát phổ biến nhất cho hồi quy.",
+      "en": "MSE (Mean Squared Error) average measurement of squared the error between predictive values and actual values, is the most common loss function for regression."
+    }
+  },
+  {
+    "id": "3",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình hồi quy logistic (Logistic Regression) được sử dụng cho bài toán nào?",
+      "en": "The logistic Reform Model (Local Regesion) used for what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại nhị phân.",
+          "en": "The binary classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy logistic được sử dụng để giải quyết bài toán phân loại, dự đoán xác suất một điểm dữ liệu thuộc về một trong hai lớp.",
+      "en": "The logistic regression is used to solve the classification problem, predict the probability that a data point belongs to one of two classes."
+    }
+  },
+  {
+    "id": "4",
+    "page": 37,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm kích hoạt sigmoid được sử dụng trong hồi quy logistic để làm gì?",
+      "en": "What's the function of ignitation sigmoid used in logistic regression for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biến đổi đầu ra thành một giá trị liên tục.",
+          "en": "Convert the output to a continuous value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi đầu ra thành một xác suất nằm trong khoảng từ 0 đến 1.",
+          "en": "Transform the output into a probability within range 0 to 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm sigmoid nén giá trị đầu ra của mô hình logistic regression vào khoảng [0, 1], giúp nó có thể được diễn giải như một xác suất.",
+      "en": "The sigmoid function compresses the output value of the logistic regression model at around [0, 1], enabling it to be interpreted as a probability."
+    }
+  },
+  {
+    "id": "5",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hồi quy tuyến tính giả định rằng các đặc trưng có mối quan hệ như thế nào với biến phụ thuộc?",
+      "en": "The linear regression assumes that the features have a relationship to what with the dependency variable?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mối quan hệ logarit.",
+          "en": "\"State relations\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mối quan hệ phi tuyến tính.",
+          "en": "Non-linear relations."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mối quan hệ tuyến tính.",
+          "en": "The linear relationship."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có mối quan hệ nào.",
+          "en": "There's no relationship."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính giả định rằng có một mối quan hệ tuyến tính giữa các đặc trưng và biến phụ thuộc.",
+      "en": "The linear regression assumes that there is a linear relationship between the features and the subdivisions."
+    }
+  },
+  {
+    "id": "6",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-Nearest Neighbors (K-NN) là thuật toán thuộc loại nào?",
+      "en": "K-Nearest Neighbors (K-NNN) is what kind of algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thuật toán dựa trên mô hình.",
+          "en": "The algorithm is based on the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thuật toán dựa trên khoảng cách.",
+          "en": "The algorithm is based on the distance."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thuật toán dựa trên cây.",
+          "en": "Plant-based algorithm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thuật toán dựa trên kernel.",
+          "en": "The algorithm is based on kerril."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-NN là một thuật toán dựa trên khoảng cách. Nó phân loại một điểm dữ liệu mới bằng cách tìm ra K điểm lân cận gần nhất của nó.",
+      "en": "K-NN is an algorithm based on distance. it classifies a new data point by finding its nearest K."
+    }
+  },
+  {
+    "id": "7",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Naive Bayes được gọi là \"Naive\" (ngây thơ) vì nó dựa trên giả định nào?",
+      "en": "The Naive Bayes algorithm is referred to as \"Naive\" (the poem) because of what assumption was it based?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các đặc trưng là độc lập hoàn toàn với nhau.",
+          "en": "The features are entirely independent of each other."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các đặc trưng là độc lập có điều kiện với nhau, cho trước nhãn lớp.",
+          "en": "The features are independently conditional to each other, for pre-labeling."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các đặc trưng có phân phối chuẩn.",
+          "en": "Standard distribution features."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các đặc trưng có mối quan hệ tuyến tính với nhau.",
+          "en": "The features have linear relationships with each other."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Naive Bayes được gọi là \"ngây thơ\" vì nó giả định rằng tất cả các đặc trưng là độc lập với nhau, cho trước nhãn lớp.",
+      "en": "Naive Bayes is called \"small poetry\" because it assumes that all features are independent of each other, given before the class label."
+    }
+  },
+  {
+    "id": "8",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Support Vector Machines (SVM) hoạt động như thế nào?",
+      "en": "How does the Support Griffith Machines algorithm (SVM) operate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xây dựng một siêu phẳng để phân chia các lớp dữ liệu.",
+          "en": "Build a super flat to divide the data layers."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm kiếm các điểm dữ liệu gần nhất.",
+          "en": "Search for closest data points."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tạo ra một cây quyết định.",
+          "en": "Create a decision tree."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính toán xác suất dựa trên định lý Bayes.",
+          "en": "Computing probability based on Bayes theorem."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "SVM hoạt động bằng cách tìm ra một siêu phẳng tối ưu để phân chia dữ liệu, sao cho khoảng cách từ siêu phẳng đó đến các điểm gần nhất (support vectors) là lớn nhất.",
+      "en": "The SVM operates by finding an optimum super flat to divide data, so that the distance from that super flat to the nearest points (support vectors) is the largest."
+    }
+  },
+  {
+    "id": "9",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Siêu phẳng (Hyperplane) trong SVM có vai trò gì?",
+      "en": "What role does super flat (Hyperplane) play in SVM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng để biểu diễn dữ liệu.",
+          "en": "Used to show data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng để phân chia các lớp dữ liệu một cách tối ưu.",
+          "en": "Used to divide data layers optimizingly."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng để giảm chiều dữ liệu.",
+          "en": "Used to reduce data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng để tính toán khoảng cách.",
+          "en": "Used to calculate the distance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Siêu phẳng trong SVM là ranh giới quyết định để phân chia các lớp dữ liệu.",
+      "en": "Super flat in the SVM is the determining boundary to divide layers of data."
+    }
+  },
+  {
+    "id": "10",
+    "page": 38,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-NN, nếu giá trị K quá nhỏ, mô hình sẽ dễ gặp phải vấn đề gì?",
+      "en": "In K-NNN, if the K value is too small, what kind of problem is the model going to have?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Underfitting.",
+          "en": "Underfitting."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Overfitting.",
+          "en": "Overfitting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm độ chính xác.",
+          "en": "Reduce accuracy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nếu K quá nhỏ, mô hình K-NN sẽ rất nhạy cảm với các nhiễu trong dữ liệu, dẫn đến overfitting.",
+      "en": "If K is too small, the K-NN model will be very sensitive to the noise in the data, leading to overfitting."
+    }
+  },
+  {
+    "id": "11",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means là thuật toán gom nhóm thuộc loại nào?",
+      "en": "What kind of grouping algorithm is K-means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân cấp (hierarchical).",
+          "en": "Classification (hierarchical)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dựa trên phân vùng (partition-based).",
+          "en": "Based on partition (partition-based)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dựa trên mật độ (density-based).",
+          "en": "Based on density (density-based)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dựa trên mô hình (model-based).",
+          "en": "Based on Model (model-based)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means là một thuật toán dựa trên phân vùng, nó phân chia dữ liệu thành các cụm bằng cách tối ưu hóa vị trí của các tâm cụm.",
+      "en": "K-means is an algorithm based on partition, it divides the data into clusters by optimizing the position of clustered cores."
+    }
+  },
+  {
+    "id": "12",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của thuật toán K-means là gì?",
+      "en": "What's the goal of K-means algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân chia dữ liệu thành K nhóm, trong đó mỗi điểm thuộc về nhóm có tâm cụm gần nhất.",
+          "en": "Split data into Kgroup, in which each of the points belongs to the nearest cluster group."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xây dựng một cây phân cấp.",
+          "en": "Building a shit tree."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm ra các điểm dữ liệu đặc biệt (outliers).",
+          "en": "Find Special Data Points (outliers)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm ra các đường thẳng phân loại.",
+          "en": "Find classification lines."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mục tiêu của K-means là giảm thiểu tổng bình phương khoảng cách từ mỗi điểm đến tâm cụm của nó.",
+      "en": "The goal of the K-means is to reduce the total squared distance from each point to its cluster."
+    }
+  },
+  {
+    "id": "13",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật nào thường được sử dụng để xác định số lượng cụm K tối ưu trong K- means?",
+      "en": "What technique is often used to determine the number of optimum K clusters in K-senses?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân tích thành phần chính (PCA).",
+          "en": "Proselysing the main composition (PCA)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá Confusion Matrix.",
+          "en": "Evaluation Confusion Matrix."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Elbow method.",
+          "en": "Elbow method."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "A/B testing.",
+          "en": "A/B testing."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phương pháp Elbow (khuỷu tay) là một kỹ thuật trực quan để tìm số cụm K tối ưu cho K-means.",
+      "en": "The Elbow Method (kdisat) is an intuitive technique for finding the optimum number K-means for K-means."
+    }
+  },
+  {
+    "id": "14",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân cấp gom nhóm (Hierarchical Clustering) khác gì so với K-means?",
+      "en": "What's the difference between the clustering division (Hierarchical Clustering) compared to K-means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hierarchical Clustering tạo ra một cấu trúc cây phân cấp (dendrogram), trong khi K- means tạo ra các cụm rời rạc.",
+          "en": "Hierarchical Clustering creates a hierarchy plant structure (edrogram), while K-senses create fragmented clusters."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hierarchical Clustering cần biết trước số cụm K.",
+          "en": "Hierarchical Clustering needs to know the number K."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hierarchical Clustering luôn nhanh hơn K-means.",
+          "en": "Hierarchical Clustering is always faster than K-means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hierarchical Clustering chỉ dùng cho dữ liệu định tính.",
+          "en": "Hierarchical Clustering is used only for quantitative data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hierarchical Clustering tạo ra một cấu trúc cây phân cấp (dendrogram) thể hiện mối quan hệ phân cấp giữa các cụm. Ngược lại, K-means tạo ra các cụm rời rạc.",
+      "en": "Hierarchical Clustering creates a hierarchy plant structure (edrogram) that represents the hierarchy relationship between clusters."
+    }
+  },
+  {
+    "id": "15",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán nào sau đây KHÔNG phải là thuật toán gom nhóm?",
+      "en": "Which of the following algorithms is not a grouping algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "DBSCAN.",
+          "en": "DBSCAN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Agglomerative Clustering.",
+          "en": "Agglomerative Clustering."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Logistic Regression.",
+          "en": "Logistic Regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Logistic Regression là một thuật toán phân loại, không phải gom nhóm.",
+      "en": "Logistic Regression is a classification algorithm, not grouping."
+    }
+  },
+  {
+    "id": "16",
+    "page": 39,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cây quyết định (Decision Tree) hoạt động như thế nào?",
+      "en": "How does the decision tree (Decision Tree) work?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân chia dữ liệu dựa trên một loạt các quy tắc if-else.",
+          "en": "Data division is based on a series of rules if-else."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng một siêu phẳng để phân chia dữ liệu.",
+          "en": "Use a super flat to divide the data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu dựa trên khoảng cách.",
+          "en": "The data group is based on the distance."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính toán xác suất dựa trên định lý Bayes.",
+          "en": "Computing probability based on Bayes theorem."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cây quyết định phân chia dữ liệu dựa trên một chuỗi các quyết định có dạng \"if-else\".",
+      "en": "The tree decides to divide data based on a series of decisions in the form of \"if-else\"."
+    }
+  },
+  {
+    "id": "17",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cây quyết định có ưu điểm gì?",
+      "en": "What advantage does the tree make?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rất dễ diễn giải và giải thích.",
+          "en": "It's easy to interpret and explain."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Luôn cho độ chính xác cao nhất.",
+          "en": "Always for the highest accuracy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hoạt động tốt với dữ liệu phi tuyến tính.",
+          "en": "Works well with non-linear data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không bao giờ bị overfitting.",
+          "en": "Never get overfitting."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cây quyết định được coi là một mô hình \"hộp trắng\" vì nó dễ hiểu và dễ diễn giải.",
+      "en": "The decision tree is considered a \"white box\" model because it's easy to understand and easily interpret."
+    }
+  },
+  {
+    "id": "18",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Forest là một tập hợp các mô hình nào?",
+      "en": "What is a set of models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các mô hình hồi quy logistic.",
+          "en": "The logistic regression models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các mô hình SVM.",
+          "en": "SVM models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các cây quyết định.",
+          "en": "The trees decide."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các mô hình Naive Bayes.",
+          "en": "Naive Bayes Models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Random Forest là một thuật toán học tăng cường kết hợp nhiều cây quyết định được huấn luyện trên các tập dữ liệu con khác nhau.",
+      "en": "Mittm Forest is an enhanced learning algorithm that combines many trees that decide to be trained on various sub data sets."
+    }
+  },
+  {
+    "id": "19",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học tăng cường (Ensemble Learning) là kỹ thuật gì?",
+      "en": "What is the technique of enhanced learning (Ensemble Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kết hợp nhiều mô hình yếu để tạo thành một mô hình mạnh hơn.",
+          "en": "Mixed many weak models to create a stronger model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng một mô hình phức tạp.",
+          "en": "Use a complicated model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng một mô hình đơn giản.",
+          "en": "Use a simple model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm số lượng tham số của mô hình.",
+          "en": "Reduces the parameter of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học tăng cường (Ensemble Learning) là một kỹ thuật kết hợp nhiều mô hình yếu để tạo ra một mô hình mạnh mẽ và chính xác hơn.",
+      "en": "The enhanced learning (Ensemble Learning) is a technique that combines many weak models to create a stronger and more accurate model."
+    }
+  },
+  {
+    "id": "20",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Boosting là một kỹ thuật học tăng cường phổ biến, hoạt động dựa trên nguyên lý nào?",
+      "en": "Sande Boosting is a popular enhanced learning technique, operating on what principle?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kết hợp các mô hình yếu học song song.",
+          "en": "Combining parallel mechanics models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kết hợp các mô hình yếu học nối tiếp, trong đó mỗi mô hình học từ lỗi của mô hình trước đó.",
+          "en": "Combining serial weak models, in which each model learns from the error of previous models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả A và B.",
+          "en": "Both A and B."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không phải A hay B.",
+          "en": "Not A or B."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Boosting là một kỹ thuật học tăng cường học nối tiếp, trong đó mỗi mô hình mới được huấn luyện để sửa lỗi của các mô hình trước đó.",
+      "en": "Sande Boosting is a serial academic enhanced technique, in which each new model is trained to correct the errors of previous models."
+    }
+  },
+  {
+    "id": "21",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dữ liệu có nhãn (Labeled Data) được sử dụng trong loại học nào?",
+      "en": "What type of study is the labeled data (Labeled Data) used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát (Supervised Learning).",
+          "en": "Unreviewed Learning (Supervised Learning)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát (Unsupervised Learning).",
+          "en": "Unsupervised Learning (Unsupervised Learning)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tăng cường (Reinforcement Learning).",
+          "en": "\"Reinforcement Learning (Reinforcement Learning)\"."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học có giám sát sử dụng dữ liệu có nhãn để huấn luyện mô hình dự đoán.",
+      "en": "Unsupervised Learning uses labeled data to train predictive models."
+    }
+  },
+  {
+    "id": "22",
+    "page": 40,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cross-validation là kỹ thuật được sử dụng để làm gì?",
+      "en": "Cross-valition is the technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đánh giá mô hình một cách khách quan trên các tập con khác nhau của dữ liệu.",
+          "en": "The model assessment is objectively on different subsets of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu.",
+          "en": "Reduce data size."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Làm cho dữ liệu có phân phối chuẩn.",
+          "en": "Makes data standard distribution."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-validation là một kỹ thuật được sử dụng để đánh giá hiệu suất của mô hình một cách khách quan trên các tập con khác nhau của dữ liệu.",
+      "en": "Cross-valition is a technique used to evaluate the performance of models objectively on different subsets of data."
+    }
+  },
+  {
+    "id": "23",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bias-Variance Tradeoff trong học máy đề cập đến điều gì?",
+      "en": "Bis-Variance Tradeoff in machine learning refers to what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự đánh đổi giữa tốc độ huấn luyện và độ chính xác.",
+          "en": "The exchange between the speed of training and accuracy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự đánh đổi giữa lỗi do mô hình quá đơn giản (Bias) và lỗi do mô hình quá nhạy cảm với dữ liệu (Variance).",
+          "en": "The exchange of errors due to the model is too simple (Bias) and error due to the model's over-sensitivity to data (Variance)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sự đánh đổi giữa sử dụng dữ liệu lớn và dữ liệu nhỏ.",
+          "en": "The exchange between using large data and small data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sự đánh đổi giữa việc sử dụng mô hình tuyến tính và phi tuyến tính.",
+          "en": "The tradeoff between the use of linear and non-linear models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bias-Variance Tradeoff là sự đánh đổi giữa lỗi do mô hình quá đơn giản (bias) và lỗi do mô hình quá phức tạp (variance).",
+      "en": "Bis-Variance Tradeoff is the exchange between error due to simple modeling (bias) and error due to overcomplicated models (variance)."
+    }
+  },
+  {
+    "id": "24",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào thường có bias cao và variance thấp?",
+      "en": "What model usually has high beer and low emphatics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Decision Tree.",
+          "en": "Decision Tree."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-NN với K nhỏ.",
+          "en": "K-NN with Little K."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hồi quy tuyến tính là một mô hình đơn giản, thường có bias cao và variance thấp.",
+      "en": "The linear regression is a simple model, often having high beer and low melodics."
+    }
+  },
+  {
+    "id": "25",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào thường có bias thấp và variance cao?",
+      "en": "What model usually has low beer and high melodics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-NN với K nhỏ.",
+          "en": "K-NN with Little K."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Logistic Regression.",
+          "en": "Logistic Regression."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-NN với K nhỏ rất nhạy cảm với dữ liệu, dẫn đến bias thấp và variance cao.",
+      "en": "K-NN with small K is very sensitive to data, leading to low beer and high Megace."
+    }
+  },
+  {
+    "id": "26",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao cần phải chuẩn hóa dữ liệu (Data Normalization)?",
+      "en": "Why is data standardization required?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm kích thước dữ liệu.",
+          "en": "Reduce data size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giúp các đặc trưng có cùng thang đo, tránh một số đặc trưng chi phối mô hình.",
+          "en": "Helps the features to have the same scale, avoiding some of the characteristics that govern the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xử lý các giá trị ngoại lai.",
+          "en": "Deal with foreign values."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Loại bỏ các giá trị bị thiếu.",
+          "en": "Remove missing values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuẩn hóa dữ liệu giúp đưa các đặc trưng về cùng một thang đo, tránh việc một đặc trưng có giá trị lớn chi phối mô hình.",
+      "en": "Standardisation of data helps to bring in the features of the same scale, avoiding a large value-controlled feature."
+    }
+  },
+  {
+    "id": "27",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "One-Hot Encoding là kỹ thuật được sử dụng để làm gì?",
+      "en": "One-Hot Engrave is the technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý dữ liệu số.",
+          "en": "Data processing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến đổi dữ liệu định tính (phân loại) thành dạng số.",
+          "en": "Convert the calculation data (classification) to digital format."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xử lý các giá trị ngoại lai.",
+          "en": "Deal with foreign values."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "One-Hot Encoding biến đổi dữ liệu định tính thành dạng số để mô hình có thể xử lý.",
+      "en": "One-Hot Enjection transforms the quantitative data into digital form so that the model can be processed."
+    }
+  },
+  {
+    "id": "28",
+    "page": 41,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "PCA (Principal Component Analysis) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "PCA (Principal Component Analysis) is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA là một kỹ thuật giảm chiều dữ liệu bằng cách tìm ra các thành phần chính chứa nhiều thông tin nhất.",
+      "en": "PCA is a data reduction technique by finding out the main components contain the most information."
+    }
+  },
+  {
+    "id": "29",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Imputation là kỹ thuật được sử dụng để làm gì?",
+      "en": "Imputation is the technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý dữ liệu định tính.",
+          "en": "Processing Computing Data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xử lý các giá trị bị thiếu.",
+          "en": "Deal with missing values."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa dữ liệu.",
+          "en": "Normalise data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mã hóa dữ liệu.",
+          "en": "Data encoding."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Imputation là quá trình điền các giá trị bị thiếu trong dữ liệu.",
+      "en": "Imputation is the process of filling in the missing values in the data."
+    }
+  },
+  {
+    "id": "30",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khái niệm Feature Scaling đề cập đến điều gì?",
+      "en": "To what is the concept of Feature Scaling referring?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng số lượng đặc trưng.",
+          "en": "Increase the number of features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng đặc trưng.",
+          "en": "Reduced number of features."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thay đổi thang đo của các đặc trưng.",
+          "en": "Change the scale of the features."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn lọc các đặc trưng.",
+          "en": "Select features."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Feature Scaling là quá trình thay đổi thang đo của các đặc trưng để chúng có giá trị tương tự nhau.",
+      "en": "Feature Scaling is the scale-shifting process of the specifications so that they have similar values."
+    }
+  },
+  {
+    "id": "31",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Confusion Matrix được sử dụng để đánh giá loại mô hình nào?",
+      "en": "What kind of model is confusion Matrix used to evaluate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm chiều.",
+          "en": "Dimension."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Confusion Matrix (ma trận nhầm lẫn) được sử dụng để đánh giá hiệu suất của các mô hình phân loại.",
+      "en": "Confusion Matrix (the confusion matrix) is used to assess the performance of classification models."
+    }
+  },
+  {
+    "id": "32",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Precision là độ đo cho biết điều gì?",
+      "en": "What is the measure of precion?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp được dự đoán là dương tính.",
+          "en": "The rate of positive cases is predicted correctly in the total number of cases predicted to be positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp dương tính thực tế.",
+          "en": "The rate of positive cases is predicted correctly in the total number of actual positive cases."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp âm tính được dự đoán đúng.",
+          "en": "The rate of negative cases is predicted correctly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức độ cân bằng giữa Precision và Recall.",
+          "en": "The level of balance between Precion and Recall."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Precision là tỷ lệ dự đoán dương tính đúng trong số tất cả các dự đoán dương tính.",
+      "en": "Precion is the correct positive prediction ratio among all the positive predictions."
+    }
+  },
+  {
+    "id": "33",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Recall là độ đo cho biết điều gì?",
+      "en": "What does Recalle mean by the measure?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp được dự đoán là dương tính.",
+          "en": "The rate of positive cases is predicted correctly in the total number of cases predicted to be positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp dương tính được dự đoán đúng trong tổng số các trường hợp dương tính thực tế.",
+          "en": "The rate of positive cases is predicted correctly in the total number of actual positive cases."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tỷ lệ các trường hợp âm tính được dự đoán đúng.",
+          "en": "The rate of negative cases is predicted correctly."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức độ cân bằng giữa Precision và Recall.",
+          "en": "The level of balance between Precion and Recall."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Recall là tỷ lệ dự đoán dương tính đúng trong số tất cả các trường hợp dương tính thực tế.",
+      "en": "Recall is the right positive prediction ratio in all cases of actual positive."
+    }
+  },
+  {
+    "id": "34",
+    "page": 42,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-score là trung bình điều hòa của hai độ đo nào?",
+      "en": "F1-score is the average air conditioning of what two degrees?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision và Accuracy.",
+          "en": "Precision and Accuord."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall và Specificity.",
+          "en": "Recall and Specificity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Precision và Recall.",
+          "en": "Precion and Recall."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Accuracy và MSE.",
+          "en": "Accuper and MSE."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "F1-score là trung bình điều hòa của Precision và Recall, thường được sử dụng khi dữ liệu không cân bằng.",
+      "en": "F1-score is the average air conditioning of Precion and Recall, often used when data is non-regulated."
+    }
+  },
+  {
+    "id": "35",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào chúng ta nên sử dụng F1-score thay vì Accuracy?",
+      "en": "When should we use the F1-score instead of Accuper?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu cân bằng.",
+          "en": "When data is balanced."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi chúng ta chỉ quan tâm đến Precision.",
+          "en": "When we only care about Precion."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dữ liệu không cân bằng (imbalanced).",
+          "en": "When Data Is Disproportionate (PDF)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi chúng ta chỉ quan tâm đến Recall.",
+          "en": "When we only care about Recall."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "F1-score là một độ đo tốt hơn Accuracy khi dữ liệu không cân bằng, vì nó cân nhắc cả Precision và Recall.",
+      "en": "F1-score is a better measure than Accuros when data is not balanced, as it considers both Precision and Recall."
+    }
+  },
+  {
+    "id": "36",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một bài toán phát hiện gian lận thẻ tín dụng, mô hình dự đoán \"giao dịch gian lận\" (gian lận là lớp dương tính). Khi một giao dịch gian lận bị bỏ sót (dự đoán là không gian lận), đây là loại lỗi nào?",
+      "en": "In a problem detecting credit card fraud, the model predicts \"subscription\" (subscription is positive class). When a fraud transaction is overlooked (predicted as no cheat), what kind of error is this?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "True Positive.",
+          "en": "True Positive."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "False Positive.",
+          "en": "False Positive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "True Negative.",
+          "en": "True Negative."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "False Negative.",
+          "en": "False Negative."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đây là một lỗi False Negative, khi mô hình dự đoán là âm tính trong khi thực tế là dương tính.",
+      "en": "This is a False Negative error, when the predictive model is negative while the reality is positive."
+    }
+  },
+  {
+    "id": "37",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây được coi là mô hình \"hộp trắng\" (white-box) và dễ diễn giải?",
+      "en": "What following model is considered the \"white box\" model (whitebox) and easily interpreted?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-NN.",
+          "en": "K-NN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Support Vector Machines.",
+          "en": "Support Vector Machines."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Decision Trees.",
+          "en": "Decision Trees."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Decision Tree là một mô hình \"hộp trắng\" vì luồng quyết định của nó rất dễ hiểu và giải thích.",
+      "en": "Decision Tree is a \"white cartridge\" model because its decision stream is easy to understand and explain."
+    }
+  },
+  {
+    "id": "38",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lựa chọn mô hình nào là phù hợp nhất cho bài toán dự đoán giá nhà?",
+      "en": "What model option is best suited for housing prices predicted?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Linear Regression.",
+          "en": "Linear Regression."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Decision Tree (Phân loại).",
+          "en": "Decision Tree (2010)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Linear Regression là mô hình phù hợp nhất để dự đoán một giá trị liên tục như giá nhà.",
+      "en": "Linear Regression is the most relevant model to predict a continuous value as home prices."
+    }
+  },
+  {
+    "id": "39",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình nào sau đây thường được sử dụng như một baseline (mô hình cơ sở) trong các bài toán phân loại?",
+      "en": "What following model is often used as a baseline (base model) in classification problems?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Support Vector Machines.",
+          "en": "Support Vector Machines."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Naive Bayes.",
+          "en": "Naive Bayes."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Naive Bayes thường được sử dụng làm mô hình baseline vì nó đơn giản, nhanh và hiệu quả.",
+      "en": "Naive Bayes is often used as a baseline model because it's simple, fast and efficient."
+    }
+  },
+  {
+    "id": "40",
+    "page": 43,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một mô hình hồi quy tuyến tính, các trọng số (weights) thể hiện điều gì?",
+      "en": "In a linear regression model, what do the weights (weights) express?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mối quan hệ giữa các đặc trưng.",
+          "en": "The relationship between the features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mức độ quan trọng và hướng của ảnh hưởng của mỗi đặc trưng lên biến phụ thuộc.",
+          "en": "The importance and direction of the influence of each feature up to the dependency variable."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lỗi của mô hình.",
+          "en": "The model's fault."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giá trị dự đoán.",
+          "en": "The estimated value."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các trọng số trong hồi quy tuyến tính thể hiện mức độ quan trọng và ảnh hưởng của mỗi đặc trưng lên giá trị dự đoán.",
+      "en": "The weights in linear regression show the importance and impact of each feature on the predictive value."
+    }
+  },
+  {
+    "id": "41",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bias-Variance Tradeoff trong học máy đề cập đến điều gì?",
+      "en": "Bis-Variance Tradeoff in machine learning refers to what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sự đánh đổi giữa tốc độ huấn luyện và độ chính xác.",
+          "en": "The exchange between the speed of training and accuracy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sự đánh đổi giữa lỗi do mô hình quá đơn giản (Bias) và lỗi do mô hình quá nhạy cảm với dữ liệu (Variance).",
+          "en": "The exchange of errors due to the model is too simple (Bias) and error due to the model's over-sensitivity to data (Variance)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sự đánh đổi giữa sử dụng dữ liệu lớn và dữ liệu nhỏ.",
+          "en": "The exchange between using large data and small data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sự đánh đổi giữa việc sử dụng mô hình tuyến tính và phi tuyến tính.",
+          "en": "The tradeoff between the use of linear and non-linear models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bias-Variance Tradeoff là sự đánh đổi cơ bản trong học máy: việc giảm một lỗi thường làm tăng lỗi kia.",
+      "en": "Bis-Variance Tradeoff is the basic exchange in machine learning: the reduction of one error often increases the other."
+    }
+  },
+  {
+    "id": "42",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào một mô hình hồi quy tuyến tính bị underfitting?",
+      "en": "When does a linear regression model get underfitting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khi dữ liệu không có mối quan hệ tuyến tính mạnh mẽ.",
+          "en": "When data has no strong linear relationship."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khi mô hình có quá nhiều tham số.",
+          "en": "When the model has too many parameters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi mô hình quá phức tạp.",
+          "en": "When models are too complicated."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi mô hình phù hợp với dữ liệu huấn luyện.",
+          "en": "When models match training data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi dữ liệu không có mối quan hệ tuyến tính, một mô hình hồi quy tuyến tính sẽ không thể nắm bắt được quy luật, dẫn đến underfitting.",
+      "en": "When data has no linear relationship, a linear regression model will not be able to grasp the rules, leading to underfitting."
+    }
+  },
+  {
+    "id": "43",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Random Forest, mỗi cây quyết định được huấn luyện trên một tập dữ liệu như thế nào?",
+      "en": "In the Forest, how did each tree decide to be trained on a data set?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Toàn bộ tập dữ liệu huấn luyện.",
+          "en": "The entire training data set."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một tập con ngẫu nhiên của dữ liệu huấn luyện với lặp lại (bootstrap sample).",
+          "en": "A random subset of training data with repetition (bootstrap salamble)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một tập con ngẫu nhiên của các đặc trưng.",
+          "en": "A random subset of features."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong Random Forest, mỗi cây quyết định được huấn luyện trên một tập dữ liệu con ngẫu nhiên được lấy từ tập dữ liệu huấn luyện (bootstrapping).",
+      "en": "In Wikim Forest, each tree decides to be trained on a random subset that is taken from the training data set (bootstrapping)."
+    }
+  },
+  {
+    "id": "44",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gom nhóm phân cấp (Hierarchical Clustering) tạo ra một cấu trúc gì?",
+      "en": "What kind of structure does the Gorge Group (Hierarchical Clustering) create?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một ma trận.",
+          "en": "A matrix."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một siêu phẳng.",
+          "en": "A super flat."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một biểu đồ cây (dendrogram).",
+          "en": "A Tree Chart (edrogram)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đồ thị. nào?",
+          "en": "A graph. What?"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hierarchical Clustering tạo ra một cấu trúc cây gọi là dendrogram để thể hiện mối quan hệ phân cấp giữa các cụm.",
+      "en": "Hierarchical Clustering creates a plant structure called dedrogram to express the hierarchy relations between clusters."
+    }
+  },
+  {
+    "id": "45",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán SVM có thể xử lý dữ liệu phi tuyến tính bằng cách sử dụng kỹ thuật",
+      "en": "SVM algorithm can process non-linear data using techniques"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Regularization.",
+          "en": "Regularization."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Boosting.",
+          "en": "Boosting."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kernel Trick.",
+          "en": "Kernel Trick."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bagging.",
+          "en": "Bagging."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kernel Trick cho phép SVM xử lý dữ liệu phi tuyến tính bằng cách ánh xạ dữ liệu sang một không gian có chiều cao hơn một cách hiệu quả.",
+      "en": "Kernel Trick allows SVM to process non-linear data by firing data into a space that has an effective height."
+    }
+  },
+  {
+    "id": "46",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Naive Bayes được coi là một thuật toán nhanh và hiệu quả?",
+      "en": "Why is Naive Bayes considered a fast and efficient algorithm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó không cần tính toán bất kỳ xác suất nào.",
+          "en": "It doesn't have to calculate any probability."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó chỉ cần một lượng nhỏ dữ liệu huấn luyện.",
+          "en": "It just takes a small amount of training data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó dựa trên giả định độc lập của các đặc trưng, giúp giảm độ phức tạp tính toán.",
+          "en": "It is based on the independent assumption of the features, which reduces the calculation complexity."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó luôn cho độ chính xác cao nhất.",
+          "en": "It's always for the highest accuracy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giả định độc lập của các đặc trưng giúp giảm đáng kể độ phức tạp tính toán, làm cho Naive Bayes trở nên rất nhanh.",
+      "en": "The independent assumption of the features helped to significantly reduce the complexity of calculation, making Naive Bayes very fast."
+    }
+  },
+  {
+    "id": "47",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ma trận tương đồng (Similarity Matrix) được sử dụng trong thuật toán nào?",
+      "en": "What algorithm is used in the same matrix (Similarity Matrix)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "K-NN.",
+          "en": "K-NN."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "K-means.",
+          "en": "K-means."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Random Forest.",
+          "en": "Random Forest."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-NN sử dụng một ma trận tương đồng (thường là khoảng cách Euclidean) để tìm các điểm lân cận gần nhất.",
+      "en": "K-NN uses a similar matrix (often Euclidean distance) to find the closest adjacent points."
+    }
+  },
+  {
+    "id": "48",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một mô hình Hồi quy Logistic trả về xác suất 0.7 cho một điểm dữ liệu thuộc lớp dương tính. Điều đó có nghĩa là gì?",
+      "en": "A logistic regression model assigns a probability of 0.7 to the positive class for a sample. What does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình chắc chắn 70% điểm đó thuộc lớp dương tính.",
+          "en": "The model is definitely 70% of that point in the positive class."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có 70% khả năng điểm đó thuộc lớp dương tính.",
+          "en": "There are 70% of the possibility that that point is in positive class."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán của mô hình là lớp âm tính.",
+          "en": "The model's prediction is that the class is negative."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ tin cậy của mô hình là 70%.",
+          "en": "The confidence of the model is 70%."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xác suất 0.7 cho biết có 70% khả năng điểm đó thuộc lớp dương tính.",
+      "en": "The probability of 0.7 says that there are 70% of the probability that that point is in the positive class."
+    }
+  },
+  {
+    "id": "49",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một cây quyết định, các điểm dữ liệu được phân chia dựa trên điều gì?",
+      "en": "In a decision tree, the data points are divided on what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị trung bình của các đặc trưng.",
+          "en": "The median value of the features."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giá trị của một đặc trưng.",
+          "en": "The value of a feature."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khoảng cách giữa các đặc trưng.",
+          "en": "The distance between the features."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tương quan giữa các đặc trưng.",
+          "en": "The correlation between the features."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các nút trong cây quyết định phân chia dữ liệu dựa trên giá trị của một đặc trưng cụ thể.",
+      "en": "The buttons in the tree decide to divide data based on the value of a specific feature."
+    }
+  },
+  {
+    "id": "50",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích cụm (Cluster Analysis) được sử dụng cho bài toán nào?",
+      "en": "The cluster analysis (Cluster Analysis) is used for what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khám phá các nhóm ẩn trong dữ liệu không có nhãn.",
+          "en": "Discovering hidden groups in untitled data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích cụm (Cluster Analysis) là một kỹ thuật của học không giám sát được sử dụng để khám phá các nhóm ẩn trong dữ liệu không có nhãn.",
+      "en": "The cluster analysis (Cluster Analysis) is a technique of Unsupervised Learning used to explore hidden groups in unlabeled data."
+    }
+  }
+]

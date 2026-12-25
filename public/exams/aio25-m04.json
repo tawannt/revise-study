@@ -1,0 +1,2570 @@
+[
+  {
+    "id": "AIO25M04RF01",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tính Gini của mẫu bootstrap gồm các ID 1, 2, 3, 3, 4, 5.\n\nID · Tóc · Cân nặng · Dùng kem · Cháy nắng\n\n1 · Đen · Nhẹ · Không · Có  \n2 · Đen · Trung bình · Có · Không  \n3 · Râm · Trung bình · Có · Không  \n4 · Nâu · Trung bình · Không · Có  \n5 · Nâu · Nặng · Không · Có  \n6 · Râm · Nặng · Có · Không",
+      "en": "Find the Gini impurity of the bootstrap sample with IDs 1,2,3,3,4,5.\n\nID · Hair · Weight · Sunscreen · Sunburn  \n1 · Black · Light · No · Yes  \n2 · Black · Medium · Yes · No  \n3 · Gray · Medium · Yes · No  \n4 · Brown · Medium · No · Yes  \n5 · Brown · Heavy · No · Yes  \n6 · Gray · Heavy · Yes · No"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.50",
+          "en": "0.50"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.38",
+          "en": "0.38"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.12.",
+          "en": "0.12 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.44",
+          "en": "0.44"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.06.",
+          "en": "0.06 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.25.",
+          "en": "0.25 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi lớp có 3 mẫu. Gini = 1 − 2 × (3/6)² = 0.50.",
+      "en": "There are three examples per class. Gini = 1 − 2 × (3/6)² = 0.50."
+    }
+  },
+  {
+    "id": "AIO25M04RF02",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với mẫu 1, 2, 3, 3, 4, 5, Gini Gain tối đa khi chỉ xét màu tóc và cân nặng tại gốc là bao nhiêu?\n\nID · Tóc · Cân nặng · Dùng kem · Cháy nắng\n\n1 · Đen · Nhẹ · Không · Có  \n2 · Đen · Trung bình · Có · Không  \n3 · Râm · Trung bình · Có · Không  \n4 · Nâu · Trung bình · Không · Có  \n5 · Nâu · Nặng · Không · Có  \n6 · Râm · Nặng · Có · Không",
+      "en": "For bootstrap IDs 1,2,3,3,4,5, what is the largest Gini gain at the root using hair color and weight?\n\nID · Hair · Weight · Sunscreen · Sunburn  \n1 · Black · Light · No · Yes  \n2 · Black · Medium · Yes · No  \n3 · Gray · Medium · Yes · No  \n4 · Brown · Medium · No · Yes  \n5 · Brown · Heavy · No · Yes  \n6 · Gray · Heavy · Yes · No"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.13",
+          "en": "0.13"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.12.",
+          "en": "0.12 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.50",
+          "en": "0.50"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.25.",
+          "en": "0.25 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.08",
+          "en": "0.08"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.17.",
+          "en": "0.17 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tách tóc râm cho hai nhánh Gini 0 và 0.375. Gain = 0.5 − 4/6 × 0.375 = 0.25.",
+      "en": "Splitting off gray hair gives impurities 0 and 0.375. Gain = 0.5 − (4/6) × 0.375 = 0.25."
+    }
+  },
+  {
+    "id": "AIO25M04RF03",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nút con gồm ID 2, 3, 3, 4. Nếu xét màu tóc và việc dùng kem, Gini Gain tối đa là bao nhiêu?\n\nID · Tóc · Cân nặng · Dùng kem · Cháy nắng\n\n1 · Đen · Nhẹ · Không · Có  \n2 · Đen · Trung bình · Có · Không  \n3 · Râm · Trung bình · Có · Không  \n4 · Nâu · Trung bình · Không · Có  \n5 · Nâu · Nặng · Không · Có  \n6 · Râm · Nặng · Có · Không",
+      "en": "A child contains IDs 2,3,3,4. What is the maximum Gini gain using hair color and sunscreen use?\n\nID · Hair · Weight · Sunscreen · Sunburn  \n1 · Black · Light · No · Yes  \n2 · Black · Medium · Yes · No  \n3 · Gray · Medium · Yes · No  \n4 · Brown · Medium · No · Yes  \n5 · Brown · Heavy · No · Yes  \n6 · Gray · Heavy · Yes · No"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.13",
+          "en": "0.13"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.25.",
+          "en": "0.25 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.13.",
+          "en": "0.13 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.38",
+          "en": "0.38"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.44",
+          "en": "0.44"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.06.",
+          "en": "0.06 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tách theo dùng kem cho hai lá thuần. Gini ban đầu là 1 − (3/4)² − (1/4)² = 0.375.",
+      "en": "Splitting on sunscreen gives pure leaves. Initial Gini = 1 − (3/4)² − (1/4)² = 0.375."
+    }
+  },
+  {
+    "id": "AIO25M04RF04",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cây trên toàn tập tách theo tóc đen, sau đó nhánh không đen tách theo dùng kem. Gini của lá chứa ID 4 là bao nhiêu?\n\nID · Tóc · Cân nặng · Dùng kem · Cháy nắng\n\n1 · Đen · Nhẹ · Không · Có  \n2 · Đen · Trung bình · Có · Không  \n3 · Râm · Trung bình · Có · Không  \n4 · Nâu · Trung bình · Không · Có  \n5 · Nâu · Nặng · Không · Có  \n6 · Râm · Nặng · Có · Không",
+      "en": "Split the original dataset on black hair and then split the non-black branch on sunscreen use. What is the impurity of the leaf containing ID 4?\n\nID · Hair · Weight · Sunscreen · Sunburn  \n1 · Black · Light · No · Yes  \n2 · Black · Medium · Yes · No  \n3 · Gray · Medium · Yes · No  \n4 · Brown · Medium · No · Yes  \n5 · Brown · Heavy · No · Yes  \n6 · Gray · Heavy · Yes · No"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.50",
+          "en": "0.50"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.5.",
+          "en": "0.5 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.00",
+          "en": "0.00"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.38",
+          "en": "0.38"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.38.",
+          "en": "0.38 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.44",
+          "en": "0.44"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.44.",
+          "en": "0.44 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các mẫu tóc không đen và không dùng kem đều bị cháy nắng, nên lá thuần.",
+      "en": "Every non-black-haired sample without sunscreen is sunburned, so this leaf is pure."
+    }
+  },
+  {
+    "id": "AIO25M04RF05",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "ID 2 không cháy nắng, phiếu OOB là [không, không, có]. ID 5 cháy nắng, phiếu là [không, có, không, không]. Tỷ lệ lỗi OOB của hai mẫu là bao nhiêu?",
+      "en": "ID 2 is not sunburned and its OOB votes are [no,no,yes]. ID 5 is sunburned and its votes are [no,yes,no,no]. What is their OOB error rate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0%",
+          "en": "0%"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 50 điểm phần trăm.",
+          "en": "50 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "25%",
+          "en": "25%"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 25 điểm phần trăm.",
+          "en": "25 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "50%",
+          "en": "50%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "100%",
+          "en": "100%"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 50 điểm phần trăm.",
+          "en": "50 percentage points above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đa số dự đoán không cho cả hai. Chỉ ID 5 bị dự đoán sai, tức 1/2.",
+      "en": "Both majority votes are no. Only ID 5 is wrong, so the error rate is 1/2."
+    }
+  },
+  {
+    "id": "AIO25M04RF06",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mẫu tóc đen, cao, cân nặng trung bình và dùng kem nhận hai phiếu đầu là không và có cháy nắng. Cây thứ ba đưa mẫu đến lá không cháy nắng. Kết quả của rừng là gì?",
+      "en": "A sample with black hair, tall stature, medium weight and sunscreen gets no and yes as its first two sunburn votes. The third tree predicts no sunburn. What is the final prediction?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cháy nắng",
+          "en": "Sunburn"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không",
+          "en": "No sunburn"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Không thể xác định",
+          "en": "Cannot determine"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nặng",
+          "en": "Heavy"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai trong ba cây bỏ phiếu không cháy nắng.",
+      "en": "Two of three trees predict no sunburn."
+    }
+  },
+  {
+    "id": "AIO25M04AB01",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "AdaBoost hồi quy có sáu sai số chuẩn hóa [0.23, 1, 0.23, 0.30, 0.05, 0.75]. Trọng số mỗi mẫu làm tròn là 0.17. Tính sai số có trọng số vòng đầu, làm tròn từng tích đến hai chữ số thập phân.",
+      "en": "AdaBoost regression has normalized errors [0.23,1,0.23,0.30,0.05,0.75] and rounded sample weights of 0.17. Find the first weighted error, rounding each product to two decimals."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.44",
+          "en": "0.44"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.54",
+          "en": "0.54"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.1.",
+          "en": "0.1 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.63",
+          "en": "0.63"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.19.",
+          "en": "0.19 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.73",
+          "en": "0.73"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.29.",
+          "en": "0.29 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cộng sáu tích đã làm tròn được 0.04 + 0.17 + 0.04 + 0.05 + 0.01 + 0.13 = 0.44.",
+      "en": "Add the rounded products, 0.04 + 0.17 + 0.04 + 0.05 + 0.01 + 0.13 = 0.44."
+    }
+  },
+  {
+    "id": "AIO25M04AB02",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với sai số 0.44, β = ε/(1−ε). Trọng số α = ln(1/β) của cây hồi quy đầu tiên là bao nhiêu?",
+      "en": "Given ε = 0.44 and β = ε/(1−ε), find the first regression tree weight α = ln(1/β)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.24",
+          "en": "0.24"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.34",
+          "en": "0.34"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.1.",
+          "en": "0.1 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.48",
+          "en": "0.48"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.24.",
+          "en": "0.24 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.58",
+          "en": "0.58"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.34.",
+          "en": "0.34 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ln(0.56/0.44) ≈ 0.24.",
+      "en": "ln(0.56/0.44) ≈ 0.24."
+    }
+  },
+  {
+    "id": "AIO25M04AB03",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cập nhật sáu trọng số bằng nhau theo β^(1−e), β ≈ 0.79 và e = [0.23, 1, 0.23, 0.30, 0.05, 0.75]. Vector chuẩn hóa nào gần nhất theo quy ước làm tròn của đề?",
+      "en": "Update six equal weights by β^(1−e), with β ≈ 0.79 and e = [0.23,1,0.23,0.30,0.05,0.75]. Which normalized vector is closest under the paper’s rounding convention?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[0.16,0.19,0.16,0.16,0.16,0.18]",
+          "en": "[0.16,0.19,0.16,0.16,0.16,0.18]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[0.26,0.29,0.26,0.16,0.25,0.28]",
+          "en": "[0.26,0.29,0.26,0.16,0.25,0.28]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[0.11,0.12,0.13,0.14,0.15,0.35]",
+          "en": "[0.11,0.12,0.13,0.14,0.15,0.35]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[0.20,0.20,0.20,0.20,0.10,0.10]",
+          "en": "[0.20,0.20,0.20,0.20,0.10,0.10]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chia mỗi trọng số mới cho tổng của chúng. Mẫu thứ hai có sai số lớn nhất nên giữ trọng số lớn nhất.",
+      "en": "Divide each updated weight by the sum. The second example has the greatest error and retains the highest weight."
+    }
+  },
+  {
+    "id": "AIO25M04AB04",
+    "page": 12,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "AdaBoost nhị phân có sáu mẫu trọng số 0.17, chỉ P4 bị sai. Với α ≈ 0.80 và làm tròn mỗi tích đến hai chữ số thập phân, hằng số chuẩn hóa Z gần bằng bao nhiêu?",
+      "en": "Binary AdaBoost uses six weights of 0.17. Only P4 is misclassified. For α ≈ 0.80, round each term to two decimal places and find Z."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.55",
+          "en": "0.55"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.23.",
+          "en": "0.23 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.67",
+          "en": "0.67"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.11.",
+          "en": "0.11 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.70",
+          "en": "0.70"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.08.",
+          "en": "0.08 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.78",
+          "en": "0.78"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Năm mẫu đúng có trọng số mới 0.08 mỗi mẫu và mẫu sai có 0.38. Tổng bằng 0.78.",
+      "en": "Five correct examples have rounded weight 0.08 each and the incorrect one has 0.38, for a total of 0.78."
+    }
+  },
+  {
+    "id": "AIO25M04AB05",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "P0 đến P5 có trọng số ban đầu bằng nhau. Chỉ P4 bị phân loại sai. Với α ≈ 0.80, Z ≈ 0.78, vector sau vòng đầu gần nhất với đáp án nào?",
+      "en": "P0 through P5 have equal initial weights. Only P4 is misclassified. With α ≈ 0.80 and Z ≈ 0.78, which vector is closest after round one?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[0.12,0.40,0.12,0.12,0.12,0.12]",
+          "en": "[0.12,0.40,0.12,0.12,0.12,0.12]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[0.08,0.60,0.08,0.08,0.08,0.08]",
+          "en": "[0.08,0.60,0.08,0.08,0.08,0.08]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[0.15,0.40,0.15,0.10,0.10,0.10]",
+          "en": "[0.15,0.40,0.15,0.10,0.10,0.10]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[0.10,0.10,0.10,0.10,0.49,0.10]",
+          "en": "[0.10,0.10,0.10,0.10,0.49,0.10]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "P4 nhận 0.38/0.78 ≈ 0.49, các mẫu đúng nhận 0.08/0.78 ≈ 0.10.",
+      "en": "P4 receives 0.38/0.78 ≈ 0.49 and each correct example gets 0.08/0.78 ≈ 0.10."
+    }
+  },
+  {
+    "id": "AIO25M04AB06",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hai cây có trọng số 0.80 và 1.10. Cây đầu dự đoán [−,+,−,+,+,+], cây sau dự đoán [−,−,−,+,−,+]. Dấu tổng có trọng số là gì?",
+      "en": "Trees with weights 0.80 and 1.10 predict [−,+,−,+,+,+] and [−,−,−,+,−,+], respectively. What are the signs of their weighted sums?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[−,+,−,+,+,+]",
+          "en": "[−,+,−,+,+,+]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[−,+,−,+,−,+]",
+          "en": "[−,+,−,+,−,+]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[+,+,−,+,−,+]",
+          "en": "[+,+,−,+,−,+]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[−,−,−,+,−,+]",
+          "en": "[−,−,−,+,−,+]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khi các cây bất đồng, 1.10 lớn hơn 0.80 nên dấu của cây thứ hai quyết định.",
+      "en": "Where the two trees disagree, the larger weight of 1.10 decides the sign."
+    }
+  },
+  {
+    "id": "AIO25M04GB01",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Boosting hồi quy với y = [2,3,5,6]. Tìm hằng số F₀ tối ưu theo MSE và phần dư y − F₀.",
+      "en": "Gradient boosting regression has targets y = [2,3,5,6]. Find the initial constant F₀ minimizing MSE and the residuals y − F₀."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "3.5 và [−1.5,−0.5,1.5,2.5]",
+          "en": "3.5 and [−1.5,−0.5,1.5,2.5]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4 và [−2,−1,1,2]",
+          "en": "4 and [−2,−1,1,2]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "4 và [−1,−1,1,1]",
+          "en": "4 and [−1,−1,1,1]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "4.25 và [−2.25,−1.25,0.75,1.75]",
+          "en": "4.25 and [−2.25,−1.25,0.75,1.75]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trung bình y là 4. Trừ 4 khỏi từng giá trị để có phần dư.",
+      "en": "The target mean is 4. Subtract it from each target."
+    }
+  },
+  {
+    "id": "AIO25M04GB02",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với y = [2,3,5,6], F₀ = 4, tốc độ học 1, lá trái cộng −1.5 cho hai mẫu đầu và lá phải cộng 1.5 cho hai mẫu cuối. Tính MSE sau vòng 1.",
+      "en": "For y = [2,3,5,6] and F₀ = 4, add −1.5 to the first two predictions and +1.5 to the last two. What is the new MSE?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.50",
+          "en": "0.50"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.25.",
+          "en": "0.25 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.33",
+          "en": "0.33"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.08.",
+          "en": "0.08 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.00",
+          "en": "0.00"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.25.",
+          "en": "0.25 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Dự đoán là [2.5,2.5,5.5,5.5]. Mỗi sai số bình phương bằng 0.25.",
+      "en": "Predictions are [2.5,2.5,5.5,5.5]. Each squared error is 0.25."
+    }
+  },
+  {
+    "id": "AIO25M04GB03",
+    "page": 17,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với y = [2,3,5,6], F₁ = [2.5,2.5,5.5,5.5], vòng hai tách riêng mẫu đầu và cộng trung bình phần dư của từng lá. F₂ của mẫu thứ hai là bao nhiêu?",
+      "en": "For y = [2,3,5,6] and F₁ = [2.5,2.5,5.5,5.5], isolate the first sample and add the mean residual in each leaf. What is F₂ for the second sample?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2.50",
+          "en": "2.50"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.17.",
+          "en": "0.17 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2.67",
+          "en": "2.67"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.00",
+          "en": "3.00"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.33.",
+          "en": "0.33 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3.50",
+          "en": "3.50"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.83.",
+          "en": "0.83 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lá phải có phần dư trung bình (0.5 − 0.5 + 0.5)/3. Cộng vào 2.5 được 2.67.",
+      "en": "The right leaf has mean residual (0.5 − 0.5 + 0.5)/3. Add it to 2.5."
+    }
+  },
+  {
+    "id": "AIO25M04GB04",
+    "page": 18,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với y = [2,3,5,6] và F₂ = [2,2.67,5.67,5.67], tính MSE.",
+      "en": "Calculate MSE for y = [2,3,5,6] and F₂ = [2,2.67,5.67,5.67]."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.08.",
+          "en": "0.08 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.17",
+          "en": "0.17"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.10",
+          "en": "0.10"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.07.",
+          "en": "0.07 below the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.05",
+          "en": "0.05"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.12.",
+          "en": "0.12 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trung bình bốn bình phương sai số là (0 + 0.33² + 0.67² + 0.33²)/4 ≈ 0.17.",
+      "en": "The mean of the four squared errors is (0 + 0.33² + 0.67² + 0.33²)/4 ≈ 0.17."
+    }
+  },
+  {
+    "id": "AIO25M04GB05",
+    "page": 19,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nhãn nhị phân [0,0,1,1], logit ban đầu 0. Sau bước Newton đầu tiên hai lá có logit −2 và +2, mỗi lá đúng cho hai mẫu. Tổng log loss là bao nhiêu?",
+      "en": "Binary targets are [0,0,1,1]. Starting at zero, a Newton step gives logits −2 and +2 in two pure leaves of size two. What is the total log loss?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "2.77",
+          "en": "2.77"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.26.",
+          "en": "2.26 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.39",
+          "en": "1.39"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.88.",
+          "en": "0.88 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.51",
+          "en": "0.51"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.25",
+          "en": "0.25"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.26.",
+          "en": "0.26 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả bốn mẫu có xác suất lớp đúng σ(2). Tổng là −4 ln σ(2) ≈ 0.51.",
+      "en": "Every correct class has probability σ(2). The sum is −4 ln σ(2) ≈ 0.51."
+    }
+  },
+  {
+    "id": "AIO25M04GB06",
+    "page": 20,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sau hai lần cập nhật Newton, logit đầu tiên là −3.14. Tính xác suất lớp dương.",
+      "en": "After two Newton updates, the first logit is −3.14. What is the positive class probability?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.04",
+          "en": "0.04"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.08",
+          "en": "0.08"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.04.",
+          "en": "0.04 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.12",
+          "en": "0.12"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.08.",
+          "en": "0.08 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.16",
+          "en": "0.16"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.12.",
+          "en": "0.12 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "σ(−3.14) = 1/(1+exp(3.14)) ≈ 0.0415.",
+      "en": "σ(−3.14) = 1/(1+exp(3.14)) ≈ 0.0415."
+    }
+  },
+  {
+    "id": "AIO25M04XGB01",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hồi quy XGBoost, A1 = [1,1.5,2,2.5], A2 = [2,0.5,1.5,2], y = [3,2,4,5]. Với dự đoán ban đầu 3.5, λ = 1, γ = 0 và hệ số gain 1/2, chọn phép chia tốt nhất.",
+      "en": "For XGBoost regression, A1 = [1,1.5,2,2.5], A2 = [2,0.5,1.5,2], y = [3,2,4,5]. With initial prediction 3.5, λ = 1, γ = 0 and a gain factor of 1/2, choose the best split."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "A1, gain 1.33",
+          "en": "A1, gain 1.33"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "A1, gain 0.75",
+          "en": "A1, gain 0.75"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "A2, gain 1.75",
+          "en": "A2, gain 1.75"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "A2, gain 0.75",
+          "en": "A2, gain 0.75"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "A1 ≤ 1.75 cho tổng gradient 2 và −2. Gain = (4/3 + 4/3)/2.",
+      "en": "A1 ≤ 1.75 gives gradient sums 2 and −2. Gain = (4/3 + 4/3)/2."
+    }
+  },
+  {
+    "id": "AIO25M04XGB02",
+    "page": 22,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mô hình bắt đầu ở 3.5. Chia A1 ≤ 1.75 cho hai lá có G = 2 và −2, H = 2 mỗi lá. Với λ = 1 và η = 0.3, cặp dự đoán trái và phải sau cập nhật là gì?",
+      "en": "Start at 3.5. The A1 ≤ 1.75 split yields gradient sums 2 and −2 with H = 2 per leaf. For λ = 1 and η = 0.3, find the updated left and right predictions."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "3.70 và 3.30",
+          "en": "3.70 and 3.30"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2.83 và 4.17",
+          "en": "2.83 and 4.17"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.30 và 3.70",
+          "en": "3.30 and 3.70"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3.50 và 3.50",
+          "en": "3.50 and 3.50"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trọng số lá −G/(H+λ) được nhân 0.3 trước khi cộng, tạo thay đổi ±0.2.",
+      "en": "Multiply the leaf weight −G/(H+λ) by 0.3 to obtain changes of ±0.2."
+    }
+  },
+  {
+    "id": "AIO25M04XGB03",
+    "page": 23,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vòng hai giữ cách chia trên hai cặp mẫu, F₁ = [3.30,3.30,3.70,3.70], G trái và phải là 1.6 và −1.6, H = 2, λ = 1, η = 0.3. Hai giá trị F₂ là gì?",
+      "en": "Round two keeps the split into pairs. F₁ = [3.30,3.30,3.70,3.70], G = 1.6 and −1.6, H = 2, λ = 1 and η = 0.3. What are the new values?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "3.14 và 3.86",
+          "en": "3.14 and 3.86"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2.77 và 3.83",
+          "en": "2.77 and 3.83"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "3.34 và 3.66",
+          "en": "3.34 and 3.66"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3.30 và 3.70",
+          "en": "3.30 and 3.70"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước cập nhật có độ lớn 0.3 × 1.6/3 = 0.16.",
+      "en": "The magnitude of each update is 0.3 × 1.6/3 = 0.16."
+    }
+  },
+  {
+    "id": "AIO25M04XGB04",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "XGBoost phân loại có 3 trong 4 mẫu dương. Logit khởi tạo F₀ bằng bao nhiêu?",
+      "en": "Three of four examples are positive. What is the initial XGBoost logit?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.75",
+          "en": "0.75"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.35.",
+          "en": "0.35 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1.00",
+          "en": "1.00"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.1.",
+          "en": "0.1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1.10",
+          "en": "1.10"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.50",
+          "en": "0.50"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.6.",
+          "en": "0.6 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Log odds là ln(0.75/0.25) = ln 3 ≈ 1.10.",
+      "en": "The log odds are ln(0.75/0.25) = ln 3 ≈ 1.10."
+    }
+  },
+  {
+    "id": "AIO25M04XGB05",
+    "page": 24,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chia theo A2 ≤ 1.75, nhãn trái [1,1], nhãn phải [0,1]. Với p = 0.75, tính (G trái, H trái, G phải, H phải).",
+      "en": "Splitting at A2 ≤ 1.75 gives left labels [1,1] and right labels [0,1]. With p = 0.75, find (G left, H left, G right, H right)."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[0.50,0.38,−0.50,0.38]",
+          "en": "[0.50,0.38,−0.50,0.38]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[−0.50,0.38,0.50,0.38]",
+          "en": "[−0.50,0.38,0.50,0.38]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[0.75,0.19,−0.75,0.57]",
+          "en": "[0.75,0.19,−0.75,0.57]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[−0.50,0.38,0.57,−0.75]",
+          "en": "[−0.50,0.38,0.57,−0.75]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi mẫu có gradient p−y và Hessian p(1−p). Mỗi lá có hai mẫu nên H ≈ 0.38.",
+      "en": "Each gradient is p−y and each Hessian is p(1−p). Two samples per leaf give H ≈ 0.38."
+    }
+  },
+  {
+    "id": "AIO25M04XGB06",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mẫu x1 một mình ở lá trái sau khi tách A1 ≤ 1.25. Với G = 0.75, H = 0.19, λ = 1, η = 0.3 và F₀ = 1.10, xác suất mới là gì?",
+      "en": "Only x1 lies in the left leaf after splitting at A1 ≤ 1.25. For G = 0.75, H = 0.19, λ = 1, η = 0.3 and F₀ = 1.10, what is the new probability?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1.24",
+          "en": "1.24"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.53.",
+          "en": "0.53 above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.91",
+          "en": "0.91"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.2.",
+          "en": "0.2 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.78",
+          "en": "0.78"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 0.07.",
+          "en": "0.07 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.71",
+          "en": "0.71"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Logit mới là 1.10 − 0.3 × 0.75/1.19 ≈ 0.91. Áp dụng sigmoid được 0.71.",
+      "en": "The logit becomes 1.10 − 0.3 × 0.75/1.19 ≈ 0.91. Its sigmoid is 0.71."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM01",
+    "page": 26,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "LightGBM hồi quy với y = [2,4,6,9,12,15], F₀ bằng trung bình. Theo quy ước g = y − F₀ và h = 1, vector g là gì?",
+      "en": "For LightGBM regression with y = [2,4,6,9,12,15], initialize F₀ at the mean. Using g = y − F₀ and h = 1, find g."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[−6,−4,−2,1,4,7]",
+          "en": "[−6,−4,−2,1,4,7]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[6,4,2,−1,−4,−7]",
+          "en": "[6,4,2,−1,−4,−7]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[−5,−3,−1,2,5,8]",
+          "en": "[−5,−3,−1,2,5,8]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[−7,−5,−3,0,3,6]",
+          "en": "[−7,−5,−3,0,3,6]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tổng là 48 nên F₀ = 8. Trừ 8 khỏi từng nhãn.",
+      "en": "The sum is 48 so F₀ = 8. Subtract 8 from every target."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM02",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chia [2,4,6,9,12,15] thành ba bin có độ rộng bằng nhau, gồm cả giá trị lớn nhất. Các mốc là gì?",
+      "en": "Divide [2,4,6,9,12,15] into three equal-width bins including the maximum. What are the boundaries?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "[2,6.33,10.67,15]",
+          "en": "[2,6.33,10.67,15]"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "[2,5,10,15]",
+          "en": "[2,5,10,15]"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "[2,6,9,15]",
+          "en": "[2,6,9,15]"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "[0,5,10,15]",
+          "en": "[0,5,10,15]"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Độ rộng mỗi bin là (15−2)/3 ≈ 4.33, bắt đầu từ 2.",
+      "en": "Each bin has width (15−2)/3 ≈ 4.33, starting at 2."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM03",
+    "page": 27,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ba bin chứa [2,4,6], [9], [12,15]. Với g = x − 8, h = 1, chọn ngưỡng giữa các mẫu cho gain lớn nhất, không phạt.",
+      "en": "The bins are [2,4,6], [9] and [12,15]. For g = x − 8 and h = 1, which midpoint split gives the largest unpenalized gain?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sau bin 0, 7.50",
+          "en": "Sau bin 0, 7.50"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sau bin 1, 10.50",
+          "en": "Sau bin 1, 10.50"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hai ngưỡng bằng nhau",
+          "en": "The two thresholds are equal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không đủ dữ liệu",
+          "en": "Not enough data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sau bin 0, tổng G²/H hai phía là 144/3 + 144/3 = 96, lớn hơn 121/4 + 121/2.",
+      "en": "After bin 0 the sum of G²/H is 144/3 + 144/3 = 96, exceeding 121/4 + 121/2."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM04",
+    "page": 28,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tách sau bin 0 cho (G,H) hai lá là (−12,3) và (12,3). Với v = G/H, F₀ = 8 và η = 1, hai dự đoán là gì?",
+      "en": "A split gives (G,H) pairs (−12,3) and (12,3). Using v = G/H, F₀ = 8 and η = 1, find the predictions."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "4 và 12",
+          "en": "4 and 12"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "12 và 4",
+          "en": "12 and 4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "−4 và 4",
+          "en": "−4 and 4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "6 và 10",
+          "en": "6 and 10"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cộng v trái = −4 và v phải = 4 vào dự đoán ban đầu.",
+      "en": "Add −4 and +4 to the initial value."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM05",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GOSS giữ g = 7 ở lá phải, lấy thêm g = −2 trái và g = 1 phải với trọng số 2 cho cả gradient và Hessian. Mỗi h ban đầu bằng 1. Gain bằng tổng G²/H hai lá, thuộc khoảng nào?",
+      "en": "GOSS retains g = 7 on the right and samples g = −2 on the left and g = 1 on the right, doubling both gradients and Hessians of sampled points. Each initial h is 1. Which interval contains the sum of G²/H for the leaves?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "32–34",
+          "en": "32–34"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "34.5–35.5",
+          "en": "34.5–35.5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "36–38",
+          "en": "36–38"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "40–42",
+          "en": "40–42"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hai lá có (G,H) là (−4,2) và (9,3). Gain = 16/2 + 81/3 = 35.",
+      "en": "The two leaves have (G,H) = (−4,2) and (9,3). The score is 16/2 + 81/3 = 35."
+    }
+  },
+  {
+    "id": "AIO25M04LGBM06",
+    "page": 30,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ba bin theo phân vị là [2,4], [6,9], [12,15]. Với g = x−8, h = 1, rìa nào hợp lệ nhưng không tối ưu?",
+      "en": "Quantile bins contain [2,4], [6,9], [12,15]. With g = x−8 and h = 1, which split is valid but suboptimal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sau bin 0",
+          "en": "Sau bin 0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sau bin 1",
+          "en": "Sau bin 1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sau bin 2",
+          "en": "Sau bin 2"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thiếu dữ kiện",
+          "en": "Missing Facts"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sau bin 0 cho 100/2 + 100/4 = 75. Sau bin 1 cho 121/4 + 121/2 = 90.75. Sau bin 2 sẽ có nhánh rỗng.",
+      "en": "After bin 0 the score is 75. After bin 1 it is 90.75. After bin 2 the right leaf would be empty."
+    }
+  },
+  {
+    "id": "AIO25M04RF07",
+    "page": 31,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bagging giúp đa dạng hóa các cây trong Random Forest như thế nào?",
+      "en": "How does Bagging help diversify the trees in the forest?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ sâu từng cây",
+          "en": "Increase depth of each tree"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lấy mẫu có hoàn lại để tạo tập huấn luyện riêng cho mỗi cây",
+          "en": "Taking the template is returned to create individual training for each tree"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Huấn luyện mọi cây trên cùng các hàng",
+          "en": "Train all the trees in the same rows"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng thuật toán tối ưu khác nhau cho từng cây",
+          "en": "Use optimization algorithms for different trees"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bootstrap cho phép một hàng xuất hiện nhiều lần và một số hàng vắng mặt, làm giảm tương quan giữa các cây.",
+      "en": "Bootstrap allows a row to appear multiple times and some missing goods, reducing the correlation between trees."
+    }
+  },
+  {
+    "id": "AIO25M04RF08",
+    "page": 32,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sắp xếp quy trình minh họa của đề. (1) Tính Gini, (2) lặp, (3) bỏ cột đã chọn, (4) tạo tập bootstrap, (5) lấy ngẫu nhiên hai đặc trưng, (6) khởi tạo cây cho từng tập.",
+      "en": "Organises the graphical process of the subject. (1) Computing Gini, (2) repeating, (3) removing the selected column, (4) creating bootstrap, (5) taking two features at random, Ahmad generating the tree for each episode."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "6→5→4→1→3→2",
+          "en": "6→5→4→1→3→2"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4→6→5→1→3→2",
+          "en": "4→6→5→1→3→2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6→4→5→1→3→2",
+          "en": "6→4→5→1→3→2"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "5→6→1→3→4→2",
+          "en": "5→6→1→3→4→2"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tạo dữ liệu trước khi xây cây, lấy tập con đặc trưng trước khi tính Gini. Bỏ cột là quy ước riêng của ví dụ.",
+      "en": "Create the data before building the tree, retrieve the subset that features before calculating Gini. remove the column as the custom of the example."
+    }
+  },
+  {
+    "id": "AIO25M04RF09",
+    "page": 33,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo quy trình minh họa trong đề, Random Forest có thể xử lý giá trị thiếu ra sao?",
+      "en": "According to the process of illustration in the subject, how can the Forest handle the lack of value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Không thể xử lý",
+          "en": "Can not open message"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Luôn chỉ điền trung bình",
+          "en": "Always average fillout only"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự động bỏ mọi mẫu thiếu",
+          "en": "& Autoselect All Missing Templates"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ước lượng giá trị thiếu trong quá trình xây cây",
+          "en": "Estimating missing value in the tree building process"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Có thể điền tạm rồi dùng quan hệ học được từ các cây để ước lượng lại. Cách xử lý tùy thư viện.",
+      "en": "You can fill out the schedule and use the relationship learned from trees to re-evaluate."
+    }
+  },
+  {
+    "id": "AIO25M04RF10",
+    "page": 33,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So với Gradient Boosting, Random Forest thường có ưu điểm gì về huấn luyện?",
+      "en": "Compared to the Boosting Sander, what advantage does the Forest have in training?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Luôn cần ít cây hơn",
+          "en": "There's always a need for less trees."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cây sau sửa sai cây trước",
+          "en": "The tree's postal correction of the previous tree"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Có thể huấn luyện các cây song song",
+          "en": "We can train parallel trees."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Luôn chính xác hơn",
+          "en": "Always more accurate."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mỗi cây học độc lập trên mẫu bootstrap của nó.",
+      "en": "Each tree learns independently on its bootstrap sample."
+    }
+  },
+  {
+    "id": "AIO25M04RF11",
+    "page": 34,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo thực nghiệm dự đoán lương trong đề, RandomForestRegressor với 50 cây và random_state=42 cho cặp MSE và R² nào trên tập kiểm tra?",
+      "en": "According to the practice of predicting wages in the subject, which MSE and R2 teams on the Test episode?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "981772731.6793, 0.3121",
+          "en": "981772731.6793, 0.3121"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "827087272.8357, 0.6572",
+          "en": "827087272.8357, 0.6572"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "827087272.8357, 0.3121",
+          "en": "827087272.8357, 0.3121"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "981772731.6793, 0.6572",
+          "en": "981772731.6793, 0.6572"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "So sánh y_test với predict(X_test) bằng mean_squared_error và r2_score. Đề ghi nhận khoảng 31.21% phương sai được giải thích.",
+      "en": "Compare y_test with predict(X_test) by means_squared_State and r2_score.recognition notes about 31.21% of the variation is explained."
+    }
+  },
+  {
+    "id": "AIO25M04RF12",
+    "page": 34,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thí nghiệm dự đoán lương với random_state=42, giá trị n_estimators nào có MSE kiểm tra thấp nhất trong bốn giá trị đã thử?",
+      "en": "In the trial predictive wages with random_state=42, which n_estimators has MSE's lowest test of four tried values?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "10",
+          "en": "10"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 10.",
+          "en": "10 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "20",
+          "en": "20"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "50",
+          "en": "50"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 30.",
+          "en": "30 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "100",
+          "en": "100"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 80.",
+          "en": "80 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "So sánh MSE trên cùng tập kiểm tra sau mỗi lần huấn luyện. Mức nhỏ nhất trong thí nghiệm là 20 cây.",
+      "en": "Comparison MSE on the same test episode after each training session.The smallest level in the experiment was 20 trees."
+    }
+  },
+  {
+    "id": "AIO25M04RF13",
+    "page": 35,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với 100 cây và random_state=42, thử max_depth từ 1 đến 10 trên dữ liệu lương của đề. Độ sâu nào đạt MSE kiểm tra thấp nhất?",
+      "en": "With 100 trees and random_state=42, try max_depth from 1 to 10 on the salary data of the subject. Which depth reached MSE's lowest test?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "6",
+          "en": "6"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 4.",
+          "en": "4 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "8",
+          "en": "8"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 6.",
+          "en": "6 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Theo kết quả của đề, giới hạn hai tầng cho sai số nhỏ nhất khi giữ nguyên các tham số khác.",
+      "en": "As a result, the two-story limit for the minimum error when holding the other parameters."
+    }
+  },
+  {
+    "id": "AIO25M04ABGB01",
+    "page": 37,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "AdaBoost và Gradient Boosting cải thiện mô hình qua từng vòng khác nhau ra sao?",
+      "en": "How do Ada Boost and the Boosting paint improve models through different loops?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "AdaBoost tăng trọng số mẫu sai, Gradient Boosting khớp gradient âm",
+          "en": "Ada Boost increases the weight of the wrong template, shakes Boosting match"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gradient Boosting chỉ dùng mô hình mạnh",
+          "en": "Draw Boosting only uses strong models"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "AdaBoost không thể quá khớp",
+          "en": "Ada Boost can't be too fit"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hai cách cập nhật giống nhau",
+          "en": "The same updates"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "AdaBoost thay phân phối mẫu, còn Gradient Boosting thêm hàm dự đoán theo hướng giảm mất mát.",
+      "en": "Ada Boost replaces the template distribution, and the Boosting Sander adds the predictive function in the direction of reducing losses."
+    }
+  },
+  {
+    "id": "AIO25M04ABGB02",
+    "page": 37,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tăng n_estimators trong AdaBoost hoặc Gradient Boosting có thể dẫn đến điều gì?",
+      "en": "Increase n_estimators in Ada Boost or Water Boosting can lead to what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hiệu suất luôn tăng",
+          "en": "The performance is always increasing"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thể tốt hơn rồi quá khớp",
+          "en": "Maybe it's better. It's too much."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hiệu suất luôn giảm",
+          "en": "The performance is always falling"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không ảnh hưởng",
+          "en": "No influence"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhiều vòng hơn có thể khớp cả nhiễu, vì vậy cần theo dõi sai số xác thực.",
+      "en": "More rounds can match the noise, so you need to monitor the correct number."
+    }
+  },
+  {
+    "id": "AIO25M04ABGB03",
+    "page": 38,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nào AdaBoost và Gradient Boosting dễ quá khớp?",
+      "en": "When is Ada Boost and the Boosting also too easy to match?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá ít cây",
+          "en": "Too few trees."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tốc độ học cao và quá nhiều cây",
+          "en": "The speed of higher education and too many trees"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gradient Boosting không quá khớp",
+          "en": "Paint Boosting does not match too well"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ khi thiếu dữ liệu",
+          "en": "Only Without Data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bước cập nhật lớn qua nhiều vòng có thể làm giảm lỗi huấn luyện trong khi lỗi xác thực tăng.",
+      "en": "Large update steps through multiple rounds can reduce training error while the authentication error increases."
+    }
+  },
+  {
+    "id": "AIO25M04ABGB04",
+    "page": 40,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo feature_importances_ của Gradient Boosting với 50 cây trên dữ liệu lương của đề, đặc trưng quan trọng nhất là gì?",
+      "en": "According to feature_importances_of the Sande Boosting with 50 trees on the salary data of the subject, what is the most important feature?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gender",
+          "en": "Gender"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Experience (Years)",
+          "en": "Experience (Years)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Position",
+          "en": "Position"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "ID",
+          "en": "ID"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Sắp xếp mức giảm độ bất thuần tích lũy cho thấy số năm kinh nghiệm đứng đầu.",
+      "en": "Organizing a reduction in the level of insinuation reveals the number of years of top experience."
+    }
+  },
+  {
+    "id": "AIO25M04ABGB05",
+    "page": 40,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo thực nghiệm về lương với 50 cây và random_state=42, R² kiểm tra của AdaBoost và Gradient Boosting thuộc khoảng nào?",
+      "en": "According to the practice of wages with 50 trees and random_state=42, R2 tests by Ada Boost and Sander Boosting were in what range?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0.7–0.8",
+          "en": "0.7–0.8"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.6–0.7",
+          "en": "0.6–0.7"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "0.4–0.5",
+          "en": "0.4–0.5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "0.1–0.2",
+          "en": "0.1–0.2"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kết quả nguồn cho biết hai mô hình giải thích khoảng 40–50% phương sai trên tập kiểm tra.",
+      "en": "Source results say two models explain about 40–50% of the variation on the test episode."
+    }
+  },
+  {
+    "id": "AIO25M04XGB07",
+    "page": 42,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "XGBRegressor(n_estimators=50, random_state=42) được khởi tạo thế nào?",
+      "en": "XGBRegrave(n_estimators=50, random_state=42) is created how?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại với 50 cây",
+          "en": "Classified with 50 trees"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại với 42 cây",
+          "en": "Category with 42 Plants"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hồi quy với 42 cây",
+          "en": "Recursive with 42 trees"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy với 50 vòng, hạt giống 42",
+          "en": "Recursive with 50 rounds, seed 42"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Regressor dự đoán biến liên tục. random_state kiểm soát tính tái lập.",
+      "en": "Regressor predicts constant variable. random_state control of re-innovation."
+    }
+  },
+  {
+    "id": "AIO25M04XGB08",
+    "page": 42,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo get_score(importance_type='weight') của XGBoost trong bài dự đoán lương, đặc trưng nào xuất hiện nhiều nhất ở các phép chia?",
+      "en": "According to get_score(importance_type='weight') of XGBoost in the salary forecast, which features most appear at the division?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gender",
+          "en": "Gender"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Experience",
+          "en": "Experience"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Position",
+          "en": "Position"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Salary",
+          "en": "Salary"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chỉ số weight đếm số lần dùng đặc trưng để tách nút. Kinh nghiệm đứng đầu trong thực nghiệm.",
+      "en": "Weight index counts the number of features used to split the node. The experience is top-up in the experiment."
+    }
+  },
+  {
+    "id": "AIO25M04XGB09",
+    "page": 43,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo hình cây số 0 của XGBoost trong bài dự đoán lương, điều kiện tại nút gốc là gì?",
+      "en": "According to the 0 km figure of XGBoost in the pay forecast, what are conditions at the root node?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Position < 5",
+          "en": "Position < 5"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Position > 5",
+          "en": "Position > 5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Experience < 8",
+          "en": "Experience < 8"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Experience > 8",
+          "en": "Experience > 8"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đọc nút đầu của plot_tree với num_trees=0. Cây so sánh mã vị trí với 5.",
+      "en": "Read the top button of the EPA_tree with num_trees=0. The tree compares the location code to 5."
+    }
+  },
+  {
+    "id": "AIO25M04XGB10",
+    "page": 44,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Theo cây XGBoost số 0 của đề, mẫu Experience = 4 và Position = 4 nhận giá trị lá nào?",
+      "en": "According to the XGBoost No. 0 of the title, the Octature EU = 4 and Position = what's the value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "-3589.26025",
+          "en": "-3589.26025"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 34.22265.",
+          "en": "34.22265 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "-3555.0376",
+          "en": "-3555.0376"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "5899.46289",
+          "en": "5899.46289"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 9454.5.",
+          "en": "9454.5 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "-7516.56006",
+          "en": "-7516.56006"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 3961.522.",
+          "en": "3961.522 below the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đi theo nhánh Position < 5 rồi các nhánh tương ứng với 4 năm kinh nghiệm đến lá −3555.0376.",
+      "en": "Đi theo nhánh Position < 5 rồi các nhánh tương ứng với 4 năm kinh nghiệm đến lá −3555.0376."
+    }
+  },
+  {
+    "id": "AIO25M04XGB11",
+    "page": 45,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trên tập kiểm tra lương của đề, cặp MSE và R² xấp xỉ nào thuộc XGBoost với 50 cây và random_state=42?",
+      "en": "On the salary test episode of the subject, what approximately MSE and R2 pairs are in XGBoost with 50 trees and random_state=42?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "1182725453, 0.3918",
+          "en": "1182725453, 0.3918"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "1325373291, 0.2904",
+          "en": "1325373291, 0.2904"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1153401856, 0.1918",
+          "en": "1153401856, 0.1918"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "1153401856, 0.2904",
+          "en": "1153401856, 0.2904"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Đề báo cáo MSE xấp xỉ 1.1534 tỷ và mô hình giải thích khoảng 19.18% phương sai.",
+      "en": "The MSE report is approximately 1,1534 billion and the model explains about 19.18% of the variation."
+    }
+  },
+  {
+    "id": "AIO25M04ABGBXGB01",
+    "page": 46,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So sánh bốn mô hình trên cùng tập kiểm tra lương với n_estimators=50 và random_state=42. Theo thí nghiệm trong đề, mô hình nào tốt nhất?",
+      "en": "Comparing the top four models to the same pay test episodes with n_estimators=50 and the random_state=42. According to the experiment in the subject, what is the best model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Random Forest",
+          "en": "Random Forest"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "XGBoost",
+          "en": "XGBoost"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "AdaBoost",
+          "en": "AdaBoost"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gradient Boost",
+          "en": "Gradient Boost"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Boost có kết quả tốt nhất trên lần chia dữ liệu này. Xếp hạng phụ thuộc dữ liệu và tham số.",
+      "en": "Sander Boost has the best results on this data split. Cascademies are in data and parameters."
+    }
+  }
+]

@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "ml_0001",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi sử dụng thuật toán k-NN với khoảng cách Euclid, tại sao việc chuẩn hóa các đặc trưng đầu vào thường quan trọng?",
+      "en": "Why is scaling often important for k-NN with Euclidean distance?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để các đặc trưng trở nên độc lập thống kê trước khi tính khoảng cách",
+          "en": "To make features statistically independent"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để các đặc trưng đóng góp tương xứng hơn vào khoảng cách Euclid",
+          "en": "To put feature contributions to distance on comparable scales"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để khoảng cách Euclid tự chuyển thành khoảng cách cosine",
+          "en": "To turn Euclidean distance into another metric automatically"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để mỗi đặc trưng có cùng mức liên hệ với nhãn dự đoán",
+          "en": "To make every feature equally predictive of the label"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "knn",
+      "normalization",
+      "euclidean-distance",
+      "feature-scaling"
+    ],
+    "subcategory": "k-Nearest Neighbors",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đặc trưng có miền giá trị lớn dễ chi phối bình phương khoảng cách.",
+      "en": "Features with large units can dominate squared distance."
+    }
+  },
+  {
+    "id": "ml_0002",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán k-NN thường được gọi là phương pháp học lười (lazy learning) vì lý do nào?",
+      "en": "Why is k-NN known as a lazy learning method?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vì phần lớn phép tìm láng giềng được thực hiện khi có điểm truy vấn",
+          "en": "Because much of the right to find neighbors is done when there is an interrogation point"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vì k-NN huấn luyện mô hình trước rồi mới lưu các láng giềng gần nhất",
+          "en": "Because k-NNN coaches models first and then saves the nearest neighbors"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vì k-NN chỉ ước lượng tham số sau khi đã dự đoán tất cả mẫu kiểm thử",
+          "en": "Because k-NN only estimates parameters after having predicted all samples"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vì k-NN cập nhật trọng số của láng giềng sau mỗi lần dự đoán",
+          "en": "Because k-NN updates the neighbor's number after each predicted"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Đáp án nguồn là C. Revise đề xuất A dựa trên định nghĩa và loại câu này khỏi điểm số.",
+      "en": "The source solution is C. Revise proposed A based on definition and typed this sentence from the score."
+    },
+    "tags": [
+      "knn",
+      "lazy-learning",
+      "instance-based-learning"
+    ],
+    "subcategory": "k-Nearest Neighbors",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "k-NN lưu các mẫu rồi mới tìm láng giềng khi có truy vấn.",
+      "en": "The training instances are stored and most neighbor-search work happens at query time."
+    }
+  },
+  {
+    "id": "ml_0003",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phân loại bằng k-NN, khi tăng k từ 1 lên một giá trị lớn hơn, điều gì thường xảy ra?",
+      "en": "In the problem of classification by k-NN, when increasing k from 1 to a larger value, what often happens?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biên quyết định thường gấp khúc hơn vì dùng thêm láng giềng",
+          "en": "The decision is often more folded due to the use of more neighbors"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ảnh hưởng của từng điểm nhiễu thường tăng khi k tăng",
+          "en": "Effects of each noise point often increase as k increases"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mỗi dự đoán chỉ phụ thuộc vào láng giềng gần nhất",
+          "en": "Each guess depends only on the nearest neighbour."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Biên quyết định thường mượt hơn nhưng có thể tăng bias",
+          "en": "The decision is usually smoother but can increase the beer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "knn",
+      "k-value",
+      "bias-variance",
+      "overfitting"
+    ],
+    "subcategory": "k-Nearest Neighbors",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lấy phiếu từ nhiều láng giềng làm giảm tác động của một điểm nhiễu.",
+      "en": "Taking votes from many of the neighbors reduces the impact of a noise point."
+    }
+  },
+  {
+    "id": "ml_0004",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho điểm truy vấn Q=(3,4) và điểm huấn luyện P=(0,0). Khoảng cách Euclid giữa Q và P bằng bao nhiêu?",
+      "en": "For the Q queries=(3,4) and the training point P=(0)). What is the range of Euclid between Q and P?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 2.",
+          "en": "2 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "4",
+          "en": "4"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "5",
+          "en": "5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "7",
+          "en": "7"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "knn",
+      "euclidean-distance",
+      "calculation"
+    ],
+    "subcategory": "k-Nearest Neighbors",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Khoảng cách bằng căn tổng bình phương chênh lệch tọa độ.",
+      "en": "The distance is equal to the total square root of the coordinate difference."
+    }
+  },
+  {
+    "id": "ml_0005",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong weighted k-NN, tại sao các láng giềng gần thường được gán trọng số lớn hơn?",
+      "en": "In weighted k-NNN, why are the adjacent neighbors often attributed to larger numbers?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để điểm gần truy vấn đóng góp mạnh hơn vào kết quả dự đoán",
+          "en": "To the point near queries contributes more strongly to predict results"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để các điểm cùng lớp với truy vấn luôn nhận trọng số bằng nhau",
+          "en": "To grade-to-class points with queries always get equal weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để điểm xa truy vấn bù cho sai lệch của điểm gần truy vấn",
+          "en": "To the remote queried for misdirection of the near-interview point"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để trọng số phụ thuộc vào mật độ toàn cục thay vì khoảng cách",
+          "en": "To weight numbers depending on global density instead of distance"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "knn",
+      "distance-weighting",
+      "nearest-neighbors"
+    ],
+    "subcategory": "k-Nearest Neighbors",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Trọng số nghịch đảo khoảng cách làm tăng ảnh hưởng của điểm gần.",
+      "en": "The inverse weight of the distance increases the impact of the point near."
+    }
+  },
+  {
+    "id": "ml_0006",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu chính của Support Vector Machine tuyến tính là gì?",
+      "en": "What's the main target of the Support Griffith Machine linear?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm siêu phẳng đi qua trọng tâm của từng lớp dữ liệu",
+          "en": "Find super flat passes through the focus of each layer of data"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm siêu phẳng giảm tổng bình phương sai số xác suất lớp",
+          "en": "Find super flat reduction square error class probability"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tìm siêu phẳng đặt mọi mẫu huấn luyện cách biên bằng nhau",
+          "en": "Find super flats and set all training patterns in equal borders"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm siêu phẳng phân lớp có margin lớn theo ràng buộc tối ưu",
+          "en": "Find super flat layer with large margin under optimum binding"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "svm",
+      "margin",
+      "hyperplane",
+      "classification"
+    ],
+    "subcategory": "Support Vector Machine",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "SVM tối đa hóa khoảng cách từ biên quyết định đến các điểm hỗ trợ theo ràng buộc.",
+      "en": "The SVM maximizes the distance from the decision-making pen to the support points in a binding way."
+    }
+  },
+  {
+    "id": "ml_0007",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong SVM, support vectors là những điểm dữ liệu nào?",
+      "en": "In SVM, what are the data points?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các mẫu có ràng buộc hoạt động và quyết định vị trí siêu phẳng",
+          "en": "The templates have a binding operation and determines super flat position"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các mẫu có khoảng cách lớn nhất tới siêu phẳng phân lớp",
+          "en": "The templates have the largest distance to super flat layers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các mẫu nằm gần trung tâm hình học của mỗi lớp dữ liệu",
+          "en": "The template is located near the geometric centre of each layer of data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các mẫu bị phân loại sai trong mọi cấu hình của tham số C",
+          "en": "The template is misclassified in all configurations of parameter C"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "svm",
+      "support-vectors",
+      "margin"
+    ],
+    "subcategory": "Support Vector Machine",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Các điểm có hệ số đối ngẫu khác 0 tham gia xác định siêu phẳng.",
+      "en": "Other contiguous points 0 engage to define super flat."
+    }
+  },
+  {
+    "id": "ml_0008",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kernel Trick trong SVM được sử dụng chủ yếu để làm gì?",
+      "en": "Kernel Trick in SVM is used primarily for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính khoảng cách Euclid giữa các mẫu rồi dùng trực tiếp làm margin",
+          "en": "Compute Euclid distances between templates and use them directly as margin"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính tích vô hướng trong không gian đặc trưng ẩn mà không cần ánh xạ tường minh",
+          "en": "Undirected properties in hidden space without the wall's radiation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ánh xạ tường minh mọi mẫu lên từng chiều của không gian đặc trưng",
+          "en": "Radical mapping of every pattern to each dimension of the specific space"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay tối ưu margin bằng ước lượng xác suất lớp theo kernel",
+          "en": "Replace margin optimum with class probability according to kerril"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "svm",
+      "kernel-trick",
+      "nonlinear-classification",
+      "rbf"
+    ],
+    "subcategory": "Support Vector Machine",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Kernel cho phép tính độ tương đồng mà không cần dựng tường minh các tọa độ mới.",
+      "en": "Kernel allows similarities without building up new coordinates."
+    }
+  },
+  {
+    "id": "ml_0009",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong SVM với kernel RBF, tham số gamma quá lớn thường dẫn đến điều gì?",
+      "en": "In SVM with kernell RBF, the gamma parameter is too large often leads to what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vùng ảnh hưởng của mỗi mẫu rộng, khiến biên gần như không đổi",
+          "en": "The impact zone of each broad sample, which causes the border to be almost constant"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vùng ảnh hưởng của mỗi mẫu hẹp, khiến biên dễ phức tạp và overfit",
+          "en": "The impact zone of each narrow sample, which makes the borders more complex and overfit"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Margin mềm bị thay bằng margin cứng bất kể giá trị của C",
+          "en": "Soft Margin is replaced with hard margin regardless of the value of C"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kernel RBF tiệm cận kernel tuyến tính với mọi cặp điểm khác nhau",
+          "en": "Kernel RBF short-range kerril linear with all pair of different points"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "svm",
+      "rbf-kernel",
+      "gamma",
+      "overfitting"
+    ],
+    "subcategory": "Support Vector Machine",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Trong exp(−γd²), gamma lớn làm độ tương đồng giảm nhanh theo khoảng cách.",
+      "en": "In the exp(340/132), large gamma makes the similarity drop rapidly by distance."
+    }
+  },
+  {
+    "id": "ml_0010",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cho SVM tuyến tính có w=[2,-3], b=1 và mẫu x=[1,2]. Giá trị hàm quyết định w·x+b là bao nhiêu?",
+      "en": "For the linear SVM there is w=[2,-3], b=1 and sample x=[1,2]. What is the value of the function determining w·x+b?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "-3",
+          "en": "-3"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "-1",
+          "en": "-1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 2.",
+          "en": "2 above the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 4.",
+          "en": "4 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "3",
+          "en": "3"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 6.",
+          "en": "6 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "svm",
+      "decision-function",
+      "linear-classifier",
+      "calculation"
+    ],
+    "subcategory": "Support Vector Machine",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tính tích vô hướng với w rồi cộng bias, 2 − 6 + 1 = −3.",
+      "en": "The scalar product with w then plus beer, 2 MHD 6 + 1 = NW3."
+    }
+  },
+  {
+    "id": "ml_0011",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hồi quy tuyến tính đơn giản y = wx + b, tham số w biểu diễn điều gì?",
+      "en": "In simple linear regression y = Jax + b, what does the parameter w perform?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giá trị dự đoán của y tại điểm x bằng không",
+          "en": "The predictive value of y at the point x is equal to zero"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mức sai số trung bình giữa dự đoán và quan sát",
+          "en": "The average error between prediction and observation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Độ phân tán của x quanh giá trị trung bình",
+          "en": "The distribution of x around the average value"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mức thay đổi dự đoán của y khi x tăng một đơn vị",
+          "en": "The predictive level of y as x increases a unit"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "linear-regression",
+      "slope",
+      "regression"
+    ],
+    "subcategory": "Linear Regression",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Hệ số góc là chênh lệch dự đoán khi đầu vào tăng một đơn vị.",
+      "en": "The angle factor is the predictive difference when input increases a unit."
+    }
+  },
+  {
+    "id": "ml_0012",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong ordinary least squares (OLS), hàm mục tiêu nào được tối thiểu hóa khi khớp hồi quy tuyến tính?",
+      "en": "In the Octiary least squares (OLS), what goal function is minimized when matching linear regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tổng trị tuyệt đối residual giữa giá trị thật và giá trị dự đoán",
+          "en": "Absolute total value residial between actual values and predicted values"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tổng Huber loss của residual giữa giá trị thật và giá trị dự đoán",
+          "en": "Total Huber loss of refidal between true values and predicted value"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng bình phương residual giữa giá trị thật và giá trị dự đoán",
+          "en": "Total squared residial between actual values and predicted values"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tổng bình phương các hệ số của mô hình hồi quy tuyến tính",
+          "en": "Total squared of the terms of linear regression model"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "linear-regression",
+      "mse",
+      "loss-function"
+    ],
+    "subcategory": "Linear Regression",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "OLS bình phương từng sai số trước khi cộng để tránh triệt tiêu dấu.",
+      "en": "OLS squared is a number by error before adding to avoid deletion."
+    }
+  },
+  {
+    "id": "ml_0013",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ridge Regression bổ sung loại regularization nào vào hàm mục tiêu?",
+      "en": "Which regularization term does ridge regression add to its objective?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "L2: tổng bình phương của các hệ số hồi quy",
+          "en": "L2: Total squared of the regression factories"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "L1: tổng trị tuyệt đối của các hệ số hồi quy",
+          "en": "L1: Absolute Computation of Recursive Systems"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Elastic Net: tổng L1 và L2 với hai hệ số phạt",
+          "en": "Elastic Net: Total L1 and L2 with two penalty systems"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "L0: số lượng hệ số hồi quy khác không",
+          "en": "L0: Other regression factor number no"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "vi": "Đáp án nguồn là B. Revise đề xuất A dựa trên định nghĩa và loại câu này khỏi điểm số.",
+      "en": "The source solution is B. Revise proposed A based on definition and type this from the score."
+    },
+    "tags": [
+      "ridge-regression",
+      "l2-regularization",
+      "linear-model"
+    ],
+    "subcategory": "Linear Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Ridge cộng λ nhân tổng bình phương hệ số, tức phạt L2.",
+      "en": "Ridge adds a multiple of the sum of squared coefficients, the L2 penalty."
+    }
+  },
+  {
+    "id": "ml_0014",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lasso Regression có đặc điểm nào nổi bật so với Ridge Regression?",
+      "en": "What features of Lasso Regression stand out as compared to Ridge Regression?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "L1 luôn làm mọi hệ số nhỏ đi nhưng không thể về đúng 0",
+          "en": "L1 always makes every factor smaller but not about zero."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "L1 loại bỏ ảnh hưởng của hệ số phạt khi dữ liệu có tương quan",
+          "en": "L1 removes the effect of the punishment factor when data has a correlation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "L1 có thể đưa một số hệ số về đúng 0, tạo mô hình thưa",
+          "en": "L1 can take some of the numbers back to the right zero, create the model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "L1 bảo đảm chọn cùng nhóm biến tương quan như Ridge",
+          "en": "L1 guarantees choosing the same relative variable group as Ridge"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "lasso",
+      "l1-regularization",
+      "feature-selection",
+      "sparsity"
+    ],
+    "subcategory": "Linear Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hình dạng của chuẩn L1 khuyến khích nghiệm nằm trên các trục.",
+      "en": "The shape of standard L1 recommended the experiment is on the axis."
+    }
+  },
+  {
+    "id": "ml_0015",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Logistic Regression nhị phân, hàm sigmoid thường được áp dụng cho biểu thức tuyến tính nhằm mục đích gì?",
+      "en": "In Logistic Regression binary, the term sigmoid is often applied to what purpose is linear expression intended?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa xác suất trên mọi mẫu của cùng một minibatch",
+          "en": "Normalise probability on every sample of the same minibatch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Biến logit thành nhãn nhị phân bằng ngưỡng cứng tại 0",
+          "en": "Turn logit into binary label using hard threshold at 0"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ánh xạ logit thành tỉ số odds không bị chặn trên",
+          "en": "Map logit to the non-stop ods ratio"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ánh xạ logit tuyến tính thành xác suất lớp dương từ 0 đến 1",
+          "en": "The linear logit ray turns to positive layer probability from 0 to 1"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "logistic-regression",
+      "sigmoid",
+      "binary-classification",
+      "probability"
+    ],
+    "subcategory": "Logistic Regression",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Sigmoid biến một số thực thành giá trị trong khoảng (0,1).",
+      "en": "Sigmoid turns some real things into values in between (0,1)."
+    }
+  },
+  {
+    "id": "ml_0016",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong cây quyết định dùng cho classification, entropy bằng 0 tại một node có ý nghĩa gì?",
+      "en": "What does the tree decide to use for Classification, the entropy equals 0 at a node mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các mẫu tại node đều thuộc cùng một lớp",
+          "en": "The samples at Node are all in the same class"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mỗi lớp tại node có cùng tỉ lệ mẫu",
+          "en": "Each layer at Node has the same template ratio"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Node chứa đúng một mẫu từ mỗi lớp",
+          "en": "Node contains exactly one sample from each layer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không thể tính độ thuần vì node chưa được chia",
+          "en": "Can't calculate pureness as node hasn't been split yet."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "decision-tree",
+      "entropy",
+      "purity"
+    ],
+    "subcategory": "Decision Trees",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Khi một lớp có xác suất 1 thì Gini và entropy đều bằng 0.",
+      "en": "When a class has a 1 chance, Gini and entropy are both zero."
+    }
+  },
+  {
+    "id": "ml_0017",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một node của cây quyết định chứa 50% mẫu lớp A và 50% mẫu lớp B. Entropy của node này bằng bao nhiêu bit?",
+      "en": "A tree's node decided to contain 50% of Class A and 50% of the B. Entropy of this node with how many bits?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "0",
+          "en": "0"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 1.",
+          "en": "1 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "0.5",
+          "en": "0.5"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 0.5.",
+          "en": "0.5 below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "1",
+          "en": "1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "2",
+          "en": "2"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 1.",
+          "en": "1 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "decision-tree",
+      "entropy",
+      "calculation"
+    ],
+    "subcategory": "Decision Trees",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai lớp đồng xác suất có entropy một bit.",
+      "en": "Two probabilistic classes have a bit of the entropy."
+    }
+  },
+  {
+    "id": "ml_0018",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong cây quyết định dùng entropy, information gain của một phép chia được tính như thế nào?",
+      "en": "In the tree decides to use the entropy, information of a split is counted how?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Entropy trung bình của các node con trừ entropy của node cha",
+          "en": "The average Entropy of the node con except the entropy of node father"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Entropy của node cha trừ entropy của node con có nhiều mẫu nhất",
+          "en": "Entropy of Node father except for the entropy of node I have most samples"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Entropy của node cha chia cho tổng entropy của các node con",
+          "en": "Entropy of Node father divided by the sum of the entropy of the node con"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Entropy của node cha trừ entropy trung bình có trọng số của các node con",
+          "en": "Entropy of Node father except the median entropy has the weight of the node con"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "decision-tree",
+      "information-gain",
+      "entropy",
+      "split-criterion"
+    ],
+    "subcategory": "Decision Trees",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Phải lấy trung bình entropy các nhánh theo tỷ lệ mẫu.",
+      "en": "You have to take the average of the branches according to the template ratio."
+    }
+  },
+  {
+    "id": "ml_0019",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp nào giúp giảm overfitting của một Decision Tree?",
+      "en": "What method helps reduce overfitting of a Decision Tree?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giới hạn độ sâu hoặc yêu cầu nhiều mẫu hơn ở mỗi lá",
+          "en": "Limit depth or request more samples per leaf"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm min_samples_leaf để mỗi lá khớp sát dữ liệu hơn",
+          "en": "Reduce min_samples_leaf to each joint data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng độ sâu tối đa để mô hình có thêm nhiều phép chia",
+          "en": "Increase maximum depth for models to have more splits"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn phép chia tối ưu trên toàn bộ dữ liệu kiểm thử",
+          "en": "Select optimum division over the entire test data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "decision-tree",
+      "overfitting",
+      "pruning",
+      "max-depth"
+    ],
+    "subcategory": "Decision Trees",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Hạn chế chia nhánh ngăn cây ghi nhớ từng mẫu cá biệt.",
+      "en": "Limited branching prevents the tree from remembering individual specimens."
+    }
+  },
+  {
+    "id": "ml_0020",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Random Forest giảm phương sai so với một cây quyết định đơn bằng cách nào?",
+      "en": "How is Forest reduced to a single decision tree?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng một cây sâu hơn để thay cho nhiều cây có dự đoán khác nhau",
+          "en": "Use a deeper tree to replace many different predicted trees"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trung bình nhiều cây có lỗi bớt tương quan nhờ lấy mẫu và chọn feature ngẫu nhiên",
+          "en": "The average number of trees have less correlational errors due to samples and random feature selections"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Buộc mọi cây dùng cùng tập mẫu và feature để đồng nhất dự đoán",
+          "en": "Force every tree to use the same template and feature as a uniform predictor"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cộng dự đoán tuần tự để mỗi cây sửa residual của cây trước",
+          "en": "Add predictions to each residulal residulation of the previous tree"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "random-forest",
+      "bagging",
+      "ensemble",
+      "variance-reduction"
+    ],
+    "subcategory": "Random Forest",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lấy trung bình triệt tiêu một phần dao động riêng của từng cây.",
+      "en": "Take the median descretion of a portion of each tree's own oscillation."
+    }
+  },
+  {
+    "id": "ml_0021",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Random Forest Regression gồm K cây, dự đoán cuối cùng thường được tính như thế nào?",
+      "en": "In the Forest Regression consisting of K Trees, how is the last guess often counted?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lấy đa số phiếu sau khi làm tròn dự đoán mỗi cây",
+          "en": "Take the majority after rounding each tree"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lấy trung bình số học dự đoán của các cây",
+          "en": "Retrieved average number of predicted trees"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lấy trung vị bắt buộc của dự đoán các cây",
+          "en": "Retrieved the required central seat of tree predictions"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cộng dự đoán của các cây mà không chia cho số cây",
+          "en": "Add predictions of trees that don't divide by the number of trees"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "random-forest",
+      "regression",
+      "ensemble",
+      "averaging"
+    ],
+    "subcategory": "Random Forest",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Dự đoán hồi quy của rừng bằng tổng dự đoán chia số cây.",
+      "en": "The recursive of the forest is predicted by a total number of trees."
+    }
+  },
+  {
+    "id": "ml_0022",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khác biệt chính giữa Bagging và Boosting là gì?",
+      "en": "What's the main difference between Bagging and Boosting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bagging thêm mô hình theo residual; boosting học các mô hình độc lập",
+          "en": "Bagging further model according to residulal; boosting learns independent models"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bagging chỉ kết hợp cây nông; boosting chỉ kết hợp cây sâu",
+          "en": "Bagging only combines the crop; boosting only combines the deep plant"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bagging học các mô hình tương đối độc lập; boosting thêm mô hình tuần tự",
+          "en": "Bagging learns relatively independent models; boosting adds serial models"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Bagging dùng một tập mẫu cố định; boosting bắt buộc dùng bootstrap",
+          "en": "Bagging uses a fixed template; boosting is forced to use bootstrap"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "bagging",
+      "boosting",
+      "ensemble-learning"
+    ],
+    "subcategory": "Ensemble Learning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Bagging dùng mẫu bootstrap độc lập, boosting phụ thuộc kết quả vòng trước.",
+      "en": "Bagging uses the independent bootstrip sample, boosting depending on the previous round results."
+    }
+  },
+  {
+    "id": "ml_0023",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong AdaBoost, các mẫu bị phân loại sai ở một vòng thường được xử lý như thế nào ở vòng tiếp theo?",
+      "en": "In Ada Boost, the templates are misclassified in a ring often how is handled in the next round?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm trọng số mẫu sai để ưu tiên mẫu đã phân loại đúng",
+          "en": "Reduce the wrong number of templates to priority the correct classification template"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giữ nguyên trọng số mẫu và chỉ điều chỉnh ngưỡng dự đoán",
+          "en": "Keeps the scale of the template and only adjusts the predicted threshold"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Loại mẫu sai rồi huấn luyện weak learner trên mẫu còn lại",
+          "en": "The sample's wrong. Trained usak learner on the other sample."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng trọng số mẫu sai để weak learner tiếp theo chú ý hơn",
+          "en": "Increase the wrong number of samples so weak learner next pay attention"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "adaboost",
+      "boosting",
+      "sample-weight"
+    ],
+    "subcategory": "Boosting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tăng trọng số làm sai sót cũ đóng góp nhiều hơn vào vòng tiếp theo.",
+      "en": "Increase the number of mistakes made by the old one contributes more to the next round."
+    }
+  },
+  {
+    "id": "ml_0024",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý tưởng chính của Gradient Boosting là gì?",
+      "en": "What's the main idea of the Boosting Premier?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thêm learner để xấp xỉ hướng giảm loss qua pseudo-residual",
+          "en": "Add Learninger to approximate loss drop over pseudo-residual"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện learner độc lập rồi lấy trung bình dự đoán",
+          "en": "Learninger Independent and Retrieved Average Expectations"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu từng learner bằng cách tăng loss của learner trước",
+          "en": "The optimum used to learner by increasing the loss of learner first"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cập nhật đồng thời mọi learner theo cùng một gradient",
+          "en": "Update All Learninger in the same KSIt"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "gradient-boosting",
+      "residual",
+      "weak-learner",
+      "ensemble"
+    ],
+    "subcategory": "Gradient Boosting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Gradient âm cho hướng giảm hàm mất mát của mô hình hiện tại.",
+      "en": "The sound gradient for the loss function of the current model."
+    }
+  },
+  {
+    "id": "ml_0025",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So với gradient boosting cây cơ bản, XGBoost có đặc trưng nào trong hàm mục tiêu và việc xây cây?",
+      "en": "Compared to the basic daisting, what features XGBoost in target functions and tree construction?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bỏ hạng phạt độ phức tạp cây và chỉ dùng dấu của gradient",
+          "en": "Remove the tree complex discipline class and use only KSnot's mark"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có hạng phạt độ phức tạp cây và dùng khai triển bậc hai của loss",
+          "en": "There is a fine of tree complexity and uses the square root of loss"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu trực tiếp từng cây bằng loss huấn luyện không có regularization",
+          "en": "Exclusive each tree using loss training without regularization"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay các phép chia cây bằng cập nhật trọng số của một mô hình tuyến tính",
+          "en": "Change tree split techniques by weight updates of a linear model"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "xgboost",
+      "gradient-boosting",
+      "regularization",
+      "tree-ensemble"
+    ],
+    "subcategory": "Gradient Boosting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "XGBoost dùng đạo hàm bậc hai và phạt độ phức tạp trong mục tiêu.",
+      "en": "XGBoost uses the derivatives of the square root and fines complexity in the target."
+    }
+  },
+  {
+    "id": "ml_0026",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cặp đặc điểm nào mô tả đúng cách LightGBM thường xây cây hiệu quả?",
+      "en": "What pair of traits accurately describe LightGBM often building efficient trees?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ mọi ngưỡng đặc trưng chính xác và mở rộng đồng đều theo tầng",
+          "en": "Keeps every correct and wide-size feature on the floor"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom giá trị thành histogram và buộc mọi lá cùng độ sâu",
+          "en": "Gom of values to histogram and bind all leaves with depth"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom giá trị đặc trưng thành histogram và mở rộng theo lá có gain lớn",
+          "en": "Gom of specification values to histogram and extends with large spiked leaves"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn ngưỡng chính xác trên từng mẫu và mở rộng lá có ít mẫu nhất",
+          "en": "Select the correct threshold on each template and expand leaves with the least pattern"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "lightgbm",
+      "histogram",
+      "leaf-wise",
+      "gradient-boosting"
+    ],
+    "subcategory": "Gradient Boosting",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Histogram giảm số ngưỡng cần xét, cây phát triển tại lá có lợi nhất.",
+      "en": "Histogram reduces the number of thresholds to consider, trees grow at the most profitable leaf."
+    }
+  },
+  {
+    "id": "ml_0027",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "CatBoost đặc biệt hữu ích khi dữ liệu có nhiều loại đặc trưng nào?",
+      "en": "Cat Boost is especially useful when the data features what various types?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đặc trưng liên tục cần được giảm chiều bằng PCA trước khi học",
+          "en": "Continental specifications need to be reduced with PCA before learning"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đặc trưng thứ tự cần được biến thành ảnh để mô hình xử lý",
+          "en": "Order specifications need to be converted into images for processing models"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đặc trưng nhị phân cần được chuẩn hóa về phân phối Gaussian",
+          "en": "The binary specifications need to be standardised on the Kurdian distribution"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đặc trưng phân loại cần được mã hóa với kiểm soát rò rỉ nhãn",
+          "en": "Category specifications to be encoded with label leak control"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "catboost",
+      "categorical-features",
+      "gradient-boosting",
+      "tabular-data"
+    ],
+    "subcategory": "Gradient Boosting",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "CatBoost dùng thống kê theo thứ tự để giảm rò rỉ nhãn khi mã hóa hạng mục.",
+      "en": "Cat Boost uses statistics in order to reduce label leaks when encoding the category."
+    }
+  },
+  {
+    "id": "ml_0028",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong K-means, tâm cụm được cập nhật như thế nào sau bước gán cụm?",
+      "en": "In K-means, how is the cluster center updated after the clustering step?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lấy trung bình các điểm hiện được gán cho cụm",
+          "en": "Retrieved average points assigned to the cluster"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn medoid là điểm gần các điểm trong cụm nhất",
+          "en": "Select medoid as point near the points in the cluster most"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lấy trung vị theo từng chiều của các điểm trong cụm",
+          "en": "Take the centre in each direction of the points in the cluster"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lấy trung bình của mọi điểm trong toàn bộ dữ liệu",
+          "en": "Retrieved average of all points in the entire data"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "kmeans",
+      "centroid",
+      "clustering"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Trung bình cụm tối thiểu hóa tổng bình phương khoảng cách trong cụm.",
+      "en": "The average minimum clusterization of the sum squared distance in the cluster."
+    }
+  },
+  {
+    "id": "ml_0029",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một cụm K-means chứa ba điểm (1,1), (4,4), (7,7). Tâm mới của cụm là gì?",
+      "en": "A cluster of K-means contains three points (1,1), (4,4), (2010). What is the new heart of the cluster?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "(3,3)",
+          "en": "(3,3)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "(4,4)",
+          "en": "(4,4)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "(5,5)",
+          "en": "(5,5)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "(12,12)",
+          "en": "(12,12)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "kmeans",
+      "centroid",
+      "calculation"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Cộng riêng từng tọa độ của ba điểm rồi chia 3.",
+      "en": "Add each coordinate of three points and divide by 3."
+    }
+  },
+  {
+    "id": "ml_0030",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means thường tối ưu đại lượng nào?",
+      "en": "K-means often optimize what quantity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tổng khoảng cách mỗi điểm đến tâm cụm gần thứ hai",
+          "en": "Total distance each point to the center cluster near the second"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tổng khoảng cách giữa mọi cặp tâm cụm với nhau",
+          "en": "The total distance between the two pairs is mutual."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tổng bình phương khoảng cách mỗi điểm đến tâm cụm được gán",
+          "en": "Total squared distance per point to the cluster is assigned"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tổng bình phương khoảng cách mỗi điểm đến trung bình toàn cục",
+          "en": "Total squared distance per point to a global average"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "kmeans",
+      "within-cluster-sum-of-squares",
+      "inertia",
+      "objective"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mỗi điểm đóng góp bình phương khoảng cách đến tâm được gán.",
+      "en": "Each contribution point squared the distance to the center is assigned."
+    }
+  },
+  {
+    "id": "ml_0031",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means++ cải thiện K-means cơ bản chủ yếu ở bước nào?",
+      "en": "K-means++ improved K-means basically at what step?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cập nhật tâm bằng trung vị thay vì trung bình sau mỗi lần gán",
+          "en": "Updated centre by centre instead of average after each insertion"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thay bước gán cụm bằng phân loại theo nhãn có sẵn",
+          "en": "Change the grouping step with a classification in an existing label"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng số cụm tự động khi tổng sai số trong cụm còn lớn",
+          "en": "Increase the number of automatic clusters when the total error in the cluster is still large"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn các tâm ban đầu với xác suất ưu tiên điểm xa các tâm đã chọn",
+          "en": "Select the initial concentrators with a priority probability away from the selected centres"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "kmeans-plus-plus",
+      "initialization",
+      "clustering"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Khởi tạo theo bình phương khoảng cách ưu tiên vùng xa các tâm đã chọn.",
+      "en": "Start in squared the region priority distance away from the selected centres."
+    }
+  },
+  {
+    "id": "ml_0032",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một lợi thế của DBSCAN so với K-means là gì?",
+      "en": "What is a DBSCAN advantage compared to K-means?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phát hiện cụm hình dạng không lồi và gán nhãn nhiễu cho điểm thưa",
+          "en": "detects the non-glutical cluster and labelling the noise for the point, sir."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tối ưu trực tiếp tổng bình phương khoảng cách đến tâm cụm",
+          "en": "The total total direct optimum distance to the cluster center"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bảo đảm mọi điểm được gán vào một trong k cụm đã biết trước",
+          "en": "Make sure all points are assigned to one already known k cluster"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo cụm dựa trên khoảng cách đến một tâm trung bình duy nhất",
+          "en": "Create clusters based on distance to a single medium"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "dbscan",
+      "density-based-clustering",
+      "noise",
+      "clustering"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "DBSCAN nối các vùng mật độ cao và có thể gán nhãn nhiễu.",
+      "en": "DBSCAN connects high density zones and can label noise."
+    }
+  },
+  {
+    "id": "ml_0033",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Silhouette Score của một điểm gần 1 thường biểu thị điều gì?",
+      "en": "Silhouette Score of a point near 1 often indicates what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Điểm gần cụm khác hơn so với các điểm thuộc cụm của mình",
+          "en": "The point is closer to the cluster than the points in his cluster"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điểm gần các điểm cùng cụm hơn rõ rệt so với cụm gần nhất khác",
+          "en": "Points closer to the same cluster are more apparent than the next group"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khoảng cách trung bình trong cụm và tới cụm khác gần bằng nhau",
+          "en": "The average distance in the cluster and to the other cluster is nearly equal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Điểm có xác suất hậu nghiệm gần 1 đối với cụm đang được gán",
+          "en": "The point has a post-op probability of near 1 for the currently assigned cluster"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "silhouette-score",
+      "clustering",
+      "evaluation"
+    ],
+    "subcategory": "Clustering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Silhouette gần 1 khi khoảng cách nội cụm nhỏ hơn nhiều khoảng cách liên cụm.",
+      "en": "Silhouette nears 1 when the inner cluster distance is much smaller than the interlocker distance."
+    }
+  },
+  {
+    "id": "ml_0034",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu chính của PCA là gì?",
+      "en": "What is PCA's primary target?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chiếu lên các trục tối đa hóa khoảng cách giữa nhãn các lớp",
+          "en": "Flip the maximise axis of the layers between label"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chiếu lên các trục giảm tối đa phương sai của dữ liệu đầu vào",
+          "en": "Play the maximal reduction axis of input data"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chiếu lên các trục trực giao giữ phương sai lớn nhất theo thứ tự",
+          "en": "Raise the routers to hold the greatest error in order"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chiếu lên các trục phi tuyến bảo toàn láng giềng cục bộ",
+          "en": "Show local neighborhoods non-line shafts"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "pca",
+      "dimensionality-reduction",
+      "variance",
+      "principal-components"
+    ],
+    "subcategory": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Các vector riêng có trị riêng lớn nhất giữ nhiều phương sai nhất.",
+      "en": "The individual vectors have the largest value holding the most wrong equation."
+    }
+  },
+  {
+    "id": "ml_0035",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trước khi áp dụng PCA lên các feature có đơn vị và thang đo rất khác nhau, thường nên làm gì?",
+      "en": "Before applying PCA to the units and scales are very different, what should usually be done?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mã hóa mọi feature liên tục thành thứ hạng trước khi PCA",
+          "en": "Converting all features to constant rankings before PCA"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuẩn hóa riêng từng mẫu để mọi mẫu có cùng tổng feature",
+          "en": "Customize each sample so that every template has the same total feature"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lấy trị tuyệt đối của mọi feature để tránh phương sai âm",
+          "en": "Take absolute treatment of all features to avoid a negative error"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Standardize để thang đo không chi phối hướng phương sai lớn nhất",
+          "en": "Standardize to scale does not govern the biggest misdirection direction"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "pca",
+      "standardization",
+      "feature-scaling"
+    ],
+    "subcategory": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Thang đo lớn có thể chi phối ma trận hiệp phương sai.",
+      "en": "Large scale can dominate the wrong side matrix."
+    }
+  },
+  {
+    "id": "ml_0036",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Explained Variance Ratio trong PCA biểu diễn điều gì?",
+      "en": "What does Explained Variance Ratio in PCA perform?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phần phương sai tổng được giải thích bởi một principal component",
+          "en": "The sum variation is explained by a princpal component"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phần sai số tái tạo do một principal component tạo thêm",
+          "en": "The regenerative error portion was made by a extra princpal component"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phần số mẫu được chiếu lên một principal component",
+          "en": "The sample portion is projected onto a princpal component"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phần tương quan giữa nhãn và một principal component",
+          "en": "The correlation portion between the label and a princpal component"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "pca",
+      "explained-variance",
+      "principal-components"
+    ],
+    "subcategory": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Chia trị riêng của thành phần cho tổng các trị riêng.",
+      "en": "Splits the components separately for the sum of individual values."
+    }
+  },
+  {
+    "id": "ml_0037",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ứng dụng phù hợp nhất của t-SNE trong phân tích dữ liệu nhiều chiều là gì?",
+      "en": "What is the most consistent application of t-SNE in multi-dimensional data analysis?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ chính xác tỷ lệ khoảng cách toàn cục giữa mọi cặp điểm",
+          "en": "Keep the overall distance rate accurate between all points"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trực quan hóa quan hệ láng giềng cục bộ trên bản đồ 2D hoặc 3D",
+          "en": "Customise local neighborhood relations on 2D or 3D maps"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chiếu tuyến tính dữ liệu lên các trục có phương sai lớn nhất",
+          "en": "routes the data up to the most misaligned axes"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tạo phép biến đổi tham số mặc định để suy diễn nhanh trên mẫu mới",
+          "en": "Create the default parameter transformation for fast analysis on the new template"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "tsne",
+      "visualization",
+      "dimensionality-reduction",
+      "embedding"
+    ],
+    "subcategory": "Dimensionality Reduction",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "t-SNE ưu tiên bảo toàn lân cận cục bộ khi chiếu xuống ít chiều.",
+      "en": "t-SNE priority preserves local neighborhoods when showing less dimensions."
+    }
+  },
+  {
+    "id": "ml_0038",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Giả định cơ bản của Gaussian Naive Bayes là gì?",
+      "en": "What is the basic assumption of the Ibnian Naive Bayes?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các feature độc lập vô điều kiện và cùng một Gaussian ở mọi lớp",
+          "en": "The features are unconditionally independent and the same Midlandsian in every class"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vector feature có mọi hiệp phương sai chéo được mô hình hóa đầy đủ",
+          "en": "Griffith feature has all of the opposite sides that are fully modeled"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các feature độc lập có điều kiện theo lớp và có phân phối Gaussian theo lớp",
+          "en": "Independent features are conditional by class and have class distribution"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mỗi lớp có xác suất tiên nghiệm bằng nhau và feature độc lập vô điều kiện",
+          "en": "Each layer has equal experimental probability and feature is unconditionally independent"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "naive-bayes",
+      "gaussian-naive-bayes",
+      "conditional-independence"
+    ],
+    "subcategory": "Probabilistic Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Biết lớp rồi, mật độ chung được phân tích thành tích các mật độ Gaussian.",
+      "en": "I know the class, the common density is analyzed as a product of the NASCAN density."
+    }
+  },
+  {
+    "id": "ml_0039",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Multinomial Naive Bayes thường phù hợp với loại dữ liệu nào?",
+      "en": "What kind of data does Multinomial Naive Bayes usually fit into?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Vector đặc trưng liên tục được giả định Gaussian theo lớp",
+          "en": "Griffith's constant feature is assumed to be in class."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vector nhị phân chỉ ghi có hay không có từng từ",
+          "en": "The binary only writes yes or no words"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vector chứa duy nhất một hạng mục rời rạc cho mỗi mẫu",
+          "en": "Griffith contains only one fragmented category for each template"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vector số đếm không âm, chẳng hạn số lần xuất hiện của từ",
+          "en": "Griffiths do not count, such as the number of occurrences of the word"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "multinomial-naive-bayes",
+      "text-classification",
+      "word-counts"
+    ],
+    "subcategory": "Probabilistic Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Phân phối đa thức mô hình hóa số lần xuất hiện từng hạng mục.",
+      "en": "Distribution of multiple models of digitalization occurs each category."
+    }
+  },
+  {
+    "id": "ml_0040",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Bayes' theorem, posterior probability P(C|X) tỷ lệ thuận với đại lượng nào?",
+      "en": "In Bayes' according torem, posterior probaility P(CIX) proportions are favorable to what quantity?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Likelihood P(X|C) nhân với prior P(C)",
+          "en": "Likelihood P(X110C) times prior P(C)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Likelihood P(X|C) nhân với evidence P(X)",
+          "en": "Likelihood P(XRIC) times evidence P(X)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Prior P(C) chia cho likelihood P(X|C)",
+          "en": "Prior P(C) chia cho likelihood P(X|C)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Evidence P(X) nhân với prior P(C)",
+          "en": "Evidence P(X) times prior P(C)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "bayes-theorem",
+      "posterior",
+      "prior",
+      "likelihood"
+    ],
+    "subcategory": "Probabilistic Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Theo Bayes, mẫu số P(X) giống nhau cho mọi lớp.",
+      "en": "According to Bayes, the P(X) sample is the same for every layer."
+    }
+  },
+  {
+    "id": "ml_0041",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong bài toán phát hiện bệnh nghiêm trọng, nếu yêu cầu quan trọng nhất là hạn chế bỏ sót bệnh nhân dương tính, metric nào nên được ưu tiên?",
+      "en": "In the problem of finding serious illness, if the most important requirement is to restrict patient positive neglect, which metric should be given priority?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision của lớp bệnh, vì đo độ tin cậy của dự đoán dương",
+          "en": "Precision of the disease class, due to the measure of confidence of positive predictions"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall của lớp bệnh, vì đo phần bệnh nhân được phát hiện",
+          "en": "Recall of the patient's class, due to the measurement of patients discovered"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Specificity của lớp bệnh, vì đo phần người khỏe được nhận diện",
+          "en": "Specificity of the sick class, due to the identification of the healthy people"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Accuracy toàn bộ, vì cộng đúng cả hai lớp theo tần suất mẫu",
+          "en": "Accuyclub the whole, because plus the right two classes at a sample frequency"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "recall",
+      "false-negative",
+      "classification-metrics"
+    ],
+    "subcategory": "Evaluation Metrics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Recall = TP/(TP+FN), nên bỏ sót làm giảm chỉ số.",
+      "en": "Recall = TP/(TP+FN), should neglect reduce index."
+    }
+  },
+  {
+    "id": "ml_0042",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hệ thống lọc spam, nếu muốn hạn chế email bình thường bị đánh nhầm thành spam, metric nào của lớp spam cần đặc biệt quan tâm?",
+      "en": "In the Transylvania filtering system, if you want to limit normal email to wrong, what metric of the agent class needs special attention?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Recall của lớp spam, vì false negative làm chỉ số này giảm",
+          "en": "Recall of the Class of Semmelweis, because the eterogenist makes this index decline"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Specificity của lớp spam, vì nó chỉ xét email spam bị bỏ sót",
+          "en": "Specificity of the Class of Tennis, as it only examines the missed email agent"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Precision của lớp spam, vì false positive làm chỉ số này giảm",
+          "en": "Precision of the Class Semitics, because the equitiate makes this index decline"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "F1 của lớp spam, vì nó loại bỏ mọi ảnh hưởng của false negative",
+          "en": "F1 of the Class (2010), as it removes all the influence of the eterogenist"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "precision",
+      "false-positive",
+      "classification-metrics"
+    ],
+    "subcategory": "Evaluation Metrics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Precision = TP/(TP+FP), nên báo nhầm làm giảm chỉ số.",
+      "en": "Precion = TP/(TP+FP), so the wrong newspaper reduces the index."
+    }
+  },
+  {
+    "id": "ml_0043",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "F1-score là trung bình điều hòa của hai metric nào?",
+      "en": "F1-score is the average air conditioning of what two metrics?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Precision và specificity của cùng lớp được đánh giá",
+          "en": "Precision and specificity of the same class are rated"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Recall và accuracy của cùng tập dữ liệu đánh giá",
+          "en": "Recall and accuper of the same review data set"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Accuracy và specificity của cùng tập dữ liệu đánh giá",
+          "en": "Accury and specificity of the same review data set"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Precision và recall của cùng lớp được đánh giá",
+          "en": "Precion and refall of the same class are rated"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "f1-score",
+      "precision",
+      "recall"
+    ],
+    "subcategory": "Evaluation Metrics",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "F1 = 2PR/(P+R).",
+      "en": "F1 = 2PR/(P+R)."
+    }
+  },
+  {
+    "id": "ml_0044",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong tập dữ liệu phân loại nhiều lớp mất cân bằng mạnh, Macro F1 khác Micro F1 ở điểm nào?",
+      "en": "In the data episode classifying many high-quality layers, Macro F1 other MicroF1 at what point?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Macro lấy trung bình F1 từng lớp; micro gộp TP, FP, FN rồi tính F1",
+          "en": "Macro takes an average of F1 each layer; microphones mix TP, FP, FN and then calculate F1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Macro gộp TP, FP, FN; micro lấy trung bình F1 từng lớp",
+          "en": "Macro mix TP, FP, FN; microphone takes an average of F1 each layer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Macro cân theo số mẫu từng lớp; micro cho mọi lớp trọng số bằng nhau",
+          "en": "Macro balances the template number by layer; microphones for all weight classes equal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Macro và micro đều lấy trung bình F1 từng lớp với cùng trọng số",
+          "en": "Macro and microphone both take an average of F1 layer by layer with the same weight"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "macro-f1",
+      "micro-f1",
+      "class-imbalance",
+      "multiclass"
+    ],
+    "subcategory": "Evaluation Metrics",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Macro cho mỗi lớp trọng số bằng nhau, micro gộp số đếm trước.",
+      "en": "Macro gives each layer of weight equal, microphones in the previous count."
+    }
+  },
+  {
+    "id": "ml_0045",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục đích chính của k-fold Cross-Validation là gì?",
+      "en": "What is the main purpose of k-fold Cross-Validation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng hiệu suất bằng cách chọn fold có accuracy cao nhất",
+          "en": "Estimating performance by selecting afold with the highest accuperacy"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Ước lượng hiệu suất qua nhiều lần đổi tập validation giữa các fold",
+          "en": "Estimating performance over multiple changes to the set of valitions between thefolds"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ước lượng hiệu suất trên cùng một validation set ở mọi lượt",
+          "en": "Estimating performance on the same valdiation set at every turn"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ước lượng hiệu suất bằng cách huấn luyện trên toàn bộ k fold mỗi lượt",
+          "en": "Estimating performance by coaching over the entire kfold each turn"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "cross-validation",
+      "k-fold",
+      "model-selection"
+    ],
+    "subcategory": "Model Selection",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mỗi fold lần lượt làm tập xác thực để giảm phụ thuộc một phép chia.",
+      "en": "Eachfold in turn makes the practice of authentication to reduce dependency on a split."
+    }
+  },
+  {
+    "id": "ml_0046",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi thực hiện Grid Search với 4 giá trị cho max_depth và 5 giá trị cho learning_rate, có bao nhiêu tổ hợp hyperparameter cần đánh giá?",
+      "en": "When implementing the Grid Search with four values for the max_depth and five values for learning_rate, how many hyperparameter combinations do we need to evaluate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "9",
+          "en": "9"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 11.",
+          "en": "11 below the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "20",
+          "en": "20"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "25",
+          "en": "25"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 5.",
+          "en": "5 above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "45",
+          "en": "45"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 25.",
+          "en": "25 above the calculated result."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "grid-search",
+      "hyperparameter-tuning",
+      "calculation"
+    ],
+    "subcategory": "Hyperparameter Optimization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Tích số lựa chọn trên hai trục là 4 × 5.",
+      "en": "The number of choices on the two axis is 4 Octave 5."
+    }
+  },
+  {
+    "id": "ml_0047",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Bayesian Optimization có lợi thế nào so với Grid Search khi việc đánh giá mỗi bộ hyperparameter rất tốn kém?",
+      "en": "What advantage does Bayonian Optimization have over Grid Search when the evaluation of each hyperparameter is costly?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia đều mỗi chiều tham số thành lưới rồi thử toàn bộ tổ hợp",
+          "en": "Split the parameters each way into the grid and try the whole combination"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lấy mẫu cấu hình độc lập mà không sử dụng kết quả thử trước",
+          "en": "Take an independent configuration template without first using test results"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ tối ưu tham số có đạo hàm loss tính được chính xác",
+          "en": "Only optimum parameter with the derivative loss to be accurate"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng kết quả thử trước để chọn cấu hình tiếp theo qua mô hình surrogate",
+          "en": "Use previous test results to select the next configuration via the surogate model"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "bayesian-optimization",
+      "hyperparameter-tuning",
+      "sample-efficiency"
+    ],
+    "subcategory": "Hyperparameter Optimization",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mô hình thay thế dựa trên kết quả đã có để đề xuất lần thử tiếp.",
+      "en": "The alternative model based on the result was there to propose the next try."
+    }
+  },
+  {
+    "id": "ml_0048",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Isolation Forest phát hiện anomaly chủ yếu dựa trên ý tưởng nào?",
+      "en": "Isolation Forest discovers anomaly primarily on which idea?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Điểm bất thường thường có đường đi ngắn trong cây chia ngẫu nhiên",
+          "en": "The irregularity often has a short route in the random split plant"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Điểm bất thường thường có đường đi dài trong cây chia ngẫu nhiên",
+          "en": "The unusual point is that the long way in a random split tree is usually there."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Điểm bất thường thường ở lá có số mẫu lớn nhất trong rừng",
+          "en": "The abnormal spot on the leaf has the largest sample number in the forest"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Điểm bất thường thường có xác suất lớp thấp từ cây giám sát",
+          "en": "The irregularity has a low layer probability from the monitoring plant"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "isolation-forest",
+      "anomaly-detection",
+      "outlier-detection"
+    ],
+    "subcategory": "Anomaly Detection",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Điểm hiếm thường bị cô lập sau ít phép chia ngẫu nhiên.",
+      "en": "Rare spots are often isolated after little random split."
+    }
+  },
+  {
+    "id": "ml_0049",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với một dự đoán cụ thể, SHAP gán giá trị cho feature nhằm mô tả điều gì?",
+      "en": "With a specific prediction, what does the CVP assign value to feature to describe?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mức thay đổi loss nếu xóa vĩnh viễn feature khỏi tập huấn luyện",
+          "en": "The level of changes loss if permanently deleting feature from training"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đạo hàm cục bộ của output theo feature tại mọi điểm dữ liệu",
+          "en": "The local derivative of the ECT according to feature at all data points"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đóng góp của feature so với giá trị nền theo cách phân bổ Shapley",
+          "en": "The contributions of feature versus background values in the Shapley distribution"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tương quan toàn cục giữa feature và nhãn trong tập huấn luyện",
+          "en": "Global correlation between feature and label in training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "shap",
+      "explainable-ai",
+      "feature-attribution",
+      "shapley-values"
+    ],
+    "subcategory": "Explainable Machine Learning",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Giá trị SHAP phân bổ chênh lệch giữa dự đoán và mốc nền cho các đặc trưng.",
+      "en": "The GPP value divides the difference between prediction and background for features."
+    }
+  },
+  {
+    "id": "ml_0050",
+    "page": 1,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một classifier dự đoán xác suất 0.9 cho khoảng 100 mẫu, nhưng thực tế chỉ khoảng 60% số mẫu đó thuộc lớp dương. Vấn đề chính của mô hình là gì?",
+      "en": "A classifier predicts 0.9 for about 100 samples, but the reality is only about 60% of those samples are in the positive class."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình dự đoán thiếu tự tin vì tần suất thực tế cao hơn 0.9",
+          "en": "The model predicts insecurity because the actual frequency is higher than 0.9."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình có precision bằng 0.6 trên toàn bộ tập kiểm thử",
+          "en": "The model has precision equal to 0.6 on the entire test episode."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình dự đoán quá tự tin và xác suất chưa được hiệu chỉnh tốt",
+          "en": "The model predicts overconfidence and the probability is not well modified"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình có recall bằng 0.9 trên nhóm 100 mẫu được chọn",
+          "en": "The model has a refall equal to 0.9 on the selected 100-type group"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "probability-calibration",
+      "calibration",
+      "classification",
+      "predicted-probability"
+    ],
+    "subcategory": "Probability Calibration",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nếu mô hình được hiệu chuẩn, xác suất 0.9 tương ứng khoảng 90% mẫu đúng trong nhóm.",
+      "en": "If the model is effective, the probability of 0.9 corresponds to about 90% of the correct template in the group."
+    }
+  }
+]

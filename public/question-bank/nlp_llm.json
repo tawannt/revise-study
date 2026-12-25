@@ -1,0 +1,2849 @@
+[
+  {
+    "id": "nlp_0001",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phương pháp GloVe tạo biểu diễn vector cho từ chủ yếu dựa trên thông tin nào?",
+      "en": "The GloVe method of making vector performances for the word primarily based on what information?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ma trận đồng xuất hiện từ trên toàn bộ kho văn bản",
+          "en": "The bronze matrix appears from all over the text archive"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán ngữ cảnh cục bộ từ từng từ trung tâm như Skip-gram",
+          "en": "The local context predicts from word-to-central as Skip-gram"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán từ trung tâm từ một cửa sổ ngữ cảnh như CBOW",
+          "en": "Expected from the centre from a context window such as CBWO"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân rã trực tiếp ma trận TF-IDF của từng tài liệu",
+          "en": "Direct decay of the TF-IDF matrix of each document"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "glove",
+      "word-embedding",
+      "co-occurrence",
+      "nlp"
+    ],
+    "subcategory": "Word Embeddings",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "GloVe khớp tích vô hướng với log số lần đồng xuất hiện trên toàn kho văn bản.",
+      "en": "GloVe matches scalar volume with bronze log numbering appearances across the entire text archive."
+    }
+  },
+  {
+    "id": "nlp_0002",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong biểu diễn Bag-of-Words, thông tin nào thường bị bỏ qua?",
+      "en": "In the Bag-of-Words performance, what information is often ignored?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tần suất xuất hiện của từng từ trong văn bản",
+          "en": "The frequency of each word appears in text"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thứ tự và cấu trúc của các từ trong câu",
+          "en": "Order and structure of words in sentence"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Danh tính các từ thuộc bộ từ vựng đã chọn",
+          "en": "_Other Organiser"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sự hiện diện của một từ trong văn bản",
+          "en": "The Presence of a Word in Text"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "bag-of-words",
+      "text-representation",
+      "word-order"
+    ],
+    "subcategory": "Text Representation",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đếm từ cho cùng vector ngay cả khi hoán vị thứ tự từ.",
+      "en": "Count words for the same vector even when transpositions are word."
+    }
+  },
+  {
+    "id": "nlp_0003",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong TF-IDF, một từ xuất hiện rất nhiều trong một tài liệu nhưng cũng xuất hiện trong gần như mọi tài liệu của tập dữ liệu thường có trọng số như thế nào?",
+      "en": "In TF-IDF, a word that appears extensively in a document but also appears in almost every document of how much data is often weighted?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tương đối cao vì tần suất trong tài liệu quyết định toàn bộ trọng số",
+          "en": "Relatively high because the frequency in the document determines the total weight"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tương đối cao vì xuất hiện ở nhiều tài liệu làm IDF tăng",
+          "en": "Relatively high as appearing in multiple documents makes IDF increase"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tương đối thấp vì thành phần IDF giảm",
+          "en": "Relatively Low because IDF component decreases"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tương đối thấp vì TF của từ này bị đặt về không",
+          "en": "Relatively Low as the TF of this word is set about zero"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "tf-idf",
+      "term-frequency",
+      "inverse-document-frequency"
+    ],
+    "subcategory": "Text Representation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Từ xuất hiện trong nhiều tài liệu có IDF nhỏ.",
+      "en": "The word appears in many documents containing small IDF."
+    }
+  },
+  {
+    "id": "nlp_0004",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tokenization trong xử lý ngôn ngữ tự nhiên có mục đích chính nào?",
+      "en": "Tokenization in natural language processing has what main purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đưa mọi token về dạng gốc từ điển trước khi lập từ vựng",
+          "en": "Move all token into the original form of the dictionary before the vocabulary is established"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Loại các token ít thông tin khỏi văn bản sau khi tách",
+          "en": "Type the little token information from text after separation"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ánh xạ từng token đã tách thành vector ngữ nghĩa",
+          "en": "Maps of each token have split into the jargon vector"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chia văn bản thành các đơn vị nhỏ hơn như từ, subword hoặc token",
+          "en": "Split the text into smaller units as from, subword or token"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "tokenization",
+      "token",
+      "text-preprocessing"
+    ],
+    "subcategory": "Text Preprocessing",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Bộ tách xác định đơn vị mà mô hình sẽ ánh xạ thành ID.",
+      "en": "The separation defines the unit where the model will beam to ID."
+    }
+  },
+  {
+    "id": "nlp_0005",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm khác biệt điển hình giữa stemming và lemmatization là gì?",
+      "en": "What is the typical difference between stemming and lemmatization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Stemming thường cắt từ theo quy tắc đơn giản, còn lemmatization cố gắng đưa từ về dạng từ điển hợp lệ",
+          "en": "Stemming often cut the word by simple rules, while lemmatization tries to take the word back to the valid dictionary format"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Stemming dùng từ điển để chọn lemma, còn lemmatization cắt hậu tố theo luật",
+          "en": "Stemming uses the dictionary to select lemma, while lemmatization cuts the post-integration by law"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cả hai chỉ cắt hậu tố; lemmatization khác ở việc giữ nguyên chữ hoa",
+          "en": "Both only cut the posttatus; other lemmatization at keeping the capital letters"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Stemming cần gán nhãn từ loại, còn lemmatization chỉ áp dụng luật cắt hậu tố",
+          "en": "Stemming needs to label from type, and lemmatization only applies the postal cutting rule"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "stemming",
+      "lemmatization",
+      "normalization"
+    ],
+    "subcategory": "Text Preprocessing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lemmatization dùng thông tin từ vựng để tìm dạng từ gốc hợp lệ.",
+      "en": "Lemmatization uses vocabulary information to find valid root form."
+    }
+  },
+  {
+    "id": "nlp_0006",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong biểu diễn Bag-of-Words cổ điển, mục đích thường gặp của việc loại stopword là gì?",
+      "en": "In the classic Bag-of-Words performance, what is the common purpose of the stopword kind?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ lại chủ yếu từ xuất hiện nhiều để ổn định thống kê",
+          "en": "Retain mainly from many appearances for statistical stability"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm các từ ít mang nội dung và giảm độ phức tạp biểu diễn",
+          "en": "Less words carry content and reduce performance complexity"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa mọi biến thể hình thái về cùng một từ gốc",
+          "en": "Normalise all variants of the same root word"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Giảm trọng số các từ phổ biến nhưng vẫn giữ đủ mọi token",
+          "en": "Reduced the number of common words but retained enough token"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "stopwords",
+      "text-cleaning",
+      "preprocessing"
+    ],
+    "subcategory": "Text Preprocessing",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Từ dừng có tần suất cao nhưng thường ít giúp phân biệt chủ đề.",
+      "en": "The pause has high frequency but often helps to distinguish the subject."
+    }
+  },
+  {
+    "id": "nlp_0007",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu huấn luyện của mô hình CBOW trong Word2Vec là gì?",
+      "en": "What's the training goal of the CBW model in Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng từ trung tâm để dự đoán các từ trong cửa sổ ngữ cảnh",
+          "en": "Use the centre word to predict words in context window"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng một từ ngữ cảnh để dự đoán toàn bộ câu chứa nó",
+          "en": "Use a context to predict the whole sentence that contains it"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng các từ xung quanh để dự đoán từ trung tâm",
+          "en": "Use the surrounding words to predict from the center"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng cặp từ cùng xuất hiện để khôi phục ma trận đồng xuất hiện",
+          "en": "Use pairs from the same appearance to restore the same matrix appear"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "cbow",
+      "word2vec",
+      "word-embedding"
+    ],
+    "subcategory": "Word Embeddings",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "CBOW tổng hợp ngữ cảnh để suy ra từ ở giữa.",
+      "en": "CBWO synthesizes context to deduce the middle word."
+    }
+  },
+  {
+    "id": "nlp_0008",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu huấn luyện của Skip-gram trong Word2Vec là gì?",
+      "en": "What is Skip-gram's training goal in Word2Vec?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng các từ trong cửa sổ ngữ cảnh để dự đoán từ trung tâm",
+          "en": "Use words in context windows to predict from the centre"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng cả câu để dự đoán một nhãn chủ đề duy nhất",
+          "en": "Use the whole sentence to predict a single theme label"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng ma trận đồng xuất hiện toàn cục để phân rã trực tiếp",
+          "en": "Use same matrix appearances globally to decay directly"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng từ trung tâm để dự đoán các từ ngữ cảnh",
+          "en": "Use the central word to predict context terms"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "skip-gram",
+      "word2vec",
+      "context-word"
+    ],
+    "subcategory": "Word Embeddings",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Skip-gram dùng một từ làm đầu vào để dự đoán các từ lân cận.",
+      "en": "Skip-gram uses a word as input to predict the neighboring words."
+    }
+  },
+  {
+    "id": "nlp_0009",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Word2Vec, Negative Sampling thay đổi cách tối ưu mục tiêu dự đoán từ như thế nào?",
+      "en": "In Word2Vec, Negative Sampling changes how the target optimizes the word predictor?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ cập nhật từ mục tiêu và một số từ âm lấy mẫu thay vì tính trên toàn bộ từ vựng",
+          "en": "Updates only from the target and some of the negative words take samples instead of calculating over the entire vocabulary"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cập nhật mọi từ trong từ vựng nhưng bỏ qua các cặp ít xuất hiện",
+          "en": "Update all words in vocabulary but ignore pairs with few appearances"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ lấy mẫu câu không liên quan để tăng số ví dụ huấn luyện",
+          "en": "Just taking the non-related sample to increase the number of training examples"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay softmax toàn từ vựng bằng cây phân cấp các lớp từ",
+          "en": "Change the entire vocabulary of the xmax with the subdivision of the words"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "negative-sampling",
+      "word2vec",
+      "optimization"
+    ],
+    "subcategory": "Word Embeddings",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lấy vài mẫu âm giúp tránh chuẩn hóa trên toàn bộ từ vựng.",
+      "en": "Taking a few sound samples helps to avoid standardization on the entire vocabulary."
+    }
+  },
+  {
+    "id": "nlp_0010",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Nếu hai embedding đã được chuẩn hóa L2, cosine similarity giữa chúng bằng đại lượng nào?",
+      "en": "If the two embeddings have been standardised L2, what is the volume in which the chlorine similarity between them?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khoảng cách Euclid giữa hai vector đã chuẩn hóa",
+          "en": "Euclid's distance between the two vectors is standardized"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tích vô hướng của chính hai vector đã được chuẩn hóa L2",
+          "en": "The scalaring of the two vectors themselves has been standardised L2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Bình phương tích vô hướng của hai vector đã chuẩn hóa",
+          "en": "The scalar square of the two vectors are standardized"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Góc tính bằng radian giữa hai vector đã chuẩn hóa",
+          "en": "Computational angle by radians between the two vectors is standardized"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "cosine-similarity",
+      "embedding",
+      "l2-normalization",
+      "dot-product"
+    ],
+    "subcategory": "Embedding Similarity",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Khi hai chuẩn đều bằng 1, mẫu số trong công thức cosine bằng 1.",
+      "en": "When two standardes are equal to one, the denominator in the recipe Fergie is equal to 1."
+    }
+  },
+  {
+    "id": "nlp_0011",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi đưa văn bản đã token hóa vào BERT qua giao diện mô hình phổ biến, bộ tensor nào thường được cung cấp?",
+      "en": "When the text is introduced to the agent through the popular model interface, which tsinoes are usually provided?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "input_ids và nhãn; attention_mask chỉ được tạo ở đầu ra",
+          "en": "input_ids and labels; attention_mask is only created at output"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "token_type_ids và attention_mask; input_ids chỉ dùng khi giải mã",
+          "en": "token_type_inds and attention_mask; input_ids only used when decoding"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "input_ids, attention_mask và có thể có token_type_ids",
+          "en": "input_ids, attention_mask and may have token_type_ids"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "input_ids và position_ids; attention_mask chỉ dùng ở decoder",
+          "en": "input_ids and posination_ids; attention_mask used only in decoder"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "bert",
+      "input-ids",
+      "attention-mask",
+      "token-type-ids"
+    ],
+    "subcategory": "BERT",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Các ID xác định token, mặt nạ tách padding và ID đoạn phân biệt các câu.",
+      "en": "The IDs identify token, padding separation masks and the segment IDs distinguish the sentences."
+    }
+  },
+  {
+    "id": "nlp_0012",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Masked Language Modeling trong BERT được thực hiện theo ý tưởng nào?",
+      "en": "Masked Language Modeling in the Actor is carried out according to what idea?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán token kế tiếp từ ngữ cảnh bên trái theo causal mask",
+          "en": "The next token from the left-hand context according to causal mask"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán toàn bộ chuỗi đầu ra từ một encoder đã che mọi token",
+          "en": "The entire sequence of output from an encoder covered all token"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán các từ ngữ cảnh từ một token trung tâm",
+          "en": "Expected the context words from a central token"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Che một số token đầu vào và yêu cầu mô hình dự đoán các token bị che",
+          "en": "Cover some token inputs and require model predictor of hidden tokens"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "bert",
+      "masked-language-modeling",
+      "pretraining"
+    ],
+    "subcategory": "BERT",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Dự đoán vị trí bị che cho phép dùng ngữ cảnh cả hai phía.",
+      "en": "The sheltered location allows for use of contexts on both sides."
+    }
+  },
+  {
+    "id": "nlp_0013",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GPT kiểu autoregressive được huấn luyện cơ bản bằng nhiệm vụ nào?",
+      "en": "By what kind of mission is the GPT atoregresive basic trained?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán token tiếp theo dựa trên các token trước đó",
+          "en": "The next token project is based on the previous tokens."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dự đoán các token bị che bằng ngữ cảnh hai chiều",
+          "en": "Expected tokens with bilateral contexts"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán thứ tự hai câu từ biểu diễn của cặp câu",
+          "en": "Biographically predicted two sentences from the sentence pair's performance"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán từ trung tâm từ một cửa sổ từ xung quanh",
+          "en": "Expected from the centre from a window from around"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "gpt",
+      "autoregressive",
+      "next-token-prediction",
+      "language-model"
+    ],
+    "subcategory": "Large Language Models",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mỗi tiền tố cung cấp đầu vào và token tiếp sau là nhãn.",
+      "en": "Each of the pre-premiers provided input and token followed by label."
+    }
+  },
+  {
+    "id": "nlp_0014",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cơ chế self-attention trong Transformer giúp mô hình làm gì?",
+      "en": "What's the set-attation mechanism in Transformer helping model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biến đổi từng token độc lập bằng mạng feed-forward sau attention",
+          "en": "Transformed each token independently using the feed-forward network after attention"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mỗi token có thể tổng hợp thông tin từ các token khác dựa trên mức độ liên quan",
+          "en": "Each token can synthesize information from other tokens based on the relative level"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa từng biểu diễn token để ổn định phân phối kích hoạt",
+          "en": "Normalise each performance token to stabilize distribution trigger"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Gắn thông tin vị trí vào token trước khi tính attention",
+          "en": "Fit position information token before calculating attention"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "self-attention",
+      "transformer",
+      "attention"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Trọng số tính từ query và key quyết định cách tổng hợp các value.",
+      "en": "The weight of computed from the query and key determines how to synthesize the value."
+    }
+  },
+  {
+    "id": "nlp_0015",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Transformer cần positional encoding hoặc một cơ chế biểu diễn vị trí tương đương?",
+      "en": "Why does Transformer need posiciency enjection or a corresponding positioning mechanism?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Self-attention chỉ nhìn được token kề trước nếu thiếu mã vị trí",
+          "en": "Self-attation only sees token adjacent if there is no location code"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Softmax attention xóa embedding của các token ở vị trí xa",
+          "en": "Softmax attention deletes embedding of tokens in distant positions"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Self-attention cơ bản không tự mã hóa thứ tự token",
+          "en": "Self-attation is essentially not self-coded token order"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Feed-forward network tự mã hóa thứ tự nhưng attention không đọc được",
+          "en": "Feed-forward autocoded order but attention could not read"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "positional-encoding",
+      "transformer",
+      "sequence-order"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Nếu không thêm vị trí thì đổi thứ tự đầu vào chỉ hoán vị các đầu ra.",
+      "en": "If you don't add a position, then switch the first order in just swap the outputs."
+    }
+  },
+  {
+    "id": "nlp_0016",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Causal Attention Mask trong mô hình ngôn ngữ decoder-only có chức năng gì?",
+      "en": "What's the function of the Caisal Attention Mask in the language model decoder-only?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ngăn token hiện tại chú ý đến các token trước nó",
+          "en": "Stop token Now Pay Attention to the Token Before It"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Che token padding để không đóng góp vào attention",
+          "en": "Che token padding so that no contributions are made to attention"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giới hạn mỗi token chỉ chú ý đến chính nó",
+          "en": "Limit each token only notices itself"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ngăn token hiện tại nhìn thấy các token nằm ở tương lai",
+          "en": "The current Token stops seeing the tokens are future"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "causal-mask",
+      "decoder-only",
+      "autoregressive",
+      "attention"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Chặn các vị trí tương lai tránh lộ token đích khi huấn luyện.",
+      "en": "Blocking future positions avoid exposure to destination in training."
+    }
+  },
+  {
+    "id": "nlp_0017",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kiến trúc encoder-decoder Transformer đặc biệt phù hợp với nhóm bài toán nào?",
+      "en": "What group of maths does the encoder-decoder Transformer especially fit with?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ánh xạ một chuỗi đầu vào thành một chuỗi đầu ra như dịch máy hoặc tóm tắt",
+          "en": "Map a input sequence into a output string such as machine translation or summary"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa một chuỗi thành biểu diễn để phân loại toàn câu",
+          "en": "encoding a sequence to perform for the whole sentence classification"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sinh chuỗi chỉ từ một prompt mà không có encoder riêng",
+          "en": "The sequence is only from a prompt without its own encoder"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học biểu diễn từ cửa sổ ngữ cảnh cố định mà không sinh chuỗi",
+          "en": "Learning performances from fixed context windows without sequence"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "encoder-decoder",
+      "transformer",
+      "sequence-to-sequence",
+      "machine-translation"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Bộ mã hóa biểu diễn chuỗi nguồn, bộ giải mã sinh chuỗi đích.",
+      "en": "Source sequence display encoding, target sequence coder."
+    }
+  },
+  {
+    "id": "nlp_0018",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi fine-tune BERT cho bài toán phân loại văn bản, thao tác phổ biến là gì?",
+      "en": "When fine-tune arron for text classification problem, what's the popular operation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đóng băng BERT và chỉ tính similarity giữa các embedding câu",
+          "en": "Freeze the Berry and just calculate the similarity among the childrenbedding sentences"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gắn một classification head lên biểu diễn đầu ra phù hợp rồi huấn luyện cho nhãn đích",
+          "en": "Fit a Classification Head to the performance of the matchcase and train for the target label"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gắn language-model head để dự đoán token kế tiếp cho nhãn",
+          "en": "Mount the queuage-model Head to predict next token for label"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ thay tokenizer rồi dùng trực tiếp logits tiền huấn luyện",
+          "en": "Just change tokenizer and use the live logits for training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "bert",
+      "fine-tuning",
+      "text-classification"
+    ],
+    "subcategory": "BERT",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đầu phân loại ánh xạ biểu diễn toàn câu sang logits của các lớp.",
+      "en": "The radiate light segment performs the whole sentence into the logits of the layers."
+    }
+  },
+  {
+    "id": "nlp_0019",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật Chain-of-Thought prompting hướng tới điều gì?",
+      "en": "Chain-of-Thought technology towards what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cung cấp vài ví dụ mẫu nhưng chỉ yêu cầu nhãn cuối cùng",
+          "en": "Provides a few template examples but only last label requirements"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Yêu cầu mô hình sinh nhiều đáp án cuối rồi bỏ qua bước trung gian",
+          "en": "Require multiple finals and skip intermediate steps"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khuyến khích mô hình tạo các bước suy luận trung gian trước khi đưa ra kết quả",
+          "en": "Encourage models to create intermediate arguments before giving results"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay đổi temperature để làm phân phối token sắc nét hơn",
+          "en": "Change stampature to make distribution token sharper"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "chain-of-thought",
+      "prompting",
+      "reasoning"
+    ],
+    "subcategory": "Prompt Engineering",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Các bước trung gian giúp tổ chức lời giải cho bài toán nhiều bước.",
+      "en": "The intermediate steps help organize the solution to multiple steps."
+    }
+  },
+  {
+    "id": "nlp_0020",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Few-shot prompting là gì?",
+      "en": "What's a Few-shot prompting?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô tả nhiệm vụ bằng chỉ dẫn mà không đưa ví dụ minh họa",
+          "en": "Description of duty by instructions without giving examples"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cung cấp một ví dụ đầu vào-đầu ra rồi huấn luyện lại trọng số",
+          "en": "Provides an example of input-outputs and re-trained the weight"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lấy nhiều mẫu giải mã cho cùng một prompt và bỏ phiếu",
+          "en": "Retrieve multiple templates for the same prompt and vote"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đưa một số ví dụ đầu vào-đầu ra vào prompt trước yêu cầu mới",
+          "en": "Move some input-heading examples into the prompt before new request"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "few-shot",
+      "prompting",
+      "in-context-learning"
+    ],
+    "subcategory": "Prompt Engineering",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Ví dụ trong ngữ cảnh minh họa tác vụ mà không cập nhật trọng số.",
+      "en": "Examples in the context illustrate the task without having an update of the weight."
+    }
+  },
+  {
+    "id": "nlp_0021",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Instruction Tuning chủ yếu nhằm mục đích gì?",
+      "en": "What is the primary purpose of Instruction Tuning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện mô hình trên nhiều cặp chỉ dẫn và phản hồi để cải thiện khả năng làm theo yêu cầu",
+          "en": "Model training on many pairs of instruction and feedback to improve the ability to follow the requirements"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện tiếp trên văn bản thô bằng mục tiêu dự đoán token kế tiếp",
+          "en": "Train on raw text with the next token predictor goal"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu trực tiếp chính sách từ cặp phản hồi được ưa thích",
+          "en": "Directly optimize policy from preferred feedback pairs"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mở rộng kho văn bản truy xuất mà không cập nhật trọng số mô hình",
+          "en": "Expand the access text archive without updateing the model number weight"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "instruction-tuning",
+      "llm",
+      "alignment",
+      "supervised-fine-tuning"
+    ],
+    "subcategory": "LLM Alignment",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Các cặp chỉ dẫn và đáp án hướng dẫn mô hình thực hiện nhiều loại yêu cầu.",
+      "en": "The two pairs of instruction and the answer to modeling implements many types of requirements."
+    }
+  },
+  {
+    "id": "nlp_0022",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Retrieval-Augmented Generation, bước retrieval có vai trò chính nào?",
+      "en": "In Retrival-Augmented Records, what's the main role?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xếp hạng lại các đoạn đã tìm bằng một cross-encoder",
+          "en": "re-classed the segments found with a cross-encoder"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm các tài liệu hoặc đoạn văn liên quan để cung cấp thêm ngữ cảnh cho mô hình sinh",
+          "en": "Find relevant documents or phrases to provide extra context for the biotype"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sinh câu trả lời cuối cùng từ prompt và các đoạn đã tìm",
+          "en": "Born the final answer from prompt and the segments have found"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chấm mức độ đúng của câu trả lời so với nguồn tham chiếu",
+          "en": "Limit the correct level of the answer to the reference source"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "rag",
+      "retrieval",
+      "generation",
+      "grounding"
+    ],
+    "subcategory": "Retrieval-Augmented Generation",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Đoạn truy xuất được đưa vào ngữ cảnh để làm căn cứ cho câu trả lời.",
+      "en": "The output text is put in context to be the basis for the answer."
+    }
+  },
+  {
+    "id": "nlp_0023",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong semantic retrieval, tại sao embedding thường được sử dụng thay vì chỉ so khớp từ khóa?",
+      "en": "In semantic retrival, why is embedding often used instead of just matching the keyword?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Embedding luôn giữ nguyên thứ tự từ chính xác hơn so khớp từ khóa",
+          "en": "Embedding always keeps the order more precise words than the keyword"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Embedding thay thế được mọi bộ lọc chính xác theo tên hoặc mã định danh",
+          "en": "Embedding replaces all precise filters by name or codename"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Embedding có thể biểu diễn mức độ tương đồng ngữ nghĩa ngay cả khi hai đoạn không dùng đúng cùng từ",
+          "en": "Embedding can perform a synonymal level even if two segments do not use the same word"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Embedding làm cho mọi từ đồng nghĩa có vector giống hệt nhau",
+          "en": "Embedding makes every word equal vector identical"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "semantic-search",
+      "embedding",
+      "retrieval",
+      "vector-search"
+    ],
+    "subcategory": "Information Retrieval",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Hai câu diễn đạt khác nhau vẫn có thể gần nhau trong không gian ngữ nghĩa.",
+      "en": "The two different expressions can still be close together in linguistic space."
+    }
+  },
+  {
+    "id": "nlp_0024",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong RAG, nếu mỗi chunk quá ngắn để chứa đủ một đoạn lập luận, rủi ro trực tiếp là gì?",
+      "en": "In RAG, if every chunk is too short to contain enough of a line of reasoning, what's the direct risk?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một chunk chứa nhiều chủ đề không liên quan, làm loãng embedding",
+          "en": "A chunk contains many unrelated themes, dipping embedding"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mỗi chunk vượt context window của mô hình dù tài liệu gốc ngắn",
+          "en": "Each chunk exceeds thetext window of the model despite the short original material"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Số chunk giảm khiến index không còn bao phủ toàn tài liệu",
+          "en": "The number of chunk fell so the index no longer covers the entire document"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mất ngữ cảnh cần thiết giữa các phần của tài liệu",
+          "en": "Loss of the necessary context between sections of the document"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "rag",
+      "chunking",
+      "context",
+      "retrieval"
+    ],
+    "subcategory": "Retrieval-Augmented Generation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Ranh giới đoạn có thể tách mất điều kiện hoặc chủ thể khỏi thông tin cần tìm.",
+      "en": "The context boundary may be decommissioned of the condition or the host from information to search."
+    }
+  },
+  {
+    "id": "nlp_0025",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Ý tưởng chính của LoRA khi fine-tune một LLM là gì?",
+      "en": "What was LoRA's main idea when fine-tune a LLM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ phần lớn trọng số gốc cố định và học các cập nhật hạng thấp",
+          "en": "Keeps most of the base weight fixed and learn low-class updates"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ cập nhật bias trong các lớp tuyến tính của mô hình gốc",
+          "en": "Only updates beer in the linear layers of original models"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chèn adapter phi tuyến rồi huấn luyện toàn bộ trọng số gốc",
+          "en": "Insert adopter non-linear and train the entire original number weight"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lượng tử hóa trọng số gốc và không học tham số bổ sung",
+          "en": "Molecularization of the original number and non-learned additional parameters"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "lora",
+      "peft",
+      "low-rank-adaptation",
+      "fine-tuning"
+    ],
+    "subcategory": "Parameter-Efficient Fine-Tuning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Cập nhật hạng thấp thay cho việc học lại toàn bộ ma trận gốc.",
+      "en": "Low level update instead of re-learning the original matrix."
+    }
+  },
+  {
+    "id": "nlp_0026",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Quantization một LLM từ FP16 xuống INT8 hoặc mức bit thấp hơn thường nhằm mục đích gì?",
+      "en": "Quantization a LLM from FP16 down to INT8 or lower bit level generally intended for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Loại bỏ các trọng số có độ lớn nhỏ để giảm số tham số khác không",
+          "en": "Remove small-scale numbers to reduce other parameters"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm bộ nhớ và chi phí inference, với khả năng đánh đổi một phần độ chính xác",
+          "en": "Reduce memory and inference costs, with the ability to trade a certain degree of accuracy"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng một mô hình nhỏ học hành vi của mô hình lớn qua distillation",
+          "en": "Use a small model of behavioral learning of large models through distillation"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chia trọng số thành các ma trận hạng thấp để giảm tham số",
+          "en": "Split the numbers into low-class matrices to reduce parameter"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "quantization",
+      "int8",
+      "llm",
+      "inference"
+    ],
+    "subcategory": "Efficient LLMs",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "INT8 cần ít bit hơn FP16 để lưu từng trọng số.",
+      "en": "INT8 requires less than FP16 to save each of the weights."
+    }
+  },
+  {
+    "id": "nlp_0027",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong RLHF, reward model thường được sử dụng để làm gì?",
+      "en": "In RLHF, reward model is often used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sinh phản hồi từ prompt theo chính sách hiện tại của LLM",
+          "en": "Bornback from prompt according to LLM's current policy"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn dữ liệu văn bản thô cho bước pretraining tiếp theo",
+          "en": "Select raw text data for the next pretenting step"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ước lượng mức độ phù hợp hoặc được ưa thích của các phản hồi dựa trên dữ liệu preference",
+          "en": "Estimating the appropriate or preferred levels of preference-based feedback"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán token kế tiếp bằng cross-entropy của câu tham chiếu",
+          "en": "The next token predicted by cross-entropy of the reference"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "rlhf",
+      "reward-model",
+      "human-preference",
+      "alignment"
+    ],
+    "subcategory": "LLM Alignment",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Mô hình thưởng học từ đánh giá của con người để chấm các phản hồi mới.",
+      "en": "The award model learns from human reviews to grade new feedback."
+    }
+  },
+  {
+    "id": "nlp_0028",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong quy trình DPO chuẩn, cặp phản hồi được ưa thích và không được ưa thích được dùng như thế nào?",
+      "en": "In the standard DPO process, how were the two responses preferred and unpopular used?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Huấn luyện reward model riêng rồi tối ưu chính sách bằng PPO",
+          "en": "Private model reward training then optimizing policy using PPO"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ cập nhật mô hình tham chiếu và giữ chính sách cố định",
+          "en": "Update reference models only and keep fixed policies"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ SFT trên phản hồi được ưa thích mà bỏ thông tin so sánh cặp",
+          "en": "Only SFT on preferred feedback removes pair comparison information"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tối ưu chính sách so với mô hình tham chiếu mà không huấn luyện reward model riêng",
+          "en": "Exclusive policy versus reference model without custom reward model training"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "dpo",
+      "preference-learning",
+      "alignment",
+      "llm"
+    ],
+    "subcategory": "LLM Alignment",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "DPO tăng ưu thế tương đối của câu được chọn so với câu bị từ chối dựa trên chính sách tham chiếu.",
+      "en": "DPO increased the relative advantage of the selected sentence versus the rejected sentence based on the reference policy."
+    }
+  },
+  {
+    "id": "nlp_0029",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hỏi đáp dựa trên tài liệu, biện pháp nào trực tiếp hướng câu trả lời dựa vào bằng chứng đã truy xuất?",
+      "en": "In a document-based response, what measures directly direct the answer based on the evidence that has been traced?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dựa câu trả lời vào đoạn truy xuất và trích dẫn bằng chứng liên quan",
+          "en": "Based on the answer to the output and quotes of relevant evidence"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm temperature để mô hình lặp lại dự đoán xác suất cao",
+          "en": "Reduced labrature to repeat model predict high probability"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mở rộng context window nhưng không kiểm tra nguồn của câu trả lời",
+          "en": "Expand the HTML window but do not check the source of the answer"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng số mẫu giải mã rồi chọn câu trả lời xuất hiện nhiều nhất",
+          "en": "Increase the number of templates to code and select the answer that occurs most"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "hallucination",
+      "grounding",
+      "rag",
+      "factuality"
+    ],
+    "subcategory": "LLM Reliability",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Đối chiếu câu trả lời với nguồn truy xuất giúp phát hiện phát biểu thiếu căn cứ.",
+      "en": "Cross-reference the answer with the source which helps detect a lack of base."
+    }
+  },
+  {
+    "id": "nlp_0030",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một LLM agent, tool calling cho phép mô hình thực hiện điều gì?",
+      "en": "In a LLM CLASS, what does tool carlling allow models to accomplish?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chọn một phản hồi có sẵn từ bộ nhớ hội thoại của agent",
+          "en": "Select an existing response from the dialog memory of the agent"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Yêu cầu thực thi các công cụ bên ngoài như tìm kiếm, calculator hoặc API khi cần",
+          "en": "Require execution of external tools such as search, calculator or API when needed"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sinh mã gọi công cụ nhưng tự coi kết quả dự đoán là đã thực thi",
+          "en": "The code calls the tool but sees for itself the predictive result is done"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lấy thêm văn bản từ context window mà không gọi hệ thống bên ngoài",
+          "en": "Retrieve extra text from thetext window without calling the external system"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "tool-calling",
+      "agents",
+      "langchain",
+      "function-calling"
+    ],
+    "subcategory": "LLM Agents",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Mô hình xuất tên và tham số để hệ thống thực thi thao tác tương ứng.",
+      "en": "The output model and parameter to the corresponding operation implementation system."
+    }
+  },
+  {
+    "id": "nlp_0031",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong giải mã autoregressive bằng Transformer, KV cache giúp tránh phép tính lặp nào?",
+      "en": "In the cryptoregregresive code using Transformer, KV catche helps avoid what repetition?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính lại query của token mới sau mỗi lớp attention",
+          "en": "Recounting of the new token after each layer attention"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính lại softmax attention trên các token mới được sinh",
+          "en": "Recounting the new softmax at focus on the newly born tokens"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính lại key và value của các token trước ở từng bước sinh",
+          "en": "Recount the key and the value of the previous tokens at each step of birth"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính lại logits vocabulary cho token đang được chọn",
+          "en": "Compute logits vocabulary for the currently selected token"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "kv-cache",
+      "autoregressive-decoding",
+      "inference",
+      "transformer"
+    ],
+    "subcategory": "Efficient LLM Inference",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Các key và value của tiền tố không đổi khi sinh token kế tiếp nên có thể tái sử dụng.",
+      "en": "The key and value of the pre-preciation are constant when giving birth to the nextken, so it is possible to reuse."
+    }
+  },
+  {
+    "id": "nlp_0032",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong speculative decoding bảo toàn phân phối của mô hình đích, vai trò của mô hình draft là gì?",
+      "en": "In speculative de ZPL to preserve the distribution of the target model, what's the role of the draft model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sinh token cuối cùng và bỏ qua bước xác minh của mô hình đích",
+          "en": "Born token last and ignored the verification of the target model"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính KV cache của mô hình đích bằng trọng số của mô hình draft",
+          "en": "The KV cache of the target model is equal to the number value of the draft model"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chọn token theo beam search rồi chỉ kiểm tra câu hoàn chỉnh",
+          "en": "Select token after beam search and then only check the complete sentence"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đề xuất nhiều token để mô hình đích kiểm tra và chấp nhận theo quy tắc hiệu chỉnh",
+          "en": "Offer multiple tokens to the destination model check and accept under edit rules"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "speculative-decoding",
+      "draft-model",
+      "inference",
+      "latency"
+    ],
+    "subcategory": "Efficient LLM Inference",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Mô hình nhỏ đề xuất một đoạn, mô hình đích kiểm tra nhiều vị trí cùng lúc.",
+      "en": "The small model proposes a segment, the destination model checks multiple positions at once."
+    }
+  },
+  {
+    "id": "nlp_0033",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong lớp Mixture of Experts dùng top-k routing theo token, router quyết định điều gì?",
+      "en": "In the Mixture of Experts class using top-k rotting according to to token, what does the router decide?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chọn một tập nhỏ expert để xử lý từng token",
+          "en": "Select a small album to handle each token"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn một expert cố định cho toàn bộ batch ở mọi lớp",
+          "en": "Select a fixed expert for the whole ballch in every layer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trộn đầu ra của mọi expert với trọng số bằng nhau",
+          "en": "Mixing the output of all experts with equal weights"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chọn các token tiếp theo từ logits của vocabulary",
+          "en": "Select the next token from the logits of vocabulary"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "mixture-of-experts",
+      "moe",
+      "router",
+      "sparse-activation"
+    ],
+    "subcategory": "Large Language Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Router chọn các chuyên gia có điểm cao nhất cho mỗi token.",
+      "en": "Router selects the top-of-the-point experts for each token."
+    }
+  },
+  {
+    "id": "nlp_0034",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong RoPE, thông tin vị trí được đưa vào attention chủ yếu qua phép biến đổi nào?",
+      "en": "In RoPE, position information is introduced into what variable mainly?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cộng embedding vị trí tuyệt đối vào value sau attention",
+          "en": "Adding the absolute embedding position into the value after attention"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã hóa thông tin vị trí bằng phép quay trên các thành phần của query và key",
+          "en": "Data of position information using rotational permissions on components of the sticky and key"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhân attention logits với một mask dựa trên khoảng cách token",
+          "en": "times attention logits with a mask based distance token"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quay vector value sau khi cộng trọng số attention",
+          "en": "Rotate vector value after adding attention weight"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "rope",
+      "rotary-position-embedding",
+      "transformer",
+      "position-encoding"
+    ],
+    "subcategory": "Transformers",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "RoPE xoay các cặp tọa độ của query và key theo vị trí.",
+      "en": "RoPE rotates the pair of coordinates of query and key in place."
+    }
+  },
+  {
+    "id": "nlp_0035",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Perplexity thấp hơn trên cùng một tập đánh giá thường có ý nghĩa gì đối với một language model?",
+      "en": "What does Perplexity lower on the same review episode usually mean for a model queuage?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình luôn có xác suất token đúng cao hơn tại từng vị trí",
+          "en": "The model has a higher probability of getting token in each position."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình sinh văn bản mạch lạc hơn trên mọi prompt và tiêu chí",
+          "en": "The more ostracistic model on all prompt and criteria"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mô hình gán xác suất cao hơn cho chuỗi quan sát được",
+          "en": "The model attaches higher probability to the observed sequence"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình có entropy đầu ra thấp hơn ở mọi ngữ cảnh",
+          "en": "The model has a lower entropy output in all contexts."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "perplexity",
+      "language-model",
+      "evaluation",
+      "cross-entropy"
+    ],
+    "subcategory": "Language Model Evaluation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Perplexity giảm khi log xác suất trung bình của token thật tăng.",
+      "en": "Perplexity decreases as log token's average probability increases."
+    }
+  },
+  {
+    "id": "nlp_0036",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "BLEU được đề xuất ban đầu để đánh giá tự động đầu ra của nhiệm vụ nào?",
+      "en": "BLEU was initially proposed to evaluate the automatic output of what mission?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tóm tắt văn bản từ một tài liệu dài",
+          "en": "Summary text from a long document"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nhận dạng từ trong tín hiệu tiếng nói",
+          "en": "The word recognition in voice signal"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gán nhãn từ loại cho một câu văn",
+          "en": "Label from Type for a sentence"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dịch máy giữa các ngôn ngữ tự nhiên",
+          "en": "Translate between natural languages"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "bleu",
+      "machine-translation",
+      "n-gram",
+      "evaluation"
+    ],
+    "subcategory": "NLP Evaluation",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "BLEU đo mức khớp n-gram với bản dịch tham chiếu và phạt câu quá ngắn.",
+      "en": "BLEU measures n-gram match with the reference and penalty sentences too short."
+    }
+  },
+  {
+    "id": "nlp_0037",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong xử lý tiếng nói, waveform số hóa thường biểu diễn điều gì?",
+      "en": "In speech processing, what does the waveform digitalization often perform?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biên độ tín hiệu âm thanh theo thời gian",
+          "en": "Audio Signals Borders Over Time"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Năng lượng tín hiệu theo từng dải tần số Mel",
+          "en": "Signal energy in every single strip of Mel frequency"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biên độ của từng thành phần tần số sau biến đổi Fourier",
+          "en": "Coordinates of each frequency component after the Fourier Transformation"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đường bao phổ của tín hiệu trong mỗi khung thời gian",
+          "en": "The spectrum of signal in each time frame"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "waveform",
+      "audio",
+      "speech-processing",
+      "sampling"
+    ],
+    "subcategory": "Speech Processing",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Lấy mẫu tín hiệu theo thời gian tạo ra chuỗi giá trị biên độ.",
+      "en": "Taking the signal sample over time creates a sequence of boundary values."
+    }
+  },
+  {
+    "id": "nlp_0038",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "MFCC thường được tính từ log năng lượng trên các bộ lọc Mel rồi biến đổi tiếp để mô tả điều gì?",
+      "en": "MFC is often counted from energy logs on Mel filters and then transitions to describe what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Pha tức thời của từng bin Fourier trong mỗi frame",
+          "en": "The immediate parsing of each bin Fourier in each frame"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bao phổ ngắn hạn của tín hiệu qua các hệ số cepstral",
+          "en": "Short spectrum of signal via FPtral Elements"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Cường độ thô của waveform tại từng mẫu thời gian",
+          "en": "The rough intensity of the waveform at each sample time"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vị trí thời gian chính xác của từng phoneme trong transcript",
+          "en": "The exact time position of each phone in the transcript"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mfcc",
+      "speech-features",
+      "mel-scale",
+      "spectral-features"
+    ],
+    "subcategory": "Speech Features",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Các hệ số cepstrum tóm tắt hình dạng phổ trên thang Mel.",
+      "en": "FPtrum Digital Systems Summary of Popular Shapes on Mel scale."
+    }
+  },
+  {
+    "id": "nlp_0039",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Short-Time Fourier Transform (STFT) được sử dụng để làm gì trong xử lý âm thanh?",
+      "en": "Short-Time Fourier Transform (STFT) is used to do what in sound processing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ước lượng một phổ duy nhất cho toàn bộ tín hiệu mà bỏ qua thời gian",
+          "en": "estimated a single spectrum for the whole signal that skips time"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuyển trực tiếp mỗi frame thành nhãn phoneme bằng Fourier",
+          "en": "Switch directly to the phoner label with Fourier"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tích nội dung tần số của tín hiệu theo từng cửa sổ thời gian ngắn",
+          "en": "Analyse the frequency content of the signal according to short-time windows"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tính hệ số cepstral bằng DCT mà không cần phổ theo thời gian",
+          "en": "Computing the FPtral number by DCT without having to be popular with time"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "stft",
+      "spectrogram",
+      "frequency",
+      "speech-processing"
+    ],
+    "subcategory": "Speech Features",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Biến đổi Fourier trên từng cửa sổ ngắn cho thấy phổ thay đổi theo thời gian.",
+      "en": "Fourier Transformation on every short window shows the popularity changes over time."
+    }
+  },
+  {
+    "id": "nlp_0040",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thang Mel trong xử lý tiếng nói được thiết kế với mục đích nào?",
+      "en": "For what purpose was Mel's ladder in handling the designed voice?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giữ khoảng cách tần số tuyến tính theo Hz ở mọi dải",
+          "en": "Keep the linear frequency distance according to Hz at all strips"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô phỏng trực tiếp cường độ âm bằng thang decibel",
+          "en": "Direct intensity simulcast using the ESCbel scale"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa năng lượng của mọi dải tần về cùng một giá trị",
+          "en": "Normalize the energy of all frequencies to the same value"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xấp xỉ cách con người cảm nhận khoảng cách giữa các tần số",
+          "en": "It's about how people feel the distance between the frequencies."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "mel-scale",
+      "filterbank",
+      "speech-processing",
+      "psychoacoustics"
+    ],
+    "subcategory": "Speech Features",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Thang Mel nén khoảng cách tần số ở vùng cao theo cảm nhận thính giác.",
+      "en": "Mel's ladder compresses the frequency distance in high areas according to the auditory sense."
+    }
+  },
+  {
+    "id": "nlp_0041",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao CTC loss phù hợp khi transcript có sẵn nhưng chưa có nhãn token cho từng frame?",
+      "en": "Why does CTC loss fit when the transcript is available but has not a label token for each of the frames?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CTC cộng xác suất trên các alignment hợp lệ giữa frame và transcript",
+          "en": "CTC plus probability on valid aligement between the frame and the transcript"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "CTC gán mỗi token transcript cho một frame cố định trước huấn luyện",
+          "en": "CTC attaches each token transcript to a fixed set set exercise"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "CTC dự đoán toàn câu từ một vector âm thanh duy nhất",
+          "en": "CTC predicts the whole sentence from a single audio vector"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "CTC dùng attention học trực tiếp vị trí token mà không có blank",
+          "en": "CTC uses attention learning directly token positions without blank"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "ctc",
+      "asr",
+      "alignment",
+      "speech-recognition"
+    ],
+    "subcategory": "Automatic Speech Recognition",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "CTC gộp các đường căn chỉnh hợp lệ nên không cần nhãn thời điểm từng ký tự.",
+      "en": "CTC combines valid adjustable lines, so there is no need to label the time of each character."
+    }
+  },
+  {
+    "id": "nlp_0042",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "wav2vec 2.0 là ví dụ nổi bật của phương pháp nào?",
+      "en": "What method is the outstanding example of wav2vec 2.0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tiền huấn luyện có giám sát bằng transcript ở từng frame âm thanh",
+          "en": "The pre-reviewed pre-reviewed training with transcript in each soundbox"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học biểu diễn tiếng nói tự giám sát từ audio chưa gán nhãn",
+          "en": "Learning self-revised voice performance from untitled audio"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học embedding từ MFCC bằng mục tiêu phân loại speaker ID",
+          "en": "Learning embedding from MFC using the target classification ID"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tối ưu chỉ bằng cách tái tạo trực tiếp waveform từ waveform",
+          "en": "Exclusive only by recreating live waveform from waveform"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "wav2vec2",
+      "self-supervised-learning",
+      "speech-representation",
+      "audio"
+    ],
+    "subcategory": "Self-Supervised Speech Learning",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Dự đoán biểu diễn bị che cho phép khai thác tiếng nói chưa gán nhãn.",
+      "en": "Presuming the performance is covered to allow for the use of unsigned voice."
+    }
+  },
+  {
+    "id": "nlp_0043",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Whisper được thiết kế chủ yếu cho nhóm nhiệm vụ nào?",
+      "en": "For what task group was the kimono primarily designed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tổng hợp waveform từ văn bản và giọng nói mục tiêu",
+          "en": "Waveform synthesis from text and target voice"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân đoạn ai nói vào lúc nào trong hội thoại",
+          "en": "Texts of who talks at what time in the dialogue"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nhận dạng tiếng nói và các nhiệm vụ speech-to-text đa ngôn ngữ liên quan",
+          "en": "Voice identification and speech-to-text related multilingual tasks"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xác minh danh tính người nói giữa hai đoạn âm thanh",
+          "en": "Confirm the identity of the speaker between two audio segments"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "whisper",
+      "asr",
+      "speech-to-text",
+      "multilingual"
+    ],
+    "subcategory": "Automatic Speech Recognition",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Whisper ánh xạ âm thanh sang chuỗi văn bản nhận dạng hoặc bản dịch.",
+      "en": "Octaves audio radiation to the sequence of identification text or translation."
+    }
+  },
+  {
+    "id": "nlp_0044",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Transcript tham chiếu là 'tôi thích học AI' gồm 4 từ. Mô hình dự đoán 'tôi học AI', tức bị thiếu một từ và không có lỗi khác. Word Error Rate bằng bao nhiêu?",
+      "en": "Transcript reference is \"I like to study AI\" with four words."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "50%",
+          "en": "50%"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 25 điểm phần trăm.",
+          "en": "25 percentage points above the calculated result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "20%",
+          "en": "20%"
+        },
+        "explanation": {
+          "vi": "Thấp hơn kết quả tính được 5 điểm phần trăm.",
+          "en": "5 percentage points below the calculated result."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "33.3%",
+          "en": "33.3%"
+        },
+        "explanation": {
+          "vi": "Cao hơn kết quả tính được 8.3 điểm phần trăm.",
+          "en": "8.3 percentage points above the calculated result."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "25%",
+          "en": "25%"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "wer",
+      "word-error-rate",
+      "asr",
+      "deletion-error"
+    ],
+    "subcategory": "Speech Evaluation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "WER chia tổng số lỗi từ cho số từ tham chiếu, ở đây là 1/4.",
+      "en": "WER divides the total number of words for the number of words from reference, here is a quarter."
+    }
+  },
+  {
+    "id": "nlp_0045",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Speaker Verification, hệ thống thường trả lời câu hỏi nào?",
+      "en": "In Spakier Verification, what question does the system often answer?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hai đoạn tiếng nói có phải đến từ cùng một người nói hay không",
+          "en": "Do two voices come from the same person?"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trong đoạn âm thanh có bao nhiêu người nói khác nhau",
+          "en": "How many people say different in the audio segment"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một đoạn tiếng nói thuộc về người nào trong tập đã biết",
+          "en": "A voice that belongs to someone in the episode knows"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ở những thời điểm nào mỗi người nói bắt đầu và kết thúc",
+          "en": "At what point each person says starts and ends"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "speaker-verification",
+      "speaker-embedding",
+      "voice-biometric"
+    ],
+    "subcategory": "Speaker Recognition",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "So sánh hai biểu diễn giọng nói để kiểm tra danh tính đã khai báo.",
+      "en": "Compare two voice performances to check the reported identity."
+    }
+  },
+  {
+    "id": "nlp_0046",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Speaker Diarization nhằm giải quyết bài toán nào?",
+      "en": "What problem does Spakier Diarization aim to solve?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hai đoạn tiếng nói có cùng một người nói hay không",
+          "en": "Do two voices share the same voice?"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác định ai nói vào thời điểm nào trong một đoạn audio có nhiều người nói",
+          "en": "It's determined who says when in a piece of audio, there's a lot of people talking."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đoạn âm thanh thuộc về người nào trong tập đã biết",
+          "en": "The soundtrack belongs to someone in the episode who knows."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mỗi vùng tiếng nói chứa những từ nào trong transcript",
+          "en": "Each voice area contains what words in the transcript"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "speaker-diarization",
+      "who-spoke-when",
+      "multi-speaker",
+      "speech-processing"
+    ],
+    "subcategory": "Speaker Diarization",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Phân đoạn và gom nhóm lượt lời tạo dòng thời gian theo người nói.",
+      "en": "Partitions and grouping of lyrics make the timeline according to the speaker."
+    }
+  },
+  {
+    "id": "nlp_0047",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hệ thống Text-to-Speech hiện đại, vocoder có nhiệm vụ chính nào?",
+      "en": "In the Modern Text-to-Speech system, what's the main mission of vocoder?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán chuỗi phoneme từ văn bản trước khi sinh âm học",
+          "en": "The sequence of the phoneme from the text before symbiosis"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tạo biểu diễn âm học từ văn bản và điều kiện giọng nói",
+          "en": "Create vocal representations from text and speech conditions"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển biểu diễn âm học hoặc latent âm thanh thành waveform",
+          "en": "Converts the audio or lattent to waveform"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ước lượng nhịp và trọng âm từ văn bản đầu vào",
+          "en": "Computing rhythms and tones from input text"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "tts",
+      "vocoder",
+      "waveform-generation",
+      "speech-synthesis"
+    ],
+    "subcategory": "Text-to-Speech",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Vocoder tổng hợp tín hiệu âm thanh từ đặc trưng như phổ Mel.",
+      "en": "Vocoder synthesizes audio signals from a feature such as Mel."
+    }
+  },
+  {
+    "id": "nlp_0048",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong neural audio codec như EnCodec, chuỗi token âm thanh rời rạc chủ yếu biểu diễn điều gì?",
+      "en": "In the neural audio codec like EnCodec, what does the fragmented sound chain primarily perform?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Transcript đã căn chỉnh theo từng frame của waveform",
+          "en": "Transcript is adapted to each of the waveform's versions"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đặc trưng chỉ dùng để nhận dạng người nói, không tái tạo âm",
+          "en": "The specification is used only to identify the speaker, not re-create the sound"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân bố xác suất token văn bản sau nhận dạng tiếng nói",
+          "en": "Distribute probability token text after speech identification"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Waveform đã nén dưới dạng latent lượng tử hóa có thể giải mã lại",
+          "en": "Waveform has compressed in quantum latent form that can be recognised"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "neural-audio-codec",
+      "encodec",
+      "audio-tokens",
+      "compression"
+    ],
+    "subcategory": "Neural Audio Codecs",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Bộ lượng tử hóa biến đặc trưng âm học thành chỉ số trong bảng mã để giải mã lại.",
+      "en": "The quantumization of the cymatic specifications into indexes in the code to recognise."
+    }
+  },
+  {
+    "id": "nlp_0049",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Với speech language model mô hình hóa trực tiếp audio token, bước nào tạo đầu vào cho language model?",
+      "en": "With speech éuage model modeling live audio token, what step creates input for the model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mã hóa tiếng nói thành chuỗi token âm thanh để mô hình hóa theo chuỗi",
+          "en": "Voice encoding to sequence token sound to model in sequence"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chuyển tiếng nói thành transcript rồi bỏ hoàn toàn biểu diễn âm thanh",
+          "en": "Convert the voice to transcript and then completely remove the audio performance"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tính một embedding duy nhất cho cả đoạn rồi dự đoán nhãn speaker",
+          "en": "Compute a single embedding for the whole segment and then predict the label speaker"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lấy phổ Fourier của toàn file làm một token văn bản duy nhất",
+          "en": "Retrieved the Fourier spectrum of the entire file as a single token text"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "speech-language-model",
+      "audio-tokens",
+      "speechlm",
+      "generative-audio"
+    ],
+    "subcategory": "Speech Language Models",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Token rời rạc cho phép mô hình chuỗi dự đoán đơn vị âm thanh tiếp theo.",
+      "en": "The fragmented Token allows the sequence model to predict the next sound unit."
+    }
+  },
+  {
+    "id": "nlp_0050",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong hệ thống nhận dạng tiếng nói streaming, Voice Activity Detection (VAD) hữu ích chủ yếu để làm gì?",
+      "en": "In the streaming voice recognition system, Voice Activity Detection (VAD) is useful mainly for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác định từ bắt đầu và kết thúc của từng câu nói",
+          "en": "Define the beginning and end of each sentence"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác định các vùng có tiếng nói và các vùng im lặng hoặc không có tiếng nói",
+          "en": "determine whether spoken-in and silent areas or no voice"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân tách danh tính người nói trong các vùng đã có tiếng nói",
+          "en": "Distinguishing the human identity in the spoken-in areas has spoken"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ước lượng phoneme cho từng frame trước khi nhận dạng từ",
+          "en": "Escalation of phoneme for each of the shares before identification from"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "vad",
+      "voice-activity-detection",
+      "streaming-asr",
+      "speech-processing"
+    ],
+    "subcategory": "Streaming Speech Processing",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "VAD phân biệt đoạn có tiếng nói với im lặng hoặc nhiễu nền.",
+      "en": "VAD distinguishes the passage with voice from background silence or noise."
+    }
+  }
+]

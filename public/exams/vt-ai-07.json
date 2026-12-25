@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "1",
+    "page": 71,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của một thuật toán tối ưu hóa trong học máy là gì?",
+      "en": "What is the goal of an optimization algorithm in machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra các tham số mô hình làm cho hàm mất mát đạt cực đại.",
+          "en": "Find the model parameters that make the cost function maximum."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm ra các tham số mô hình làm cho hàm mất mát đạt cực tiểu.",
+          "en": "Find out the model parameters that make the missing function extremely small."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa dữ liệu.",
+          "en": "Normalise data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trích xuất đặc trưng.",
+          "en": "\"Specific extract\"."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mục tiêu của tối ưu hóa là tìm ra các tham số mô hình làm cho hàm mất mát (đo lường lỗi của mô hình) đạt giá trị cực tiểu.",
+      "en": "The goal of optimization is to find the model parameter that makes the function lose (the error measurement of the model) reaching extreme value."
+    }
+  },
+  {
+    "id": "2",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gradient Descent hoạt động dựa trên nguyên lý nào?",
+      "en": "On what principle does the Sande Descent operate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Di chuyển theo hướng của gradient.",
+          "en": "Move in the direction of Krist."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Di chuyển ngược lại hướng của gradient.",
+          "en": "Moves in the opposite direction of Midget."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Di chuyển ngẫu nhiên.",
+          "en": "Random move."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Di chuyển theo đường thẳng.",
+          "en": "Move in a straight line."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Descent di chuyển ngược lại hướng của gradient vì gradient là vector chỉ hướng tăng nhanh nhất của hàm số. Do đó, đi ngược lại hướng này sẽ giúp tìm điểm cực tiểu.",
+      "en": "Descent Descent moves in the opposite direction of Krist as KSID is the fastest-size vector of the function. Thus, going in the opposite direction will help find the urinary pole."
+    }
+  },
+  {
+    "id": "3",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Learning Rate (Tốc độ học) trong Gradient Descent có vai trò gì?",
+      "en": "What is the role of Learning Rate in Descent Descent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xác định số lần lặp.",
+          "en": "Define the serial number."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xác định kích thước bước nhảy trong mỗi lần cập nhật tham số.",
+          "en": "Sets the size of the jump in each parameter update."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm số lượng tham số.",
+          "en": "Reduce parameter numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ tính toán.",
+          "en": "Acceleration speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Learning Rate kiểm soát kích thước của bước nhảy trong mỗi lần cập nhật. Learning Rate quá lớn có thể khiến mô hình không hội tụ, trong khi quá nhỏ sẽ làm quá trình huấn luyện rất chậm.",
+      "en": "Learning Rate controls the size of the jumps in each update. Learning Rate too large can make the model unintroduced, while too small will slow the training process down very slowly."
+    }
+  },
+  {
+    "id": "4",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt chính giữa Gradient Descent (GD) và Stochastic Gradient Descent (SGD) là gì?",
+      "en": "The main difference between Descent Descent (GD) and Stochastic Descent (SGD)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "GD sử dụng toàn bộ dữ liệu, SGD sử dụng một mẫu ngẫu nhiên.",
+          "en": "GD uses all data, SGD uses a random sample."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "GD sử dụng một mẫu ngẫu nhiên, SGD sử dụng toàn bộ dữ liệu.",
+          "en": "GD uses a random sample, SGD uses the entire data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "GD luôn hội tụ nhanh hơn.",
+          "en": "GD always converges faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "SGD luôn hội tụ về cực tiểu toàn cục.",
+          "en": "The SGD is always converging to the global urethra."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "GD sử dụng toàn bộ dữ liệu để tính toán gradient, trong khi SGD chỉ sử dụng một mẫu dữ liệu ngẫu nhiên.",
+      "en": "GD uses the entire data to calculate KRT, while SGD only uses a random data sample."
+    }
+  },
+  {
+    "id": "5",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa lồi (Convex Optimization) có ưu điểm gì so với tối ưu hóa phi lồi?",
+      "en": "What advantage does optimization of gnarification (Convex Optimization) have over the optimization of non-compensation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các thuật toán luôn tìm được cực tiểu toàn cục.",
+          "en": "The algorithms are always finding super-high global subservation."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các thuật toán luôn hội tụ nhanh chóng.",
+          "en": "The algorithms are always quickly converging."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các hàm số phức tạp hơn.",
+          "en": "The functions are more complex."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ dùng cho các bài toán phân loại.",
+          "en": "Only used for classification problems."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ưu điểm lớn nhất của tối ưu hóa lồi là các thuật toán luôn tìm được cực tiểu toàn cục vì chỉ có một điểm cực tiểu duy nhất.",
+      "en": "The greatest advantage of the contemporation is that algorithms always find a global urinary since there's only one omnipotent point."
+    }
+  },
+  {
+    "id": "6",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của học không giám sát (Unsupervised Learning) là gì?",
+      "en": "What is the goal of unsupervised learning (unsupperviously Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán một biến mục tiêu.",
+          "en": "A predictor variable."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khám phá các cấu trúc hoặc mẫu ẩn trong dữ liệu không có nhãn.",
+          "en": "Discovering structures or templates hidden in untitled data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa hàm mất mát.",
+          "en": "Exclusive function loss."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học không giám sát khám phá các cấu trúc, mẫu ẩn hoặc mối quan hệ giữa các điểm dữ liệu không có nhãn.",
+      "en": "Unsupervised Learning explores structures, hidden patterns or relationships between non-labeled data points."
+    }
+  },
+  {
+    "id": "7",
+    "page": 72,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gom nhóm (Clustering) là một bài toán thuộc loại nào?",
+      "en": "What kind of math is the group (Clustring)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học bán giám sát.",
+          "en": "Learning to sell surveillance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gom nhóm là một bài toán học không giám sát vì nó phân chia dữ liệu thành các nhóm dựa trên sự tương đồng mà không cần nhãn.",
+      "en": "The group is an unsupervised math problem because it divides data into groups based on similarities without labels."
+    }
+  },
+  {
+    "id": "8",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán K-means hoạt động như thế nào?",
+      "en": "How does the K-means algorithm work?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia dữ liệu thành các nhóm dựa trên khoảng cách.",
+          "en": "Split the data into groups based on distance."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phân loại dữ liệu dựa trên nhãn.",
+          "en": "Text-based data classification."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tìm ra các đặc trưng quan trọng.",
+          "en": "Find important features."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means chia dữ liệu thành K cụm bằng cách lặp lại quá trình gán các điểm dữ liệu vào cụm có tâm cụm gần nhất và cập nhật lại vị trí của tâm cụm.",
+      "en": "K-means divide the data into Grouped K by repeating the process of inserting data points into the nearest cluster and re-updateing the group's location."
+    }
+  },
+  {
+    "id": "9",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích thành phần chính (PCA) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "The main component analysis (PCA) is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "PCA là một kỹ thuật giảm chiều dữ liệu hiệu quả, được sử dụng để giảm số lượng đặc trưng nhưng vẫn giữ lại phần lớn thông tin.",
+      "en": "PCA is an effective data reduction technique, used to reduce the number of features but retain much of the information."
+    }
+  },
+  {
+    "id": "10",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PCA, các thành phần chính (Principal Components) là gì?",
+      "en": "In PCA, what are the main components (Principal Componants)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Các vector ngẫu nhiên.",
+          "en": "Random vectors."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các vector đại diện cho phương hướng có phương sai lớn nhất của dữ liệu.",
+          "en": "The vectors represent the most misdirected direction of data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các điểm dữ liệu gần nhất.",
+          "en": "Nearest data points."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các giá trị trung bình của dữ liệu.",
+          "en": "The median values of data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trong PCA, các thành phần chính là các vector mới, đại diện cho phương hướng có phương sai (độ phân tán) lớn nhất của dữ liệu.",
+      "en": "In PCA, the primary components are new vectors, representing the wrong direction (the largest dissolution) of data."
+    }
+  },
+  {
+    "id": "11",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của học tăng cường (Reinforcement Learning) là gì?",
+      "en": "What is the goal of enhanced learning (Reinforcement Learning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm ra các mẫu ẩn trong dữ liệu.",
+          "en": "Find the samples hidden in the data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện một tác nhân (agent) để học cách đưa ra các quyết định tối ưu trong một môi trường để tối đa hóa phần thưởng.",
+          "en": "Train an agent (PDF) to learn how to make optimum decisions in an environment to maximize the reward."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dự đoán giá trị liên tục.",
+          "en": "A constant value guess."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học tăng cường huấn luyện một tác nhân để đưa ra quyết định tối ưu trong một môi trường, với mục tiêu tối đa hóa tổng phần thưởng tích lũy.",
+      "en": "Learning to enhance training an agent to make optimum decisions in an environment, with the aim of maximizing the overall reward accumulated."
+    }
+  },
+  {
+    "id": "12",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học tăng cường, môi trường (environment) là gì?",
+      "en": "In enhanced learning, what is the environment?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập dữ liệu.",
+          "en": "Data Album."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các tham số của mô hình.",
+          "en": "The parameters of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Thế giới mà tác nhân tương tác.",
+          "en": "The world where the interaction is."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hàm mất mát.",
+          "en": "Loss function."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Môi trường là thế giới mà tác nhân tương tác. Tác nhân thực hiện hành động trong môi trường và nhận được trạng thái mới và phần thưởng.",
+      "en": "The environment is the world in which the agent interacts. The agent performs the action in the environment and receives new status and rewards."
+    }
+  },
+  {
+    "id": "13",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Chính sách (Policy) trong học tăng cường là gì?",
+      "en": "What is the policy (Policy) in enhanced learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tập hợp các hành động có thể.",
+          "en": "Gather possible actions."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một hàm số ánh xạ trạng thái sang hành động.",
+          "en": "A state-to-act firing function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phần thưởng của tác nhân.",
+          "en": "The agent's prize."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Môi trường của tác nhân.",
+          "en": "The agent's environment."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chính sách là một hàm số xác định cách tác nhân sẽ hành động trong một trạng thái cụ thể.",
+      "en": "Policy is a function that defines how the agent will act in a specific state."
+    }
+  },
+  {
+    "id": "14",
+    "page": 73,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phần thưởng (Reward) trong học tăng cường có vai trò gì?",
+      "en": "What role does the reward (Reward) play in enhanced learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giúp tác nhân biết những hành động nào là tốt hay xấu.",
+          "en": "Helps the agent to know what actions are good or bad."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Là hàm mất mát của tác nhân.",
+          "en": "It's the agent's loss function."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giúp tác nhân giảm số lượng trạng thái.",
+          "en": "Help agent reduce state numbers."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có vai trò nào.",
+          "en": "There's no role."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phần thưởng là tín hiệu phản hồi giúp tác nhân biết hành động nào là tốt hay xấu, từ đó học cách đưa ra các quyết định tốt hơn.",
+      "en": "The reward is the feedback signal that helps the agent to know whether or not the action is good or bad, from which learning to make better decisions."
+    }
+  },
+  {
+    "id": "15",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán Q-Learning thuộc loại học tăng cường nào?",
+      "en": "What type of enhanced learning algorithm Q-Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có mô hình (Model-based).",
+          "en": "Learning has models (Model-based)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không có mô hình (Model-free).",
+          "en": "Learning no model (Model-free)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Q-Learning là một thuật toán học không có mô hình (model- free), có nghĩa là nó học cách tối ưu hóa hành vi mà không cần biết mô hình của môi trường.",
+      "en": "Q-Learning is a non-model-free learning algorithm, meaning that it learns to optimize behavior without knowing the model of the environment."
+    }
+  },
+  {
+    "id": "16",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa Adam (Adaptive Moment Estimation) khác gì so với SGD truyền thống?",
+      "en": "What is the difference between Adam's optimization (Adaptive Moment Estimation) and traditional SGD?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Adam không cần tốc độ học.",
+          "en": "Adam doesn't need the speed of learning."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Adam sử dụng các tốc độ học khác nhau cho từng tham số.",
+          "en": "Adam uses different learning speeds for each parameter."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Adam luôn hội tụ về cực tiểu toàn cục.",
+          "en": "Adam is always converging to the global utopia."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Adam chỉ dùng cho hồi quy.",
+          "en": "Adam's only used for regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Adam là một thuật toán tối ưu hóa tiên tiến hơn SGD, nó sử dụng các tốc độ học khác nhau cho từng tham số, giúp quá trình tối ưu hóa hiệu quả hơn.",
+      "en": "Adam is a more advanced optimization algorithm than SGD, which uses different learning speeds for each parameter, making the process optimization more effective."
+    }
+  },
+  {
+    "id": "17",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "DBSCAN là thuật toán gom nhóm thuộc loại nào?",
+      "en": "What type of grouping algorithm is DBSCAN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dựa trên phân vùng.",
+          "en": "Based on the partition."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dựa trên phân cấp.",
+          "en": "Based on the hierarchy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dựa trên mật độ.",
+          "en": "Based on density."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dựa trên mô hình.",
+          "en": "Based on models."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise) là một thuật toán gom nhóm dựa trên mật độ.",
+      "en": "DBSCAN (Density-Based Spatial Clustering of Acres with Noise) is an algorithm to gather groups based on density."
+    }
+  },
+  {
+    "id": "18",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tùy chọn siêu tham số (Hyperparameter Tuning) là gì?",
+      "en": "What's the hyper-tember option (Hyperparameter Tuning)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quá trình huấn luyện mô hình.",
+          "en": "Model training process."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Quá trình tìm ra bộ siêu tham số tốt nhất cho mô hình.",
+          "en": "The process of finding the best super-tag for models."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Quá trình tiền xử lý dữ liệu.",
+          "en": "The preprocessing process."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quá trình giảm kích thước dữ liệu.",
+          "en": "Data size reduction."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tùy chọn siêu tham số là quá trình tìm ra các giá trị tối ưu cho các tham số không học được từ dữ liệu (ví dụ: Learning Rate, số lớp ẩn).",
+      "en": "The hyper-tag option is the process of finding optimum values for non-learned parameters learned from data (e.g.: Learning Rate, hidden class numbers)."
+    }
+  },
+  {
+    "id": "19",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật Bagging trong học tăng cường được sử dụng để làm gì?",
+      "en": "What's the use of enhanced technology?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Giảm độ phức tạp của mô hình.",
+          "en": "Reduce the complexity of models."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm phương sai (variance) của mô hình.",
+          "en": "Reduce the variation (variance) of the model."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng độ chính xác của mô hình.",
+          "en": "Increase the accuracy of the model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Kỹ thuật Bagging (Bootstrap Aggregating) kết hợp các mô hình được huấn luyện song song để giảm phương sai của mô hình tổng thể.",
+      "en": "Bagging technique (Bootstrap Aggregatiing) combines parallel-trained models to reduce the error of the overall model."
+    }
+  },
+  {
+    "id": "20",
+    "page": 74,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tự mã hóa (Autoencoder) là một thuật toán học không giám sát được sử dụng cho mục đích nào?",
+      "en": "Self-coded (Autoencoder) is an unsupervised learning algorithm used for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều và nén dữ liệu.",
+          "en": "Dimension and compression of data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Autoencoder là một loại mạng nơ-ron học không giám sát, được sử dụng để nén dữ liệu (Encoder) và sau đó tái tạo nó (Decoder).",
+      "en": "Autoencoder is a type of unsupervised neuronal network, which is used to compress data (Encoder) and then recreate it (Decoder)."
+    }
+  },
+  {
+    "id": "21",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means dễ gặp phải vấn đề gì?",
+      "en": "K-means are easily troubled with what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Rất nhạy cảm với các giá trị ngoại lai và lựa chọn ban đầu của các tâm cụm.",
+          "en": "Very sensitive to foreign values and the original choice of clustered cores."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ hoạt động với dữ liệu định tính.",
+          "en": "Only works with the calculated data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ hoạt động với dữ liệu có nhãn.",
+          "en": "Only works with labeled data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Rất chậm.",
+          "en": "Very slowly."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means rất nhạy cảm với các giá trị ngoại lai và lựa chọn ban đầu của các tâm cụm, vì chúng có thể làm lệch vị trí tâm cụm.",
+      "en": "K-means are very sensitive to foreign values and the original selection of clustered congests, as they can deflect the clustered mind position."
+    }
+  },
+  {
+    "id": "22",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học tăng cường, mục tiêu của tác nhân là gì?",
+      "en": "In enhanced learning, what is the agent's goal?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đưa ra hành động ngẫu nhiên.",
+          "en": "Gives random action."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm một chính sách tối ưu để tối đa hóa tổng phần thưởng tích lũy.",
+          "en": "Find an optimum policy to maximize the total reward accumulates."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm thiểu phần thưởng.",
+          "en": "Reduce the reward."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại môi trường.",
+          "en": "Environmental classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mục tiêu cuối cùng của tác nhân trong học tăng cường là tìm ra một chính sách tối ưu để nhận được tổng phần thưởng tích lũy cao nhất có thể.",
+      "en": "The final objective of the agent in the academic field is to find an optimum policy to get the overall reward accumulated as high as possible."
+    }
+  },
+  {
+    "id": "23",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích nhân tố (Factor Analysis) là một kỹ thuật được sử dụng để làm gì?",
+      "en": "Element Analysis (Philips Analysis) is a technique used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dự đoán giá trị.",
+          "en": "Proximal value."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm chiều dữ liệu bằng cách tìm ra các yếu tố ẩn giải thích mối tương quan giữa các biến.",
+          "en": "Reduced data by finding the underlying elements that explain the correlation between variables."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gom nhóm dữ liệu.",
+          "en": "Data Group."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại dữ liệu.",
+          "en": "Data classification."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Phân tích nhân tố là một kỹ thuật giảm chiều, nó tìm ra các yếu tố ẩn hoặc nhân tố để giải thích mối tương quan giữa các biến quan sát được.",
+      "en": "Elemental analysis is a decrease technique, it finds hidden elements or factors to explain the correlation between observational variables."
+    }
+  },
+  {
+    "id": "24",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "K-means cần phải biết trước tham số nào?",
+      "en": "K-means need to know what parameter?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Số lượng mẫu.",
+          "en": "Number of samples."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng cụm K.",
+          "en": "The number of clusters K."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khoảng cách giữa các cụm.",
+          "en": "The distance between clusters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tốc độ học.",
+          "en": "The rate of learning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "K-means yêu cầu phải biết trước số lượng cụm (K) mà dữ liệu sẽ được phân chia.",
+      "en": "K-means require to know ahead of time the number of clusters (K) which data will be divided."
+    }
+  },
+  {
+    "id": "25",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "U-Net là một kiến trúc mạng nơ-ron được sử dụng phổ biến trong bài toán nào?",
+      "en": "U-Net is a popular neurons network architecture in what problem?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phân loại ảnh.",
+          "en": "Image classification."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hồi quy.",
+          "en": "Recursive."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân đoạn ngữ nghĩa (Semantic Segmentation).",
+          "en": "Semantic Segiment."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên.",
+          "en": "Processing natural language."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "U-Net là một kiến trúc mạng nơ-ron tích chập được thiết kế đặc biệt cho các bài toán phân đoạn ảnh y tế, được gọi là phân đoạn ngữ nghĩa.",
+      "en": "U-Net is a sporadic neuronal network structure designed specifically for medical photo segments, known as the linguistic segment."
+    }
+  },
+  {
+    "id": "26",
+    "page": 75,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mini-batch Gradient Descent cân bằng giữa GD và SGD như thế nào?",
+      "en": "How is Mini-Batch Descent balanced between GD and SGD?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Sử dụng toàn bộ dữ liệu.",
+          "en": "Use all the data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Sử dụng một mẫu ngẫu nhiên.",
+          "en": "Use a random sample."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sử dụng một tập con nhỏ (mini-batch) của dữ liệu.",
+          "en": "Use a subset (mini-batch) of data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sử dụng đạo hàm bậc hai.",
+          "en": "Using the derivatives of the square root."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mini-batch Gradient Descent sử dụng một tập con nhỏ của dữ liệu để tính toán gradient, cân bằng giữa tốc độ của SGD và tính ổn định của GD.",
+      "en": "Mini-Batch Descent uses a subset of data to calculate Krist, balance between the speed of SGD and GD's stability."
+    }
+  },
+  {
+    "id": "27",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm mất mát (Loss Function) trong học máy có vai trò gì?",
+      "en": "What role does loss function (Loss Function) play in machine learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Biểu diễn trọng số của mô hình.",
+          "en": "Performing the scale of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đo lường mức độ sai khác giữa giá trị dự đoán và giá trị thực tế.",
+          "en": "Measuring the different levels of error between the predictive value and the actual value."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xác định số lượng tham số.",
+          "en": "Set the number of parameters."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm mất mát là một hàm số đo lường mức độ sai khác giữa giá trị dự đoán của mô hình và giá trị thực tế.",
+      "en": "Loss function is a different cost function that measures the degree of error between the predictive value of the model and the actual value."
+    }
+  },
+  {
+    "id": "28",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hesse Ma trận (Hessian Matrix) của một hàm số đa biến là ma trận chứa các đạo hàm nào?",
+      "en": "Hesse Matrix (Heessian Matrix) of a multi-variable function is the matrix containing what derivatives?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Đạo hàm bậc nhất.",
+          "en": "The top derivative."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Đạo hàm bậc hai.",
+          "en": "The derivative of the square root."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đạo hàm riêng.",
+          "en": "Individual derivatives."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và C đều đúng.",
+          "en": "Both A and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ma trận Hessian là ma trận vuông chứa các đạo hàm bậc hai của một hàm số đa biến.",
+      "en": "The Hessian Matrix is a square matrix containing the square derivatives of a multi-formation function."
+    }
+  },
+  {
+    "id": "29",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm yên ngựa (saddle point) trong tối ưu hóa là gì?",
+      "en": "What is the saddle score (saddle point) in optimization?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một điểm mà đạo hàm bằng 0 và là cực tiểu toàn cục.",
+          "en": "A point where the derivative is equal to 0 and it's extremely global."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một điểm mà đạo hàm bằng 0 nhưng không phải cực đại hay cực tiểu.",
+          "en": "A point where derivatives are equal to 0 but not extremes or mitochondials."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một điểm mà đạo hàm không tồn tại.",
+          "en": "A point where derivatives don't exist."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một điểm mà hàm số đạt cực đại.",
+          "en": "A point where the function peaks."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm yên ngựa là một điểm mà đạo hàm bậc nhất bằng 0 nhưng nó không phải cực đại hay cực tiểu, giống như một \"yên ngựa\" trên đồ thị 3D.",
+      "en": "The saddle score is a point where the top derivative is equal to 0 but it's not extreme or extremely small, like a \"mount\" on the 3D graph."
+    }
+  },
+  {
+    "id": "30",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "L1 Regularization (Lasso) khác gì so với L2 Regularization (Ridge)?",
+      "en": "L1 Regiment (Lasso) how does this differ from L2 Regience (Ridge)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "L1 có xu hướng đưa một số trọng số về 0.",
+          "en": "L1 tends to bring some weights to zero."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "L2 có xu hướng đưa một số trọng số về 0.",
+          "en": "L2 tends to bring some weights to zero."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "L1 chỉ dùng cho hồi quy tuyến tính.",
+          "en": "L1 is only for linear regression."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "L2 chỉ dùng cho hồi quy tuyến tính.",
+          "en": "L2 is only used for linear regression."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "L1 Regularization (Lasso) có xu hướng đưa một số trọng số về 0, tạo ra một mô hình thưa (sparse) và có tác dụng chọn lọc đặc trưng.",
+      "en": "L1 Registration (Lasso) tends to bring some weights to zero, creating a model that is more than (PDF) and having features selection."
+    }
+  },
+  {
+    "id": "31",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Đơn vị hồi quy tích chập (Convolutional Autoencoder) là sự kết hợp của kiến trúc nào?",
+      "en": "What is a combination of the building?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "CNN và RNN.",
+          "en": "CNN and RNN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "CNN và Autoencoder.",
+          "en": "CNN and Autoencoder."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "CNN và GAN.",
+          "en": "CNN and GAN."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Autoencoder và RNN.",
+          "en": "Autoencoder and RNN."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Convolutional Autoencoder là sự kết hợp của kiến trúc CNN (để trích xuất đặc trưng không gian) và Autoencoder (để nén dữ liệu).",
+      "en": "Convolusion Autoencoder is a combination of CNN architecture (to extract space specifications) and Autoencoder (to compress data)."
+    }
+  },
+  {
+    "id": "32",
+    "page": 76,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích thành phần độc lập (Independent Component Analysis - ICA) được sử dụng cho mục đích nào?",
+      "en": "Independent composition analysis (Independent Component Analysis - ICA) is used for what purpose?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gom nhóm.",
+          "en": "Group."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tách một hỗn hợp tín hiệu thành các thành phần nguồn độc lập.",
+          "en": "Split a signal mix into independent source components."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "ICA được sử dụng để tách một hỗn hợp các tín hiệu thành các thành phần nguồn độc lập nhau.",
+      "en": "ICA is used to separate a mixture of signals into independent source components."
+    }
+  },
+  {
+    "id": "33",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "U-Net được sử dụng trong lĩnh vực nào?",
+      "en": "U-Net is used in what field?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xử lý ngôn ngữ tự nhiên.",
+          "en": "Processing natural language."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thị giác máy tính (Computer Vision).",
+          "en": "Computer Vision (Computer Vision)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu dạng bảng.",
+          "en": "Table-type data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuỗi thời gian.",
+          "en": "Time series."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "U-Net là một kiến trúc mạng nơ-ron chuyên sâu trong lĩnh vực thị giác máy tính, đặc biệt là phân đoạn ảnh.",
+      "en": "U-Net is a neuronal network structure that is deep within the field of computer vision, especially the segment."
+    }
+  },
+  {
+    "id": "34",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán DBSCAN hoạt động dựa trên nguyên lý nào?",
+      "en": "On what principle does the DBSCAN algorithm operate?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia dữ liệu thành các cụm dựa trên khoảng cách.",
+          "en": "Split the data into clusters based on distance."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm các vùng có mật độ cao trong dữ liệu.",
+          "en": "Find areas with high density in data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tạo ra một cây phân cấp.",
+          "en": "Create a hierarchy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phân tích nhân tố.",
+          "en": "Element Analysis."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DBSCAN gom nhóm các điểm dữ liệu lại với nhau dựa trên sự gần gũi và mật độ của chúng.",
+      "en": "DBSCAN gathers data points together based on their proximity and density."
+    }
+  },
+  {
+    "id": "35",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Gom nhóm phân cấp (Hierarchical Clustering) tạo ra một cấu trúc gì?",
+      "en": "What kind of structure does the Gorge Group (Hierarchical Clustering) create?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một biểu đồ cây (dendrogram).",
+          "en": "A Tree Chart (edrogram)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một siêu phẳng.",
+          "en": "A super flat."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một ma trận hiệp phương sai.",
+          "en": "A false side matrix."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một đồ thị.",
+          "en": "A graph."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gom nhóm phân cấp tạo ra một cấu trúc cây (dendrogram) thể hiện mối quan hệ phân cấp giữa các cụm.",
+      "en": "Gordic groups create a tree structure (edrogram) that shows the hierarchy relationship between clusters."
+    }
+  },
+  {
+    "id": "36",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học tăng cường, trạng thái (state) của tác nhân là gì?",
+      "en": "In enhanced learning, what is the state of the agent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hành động mà tác nhân thực hiện.",
+          "en": "The action the agent performs."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Phần thưởng mà tác nhân nhận được.",
+          "en": "The reward the agent received."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Biểu diễn toàn bộ thông tin có liên quan về môi trường tại một thời điểm.",
+          "en": "Performing all relevant environmental information at one point."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chính sách của tác nhân.",
+          "en": "The agent's policy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Trạng thái là một biểu diễn toàn bộ thông tin có liên quan về môi trường tại một thời điểm, mà tác nhân cần để đưa ra quyết định.",
+      "en": "Status is an entire environmentally relevant display of information at a time, which the agent needs to make decisions."
+    }
+  },
+  {
+    "id": "37",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Q-Learning là một thuật toán học ngoài chính sách (off-policy), điều đó có nghĩa là gì?",
+      "en": "Q-Learning is an out-of-policy learning algorithm, what does that mean?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó học từ hành động của một chính sách ngẫu nhiên.",
+          "en": "It learns from the actions of a random policy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó học từ hành động của một chính sách khác với chính sách nó đang theo đuổi.",
+          "en": "It learns from the actions of a policy other than the policy it is pursuing."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó học từ hành động của chính sách nó đang theo đuổi.",
+          "en": "It learns from the actions of the policy it is pursuing."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó không học từ bất kỳ chính sách nào.",
+          "en": "It doesn't learn from any policy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Off-policy có nghĩa là thuật toán học từ hành động của một chính sách khác với chính sách nó đang sử dụng để ra quyết định.",
+      "en": "Off-policy means that the learning algorithm from the action of a policy is different from the policy it's using to make decisions."
+    }
+  },
+  {
+    "id": "38",
+    "page": 77,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Deep Q-Network (DQN) là sự kết hợp của kiến trúc nào?",
+      "en": "Deep Q-Network (DQN) is a combination of which architecture?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát và học tăng cường.",
+          "en": "Learning is supervised and learning enhanced."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mạng nơ-ron sâu và Q-Learning.",
+          "en": "Deep neural network and Q-Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mạng nơ-ron sâu và PCA.",
+          "en": "Deep neural network and PCA."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "K-means và Q-Learning.",
+          "en": "K-means and Q-Learning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DQN là sự kết hợp của mạng nơ-ron sâu (Deep Neural Network) để ước lượng hàm Q và thuật toán Q-Learning.",
+      "en": "DQN is a combination of deep neurons (Deep Neural Network) to estimate Q function and Q-Learning algorithm."
+    }
+  },
+  {
+    "id": "39",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề của Deep Q-Network (DQN) là gì?",
+      "en": "What's the problem with Deep Q-Network?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "DQN có thể trở nên không ổn định khi huấn luyện.",
+          "en": "DQN may become unstable in training."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "DQN quá chậm.",
+          "en": "DQN is too slow."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "DQN chỉ hoạt động với không gian trạng thái rời rạc.",
+          "en": "The DQN only works in fragmented state space."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "DQN không thể giải quyết vấn đề Vanishing Gradient.",
+          "en": "DQN can't solve the Vanishing Sport."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DQN có thể trở nên không ổn định khi huấn luyện do sự tương quan giữa các mẫu dữ liệu.",
+      "en": "DQN may become unstable when training due to the correlation between data samples."
+    }
+  },
+  {
+    "id": "40",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học tăng cường, exploration (khám phá) và exploitation (khai thác) là gì?",
+      "en": "In enhanced learning, what is exploration and exploitation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Khám phá là tìm kiếm các hành động mới, khai thác là sử dụng các hành động đã biết để nhận phần thưởng.",
+          "en": "Discovering is the search for new actions, exploiting is the use of known actions to receive rewards."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khám phá là tối ưu hóa, khai thác là ngẫu nhiên.",
+          "en": "Discovering is optimization, mining is random."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khám phá là học có giám sát, khai thác là học không giám sát.",
+          "en": "The discovery is to learn with supervision, exploiting is unsupervised learning."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khám phá là học từ dữ liệu, khai thác là học từ môi trường.",
+          "en": "Discovering is learning from data, exploiting is learning from the environment."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Exploration là hành động tìm kiếm các hành động mới để khám phá môi trường, trong khi exploitation là sử dụng các kiến thức đã học để tối đa hóa phần thưởng.",
+      "en": "Exploration is the act of finding new actions to explore the environment, while exploitation is the use of learned knowledge to maximize the reward."
+    }
+  },
+  {
+    "id": "41",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa đa mục tiêu (Multi-objective Optimization) là gì?",
+      "en": "What's multi-purpose optimization (Multi-ocipeive Optimization)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tối ưu hóa một hàm số duy nhất.",
+          "en": "Advise a single function."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tối ưu hóa nhiều hàm mục tiêu cùng lúc.",
+          "en": "Exclusive multiple target functions simultaneously."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tối ưu hóa ngẫu nhiên.",
+          "en": "Random optimization."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tối ưu hóa phi lồi.",
+          "en": "Occupational disparity."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tối ưu hóa đa mục tiêu là quá trình tối ưu hóa đồng thời nhiều hàm mục tiêu, thường là các mục tiêu cạnh tranh nhau.",
+      "en": "Exclusive multi-purpose optimization is the optimization process at the same time multiple target functions, often competing goals."
+    }
+  },
+  {
+    "id": "42",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Thuật toán tối ưu hóa ngẫu nhiên (Stochastic Optimization) như SGD có ưu điểm gì?",
+      "en": "Random optimization algorithm (Stochastic Optimization) as to what advantage?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Luôn tìm được cực tiểu toàn cục.",
+          "en": "Always finds the super-high-size."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Luôn hội tụ nhanh hơn.",
+          "en": "It's always faster to converge."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hiệu quả với các tập dữ liệu lớn và phức tạp.",
+          "en": "Effective with large and complex data episodes."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần tính toán đạo hàm.",
+          "en": "There's no need to compute the derivative."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Các thuật toán tối ưu hóa ngẫu nhiên như SGD hiệu quả với các tập dữ liệu lớn và phức tạp vì chúng không cần tính toán trên toàn bộ dữ liệu.",
+      "en": "Random optimization algorithms such as SGD effectively with large and complex data sets because they don't need to be calculated over the entire data."
+    }
+  },
+  {
+    "id": "43",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong học không giám sát, kỹ thuật giảm chiều (Dimensionality Reduction) có vai trò gì?",
+      "en": "In Unsupervised Learning, what role does the technology decreases (Dimension Remediation) play?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng độ phức tạp của mô hình.",
+          "en": "Increase the complexity of the model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm số lượng đặc trưng mà không làm mất quá nhiều thông tin quan trọng.",
+          "en": "Reduced the number of features without losing too much important information."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gán nhãn cho dữ liệu.",
+          "en": "Label data."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng tốc độ huấn luyện.",
+          "en": "Increase training speed."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Giảm chiều dữ liệu giúp giảm số lượng đặc trưng mà không làm mất quá nhiều thông tin quan trọng.",
+      "en": "Reduced data helps reduce the number of features without losing too much important information."
+    }
+  },
+  {
+    "id": "44",
+    "page": 78,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Học bán giám sát (Semi-supervised Learning) kết hợp loại dữ liệu nào?",
+      "en": "What kind of data does the semi-supervisory study (Semi-supperviation) combine?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ dữ liệu có nhãn.",
+          "en": "Just the labeled data."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dữ liệu không có nhãn.",
+          "en": "The data only has no label."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dữ liệu có nhãn và dữ liệu không có nhãn.",
+          "en": "The data has labels and data has no label."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dữ liệu văn bản và dữ liệu hình ảnh.",
+          "en": "Text data and image data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Học bán giám sát kết hợp một lượng nhỏ dữ liệu có nhãn với một lượng lớn dữ liệu không có nhãn.",
+      "en": "The semi-supervisory study combines a small amount of labeled data with a large amount of unlabeled data."
+    }
+  },
+  {
+    "id": "45",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hệ thống đề xuất (Recommendation Systems) thường sử dụng thuật toán nào?",
+      "en": "What algorithm does the proposed system (Recommendation System) typically use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hồi quy tuyến tính.",
+          "en": "\"Cutline Regulation\"."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gom nhóm, lọc cộng tác (Collaborative Filtering).",
+          "en": "Goms, Associated Filters (Collaborative Filtering)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Phân loại.",
+          "en": "Classified."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hệ thống đề xuất thường sử dụng các thuật toán như gom nhóm và lọc cộng tác để tìm ra các sản phẩm hoặc dịch vụ mà người dùng có thể quan tâm.",
+      "en": "The proposed system typically uses algorithms such as grouping and filtering collaborations to find products or services that users may care about."
+    }
+  },
+  {
+    "id": "46",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tại sao Gradient Descent lại được sử dụng rộng rãi trong Deep Learning?",
+      "en": "Why is Descent Descent widely used in Deep Learning?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Nó luôn tìm được cực tiểu toàn cục.",
+          "en": "It's always finding the super-highst of the whole."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Nó hiệu quả trong việc tối ưu hóa các hàm mất mát phi lồi của mạng nơ-ron.",
+          "en": "It works in optimizing the non-fabricated jaw loss of neurons network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Nó không cần tính toán đạo hàm.",
+          "en": "It doesn't have to compute derivatives."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Nó luôn hội tụ nhanh chóng.",
+          "en": "It's always converging fast."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Gradient Descent hiệu quả trong việc tối ưu hóa các hàm mất mát phi lồi của mạng nơ-ron, ngay cả khi nó không đảm bảo tìm ra cực tiểu toàn cục.",
+      "en": "Sandemond Descent effectively optimizes the non-fabricated jaw loss of the neural network, even if it does not ensure a global urinary discovery."
+    }
+  },
+  {
+    "id": "47",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tối ưu hóa mô hình là một phần của quy trình nào?",
+      "en": "What process is optimizing the model as part of?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tiền xử lý dữ liệu.",
+          "en": "Data processing."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Huấn luyện mô hình.",
+          "en": "Model Training."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Triển khai mô hình.",
+          "en": "Proceeding models."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đánh giá mô hình.",
+          "en": "Model assessment."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tối ưu hóa mô hình là một phần của quy trình huấn luyện, nơi các tham số được điều chỉnh để giảm hàm mất mát.",
+      "en": "Advise the model as part of the training process, where the parameters are adjusted to reduce loss jaws."
+    }
+  },
+  {
+    "id": "48",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân tích ngữ nghĩa tiềm ẩn (Latent Semantic Analysis - LSA) là một kỹ thuật được sử dụng trong NLP thuộc loại nào?",
+      "en": "The underlying linguistic analysis (Latent Semantic Analysis - LSA) is a technique used in what type of NLP?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Học có giám sát.",
+          "en": "Study with supervision."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Học không giám sát.",
+          "en": "Unsupervised Learning."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Học tăng cường.",
+          "en": "Learning enhanced."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Học bán giám sát.",
+          "en": "Learning to sell surveillance."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "LSA là một kỹ thuật học không giám sát được sử dụng để khám phá các mối quan hệ ngữ nghĩa tiềm ẩn giữa các từ và tài liệu.",
+      "en": "LSA is an unsupervised technique used to explore underlying linguistic relationships between words and documents."
+    }
+  },
+  {
+    "id": "49",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một trò chơi, tác nhân nhận được điểm số (ví dụ: điểm cao) sau khi thực hiện một hành động, điểm số này được gọi là gì?",
+      "en": "In a game, the agent gets a score (e.g.: high score) after performing an action, what is this score called?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trạng thái.",
+          "en": "Status."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chính sách.",
+          "en": "Policy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hành động.",
+          "en": "Action."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Phần thưởng.",
+          "en": "The prize."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Điểm số mà tác nhân nhận được sau khi thực hiện một hành động được gọi là phần thưởng.",
+      "en": "The score that the agent receives after performing an action is called a bonus."
+    }
+  },
+  {
+    "id": "50",
+    "page": 79,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vấn đề Vanishing Gradient có thể được giải quyết bằng các kỹ thuật nào?",
+      "en": "With what techniques can the Vanishing Sande be solved?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Learning Rate nhỏ.",
+          "en": "Learning Little Rate."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hàm kích hoạt ReLU.",
+          "en": "ReLU Launch Functions."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mạng RNN truyền thống.",
+          "en": "Traditional RNN Network."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả A và B đều đúng.",
+          "en": "Both A and B are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm kích hoạt ReLU giúp giải quyết một phần vấn đề Vanishing Gradient bằng cách giữ cho gradient không giảm về 0.",
+      "en": "The function activates ReLU to help solve part of the Vanishing Squire problem by keeping Krist from reducing to zero."
+    }
+  }
+]

@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "tech_0001",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong một hệ thống dùng LLM, đặc điểm nào phân biệt agent với chatbot chỉ trả lời từng lượt?",
+      "en": "What distinguishes an LLM agent from a chatbot that only responds once per turn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Luôn truy xuất tài liệu trước mỗi phản hồi theo một pipeline cố định",
+          "en": "Always retrieving a document before each reply through a fixed pipeline"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Có thể chọn và thực hiện chuỗi hành động qua công cụ dựa trên kết quả trung gian",
+          "en": "Selecting and carrying out a sequence of tool actions based on intermediate results"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Định tuyến mỗi yêu cầu tới đúng một công cụ theo quy tắc cố định",
+          "en": "Routing each request to a single tool using fixed rules"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sinh phản hồi từng lượt từ ngữ cảnh mà không tự chọn bước hành động",
+          "en": "Generating a reply without choosing any actions"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "ai-agent",
+      "agentic-ai",
+      "llm",
+      "autonomy"
+    ],
+    "subcategory": "AI Agents",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tác nhân có thể chọn bước tiếp theo dựa trên quan sát và mục tiêu.",
+      "en": "An agent can decide its next step using its objective and observations."
+    }
+  },
+  {
+    "id": "tech_0002",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong agent loop, sau khi mô hình phát ra lời gọi công cụ hợp lệ, bước nào thường diễn ra tiếp theo?",
+      "en": "What typically happens after an agent issues a valid tool call?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Hệ thống đưa tên công cụ vào ngữ cảnh rồi yêu cầu mô hình đoán kết quả",
+          "en": "The system puts the tool name in context and requires the model to guess the result."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hệ thống gửi ngay lời gọi công cụ như câu trả lời cuối cùng cho người dùng",
+          "en": "The system immediately sends the tool call as the last answer to the user"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Hệ thống chạy công cụ và đưa kết quả vào ngữ cảnh cho bước quyết định tiếp theo",
+          "en": "The system runs the tool and puts the results in context for the next decision-making step"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Hệ thống bỏ qua phản hồi công cụ và tiếp tục từ ngữ cảnh trước lời gọi",
+          "en": "The system ignores the tool feedback and continues from the context before the call"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "agent-loop",
+      "tool-calling",
+      "observation",
+      "iteration"
+    ],
+    "subcategory": "Agent Loop",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Kết quả thực thi trở thành thông tin đầu vào cho lượt suy luận kế tiếp.",
+      "en": "The runtime executes the tool and supplies its result as context for the next step."
+    }
+  },
+  {
+    "id": "tech_0003",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi nhiệm vụ đã hoàn tất, dấu hiệu nào cho phép agent loop kết thúc ở lượt hiện tại?",
+      "en": "When the mission is completed, what sign does the EU loop end at the current turn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Công cụ đầu tiên đã trả dữ liệu, dù mô hình còn yêu cầu bước khác",
+          "en": "The first tool has returned data, although the model requires another step."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mô hình đã lập kế hoạch, dù chưa thực hiện các hành động cần thiết",
+          "en": "The model has planned, although the necessary actions have not been implemented"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Agent đã chuyển cho agent khác, dù tác vụ được chuyển còn đang chạy",
+          "en": "The Agent passed it to another CSS, although the assignment was still in motion."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình trả lời cuối cùng mà không yêu cầu thêm công cụ hoặc handoff",
+          "en": "The last answer model without asking for more tools or handoff"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "agent-loop",
+      "termination",
+      "final-answer",
+      "runtime"
+    ],
+    "subcategory": "Agent Loop",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Câu trả lời cuối khép lại vòng lặp khi không còn thao tác cần thực hiện.",
+      "en": "The final answer closes the loop when there is no more operation to be performed."
+    }
+  },
+  {
+    "id": "tech_0004",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong tool calling, vai trò của lời gọi hàm do LLM tạo ra là gì?",
+      "en": "What is the role of the function-made word created by LLM?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ định công cụ và đối số để runtime thực thi rồi trả kết quả về mô hình",
+          "en": "specify tools and arguments to runtime implementations and return results to models"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Thực thi mã của công cụ ngay bên trong trọng số của mô hình",
+          "en": "Perform the tool code just inside the scale of the model"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Ghi kết quả công cụ do mô hình suy đoán mà không cần runtime chạy",
+          "en": "Write tool results due to the model of speculation without running"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Đưa mô tả công cụ vào prompt nhưng không truyền đối số để gọi",
+          "en": "Move tool description into prompt but does not transfer argument to call"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "tool-calling",
+      "function-calling",
+      "agents",
+      "external-tools"
+    ],
+    "subcategory": "Tool Calling",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Lời gọi có cấu trúc để hệ thống biết hàm nào cần chạy và với dữ liệu nào.",
+      "en": "The call is structured so that the system knows which jaws to run and with which data."
+    }
+  },
+  {
+    "id": "tech_0005",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao khai báo schema tham số rõ ràng giúp giảm lỗi khi agent gọi tool?",
+      "en": "Why does a schema clear parameter declaration help reduce errors when an agent call tool?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Schema tự kiểm chứng rằng dữ liệu trả về của tool luôn đúng về nội dung",
+          "en": "Schema self-confirmed that the return data of Tool was always right about the content"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Schema chỉ ra tên, kiểu và ràng buộc đối số để lời gọi được kiểm tra",
+          "en": "Schema points out the name, type and argument binding to the call being tested"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Schema tự quyết định thứ tự gọi nhiều tool thay cho agent loop",
+          "en": "Schema self-decided order many tool instead of agent loop"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Schema cấp quyền thực thi tool cho mọi yêu cầu sau khi đối số hợp lệ",
+          "en": "Schema grants tool implementation rights for all requests after valid arguments"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "tool-schema",
+      "structured-input",
+      "function-calling",
+      "reliability"
+    ],
+    "subcategory": "Tool Calling",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Kiểu và trường bắt buộc cho phép kiểm tra đối số trước khi chạy.",
+      "en": "Type and field are required to allow arguments to be checked before running."
+    }
+  },
+  {
+    "id": "tech_0006",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong điều phối nhiều agent, handoff thường thay đổi điều gì?",
+      "en": "In the multi-Pression, what does handoff often change?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gọi agent chuyên môn như tool rồi giữ agent gốc làm chủ lượt trả lời",
+          "en": "Call pros like tool and keep the original in charge of response"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Cho hai agent chạy song song nhưng giữ nguyên agent chủ trì phản hồi",
+          "en": "For two parallel run but retain the CPL host response"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển quyền xử lý lượt hội thoại cho agent chuyên môn nhận bàn giao",
+          "en": "Move dialogue handle permissions for console receiver specialities"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sao chép instructions của agent khác mà không đổi agent chủ trì",
+          "en": "Copy instructions of other agent without changing the host agent"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "handoff",
+      "multi-agent",
+      "delegation",
+      "orchestration"
+    ],
+    "subcategory": "Multi-Agent Systems",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Handoff chuyển quyền xử lý tiếp cho tác nhân nhận.",
+      "en": "Handoff forwards processing rights to the receiver."
+    }
+  },
+  {
+    "id": "tech_0007",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong mô hình manager gọi specialist như tool, ai thường sở hữu câu trả lời cuối cùng?",
+      "en": "In the manager model called specialist as tool, who usually owns the final answer?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Specialist nhận toàn bộ quyền xử lý sau lời gọi như một handoff",
+          "en": "Specialist receives full processing rights after the call as a handoff"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Runtime chọn ngẫu nhiên một specialist để trả lời thay manager",
+          "en": "Runtime selects randomly a specialist to answer manager"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tool của specialist trực tiếp kết thúc lượt mà manager không nhận kết quả",
+          "en": "Tool of Specialist directly finishing turn that manager did not receive results"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Manager nhận kết quả từ specialist và tiếp tục điều phối câu trả lời",
+          "en": "Manager received results from Specialist and continued to coordinate the response"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "manager-agent",
+      "agents-as-tools",
+      "handoff",
+      "orchestration"
+    ],
+    "subcategory": "Multi-Agent Systems",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tác nhân quản lý vẫn chịu trách nhiệm tổng hợp kết quả và trả lời.",
+      "en": "The manager's agent is still in charge of combining the results and responding."
+    }
+  },
+  {
+    "id": "tech_0008",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lợi ích thiết kế nào có thể có khi chia workflow thành các agent chuyên biệt?",
+      "en": "What design benefits can be had when dividing the workflow into specialities?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Gán instructions và tools phù hợp cho từng phần việc rồi điều phối kết quả",
+          "en": "Loads instructions and Tools fit for each part of the task and then coordinates results"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng cùng một tập instructions và tools cho mọi agent để tránh phân vai",
+          "en": "Use the same episode instructions and Tools for all parts to avoid roles"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển mọi phần việc cho agent đầu tiên và chỉ dùng agent khác để ghi log",
+          "en": "Move all parts of the job for the first CSV and only use other LPL to log"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Buộc mọi agent cùng quyết định một bước trước khi bất kỳ tool nào chạy",
+          "en": "Force every single step to make before any tool runs"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "multi-agent",
+      "specialization",
+      "orchestration",
+      "agent-design"
+    ],
+    "subcategory": "Multi-Agent Systems",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Phân vai giúp giới hạn công cụ và chỉ dẫn theo từng nhiệm vụ.",
+      "en": "Roles help limit tools and instructions according to tasks."
+    }
+  },
+  {
+    "id": "tech_0009",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Model Context Protocol (MCP) chuẩn hóa chủ yếu lớp tương tác nào?",
+      "en": "Model Context Protocol (MCP) standardization of which interactive class?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trao đổi nhiệm vụ giữa các agent độc lập thông qua agent card",
+          "en": "Exchange tasks between independent agent via card logs"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Kết nối ứng dụng AI với tools, resources và prompts do server cung cấp",
+          "en": "Connect AI applications to Tools, Resources and prompts provided by servers"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuẩn hóa một workflow agent từ lập kế hoạch tới phê duyệt",
+          "en": "Normalise an actionflow verification from planning to approval"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chuẩn hóa nội dung câu trả lời cuối của mọi agent cho người dùng",
+          "en": "Normalise content of all user responses"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mcp",
+      "model-context-protocol",
+      "tools",
+      "connectors"
+    ],
+    "subcategory": "Model Context Protocol",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "MCP cung cấp giao diện chung giữa ứng dụng mô hình và nguồn công cụ hay dữ liệu.",
+      "en": "MCP offers general interfaces between model applications and source tools or data."
+    }
+  },
+  {
+    "id": "tech_0010",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong MCP, một MCP server thường phơi bày thành phần nào cho client?",
+      "en": "In the MCP, what component does an MCP server often expose for clitent?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lịch trình bắt buộc cho mọi lượt model và tool trong agent loop",
+          "en": "The schedule is mandatory for every model and tool turn in the agent loop"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Các agent card để agent khác ủy quyền tác vụ theo giao thức A2A",
+          "en": "Tags to Other SVGs proxy Tasks by A2A Protocol"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Các tools, resources hoặc prompts có thể khám phá và sử dụng qua giao thức",
+          "en": "The Tools, Resources or Prompts Can Discover and Use Through Protocol"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chính sách phê duyệt chung của mọi client kết nối với server",
+          "en": "General approval policy of all client connected to server"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "mcp",
+      "mcp-server",
+      "tools",
+      "external-data"
+    ],
+    "subcategory": "Model Context Protocol",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Máy chủ công bố khả năng để máy khách khám phá và sử dụng.",
+      "en": "The server announced the ability to let the client explore and use it."
+    }
+  },
+  {
+    "id": "tech_0011",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao chuẩn hóa giao diện MCP có thể giảm công sức tích hợp nhiều ứng dụng AI với nhiều dịch vụ?",
+      "en": "Why could standardization of MCP interface reduce the effort to integrate multiple AI applications with various services?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mỗi client vẫn phải dùng một giao thức khác nhau cho cùng một server",
+          "en": "Each clitent still has to use a different protocol for the same server"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một server chuẩn tự thay thế mọi bước cấp quyền của dịch vụ phía sau",
+          "en": "A standard server replaces every level of service behind"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Mỗi client tự nhận biết mọi API mới mà không cần server khai báo khả năng",
+          "en": "Each clitent self-awares every new API without the server declaring the possibility"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một MCP server có thể cung cấp cùng giao diện giao thức cho nhiều client tương thích",
+          "en": "A MCP server can provide the same protocol interface for many compatible clients"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "mcp",
+      "interoperability",
+      "integration",
+      "standardization"
+    ],
+    "subcategory": "Model Context Protocol",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Giao diện chung cho phép nhiều ứng dụng dùng chung một kết nối tích hợp.",
+      "en": "The general interface allows many applications to share an integrated connection."
+    }
+  },
+  {
+    "id": "tech_0012",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong A2A, Agent Card hỗ trợ chủ yếu việc gì giữa các agent độc lập?",
+      "en": "In A2A, Agent Card supports what mainly between independent EUs?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Công bố thông tin và khả năng để agent khác khám phá cách tương tác",
+          "en": "Publishing information and ability to other agent explore interactive ways"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Khai báo schema đối số cho từng MCP tool mà agent có thể gọi",
+          "en": "Tells the schema argument to each MCP tool that the agent can call"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lưu trạng thái chi tiết của mọi task đang chạy thay cho task ID",
+          "en": "Archives the detailed status of all task running instead of the ID"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Định nghĩa prompt bắt buộc mà mọi agent đối tác phải thực thi",
+          "en": "The mandatory prompt definition that all partners must enforce"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "a2a",
+      "agent2agent",
+      "multi-agent",
+      "interoperability"
+    ],
+    "subcategory": "Agent Interoperability",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Agent Card mô tả kỹ năng và cách liên lạc để tác nhân khác tìm thấy dịch vụ.",
+      "en": "Agent Card described the skills and contacts to other agents finding services."
+    }
+  },
+  {
+    "id": "tech_0013",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phân biệt nào mô tả đúng trọng tâm của MCP và A2A?",
+      "en": "What distinctions well describe the focus of MCP and A2A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "MCP dùng agent card để ủy quyền; A2A phơi bày tools và resources",
+          "en": "MCP uses the card LP to delegate; A2A exposes Tools and resources"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "MCP kết nối ứng dụng AI với khả năng server; A2A hỗ trợ agent cộng tác qua tác vụ",
+          "en": "MCP connects AI applications with server capabilities; A2A supports CGP collaboration over tasks"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "MCP điều phối agent loop; A2A chuẩn hóa schema đối số của tool",
+          "en": "MCP Compacts ETO loop; A2A Standardisation schema argument of tool"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "MCP truyền nhiệm vụ có trạng thái; A2A chỉ bổ sung context cho LLM",
+          "en": "MCP transmits status; A2A only supplements context to LLM"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "mcp",
+      "a2a",
+      "interoperability",
+      "protocols"
+    ],
+    "subcategory": "Agent Interoperability",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "A2A tập trung vào giao tiếp giữa các tác nhân, MCP cung cấp công cụ và ngữ cảnh.",
+      "en": "A2A focuses on communication between agents, MCP provides tools and context."
+    }
+  },
+  {
+    "id": "tech_0014",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong workflow agent, tình huống nào phù hợp nhất để chèn human approval trước khi tiếp tục?",
+      "en": "In the workflow Airway, what is the most appropriate situation to insert thehuman apprval before continuing?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trước khi lập kế hoạch nội bộ chưa gây thay đổi bên ngoài",
+          "en": "Prior to the internal planning hasn't changed the outside"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trước khi đọc metadata công khai để tìm công cụ phù hợp",
+          "en": "Before reading metadata publicly to find the right tool"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trước khi thực thi lệnh chuyển tiền có tác động thật và khó hoàn tác",
+          "en": "Prior to the implementation of the transfer order has real impact and hard-to-do."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Trước khi tóm tắt dữ liệu đã được phép đọc mà không gửi đi",
+          "en": "Before summary data has been read without sending"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "human-in-the-loop",
+      "approval",
+      "safety",
+      "agent-control"
+    ],
+    "subcategory": "Human-in-the-Loop",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Thao tác khó hoàn tác cần được kiểm tra trước khi gây tác động thật.",
+      "en": "The operation is difficult to complete must be tested before real impact."
+    }
+  },
+  {
+    "id": "tech_0015",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong agent, guardrail được dùng để làm gì?",
+      "en": "In the EARC, what was theguardral used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Ghi lại mọi tool call để truy vết nhưng không áp dụng quy tắc chặn",
+          "en": "Record all tool call to trace but do not apply block rules"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chọn agent chuyên môn dựa trên yêu cầu rồi bàn giao quyền xử lý",
+          "en": "Select the required specialities and then assign the handling authority"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tóm tắt lịch sử hội thoại để giữ nội dung trong context window",
+          "en": "Summary of the dialogue history to keep content in thetext window"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Kiểm tra hoặc chặn input, output hay hành động không đạt quy tắc đã định",
+          "en": "Check or block input, agent or actions that do not meet the specified rules"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "guardrails",
+      "safety",
+      "validation",
+      "agents"
+    ],
+    "subcategory": "Agent Safety",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Quy tắc kiểm tra giới hạn dữ liệu và hành động được phép.",
+      "en": "The rules of checking the data limits and actions are allowed."
+    }
+  },
+  {
+    "id": "tech_0016",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Một agent đề xuất gọi `delete_database()` trên dữ liệu production. Kiểm soát nào nên đặt trước bước thực thi?",
+      "en": "A CPG proposed calling `d Table_database()' on production data. What control should set the step?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chặn tại runtime để kiểm tra policy và yêu cầu phê duyệt phù hợp",
+          "en": "Block at runtime to test policy and request appropriate approval"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ ghi trace sau khi xóa để có thể giải thích quyết định về sau",
+          "en": "Only write track after deleting so that you can explain the decision later"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ kiểm tra cú pháp lời gọi vì đối số hợp lệ đồng nghĩa an toàn",
+          "en": "Only test call for calls 'cause valid argument means safe"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cho chạy ngay rồi nhờ mô hình đánh giá rủi ro ở lượt tiếp theo",
+          "en": "Run it now and ask the risk rating model at the next turn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "approval",
+      "high-risk-action",
+      "human-in-the-loop",
+      "tool-safety"
+    ],
+    "subcategory": "Agent Safety",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Quyền thực thi phải được xác minh độc lập với lời gọi do mô hình đề xuất.",
+      "en": "Execution rights must be verified independently with the call proposed by the model."
+    }
+  },
+  {
+    "id": "tech_0017",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Tracing một lần chạy agent giúp quan sát thông tin nào để gỡ lỗi?",
+      "en": "Tracking a run-of-the-mill helps observe what information to remove errors?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ câu trả lời cuối cùng, không có các bước hoặc sự kiện trung gian",
+          "en": "Only the final answer, no intermediate steps or events"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trình tự model calls, tool calls, handoffs và kết quả của từng bước",
+          "en": "The model sequence calls, tool calls, handoffs and results of each step"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ số accuracy trung bình trên tập kiểm thử, không có bản ghi từng lượt",
+          "en": "The average accubray index on the test set, no pick-up logs"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các trọng số đã học của LLM trước và sau mỗi tool call",
+          "en": "The weight learned by LLM before and after each tool call"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "tracing",
+      "observability",
+      "tool-calls",
+      "debugging"
+    ],
+    "subcategory": "Agent Observability",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Dấu vết thực thi cho biết thứ tự, thời gian và kết quả của từng bước.",
+      "en": "The execution track says order, time and results of each step."
+    }
+  },
+  {
+    "id": "tech_0018",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao đánh giá agent chỉ bằng câu trả lời cuối có thể bỏ sót lỗi?",
+      "en": "Why would the ECT rating only be missed by a last answer?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Kết quả cuối chỉ phản ánh tốc độ token và không chứa nội dung cần đánh giá",
+          "en": "The end result only reflects the speed token and does not contain content to evaluate"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trace thay thế hoàn toàn việc kiểm tra chất lượng câu trả lời cuối",
+          "en": "Trace replaces the final answer quality test"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Câu trả lời đúng vẫn có thể đi kèm tool call sai, tốn kém hoặc không an toàn",
+          "en": "The right answer can still come with the wrong call, expensive or unsafe"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mọi tool call đều đúng nếu câu trả lời cuối tình cờ khớp đáp án mẫu",
+          "en": "Every call tool is correct if the last answer happens to match the template's solution"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "agent-evaluation",
+      "trajectory-evaluation",
+      "tool-use",
+      "evals"
+    ],
+    "subcategory": "Agent Evaluation",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Kết quả cuối có thể che khuất tác dụng phụ hoặc các lần gọi thừa.",
+      "en": "The end result may cloud the side effects or extra-callings."
+    }
+  },
+  {
+    "id": "tech_0019",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong agent, memory thường giữ loại thông tin nào để hỗ trợ các bước hoặc phiên sau?",
+      "en": "What kind of information does amymomy usually hold to support the steps or subsequent sessions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Toàn bộ transcript nguyên vẹn, luôn đưa lại vào mỗi prompt sau",
+          "en": "The entire transcript, always re-incorporates each rear prompt"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ các kết quả tool của lượt hiện tại, bỏ qua thông tin từ phiên trước",
+          "en": "Only the results tool of the current turn, ignoring information from the previous session"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ trạng thái tính toán của model trong một lần sinh token hiện tại",
+          "en": "Only model's calculation status in a current token birth"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Các sự kiện, sở thích hoặc trạng thái hữu ích được truy xuất khi cần",
+          "en": "Events, interests, or useful status are accessed when required"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "agent-memory",
+      "long-term-memory",
+      "state",
+      "personalization"
+    ],
+    "subcategory": "Agent Memory",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Bộ nhớ lưu thông tin vẫn hữu ích sau khi lượt hiện tại kết thúc.",
+      "en": "The information archive is still useful after the current turn ends."
+    }
+  },
+  {
+    "id": "tech_0020",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Vì sao đưa toàn bộ lịch sử rất dài vào mỗi lượt agent thường là lựa chọn kém?",
+      "en": "Why is it that putting a long history into every single single turn is often a poor option?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tăng token, độ trễ và thông tin nhiễu, trong khi chỉ một phần lịch sử còn cần thiết",
+          "en": "Increase token, delay and noise information, while only part of history is needed"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lịch sử dài làm mọi tool ngừng hoạt động ngay cả khi context chưa đầy",
+          "en": "Long history stops everything tool from operating even if the line is not full"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chi phí token giảm khi prompt dài vì các lượt trước đã được xử lý",
+          "en": "The cost token fell as prompt long because the previous picks were handled"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Độ chính xác luôn tăng theo độ dài lịch sử bất kể thông tin có liên quan",
+          "en": "The accuracy is always increasing according to the historical length regardless of relevant information."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "context-engineering",
+      "memory",
+      "context-window",
+      "token-efficiency"
+    ],
+    "subcategory": "Context Engineering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lịch sử dài làm tăng chi phí xử lý và có thể che khuất dữ kiện quan trọng.",
+      "en": "Long history increases the cost of handling and can obscure important facts."
+    }
+  },
+  {
+    "id": "tech_0021",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Mục tiêu của context compaction khi agent làm nhiệm vụ dài là gì?",
+      "en": "What's the goal of a long-term line of work?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa toàn bộ kết quả tool để lượt sau bắt đầu không có trạng thái",
+          "en": "Delete the overall result tool to turn after start without state"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Rút gọn lịch sử nhưng giữ trạng thái và thông tin cần cho các bước tiếp theo",
+          "en": "Summary History but Keeps the status and information needed for the next steps"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ nguyên mọi token lịch sử nhưng đổi sang định dạng JSON ngắn hơn",
+          "en": "Remaining All Token History but Converting to the Shorter JSON format"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ giảm số token của câu trả lời cuối, không thay đổi ngữ cảnh chạy",
+          "en": "Only reduces token number of final answer, without changing context run"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "context-compaction",
+      "context-engineering",
+      "long-running-agents",
+      "memory"
+    ],
+    "subcategory": "Context Engineering",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Bản tóm tắt cần giữ mục tiêu, quyết định và việc còn dang dở.",
+      "en": "The summary needs to keep the goal, decision and unfinished business."
+    }
+  },
+  {
+    "id": "tech_0022",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong coding agent, một skill dành cho workflow cụ thể thường là gì?",
+      "en": "What is a Squill for workflow specific often?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Bản ghi trace của một lần chạy để xem lại các bước thực thi",
+          "en": "The trace log of a run to review the implementation steps"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Một tool call đơn lẻ với đối số được tạo trong lượt hiện tại",
+          "en": "A single call tool with the argument created in current turn"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Gói hướng dẫn có thể kèm tài nguyên hoặc script để agent dùng khi phù hợp",
+          "en": "Guide package can include resources or scripts for rpm using when appropriate"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một handoff chuyển quyền xử lý cho agent chuyên môn khác",
+          "en": "One handoff transfers processing rights to other specialities"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "skills",
+      "coding-agent",
+      "workflow",
+      "instructions"
+    ],
+    "subcategory": "Agent Skills",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Gói hướng dẫn tái sử dụng có thể đi kèm tập lệnh và tài liệu.",
+      "en": "Reused manual package can accompany scripts and documents."
+    }
+  },
+  {
+    "id": "tech_0023",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điểm đặc trưng của computer-use agent so với gọi API có cấu trúc là gì?",
+      "en": "How does a computer-use agent differ from a client making structured API calls?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ gửi tham số JSON tới endpoint mà không cần quan sát giao diện",
+          "en": "Send only JSON parameter to endpoint without looking at the interface"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ đọc mã nguồn UI rồi suy ra kết quả, không tương tác với màn hình",
+          "en": "Just read the UI source code and deduce the results, not interact with the screen"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ gọi database query và nhận bản ghi dưới dạng dữ liệu có cấu trúc",
+          "en": "Just call the database query and receive the log as structured data"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Quan sát giao diện và thao tác qua click, nhập liệu hoặc phím như người dùng",
+          "en": "View interfaces and operations via click, input or key as user"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "computer-use",
+      "gui-agent",
+      "browser-agent",
+      "automation"
+    ],
+    "subcategory": "Computer Use Agents",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "Tác nhân quan sát màn hình rồi thao tác chuột hoặc bàn phím.",
+      "en": "The agent observes a graphical interface and controls a mouse or keyboard."
+    }
+  },
+  {
+    "id": "tech_0024",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sandbox giới hạn rủi ro của coding agent chạy lệnh chủ yếu bằng cách nào?",
+      "en": "Sandbox Limits the risk of ECTAA runs the main order how?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cô lập quyền truy cập và tài nguyên của tiến trình thực thi lệnh",
+          "en": "Separation of access and resources of command implementation process"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tự xác nhận mã sinh ra đúng trước khi tiến trình thực thi lệnh",
+          "en": "Self-confirmed the birth code properly before the execution of the command"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự sửa mọi lỗi cú pháp nên lệnh không thể thất bại khi chạy",
+          "en": "Customize all legal errors so the command cannot be unsuccessful when running"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ ghi log lệnh đã chạy nhưng để tiến trình toàn quyền hệ thống",
+          "en": "Only log the command already running but for systemwide process"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "sandbox",
+      "coding-agent",
+      "security",
+      "code-execution"
+    ],
+    "subcategory": "Sandbox Agents",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Giới hạn tài nguyên và quyền truy cập giúp cô lập tác dụng phụ.",
+      "en": "Limited resources and access help isolate side effects."
+    }
+  },
+  {
+    "id": "tech_0025",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong programmatic tool calling, điều gì cho phép điều phối nhiều lần gọi tool mà không cần mô hình xử lý từng kết quả riêng lẻ?",
+      "en": "In the programmatic tool cateling, what allows for multiple calls tool with no single processing model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Mô hình phát từng lời gọi riêng và đọc từng kết quả trước lời gọi kế tiếp",
+          "en": "Model played each of the individual calls and read each of the results before the next call."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Mã thực thi gọi tool trong vòng lặp hoặc nhánh rồi tổng hợp kết quả cần thiết",
+          "en": "Performance code calls tool in the loop or branch then sums up the necessary results"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Runtime tự chọn một tool duy nhất dựa trên tên hàm gần với prompt",
+          "en": "Runtime custom selects a single tool based function name near the prompt"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Mô hình lưu mọi kết quả trung gian vào prompt trước khi mã tiếp tục chạy",
+          "en": "Model saves all intermediate results into prompt before the code continues to run"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "programmatic-tool-calling",
+      "orchestration",
+      "parallel-tools",
+      "agent-loop"
+    ],
+    "subcategory": "Tool Orchestration",
+    "difficulty": "hard",
+    "solution": {
+      "vi": "Mã điều phối có thể lặp và lọc kết quả trước khi trả về mô hình.",
+      "en": "The control code can be repeated and filtered the results before returning the model."
+    }
+  },
+  {
+    "id": "tech_0026",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "So với RAG có bước retrieval cố định, agentic RAG khác ở quyền quyết định nào?",
+      "en": "Compared to the RAG whose fixed retrival step, what is the other agentic RAG right?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Retriever luôn chạy đúng một lần trước khi model nhìn thấy câu hỏi",
+          "en": "Retriever always runs right once before the model sees the question"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Agent chỉ chọn prompt sinh đáp án sau một truy vấn cố định đã định sẵn",
+          "en": "The only Agents who chose prompt answers after a pre-determined fixed-line queries"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Agent có thể chọn lúc truy xuất, sửa truy vấn và lặp lại retrieval theo kết quả",
+          "en": "Agents can choose when to trace, edit queries, and repeat retrieves according to results"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Agent chỉ xếp hạng lại tài liệu, còn truy vấn và thời điểm truy xuất cố định",
+          "en": "Agents only reclassify documents, queries and time of fixed access"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "agentic-rag",
+      "retrieval",
+      "agents",
+      "dynamic-workflow"
+    ],
+    "subcategory": "Agentic RAG",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Tác nhân điều chỉnh truy vấn và quyết định tìm thêm dựa trên kết quả trước.",
+      "en": "The agent adjusts the inquiry and decides to find more based on previous results."
+    }
+  },
+  {
+    "id": "tech_0027",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong pattern ReAct, cặp bước nào được xen kẽ để giải quyết nhiệm vụ?",
+      "en": "In the pattern ReAct, what are the two steps that are interrupted to address the task?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lập toàn bộ kế hoạch một lần rồi thực thi mà không cập nhật từ quan sát",
+          "en": "Set up the entire plan once and then execute without update from observation"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ suy luận qua các bước trong prompt mà không hành động với môi trường",
+          "en": "Just reasoning through steps in prompt without acting with the environment"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ hành động theo công cụ cố định mà không điều chỉnh từ quan sát",
+          "en": "Only act by fixed tool without adjustment from observation"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lập luận về bước tiếp theo và thực hiện hành động để nhận quan sát mới",
+          "en": "Reason on the next step and take action to receive new observation"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "tags": [
+      "react",
+      "reasoning",
+      "acting",
+      "agent-pattern"
+    ],
+    "subcategory": "Agent Reasoning Patterns",
+    "difficulty": "easy",
+    "solution": {
+      "vi": "ReAct xen kẽ lựa chọn hành động, thực thi và quan sát phản hồi.",
+      "en": "ReAct inter-consistencies action options, executions and feedback."
+    }
+  },
+  {
+    "id": "tech_0028",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Agent phải chờ tác vụ bên ngoài vài giờ. Thiết kế nào hỗ trợ tiếp tục đúng tiến trình mà không giữ request mở liên tục?",
+      "en": "Agents must wait outside for a few hours. which design supports continued to the proper process without keeping request open continuously?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lưu trạng thái chạy bền vững và resume khi có tín hiệu tác vụ hoàn thành",
+          "en": "Save strong running status and refeme when a job signal is completed"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ lưu prompt gốc rồi chạy lại mọi hành động trước đó khi nhận tín hiệu",
+          "en": "Only save original prompt and restart all previous actions upon receiving the signal"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giữ trạng thái duy nhất trong bộ nhớ tiến trình và ngắt kết nối chờ tín hiệu",
+          "en": "Keeps the only status in progress memory and disconnects pending signal"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Coi tác vụ đã xong khi timeout và sinh câu trả lời từ kết quả cũ",
+          "en": "View the job as timeout is completed and generates an answer from the old results"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "tags": [
+      "long-running-agents",
+      "resumable-state",
+      "durable-execution",
+      "background-tasks"
+    ],
+    "subcategory": "Long-Running Agents",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lưu trạng thái bền vững cho phép tiếp tục sau khi tiến trình chờ đã kết thúc.",
+      "en": "Saves the sustainable state allowing for continued after the pending process is over."
+    }
+  },
+  {
+    "id": "tech_0029",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong thiết kế voice agent thời gian thực, yêu cầu nào nổi bật hơn pipeline ASR → LLM → TTS chạy tuần tự theo lượt?",
+      "en": "In real-time voice design, what is the more prominent requirement than pipeline ASR (10) LLM (13) TTS in turn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chờ người dùng kết thúc hẳn rồi mới bắt đầu mọi bước xử lý",
+          "en": "Wait for the user to finish, then start all the proceedings."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Giảm độ trễ và xử lý luồng nói liên tục, kể cả ngắt lời khi cần",
+          "en": "Reduce delays and handles continuous speech flow, including interrupting when necessary"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ tối ưu chất lượng bản chép lời, bỏ qua thời gian phản hồi bằng giọng nói",
+          "en": "Only optimum the quality of the lyric text, ignoring time feedback with voice"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ tối ưu tổng thời gian huấn luyện của ASR, LLM và TTS",
+          "en": "Only optimum total time of ASR training, LLM and TTS"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "tags": [
+      "voice-agent",
+      "realtime-ai",
+      "speech-to-speech",
+      "low-latency"
+    ],
+    "subcategory": "Realtime Agents",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Xử lý âm thanh theo luồng giúp phản hồi nhanh và hỗ trợ ngắt lời.",
+      "en": "Window sound processing helps respond quickly and interrupt support."
+    }
+  },
+  {
+    "id": "tech_0030",
+    "page": 1,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Khi agent điều khiển robot hoặc thiết bị thí nghiệm, cơ chế bổ sung nào cần được ưu tiên trước lệnh tác động vật lý?",
+      "en": "When a robot or experimental device is controlled, what supplemental mechanism needs to be given priority to the physical impact order?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chỉ đánh giá câu trả lời văn bản sau khi thiết bị đã thực hiện lệnh",
+          "en": "Only assess text response after the device has executed the command"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ lưu trace của lệnh để có thể điều tra nếu thao tác vượt giới hạn",
+          "en": "Only save command's search to be able to investigate if the operation is over-limited"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Kiểm tra giới hạn an toàn và quyền điều khiển trước khi gửi lệnh tới thiết bị",
+          "en": "Check your safety limit and control before sending commands to the device"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ yêu cầu model mô tả mức tự tin mà không kiểm tra lệnh ở runtime",
+          "en": "Only required model descriptions of the confidence level without checking the command at runtime"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "tags": [
+      "physical-agents",
+      "robotics",
+      "hardware-control",
+      "safety"
+    ],
+    "subcategory": "Physical AI Agents",
+    "difficulty": "medium",
+    "solution": {
+      "vi": "Lệnh tác động lên thế giới vật lý cần được kiểm tra giới hạn và điều kiện dừng.",
+      "en": "The command to impact on the physical world needs to be checked to the limits and conditions to stop."
+    }
+  }
+]

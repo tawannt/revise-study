@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "1",
+    "page": 64,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong NumPy, sự khác biệt giữa np.array và danh sách (list) Python là gì?",
+      "en": "In Numpy, what is the difference between np.array and the list (list) Python?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "np.array lưu trữ các phần tử cùng kiểu, hỗ trợ toán tử vector hóa, hiệu năng cao hơn.",
+          "en": "np.array stores elements of the same type, supporting vector computing, higher performance."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không khác biệt.",
+          "en": "No difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "np.array không hỗ trợ chỉ mục (indexing).",
+          "en": "np.array does not support index (indexing)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "np.array chỉ lưu được số nguyên.",
+          "en": "np.array can only store the integer."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khác biệt về hiệu năng/kiểu.",
+      "en": "The difference in performance/type."
+    }
+  },
+  {
+    "id": "2",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lệnh nào dùng để thay đổi kích thước (reshape) một mảng mà không làm thay đổi dữ liệu?",
+      "en": "What command is used to change the size (eshape) a array that does not change the data?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "arr.resize()",
+          "en": "arr.resize()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "arr.reshape()",
+          "en": "arr.reshape()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "arr.transpose()",
+          "en": "arr.transpose()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "np.append()",
+          "en": "np.append()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "reshape thay đổi hình dạng.",
+      "en": "Deshape changes shape."
+    }
+  },
+  {
+    "id": "3",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Phép toán nào thực hiện tích vô hướng (dot product) của hai mảng a và b?",
+      "en": "Which mathematics performs the scalar (dot prod) of two sections a and b?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "a * b",
+          "en": "a * b"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "np.dot(a, b)",
+          "en": "np.dot(a, b)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "a @ b",
+          "en": "a @ b"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả @ và dot đều là tích vô hướng.",
+      "en": "Both @ and dot are scalars."
+    }
+  },
+  {
+    "id": "4",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, df.loc[] khác df.iloc[] như thế nào?",
+      "en": "In Pandas, df.loc[] Other df.iloc[]?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "loc dựa trên nhãn (label), iloc dựa trên vị trí số nguyên (integer position).",
+          "en": "loc is based on label (label), iloc is based on integer positions (intreger position)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "loc dùng cho cột, iloc dùng cho hàng.",
+          "en": "loc for the column, iloc for the row."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "loc chạy nhanh hơn.",
+          "en": "You're faster."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có sự khác biệt.",
+          "en": "There's no difference."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "loc tên, iloc vị trí.",
+      "en": "Name, iloc position."
+    }
+  },
+  {
+    "id": "5",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cách nào hiệu quả nhất để xử lý giá trị thiếu (missing values) trong Pandas?",
+      "en": "What is the most effective way to handle missing value (mising values) in Pandas?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.fillna() hoặc df.dropna().",
+          "en": "df.fillna() or df.dropna()."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Xóa toàn bộ file.",
+          "en": "Delete all files."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự viết vòng lặp for.",
+          "en": "Write the loop for yourself."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng df.replace(0, np.nan).",
+          "en": "Use df.replace(0, np.nan)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Xử lý missing value chuẩn.",
+      "en": "Standard missing of value."
+    }
+  },
+  {
+    "id": "6",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm nào dùng để gộp (merge) hai DataFrame theo một cột khóa chung?",
+      "en": "What function is used to mix (merg) two DataFrame in a joint lock column?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "pd.concat()",
+          "en": "pd.concat()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "pd.merge()",
+          "en": "pd.merge()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.join()",
+          "en": "df.join()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cả B và C đều đúng.",
+          "en": "Both B and C are right."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cả merge/join đều hợp dữ liệu.",
+      "en": "Both merge/join mix data."
+    }
+  },
+  {
+    "id": "7",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Vectorization\" trong NumPy giúp gì?",
+      "en": "What's the use of \"Vorterization\" in NumPy?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thay thế vòng lặp explicit bằng các toán tử toán học trên toàn mảng, tối ưu bằng C.",
+          "en": "Replace the loop explicit with mathematical calculations across the whole array, optimum C."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho code dài hơn.",
+          "en": "Makes the code longer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vẽ đồ thị vector.",
+          "en": "Plot vector."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tăng dung lượng file.",
+          "en": "Increase file capacity."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Vector hóa tối ưu bằng C.",
+      "en": "Griffith Exclusive C."
+    }
+  },
+  {
+    "id": "8",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "df.groupby('col').mean() làm gì?",
+      "en": "df.groupby('col').mean() What do?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tính giá trị trung bình của từng nhóm được xác định bởi cột 'col'.",
+          "en": "The average value of each group is determined by the 'col' column."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tính trung bình của toàn bộ DataFrame.",
+          "en": "The average of the entire DataFrame."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa các nhóm.",
+          "en": "Delete groups."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Chỉ tính cột 'col'.",
+          "en": "Just count the 'cool' column."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Aggregation theo nhóm.",
+      "en": "Aggregation by Group."
+    }
+  },
+  {
+    "id": "9",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để chuyển đổi kiểu dữ liệu của một cột trong Pandas, ta dùng?",
+      "en": "To convert the data type of a column in Pandas, we use?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df['col'].astype()",
+          "en": "df['col'].astype()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df['col'].convert()",
+          "en": "df['col'].convert()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df['col'].change()",
+          "en": "df['col'].change()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.retype()",
+          "en": "df.retype()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ép kiểu dữ liệu Pandas.",
+      "en": "Forced Pandas Data Type."
+    }
+  },
+  {
+    "id": "10",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "\"Broadcasting\" trong NumPy là gì?",
+      "en": "What is \"Broadcasting\" in NumPy?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quy tắc cho phép thực hiện phép toán giữa các mảng có kích thước khác nhau.",
+          "en": "The rule allows for the implementation of the math between the arrays of different sizes."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Truyền dữ liệu qua mạng.",
+          "en": "Transmission data via network."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tên của thư viện đồ họa.",
+          "en": "The name of the graphics library."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Một cách để in mảng.",
+          "en": "One way to print the plaque."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Quy tắc broadcast mảng.",
+      "en": "\"President Broarcast Rule\"."
+    }
+  },
+  {
+    "id": "11",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lệnh nào đọc file CSV vào Pandas?",
+      "en": "What orders read the GSI file to Pandas?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "pd.read_csv()",
+          "en": "pd.read_csv()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "pd.load_csv()",
+          "en": "pd.load_csv()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "pd.open_csv()",
+          "en": "pd.open_csv()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "pd.csv()",
+          "en": "pd.csv()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Hàm đọc CSV tiêu chuẩn.",
+      "en": "Standard reading function."
+    }
+  },
+  {
+    "id": "12",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "df.apply() dùng để làm gì?",
+      "en": "df.apply() used for what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Áp dụng một hàm số lên từng hàng hoặc từng cột của DataFrame.",
+          "en": "Apply a function to each row or column by DataFrame."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Lưu file.",
+          "en": "Save File."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa DataFrame.",
+          "en": "Delete DataFrame."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay đổi tên cột.",
+          "en": "Change column name."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Apply hàm lên DataFrame.",
+      "en": "Apply jaws up to DataFrame."
+    }
+  },
+  {
+    "id": "13",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để lấy mô tả thống kê nhanh (count, mean, std, min, max) của DataFrame?",
+      "en": "To get fast statistics descriptions (count, meaning, std, min, max) of DataFrame?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.describe()",
+          "en": "df.describe()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.info()",
+          "en": "df.info()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.head()",
+          "en": "df.head()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "df.summary()",
+          "en": "df.summary()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tóm tắt thống kê nhanh.",
+      "en": "Quick Statistics Summary."
+    }
+  },
+  {
+    "id": "14",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Điều gì xảy ra khi bạn nhân hai mảng NumPy cùng kích thước với *?",
+      "en": "What happens when you multiply the two Numyys of the same size as *?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Phép nhân từng phần tử (element-wise multiplication).",
+          "en": "Elemental Multiplication (element-wise)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tích vô hướng.",
+          "en": "Stay out of the way."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lỗi.",
+          "en": "Error."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tích ma trận.",
+          "en": "Flash Matrix."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Nhân từng phần tử.",
+      "en": "Individually."
+    }
+  },
+  {
+    "id": "15",
+    "page": 65,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "df.duplicated() trả về gì?",
+      "en": "df.duplicated() returns to what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Một Series kiểu Boolean cho biết dòng nào là bản sao.",
+          "en": "A Boolean-style Series reveals which line is the replica."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Số lượng bản sao.",
+          "en": "The number of copies."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Một DataFrame chỉ chứa bản sao.",
+          "en": "A DataFrame contains only copies."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa bản sao.",
+          "en": "Delete the copy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Mask check duplicate.",
+      "en": "Mask check duplicate."
+    }
+  },
+  {
+    "id": "16",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để lọc các dòng trong DataFrame với điều kiện phức tạp?",
+      "en": "To filter lines in DataFrame with complex conditions?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Dùng mask: df[(df['a'] > 0) & (df['b'] < 10)].",
+          "en": "Use mask: df[(df['a'] > 0) & (df['b'] [10]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Chỉ dùng vòng lặp if.",
+          "en": "Only use loops if."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng df.filter().",
+          "en": "Use df. Griffith()."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không thể lọc.",
+          "en": "Cannot Filter."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Boolean masking phức tạp.",
+      "en": "Boolean masking complex."
+    }
+  },
+  {
+    "id": "17",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "np.where(condition, x, y) làm gì?",
+      "en": "np.where (conformation, x, y) do what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trả về x nếu điều kiện đúng, y nếu sai.",
+          "en": "Return x if conditions are right, y if wrong."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm vị trí của x trong y.",
+          "en": "Find the location of x in y."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Xóa condition.",
+          "en": "Delete the Xbox."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vẽ đồ thị.",
+          "en": "Plot."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Conditional logic.",
+      "en": "Conditional logic."
+    }
+  },
+  {
+    "id": "18",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Cách tốt nhất để tăng tốc độ truy xuất dữ liệu trong Pandas?",
+      "en": "The best way to speed up data output in Pandas?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thiết lập Index (set_index).",
+          "en": "Index Settings (set_index)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Dùng vòng lặp for.",
+          "en": "Use the loop for."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Dùng kiểu dữ liệu object.",
+          "en": "Use opaque data type."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa dữ liệu dư thừa.",
+          "en": "Delete surplus data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Indexing tăng tốc tìm kiếm.",
+      "en": "Indexing speed-up search."
+    }
+  },
+  {
+    "id": "19",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Pandas, axis=1 chỉ cái gì?",
+      "en": "In Pandas, what does theaxis=1 point?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cột (columns).",
+          "en": "Columns (columns)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Hàng (rows).",
+          "en": "Rows (rows)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Trục Z.",
+          "en": "The Z-axis."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không có ý nghĩa.",
+          "en": "It doesn't make sense."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Axis 1 = cột.",
+      "en": "Axis 1 = column."
+    }
+  },
+  {
+    "id": "20",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm nào chuyển DataFrame thành NumPy array?",
+      "en": "What function converts DataFrame to Numpyrray?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "df.values hoặc df.to_numpy().",
+          "en": "df.values or df.to_numpy()."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "df.convert_array().",
+          "en": "df.convert_array()."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "df.as_numpy().",
+          "en": "df.as_numpy()."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "np.array(df).",
+          "en": "np.array(df)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Convert Dataframe sang Array.",
+      "en": "Convert Dataframe sang Array."
+    }
+  },
+  {
+    "id": "21",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Scikit-learn tuân thủ chuẩn API nào cho các mô hình?",
+      "en": "Scikit-learn adheres to what API standards for models?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": ".fit() để huấn luyện và .predict() để dự báo.",
+          "en": ".fit() to train and .predict() to predict."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": ".train() và .test().",
+          "en": ".nhn() and .test()."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": ".run() và .evaluate().",
+          "en": ".run() and .Vauate()."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": ".start() và .end().",
+          "en": ".start() and .end()."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "API tiêu chuẩn của Sklearn.",
+      "en": "The Standard API of Sklearn."
+    }
+  },
+  {
+    "id": "22",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "StandardScaler trong Scikit-learn có tác dụng gì?",
+      "en": "What's the use of StandardScaller in Scikit-learn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuẩn hóa dữ liệu theo phân phối chuẩn (mean=0, std=1).",
+          "en": "Normalize data according to standard distribution (mean=0, std=1)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tăng dung lượng dữ liệu.",
+          "en": "Increase data capacity."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chuyển dữ liệu sang dạng hình ảnh.",
+          "en": "Convert the data to visual."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa outlier.",
+          "en": "Clear outlier."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Standardize về phân phối chuẩn.",
+      "en": "Standardize on standard distribution."
+    }
+  },
+  {
+    "id": "23",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong PyTorch, tensor.requires_grad = True dùng để?",
+      "en": "In PyTorch, tenosaur.requires_graad = True for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Cho phép tính toán đạo hàm (gradient) trên tensor đó phục vụ lan truyền ngược.",
+          "en": "Allows to compute derivatives (gradient) on that territo serve the reverse spread."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tắt tính toán.",
+          "en": "Turn off the calculations."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Làm tensor nhẹ hơn.",
+          "en": "Lighten up."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Định nghĩa kích thước.",
+          "en": "The definition of size."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Bật tính đạo hàm cho backprop.",
+      "en": "Enable derivatives for backprop."
+    }
+  },
+  {
+    "id": "24",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Sự khác biệt giữa torch.Tensor và np.ndarray?",
+      "en": "The difference between torch.Tensor and np.ndarray?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tensor hỗ trợ chạy trên GPU và tính đạo hàm tự động.",
+          "en": "Tesino support runs on GPU and calculates automatic derivatives."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không khác biệt.",
+          "en": "No difference."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tensor chỉ dùng cho ảnh.",
+          "en": "Tesino only used for his own."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Ndarray nhanh hơn.",
+          "en": "Nerdarray's faster."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tensor hỗ trợ GPU/AutoGrad.",
+      "en": "Tesino supports GPU/AutoGrad."
+    }
+  },
+  {
+    "id": "25",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Hàm train_test_split của Scikit-learn giúp gì?",
+      "en": "Scient_test_split's jaw Scikit-learn helps?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chia ngẫu nhiên tập dữ liệu thành tập huấn luyện và tập kiểm thử.",
+          "en": "Randomized data practice into training and testing exercises."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Gộp dữ liệu.",
+          "en": "Data."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Vẽ đồ thị train/test.",
+          "en": "Graphic Plotter/test."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu mô hình.",
+          "en": "Save Model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chia dữ liệu train/test.",
+      "en": "Split din/test data."
+    }
+  },
+  {
+    "id": "26",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "optimizer.zero_grad() trong PyTorch làm gì?",
+      "en": "Octimizer.zero_grad() in PyTorch do what?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Xóa giá trị gradient từ vòng lặp trước để chuẩn bị cho bước tính mới.",
+          "en": "Deletes the value from the previous loop to prepare for the new step."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Reset toàn bộ trọng số.",
+          "en": "Reset the entire weight."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Đặt learning rate bằng 0.",
+          "en": "Set Learning Rate equal to 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dừng huấn luyện.",
+          "en": "Stop training."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Clear gradient để tính mới.",
+      "en": "Clear Krist to make a new score."
+    }
+  },
+  {
+    "id": "27",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Scikit-learn, pipeline giúp ích gì?",
+      "en": "In Scikit-learn, how does pipeline help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuỗi hóa các bước xử lý (trnsform, scaling, model) thành một quy trình duy nhất.",
+          "en": "String of processing steps (trnsform, scaling, model) into a single process."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Làm cho code dài hơn.",
+          "en": "Makes the code longer."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tăng thời gian train.",
+          "en": "More time."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Dùng để lưu ảnh.",
+          "en": "Used to save images."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Pipeline quản lý workflow.",
+      "en": "Pipeline manages the workflow."
+    }
+  },
+  {
+    "id": "28",
+    "page": 66,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Activation Function ReLU trong PyTorch được gọi thế nào?",
+      "en": "How is Activation Function ReLU in PyTorch called?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "torch.nn.ReLU()",
+          "en": "torch.nn.ReLU()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "torch.relu()",
+          "en": "torch.relu()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "nn.relu()",
+          "en": "nn.relu()"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "torch.activation.relu()",
+          "en": "torch.activation.relu()"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Khởi tạo layer ReLU.",
+      "en": "Initialising Layer ReLU."
+    }
+  },
+  {
+    "id": "29",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Để chuyển một tensor sang CPU (nếu đang chạy trên GPU)?",
+      "en": "To convert a trombone to CPU (if running on GPU)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": ".cpu()",
+          "en": ".cpu()"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": ".to_cpu()",
+          "en": ".to_cpu()"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": ".move_to('cpu')",
+          "en": ".move_to('cpu')"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "del cuda",
+          "en": "del cuda"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Chuyển tensor về CPU.",
+      "en": "Move the trombone back to CPU."
+    }
+  },
+  {
+    "id": "30",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lớp nn.Linear trong PyTorch đại diện cho tầng gì?",
+      "en": "The nn.Linear class in PyTorch represents what level?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tầng Fully Connected (Dense).",
+          "en": "Fully Connected (Dense)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tầng Convolutional.",
+          "en": "Convoluent floor."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tầng Pooling.",
+          "en": "Pooling floor."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Tầng đầu vào.",
+          "en": "Headquarters."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Linear layer = Dense.",
+      "en": "Linear layer = Dense."
+    }
+  },
+  {
+    "id": "31",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Kỹ thuật \"Cross-Entropy Loss\" thường đi kèm với activation nào ở output?",
+      "en": "\"Cross-Entropy Loss\" technique often accompanied by what acctivation in the EU?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Softmax (cho phân loại).",
+          "en": "Softmax (for classification)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Linear.",
+          "en": "Linear."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "ReLU.",
+          "en": "ReLU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Sigmoid (cho hồi quy).",
+          "en": "Sigmoid (for regression)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Cross-entropy + Softmax.",
+      "en": "Cross-entropy + Softmax."
+    }
+  },
+  {
+    "id": "32",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "torch.no_grad() dùng khi nào?",
+      "en": "torch.no_grad() used when?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Trong giai đoạn kiểm thử (Evaluation/Inference) để không tính toán đạo hàm, tiết kiệm bộ nhớ.",
+          "en": "In the test phase (Evaluation/Inference) to not calculate derivatives, save memory."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Trong giai đoạn Train.",
+          "en": "In the period."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Khi dùng GPU.",
+          "en": "When using GPU."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Khi xóa mô hình.",
+          "en": "When you delete the pattern."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tắt gradient để inference.",
+      "en": "Disabled to inference."
+    }
+  },
+  {
+    "id": "33",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "GridSearch trong Scikit-learn dùng để?",
+      "en": "GridSearch in Scikit-learn for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Tìm bộ siêu tham số (hyperparameters) tốt nhất thông qua thử nghiệm kết hợp.",
+          "en": "Find the best super-regulation (hyperparameters) through the combined experiment."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm lỗi code.",
+          "en": "Find code error."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Sắp xếp dữ liệu.",
+          "en": "Data Sorting."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Vẽ đồ thị.",
+          "en": "Plot."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Tìm best params.",
+      "en": "Find best params."
+    }
+  },
+  {
+    "id": "34",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "model.eval() trong PyTorch có tác dụng gì?",
+      "en": "model. 1876() What's the use in PyTorch?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Chuyển mô hình sang chế độ dự báo (tắt Dropout/Batch Norm training mode).",
+          "en": "Switch the model to pre-prevation mode (off Dropout/Batch Norm manning mode)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Bắt đầu train.",
+          "en": "Start the boy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Reset mô hình.",
+          "en": "Reset model."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Lưu mô hình.",
+          "en": "Save Model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Set mode inference.",
+      "en": "Set mode inference."
+    }
+  },
+  {
+    "id": "35",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(VDC) Tại sao ta cần .detach() trong PyTorch khi in giá trị tensor?",
+      "en": "(VDC) Why do we need .datach() in PyTorch when printing the tshaw value?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Để ngắt kết nối tensor khỏi computational graph, tránh lãng phí RAM khi không cần tính đạo hàm.",
+          "en": "To disconnect the territative connection from the computalograph, avoid wasting RAM when there is no need for derivatives."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Để làm tensor nhỏ đi.",
+          "en": "To make it smaller."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Để chuyển sang numpy.",
+          "en": "To switch to numpy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Để xóa tensor.",
+          "en": "To erase the trombone."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Ngắt graph để giảm RAM.",
+      "en": "Break-up of thegraph to reduce RAM."
+    }
+  },
+  {
+    "id": "36",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Lệnh nào để lưu model PyTorch?",
+      "en": "What orders to save PyTorch model?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "torch.save(model.state_dict(), path)",
+          "en": "torch.save(model.state_dict(), path)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "model.save(path)",
+          "en": "model.save(path)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "save_model(model)",
+          "en": "save_model(model)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "pickle.dump(model)",
+          "en": "pickle.dump(model)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lưu state_dict là best practice.",
+      "en": "Save state_dict is best practice."
+    }
+  },
+  {
+    "id": "37",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Trong Scikit-learn, KFold dùng để?",
+      "en": "In Scikit-learn, KFold was used for?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Thực hiện chia Cross-validation.",
+          "en": "Performing Cross-valition."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Tìm số lượng cluster.",
+          "en": "Find the number of clusters."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Giảm chiều dữ liệu.",
+          "en": "Reduced data dimensions."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Xóa dữ liệu lỗi.",
+          "en": "Delete error data."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Công cụ chia cv.",
+      "en": "The tool divides the cv."
+    }
+  },
+  {
+    "id": "38",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "Dataset và DataLoader trong PyTorch giúp gì?",
+      "en": "Dataset and DataLoader in PyTorch What Help?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Quản lý việc đọc và batching dữ liệu hiệu quả, hỗ trợ đa luồng.",
+          "en": "Manages reading and batting effective data, multi-flow support."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Vẽ ảnh.",
+          "en": "Draw pictures."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Lưu kết quả.",
+          "en": "Save the results."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Thay thế model.",
+          "en": "Replace model."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "DataLoader giúp batching.",
+      "en": "DataLoader giúp batching."
+    }
+  },
+  {
+    "id": "39",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Bẫy) Việc dùng .to('cuda') trên biến không phải tensor sẽ ra sao?",
+      "en": "(Bob) What about the use of .to('cuda') on the variable not tshaw?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Lỗi (AttributeError).",
+          "en": "Error (AttributeError)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Không làm gì cả.",
+          "en": "Nothing."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Tự động chuyển.",
+          "en": "Automated."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Cảnh báo.",
+          "en": "Warning."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Lỗi do phương thức cuda không tồn tại.",
+      "en": "The error due to the cuda method does not exist."
+    }
+  },
+  {
+    "id": "40",
+    "page": 67,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "vi": "(Câu chốt) Kỹ năng quan trọng nhất của Data Scientist khi code?",
+      "en": "(Cutling) Data Scientist's most important skill set when the code?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "vi": "Viết code sạch, hiệu quả (vector hóa), và biết debug logic mô hình.",
+          "en": "Writes clean, efficient code (evolution), and knows debug logic model."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "vi": "Viết code thật dài.",
+          "en": "It's a long code."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "vi": "Chỉ biết dùng thư viện.",
+          "en": "Just use the library."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "vi": "Không cần quan tâm code.",
+          "en": "Never mind the code."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "vi": "Code tối ưu là chìa khóa.",
+      "en": "The optimization code is the key."
+    }
+  }
+]

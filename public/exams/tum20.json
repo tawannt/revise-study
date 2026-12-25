@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "1.1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "How can you reduce overfitting?",
+      "vi": "Cách nào giúp giảm quá khớp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Enlarge the network",
+          "vi": "Tăng kích thước mạng"
+        },
+        "explanation": {
+          "en": "More capacity can fit noise.",
+          "vi": "Tăng dung lượng có thể học cả nhiễu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Data augmentation",
+          "vi": "Tăng cường dữ liệu"
+        },
+        "explanation": {
+          "en": "Diverse samples encourage invariance.",
+          "vi": "Mẫu đa dạng giúp học tính bất biến."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Xavier initialization",
+          "vi": "Khởi tạo Xavier"
+        },
+        "explanation": {
+          "en": "This stabilizes initial signal variance.",
+          "vi": "Cách này ổn định phương sai tín hiệu ban đầu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Early stopping",
+          "vi": "Dừng sớm"
+        },
+        "explanation": {
+          "en": "Stop before memorizing noise.",
+          "vi": "Dừng trước khi ghi nhớ nhiễu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which statements describe dropout?",
+      "vi": "Nhận định nào đúng về dropout?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Faster and more stable training",
+          "vi": "Học nhanh và ổn định hơn"
+        },
+        "explanation": {
+          "en": "Random masks add noise.",
+          "vi": "Mặt nạ ngẫu nhiên thêm nhiễu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Incompatible with leaky ReLU",
+          "vi": "Không tương thích leaky ReLU"
+        },
+        "explanation": {
+          "en": "Leaky ReLU can be masked too.",
+          "vi": "Vẫn có thể che đầu ra leaky ReLU."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Regularization",
+          "vi": "Điều chuẩn"
+        },
+        "explanation": {
+          "en": "It limits co-adaptation.",
+          "vi": "Hạn chế phụ thuộc giữa các neuron."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Different train and test behaviour",
+          "vi": "Khác nhau khi học và kiểm tra"
+        },
+        "explanation": {
+          "en": "Masks are disabled at test time.",
+          "vi": "Tắt mặt nạ khi kiểm tra."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "What holds for standard BatchNorm?",
+      "vi": "Điều gì đúng với BatchNorm chuẩn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Two trainable terms can undo normalization.",
+          "vi": "Hai tham số học được có thể đảo chuẩn hóa."
+        },
+        "explanation": {
+          "en": "γ = σ, β = μ restores the scale.",
+          "vi": "γ = σ, β = μ khôi phục thang đo."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Can stabilize deep gradients",
+          "vi": "Có thể ổn định gradient mạng sâu"
+        },
+        "explanation": {
+          "en": "Controlled activation scales help propagation.",
+          "vi": "Kiểm soát thang kích hoạt giúp truyền tín hiệu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Uses training statistics at test time",
+          "vi": "Dùng thống kê huấn luyện khi kiểm tra"
+        },
+        "explanation": {
+          "en": "Running mean and variance are frozen.",
+          "vi": "Cố định trung bình và phương sai tích lũy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Has learned parameters",
+          "vi": "Có tham số học được"
+        },
+        "explanation": {
+          "en": "γ and β are optimized.",
+          "vi": "Tối ưu γ và β."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which standard methods use first-moment momentum?",
+      "vi": "Phương pháp chuẩn nào dùng động lượng bậc nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "SGD",
+          "vi": "SGD"
+        },
+        "explanation": {
+          "en": "Plain SGD uses the current gradient.",
+          "vi": "SGD cơ bản dùng gradient hiện tại."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Adam",
+          "vi": "Adam"
+        },
+        "explanation": {
+          "en": "Adam smooths gradients in m.",
+          "vi": "Adam làm mượt gradient trong m."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "RMSProp",
+          "vi": "RMSProp"
+        },
+        "explanation": {
+          "en": "Basic RMSProp smooths squared gradients.",
+          "vi": "RMSProp cơ bản làm mượt bình phương gradient."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Gauss–Newton",
+          "vi": "Gauss–Newton"
+        },
+        "explanation": {
+          "en": "Uses a curvature approximation.",
+          "vi": "Dùng xấp xỉ độ cong."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "What always happens when adding parameterized layers?",
+      "vi": "Thêm tầng có tham số luôn dẫn tới điều gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Slower training and inference",
+          "vi": "Học và suy luận chậm hơn"
+        },
+        "explanation": {
+          "en": "Extra sequential work typically costs time.",
+          "vi": "Thêm tính toán tuần tự thường tốn thời gian."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Lower training loss",
+          "vi": "Giảm loss huấn luyện"
+        },
+        "explanation": {
+          "en": "Optimization may get harder.",
+          "vi": "Tối ưu có thể khó hơn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Better generalization",
+          "vi": "Tổng quát hóa tốt hơn"
+        },
+        "explanation": {
+          "en": "Capacity can increase overfitting.",
+          "vi": "Có thể quá khớp hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Sounds cooler at parties (optional)",
+          "vi": "Khoe ở tiệc nghe ấn tượng hơn (tùy chọn)"
+        },
+        "explanation": {
+          "en": "The source marks this as a joke.",
+          "vi": "Đề gốc đánh dấu câu đùa này."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "Optional joke in the original key, excluded from scoring.",
+      "vi": "Đáp án gốc có lựa chọn đùa tùy chọn, không tính điểm."
+    }
+  },
+  {
+    "id": "2.1",
+    "page": 3,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Validation error is far below training error. Give two possible explanations.",
+      "vi": "Lỗi kiểm định thấp hơn nhiều so với lỗi huấn luyện. Chọn hai nguyên nhân khả dĩ."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Overfit and memorization",
+          "vi": "Quá khớp và ghi nhớ"
+        },
+        "explanation": {
+          "en": "Usually lowers training error first.",
+          "vi": "Thường giảm lỗi học trước."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Distribution shift or implementation bug",
+          "vi": "Lệch phân phối hoặc lỗi cài đặt"
+        },
+        "explanation": {
+          "en": "Easier validation data or wrong metrics can reverse the gap.",
+          "vi": "Tập kiểm định dễ hơn hoặc tính sai chỉ số có thể đảo chênh lệch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Identical data and deterministic evaluation",
+          "vi": "Cùng dữ liệu và đánh giá tất định"
+        },
+        "explanation": {
+          "en": "Identical conditions give equal errors.",
+          "vi": "Cùng điều kiện cho lỗi bằng nhau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Exact interpolation and zero training error",
+          "vi": "Nội suy hoàn hảo và lỗi học bằng 0"
+        },
+        "explanation": {
+          "en": "Error cannot fall below zero.",
+          "vi": "Lỗi không thể âm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 3,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "In the résumé example, false offers cost more than missing some qualified applicants. Prioritize which metric?",
+      "vi": "Trong ví dụ hồ sơ, mời nhầm tốn kém hơn bỏ sót vài ứng viên phù hợp. Ưu tiên chỉ số nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Precision",
+          "vi": "Precision"
+        },
+        "explanation": {
+          "en": "TP/(TP+FP) measures the quality of offers.",
+          "vi": "TP/(TP+FP) đo chất lượng các lời mời."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Recall",
+          "vi": "Recall"
+        },
+        "explanation": {
+          "en": "Recall emphasizes missed positives.",
+          "vi": "Recall chú trọng ca bỏ sót."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Accuracy",
+          "vi": "Accuracy"
+        },
+        "explanation": {
+          "en": "Accuracy pools both errors.",
+          "vi": "Accuracy gộp hai loại lỗi."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "False positive count alone",
+          "vi": "Chỉ số lượng dương tính giả"
+        },
+        "explanation": {
+          "en": "No offers trivially yields zero.",
+          "vi": "Không mời ai cũng đạt 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.3",
+    "page": 4,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Newton vs gradient descent on a large neural net?",
+      "vi": "Newton so với hạ gradient trên mạng lớn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Always faster in seconds",
+          "vi": "Luôn nhanh hơn về thời gian"
+        },
+        "explanation": {
+          "en": "Each step costs more.",
+          "vi": "Mỗi bước đắt hơn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No curvature cost",
+          "vi": "Không tốn chi phí độ cong"
+        },
+        "explanation": {
+          "en": "Second derivatives are needed.",
+          "vi": "Cần đạo hàm bậc hai."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Possibly fewer steps but expensive Hessian solves",
+          "vi": "Có thể ít bước hơn nhưng giải hệ Hessian tốn kém"
+        },
+        "explanation": {
+          "en": "Local quadratic convergence can require dense curvature storage and solves.",
+          "vi": "Hội tụ bậc hai cục bộ có thể cần lưu và giải hệ ma trận độ cong lớn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Identical updates",
+          "vi": "Cập nhật giống nhau"
+        },
+        "explanation": {
+          "en": "Curvature rescales the direction.",
+          "vi": "Độ cong thay đổi hướng bước."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.4.A",
+    "page": 4,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which SGD learning rate best matches curve A?",
+      "vi": "Tốc độ học SGD nào khớp đường A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3e−4",
+          "vi": "3e−4"
+        },
+        "explanation": {
+          "en": "D descends steadily to the lowest loss.",
+          "vi": "D giảm đều tới loss thấp nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4e−1",
+          "vi": "4e−1"
+        },
+        "explanation": {
+          "en": "A immediately stalls at high loss from excessive steps.",
+          "vi": "A kẹt ở loss cao do bước quá lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2e−5",
+          "vi": "2e−5"
+        },
+        "explanation": {
+          "en": "B barely improves because steps are tiny.",
+          "vi": "B giảm rất ít vì bước quá nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8e−3",
+          "vi": "8e−3"
+        },
+        "explanation": {
+          "en": "C falls fast then oscillates.",
+          "vi": "C giảm nhanh rồi dao động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-4.png",
+        "caption": {
+          "en": "SGD training loss by iteration for curves A–D.",
+          "vi": "Loss huấn luyện SGD theo vòng lặp của các đường A–D."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.4.B",
+    "page": 4,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which SGD learning rate best matches curve B?",
+      "vi": "Tốc độ học SGD nào khớp đường B?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3e−4",
+          "vi": "3e−4"
+        },
+        "explanation": {
+          "en": "D descends steadily to the lowest loss.",
+          "vi": "D giảm đều tới loss thấp nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4e−1",
+          "vi": "4e−1"
+        },
+        "explanation": {
+          "en": "A immediately stalls at high loss from excessive steps.",
+          "vi": "A kẹt ở loss cao do bước quá lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2e−5",
+          "vi": "2e−5"
+        },
+        "explanation": {
+          "en": "B barely improves because steps are tiny.",
+          "vi": "B giảm rất ít vì bước quá nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8e−3",
+          "vi": "8e−3"
+        },
+        "explanation": {
+          "en": "C falls fast then oscillates.",
+          "vi": "C giảm nhanh rồi dao động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-4.png",
+        "caption": {
+          "en": "SGD training loss by iteration for curves A–D.",
+          "vi": "Loss huấn luyện SGD theo vòng lặp của các đường A–D."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.4.C",
+    "page": 4,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which SGD learning rate best matches curve C?",
+      "vi": "Tốc độ học SGD nào khớp đường C?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3e−4",
+          "vi": "3e−4"
+        },
+        "explanation": {
+          "en": "D descends steadily to the lowest loss.",
+          "vi": "D giảm đều tới loss thấp nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4e−1",
+          "vi": "4e−1"
+        },
+        "explanation": {
+          "en": "A immediately stalls at high loss from excessive steps.",
+          "vi": "A kẹt ở loss cao do bước quá lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2e−5",
+          "vi": "2e−5"
+        },
+        "explanation": {
+          "en": "B barely improves because steps are tiny.",
+          "vi": "B giảm rất ít vì bước quá nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8e−3",
+          "vi": "8e−3"
+        },
+        "explanation": {
+          "en": "C falls fast then oscillates.",
+          "vi": "C giảm nhanh rồi dao động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-4.png",
+        "caption": {
+          "en": "SGD training loss by iteration for curves A–D.",
+          "vi": "Loss huấn luyện SGD theo vòng lặp của các đường A–D."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.4.D",
+    "page": 4,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which SGD learning rate best matches curve D?",
+      "vi": "Tốc độ học SGD nào khớp đường D?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3e−4",
+          "vi": "3e−4"
+        },
+        "explanation": {
+          "en": "D descends steadily to the lowest loss.",
+          "vi": "D giảm đều tới loss thấp nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4e−1",
+          "vi": "4e−1"
+        },
+        "explanation": {
+          "en": "A immediately stalls at high loss from excessive steps.",
+          "vi": "A kẹt ở loss cao do bước quá lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2e−5",
+          "vi": "2e−5"
+        },
+        "explanation": {
+          "en": "B barely improves because steps are tiny.",
+          "vi": "B giảm rất ít vì bước quá nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8e−3",
+          "vi": "8e−3"
+        },
+        "explanation": {
+          "en": "C falls fast then oscillates.",
+          "vi": "C giảm nhanh rồi dao động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-4.png",
+        "caption": {
+          "en": "SGD training loss by iteration for curves A–D.",
+          "vi": "Loss huấn luyện SGD theo vòng lặp của các đường A–D."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.5",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Why use nonlinear activations?",
+      "vi": "Vì sao cần kích hoạt phi tuyến?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Always reduce parameters",
+          "vi": "Luôn giảm tham số"
+        },
+        "explanation": {
+          "en": "ReLU leaves layer sizes unchanged.",
+          "vi": "ReLU giữ kích thước tầng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Remove all biases",
+          "vi": "Bỏ mọi bias"
+        },
+        "explanation": {
+          "en": "Biases can remain.",
+          "vi": "Vẫn có bias."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Guarantee convergence",
+          "vi": "Đảm bảo hội tụ"
+        },
+        "explanation": {
+          "en": "Optimization remains nonconvex.",
+          "vi": "Tối ưu vẫn không lồi."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Escape affine compositions",
+          "vi": "Thoát khỏi hợp hàm affine"
+        },
+        "explanation": {
+          "en": "Stacked affine maps collapse to one affine map.",
+          "vi": "Hợp nhiều ánh xạ affine vẫn là affine."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.6",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "What is the forward/backward contract?",
+      "vi": "Truyền xuôi và ngược nhận và trả gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Forward updates weights",
+          "vi": "Truyền xuôi cập nhật trọng số"
+        },
+        "explanation": {
+          "en": "The optimizer updates weights.",
+          "vi": "Bộ tối ưu cập nhật trọng số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Forward returns activations and caches intermediates, backward uses upstream gradients to return input and parameter gradients",
+          "vi": "Xuôi trả kích hoạt và lưu trung gian, ngược dùng gradient thượng nguồn để trả gradient đầu vào và tham số"
+        },
+        "explanation": {
+          "en": "The chain rule uses local values and incoming derivatives.",
+          "vi": "Quy tắc dây chuyền dùng giá trị cục bộ và đạo hàm truyền tới."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Backward takes only labels",
+          "vi": "Ngược chỉ nhận nhãn"
+        },
+        "explanation": {
+          "en": "Hidden layers need upstream derivatives.",
+          "vi": "Tầng ẩn cần đạo hàm thượng nguồn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Cache nothing for all layers",
+          "vi": "Không tầng nào cần lưu gì"
+        },
+        "explanation": {
+          "en": "Multiplication needs its operands or recomputation.",
+          "vi": "Phép nhân cần toán hạng hoặc tính lại."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.7",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "32×32×32 input, eight 6×6 filters, stride 2, padding 1. Output?",
+      "vi": "Đầu vào 32×32×32, tám bộ lọc 6×6, bước 2, đệm 1. Đầu ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "14×14×8",
+          "vi": "14×14×8"
+        },
+        "explanation": {
+          "en": "Omits the first valid window.",
+          "vi": "Bỏ cửa sổ hợp lệ đầu tiên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "15×15×32",
+          "vi": "15×15×32"
+        },
+        "explanation": {
+          "en": "32 is the input depth. Each filter gives one channel.",
+          "vi": "32 là chiều sâu vào. Mỗi bộ lọc cho một kênh."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "15×15×8",
+          "vi": "15×15×8"
+        },
+        "explanation": {
+          "en": "(32 − 6 + 2)/2 + 1 = 15, C = 8.",
+          "vi": "(32 − 6 + 2)/2 + 1 = 15, C = 8."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "16×16×8",
+          "vi": "16×16×8"
+        },
+        "explanation": {
+          "en": "The last valid window starts at 28, not 30.",
+          "vi": "Cửa sổ cuối bắt đầu tại 28, không phải 30."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(32 − 6 + 2)/2 + 1 = 15, C = 8.",
+      "vi": "(32 − 6 + 2)/2 + 1 = 15, C = 8."
+    }
+  },
+  {
+    "id": "3.1.a",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Compute (o₁,o₂) after ReLU.",
+      "vi": "Tính (o₁,o₂) sau ReLU."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(2,−0.5)",
+          "vi": "(2,−0.5)"
+        },
+        "explanation": {
+          "en": "These are hidden preactivations.",
+          "vi": "Đây là giá trị trước kích hoạt tầng ẩn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(0,−1.5)",
+          "vi": "(0,−1.5)"
+        },
+        "explanation": {
+          "en": "h = (2,−0.5) → (2,0) → (2×0.5−1, −2+0.5).",
+          "vi": "h = (2,−0.5) → (2,0) → (2×0.5−1, −2+0.5)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(0,0)",
+          "vi": "(0,0)"
+        },
+        "explanation": {
+          "en": "No output ReLU clips the second value.",
+          "vi": "Đầu ra không có ReLU để chặn giá trị thứ hai."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(1,−2)",
+          "vi": "(1,−2)"
+        },
+        "explanation": {
+          "en": "Omits both output biases.",
+          "vi": "Bỏ cả hai bias đầu ra."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-6.png",
+        "caption": {
+          "en": "Two-layer network with ReLU. The table gives inputs, weights, biases and targets.",
+          "vi": "Mạng hai tầng với ReLU. Bảng cho đầu vào, trọng số, bias và nhãn đích."
+        }
+      }
+    ],
+    "solution": {
+      "en": "h = (2,−0.5) → (2,0) → (2×0.5−1, −2+0.5).",
+      "vi": "h = (2,−0.5) → (2,0) → (2×0.5−1, −2+0.5)."
+    }
+  },
+  {
+    "id": "3.1.b",
+    "page": 7,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Find the mean squared error.",
+      "vi": "Tính sai số bình phương trung bình."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "5",
+          "vi": "5"
+        },
+        "explanation": {
+          "en": "This is the sum before averaging.",
+          "vi": "Đây là tổng chưa chia trung bình."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1.25",
+          "vi": "1.25"
+        },
+        "explanation": {
+          "en": "Divides by two twice.",
+          "vi": "Chia đôi hai lần."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1.5",
+          "vi": "1.5"
+        },
+        "explanation": {
+          "en": "This averages absolute errors.",
+          "vi": "Đây là trung bình sai số tuyệt đối."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2.5",
+          "vi": "2.5"
+        },
+        "explanation": {
+          "en": "[(0−1)² + (−1.5−0.5)²]/2 = 2.5.",
+          "vi": "[(0−1)² + (−1.5−0.5)²]/2 = 2.5."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-6.png",
+        "caption": {
+          "en": "Two-layer network with ReLU. The table gives inputs, weights, biases and targets.",
+          "vi": "Mạng hai tầng với ReLU. Bảng cho đầu vào, trọng số, bias và nhãn đích."
+        }
+      }
+    ],
+    "solution": {
+      "en": "[(0−1)² + (−1.5−0.5)²]/2 = 2.5.",
+      "vi": "[(0−1)² + (−1.5−0.5)²]/2 = 2.5."
+    }
+  },
+  {
+    "id": "3.1.c",
+    "page": 7,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Update w₂₁ by gradient descent on MSE at η = 0.1.",
+      "vi": "Cập nhật w₂₁ bằng hạ gradient MSE với η = 0.1."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.65",
+          "vi": "0.65"
+        },
+        "explanation": {
+          "en": "g = (−1×0.5 + (−2)×(−1))×(−1) = −1.5 → 0.5 − 0.1g = 0.65.",
+          "vi": "g = (−1×0.5 + (−2)×(−1))×(−1) = −1.5 → 0.5 − 0.1g = 0.65."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.35",
+          "vi": "0.35"
+        },
+        "explanation": {
+          "en": "Reverses the update sign.",
+          "vi": "Đảo dấu cập nhật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "−1.5",
+          "vi": "−1.5"
+        },
+        "explanation": {
+          "en": "This is the gradient, not the new weight.",
+          "vi": "Đây là gradient, chưa cập nhật trọng số."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.55",
+          "vi": "0.55"
+        },
+        "explanation": {
+          "en": "The two output paths contribute +0.5 and −2.",
+          "vi": "Hai đường đầu ra đóng góp +0,5 và −2."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/0-6.png",
+        "caption": {
+          "en": "Two-layer network with ReLU. The table gives inputs, weights, biases and targets.",
+          "vi": "Mạng hai tầng với ReLU. Bảng cho đầu vào, trọng số, bias và nhãn đích."
+        }
+      }
+    ],
+    "solution": {
+      "en": "g = (−1×0.5 + (−2)×(−1))×(−1) = −1.5 → 0.5 − 0.1g = 0.65.",
+      "vi": "g = (−1×0.5 + (−2)×(−1))×(−1) = −1.5 → 0.5 − 0.1g = 0.65."
+    }
+  }
+]

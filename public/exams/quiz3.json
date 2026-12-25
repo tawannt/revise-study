@@ -1,0 +1,518 @@
+[
+  {
+    "id": "1.1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "One-hot vectors have vocabulary length, learned embeddings are typically shorter.",
+      "vi": "Vector one-hot dài bằng kích thước từ vựng, embedding học được thường ngắn hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "One coordinate per word versus a shared dense space.",
+          "vi": "Mỗi từ có một tọa độ riêng so với không gian đặc dùng chung."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "One coordinate per word versus a shared dense space.",
+          "vi": "Mỗi từ có một tọa độ riêng so với không gian đặc dùng chung."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Only RNNs accept variable sequence lengths, transformers require a fixed length.",
+      "vi": "Chỉ RNN nhận chuỗi dài ngắn khác nhau, transformer yêu cầu độ dài cố định."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Attention works at different lengths within the context limit.",
+          "vi": "Attention xử lý được nhiều độ dài trong giới hạn ngữ cảnh."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Attention works at different lengths within the context limit.",
+          "vi": "Attention xử lý được nhiều độ dài trong giới hạn ngữ cảnh."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Self-attention always uses only earlier tokens.",
+      "vi": "Self-attention luôn chỉ dùng token trước đó."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Unmasked attention also sees future positions.",
+          "vi": "Attention không che còn thấy cả vị trí phía sau."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Unmasked attention also sees future positions.",
+          "vi": "Attention không che còn thấy cả vị trí phía sau."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "With N queries and M keys the attention weights sum to M.",
+      "vi": "Với N truy vấn và M khóa, tổng trọng số attention là M."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Each of N softmax rows sums to one, giving N.",
+          "vi": "Mỗi hàng trong N hàng softmax có tổng 1, nên tổng là N."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Each of N softmax rows sums to one, giving N.",
+          "vi": "Mỗi hàng trong N hàng softmax có tổng 1, nên tổng là N."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which statements about RNNs hold?",
+      "vi": "Những phát biểu nào đúng về RNN?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Repeated recurrent weights can cause vanishing gradients.",
+          "vi": "Nhân lặp trọng số hồi quy có thể làm tiêu biến gradient."
+        },
+        "explanation": {
+          "en": "Products of contracting Jacobians decay.",
+          "vi": "Tích các Jacobian co nhỏ dần."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "LSTM has two state vectors, vanilla RNN one.",
+          "vi": "LSTM có hai vector trạng thái, RNN thường có một."
+        },
+        "explanation": {
+          "en": "LSTM passes both h and c.",
+          "vi": "LSTM truyền cả h và c."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Time steps resist parallelization.",
+          "vi": "Khó song song hóa các bước thời gian."
+        },
+        "explanation": {
+          "en": "Each step needs the previous state.",
+          "vi": "Mỗi bước cần trạng thái trước."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The cell path helps preserve gradients.",
+          "vi": "Đường trạng thái ô giúp giữ gradient."
+        },
+        "explanation": {
+          "en": "Additive updates with a forget gate near 1 preserve signals.",
+          "vi": "Cập nhật cộng với cổng quên gần 1 giữ tín hiệu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "One plot varies sequence length, the other hidden width. Each shows activation memory of an RNN or standard transformer. What follows?",
+      "vi": "Một đồ thị thay đổi độ dài chuỗi, đồ thị kia thay đổi chiều ẩn. Mỗi đồ thị biểu diễn bộ nhớ kích hoạt của RNN hoặc transformer chuẩn. Suy ra điều gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A varies sequence length.",
+          "vi": "A thay đổi độ dài chuỗi."
+        },
+        "explanation": {
+          "en": "The attention matrix has N² entries.",
+          "vi": "Ma trận attention có N² phần tử."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Axis A is ambiguous.",
+          "vi": "Không xác định được trục A."
+        },
+        "explanation": {
+          "en": "Width alone gives linear activation growth here.",
+          "vi": "Tăng chiều ẩn chỉ làm kích hoạt tăng tuyến tính ở đây."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1 must be a transformer.",
+          "vi": "1 chắc chắn là transformer."
+        },
+        "explanation": {
+          "en": "Full attention stores all token pairs.",
+          "vi": "Attention đầy đủ lưu mọi cặp token."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Model 1 is ambiguous.",
+          "vi": "Không rõ mô hình 1."
+        },
+        "explanation": {
+          "en": "RNN states grow linearly in length.",
+          "vi": "Bộ nhớ trạng thái RNN tăng tuyến tính theo độ dài."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "2 must be an RNN.",
+          "vi": "2 chắc chắn là RNN."
+        },
+        "explanation": {
+          "en": "Transformer activations can also scale linearly in width.",
+          "vi": "Kích hoạt transformer cũng có thể tuyến tính theo chiều ẩn."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Model 2 is ambiguous.",
+          "vi": "Không rõ mô hình 2."
+        },
+        "explanation": {
+          "en": "Both models can yield a straight line.",
+          "vi": "Cả hai có thể cho đường thẳng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "F"
+    ],
+    "images": [
+      {
+        "src": "/exams/5-5.png",
+        "caption": {
+          "en": "Memory usage for line 1 in plot A and line 2 in plot B.",
+          "vi": "Mức dùng bộ nhớ của đường 1 trong hình A và đường 2 trong hình B."
+        }
+      }
+    ]
+  },
+  {
+    "id": "3.1.1",
+    "page": 8,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Reverse x letters. The RNN reads all letters then emits the reverse. The transformer uses positions. Gradients are stable. Why do the per-letter accuracies diverge?",
+      "vi": "Đảo x chữ cái. RNN đọc hết rồi sinh ngược. Transformer dùng vị trí. Gradient ổn định. Vì sao độ chính xác từng chữ khác nhau?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Exploding gradients",
+          "vi": "Bùng nổ gradient"
+        },
+        "explanation": {
+          "en": "Gradients are stable.",
+          "vi": "Gradient ổn định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No positional information",
+          "vi": "Thiếu vị trí"
+        },
+        "explanation": {
+          "en": "Positions are supplied.",
+          "vi": "Đã có thông tin vị trí."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Fixed RNN memory vs direct attention",
+          "vi": "Bộ nhớ RNN cố định so với truy cập trực tiếp"
+        },
+        "explanation": {
+          "en": "More letters compete for the same state, whereas attention can retrieve each source letter.",
+          "vi": "Nhiều chữ phải chia sẻ một trạng thái, còn attention truy cập trực tiếp từng chữ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Transformer sees only the last letter",
+          "vi": "Transformer chỉ thấy chữ cuối"
+        },
+        "explanation": {
+          "en": "All positions are visible.",
+          "vi": "Mọi vị trí đều khả kiến."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/5-7.png",
+        "caption": {
+          "en": "Per-letter reversal accuracy versus sequence length for a transformer and an RNN.",
+          "vi": "Độ chính xác đảo từng chữ cái theo độ dài chuỗi của transformer và RNN."
+        }
+      }
+    ]
+  },
+  {
+    "id": "3.1.2",
+    "page": 8,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Reverse x letters. The RNN reads all letters then emits the reverse. The transformer uses positions. Gradients are stable. Halve RNN width. How does the curve change?",
+      "vi": "Đảo x chữ cái. RNN đọc hết rồi sinh ngược. Transformer dùng vị trí. Gradient ổn định. Giảm nửa chiều ẩn RNN. Đường cong đổi ra sao?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Earlier drop",
+          "vi": "Giảm sớm hơn"
+        },
+        "explanation": {
+          "en": "Fewer state dimensions saturate sooner.",
+          "vi": "Ít chiều hơn nên bão hòa sớm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Later drop",
+          "vi": "Giảm muộn hơn"
+        },
+        "explanation": {
+          "en": "Capacity decreases.",
+          "vi": "Dung lượng giảm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Always 100%",
+          "vi": "Luôn 100%"
+        },
+        "explanation": {
+          "en": "Long sequences still exceed capacity.",
+          "vi": "Chuỗi dài vẫn vượt dung lượng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Always 50%",
+          "vi": "Luôn 50%"
+        },
+        "explanation": {
+          "en": "There is no fixed visibility mask.",
+          "vi": "Không có mặt nạ cố định."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/5-7.png",
+        "caption": {
+          "en": "Per-letter reversal accuracy versus sequence length for a transformer and an RNN.",
+          "vi": "Độ chính xác đảo từng chữ cái theo độ dài chuỗi của transformer và RNN."
+        }
+      }
+    ]
+  },
+  {
+    "id": "3.1.3",
+    "page": 8,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Reverse x letters. The RNN reads all letters then emits the reverse. The transformer uses positions. Gradients are stable. For even x and causal attention, assume visible targets are copied perfectly and hidden targets never guessed. Accuracy?",
+      "vi": "Đảo x chữ cái. RNN đọc hết rồi sinh ngược. Transformer dùng vị trí. Gradient ổn định. Với x chẵn và attention nhân quả, giả sử chép đúng mọi chữ nhìn thấy và không đoán trúng chữ bị che. Độ chính xác?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0%",
+          "vi": "0%"
+        },
+        "explanation": {
+          "en": "The second half can see its targets.",
+          "vi": "Nửa sau thấy được đích."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "50%",
+          "vi": "50%"
+        },
+        "explanation": {
+          "en": "Exactly x/2 reversed indices are visible, so (x/2)/x = 50%.",
+          "vi": "Đúng x/2 vị trí đảo ngược nhìn thấy được nên (x/2)/x = 50%."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "75%",
+          "vi": "75%"
+        },
+        "explanation": {
+          "en": "Half the targets, not a quarter, are hidden.",
+          "vi": "Một nửa số đích bị che."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "100%",
+          "vi": "100%"
+        },
+        "explanation": {
+          "en": "The first half needs future tokens.",
+          "vi": "Nửa đầu cần token tương lai."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Exactly x/2 reversed indices are visible, so (x/2)/x = 50%.",
+      "vi": "Đúng x/2 vị trí đảo ngược nhìn thấy được nên (x/2)/x = 50%."
+    }
+  }
+]

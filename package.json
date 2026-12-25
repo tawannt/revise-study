@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "questions:build": "node scripts/build-question-data.mjs",
-    "prebuild": "npm run questions:build",
+    "exams:check": "node scripts/check-exams.mjs",
+    "test": "npm run exams:check && node --experimental-strip-types --test scripts/exams.test.mjs",
+    "prebuild": "npm run questions:build && npm run exams:check",
     "build": "next build"
   },
   "dependencies": {

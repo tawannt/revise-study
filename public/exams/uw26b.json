@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "1.1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Two 3×3 convolutions D→D have more weights than one 5×5 D→D.",
+      "vi": "Hai tích chập 3×3 D→D có nhiều trọng số hơn một 5×5 D→D."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "2 × 9D² = 18D² < 25D².",
+          "vi": "2 × 9D² = 18D² < 25D²."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "2 × 9D² = 18D² < 25D².",
+          "vi": "2 × 9D² = 18D² < 25D²."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Equal parameter counts imply similar training memory on identical data.",
+      "vi": "Cùng số tham số thì bộ nhớ huấn luyện tương tự trên cùng dữ liệu."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Saved activations depend on architecture.",
+          "vi": "Kích hoạt cần lưu phụ thuộc kiến trúc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Saved activations depend on architecture.",
+          "vi": "Kích hoạt cần lưu phụ thuộc kiến trúc."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Larger tokenizer vocabularies generally shorten sequences.",
+      "vi": "Từ vựng tokenizer lớn hơn thường làm chuỗi ngắn hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "A token can cover a longer substring.",
+          "vi": "Một token có thể chứa chuỗi con dài hơn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "A token can cover a longer substring.",
+          "vi": "Một token có thể chứa chuỗi con dài hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "RNN parameter count grows linearly with sequence length.",
+      "vi": "Số tham số RNN tăng tuyến tính theo độ dài chuỗi."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Each step reuses the same weights.",
+          "vi": "Mỗi bước dùng lại cùng trọng số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Each step reuses the same weights.",
+          "vi": "Mỗi bước dùng lại cùng trọng số."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "More attention heads produce more attention maps.",
+      "vi": "Nhiều đầu attention tạo nhiều bản đồ attention hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Each head computes its own scores.",
+          "vi": "Mỗi đầu tính điểm riêng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Each head computes its own scores.",
+          "vi": "Mỗi đầu tính điểm riêng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.6",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Train an autoregressive LM bidirectionally and switch to causal attention at generation.",
+      "vi": "Huấn luyện LM tự hồi quy hai chiều rồi chuyển sang nhân quả khi sinh."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "This leaks future targets during training.",
+          "vi": "Cách này làm lộ nhãn tương lai khi học."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "This leaks future targets during training.",
+          "vi": "Cách này làm lộ nhãn tương lai khi học."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.7",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Shared features with separate heads and losses can predict classes and boxes together.",
+      "vi": "Đặc trưng chung với các đầu và loss riêng có thể dự đoán đồng thời lớp và hộp."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Classification and regression use independent output dimensions.",
+          "vi": "Phân loại và hồi quy dùng kích thước đầu ra riêng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Classification and regression use independent output dimensions.",
+          "vi": "Phân loại và hồi quy dùng kích thước đầu ra riêng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.8",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "SimCLR pulls views of one image together and pushes different images apart.",
+      "vi": "SimCLR kéo các biến thể cùng ảnh lại gần và đẩy ảnh khác ra xa."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Augmentation provides positive pairs.",
+          "vi": "Tăng cường dữ liệu tạo cặp dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Augmentation provides positive pairs.",
+          "vi": "Tăng cường dữ liệu tạo cặp dương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.9",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Transfer requires identical source and target classes.",
+      "vi": "Chuyển giao yêu cầu lớp nguồn và đích giống nhau."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Replace the head and reuse earlier layers.",
+          "vi": "Thay đầu ra và tái sử dụng các tầng trước."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Replace the head and reuse earlier layers.",
+          "vi": "Thay đầu ra và tái sử dụng các tầng trước."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.10",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Self-supervision excludes discrete class distributions as outputs.",
+      "vi": "Học tự giám sát loại trừ đầu ra phân phối lớp rời rạc."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "It concerns how labels are derived. Predicting masked tokens is one example.",
+          "vi": "Nhãn được tạo từ dữ liệu, chẳng hạn dự đoán token bị che."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "It concerns how labels are derived. Predicting masked tokens is one example.",
+          "vi": "Nhãn được tạo từ dữ liệu, chẳng hạn dự đoán token bị che."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "For row v, y = vW + v and g = ∂L/∂y, find ∂L/∂v.",
+      "vi": "Với vector hàng v, y = vW + v và g = ∂L/∂y, tìm ∂L/∂v."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "gWᵀ",
+          "vi": "gWᵀ"
+        },
+        "explanation": {
+          "en": "Missing skip gradient.",
+          "vi": "Thiếu gradient nhánh tắt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "gWᵀ + I",
+          "vi": "gWᵀ + I"
+        },
+        "explanation": {
+          "en": "The skip adds g, not I.",
+          "vi": "Nhánh tắt cộng g thay vì I."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "g(I + Wᵀ)",
+          "vi": "g(I + Wᵀ)"
+        },
+        "explanation": {
+          "en": "y = v(W+I) → g(W+I)ᵀ.",
+          "vi": "y = v(W+I) → g(W+I)ᵀ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(I + g)Wᵀ",
+          "vi": "(I + g)Wᵀ"
+        },
+        "explanation": {
+          "en": "I belongs in the Jacobian.",
+          "vi": "I thuộc ma trận Jacobi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Fine-tune ImageNet on a small zoo dataset with a random new head. Compared with scratch, which accuracy curve is expected?",
+      "vi": "Tinh chỉnh ImageNet trên tập thú nhỏ với đầu mới ngẫu nhiên. So với học từ đầu, đường chính xác nào hợp lý?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Same start, faster rise, higher finish",
+          "vi": "Cùng điểm đầu, tăng nhanh, kết thúc cao hơn"
+        },
+        "explanation": {
+          "en": "Related features transfer immediately after head updates.",
+          "vi": "Đặc trưng liên quan giúp học nhanh sau khi cập nhật đầu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "High from step zero",
+          "vi": "Cao từ bước 0"
+        },
+        "explanation": {
+          "en": "Random head starts near chance.",
+          "vi": "Đầu ngẫu nhiên gần mức đoán mò."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Scratch leads early and stays ahead",
+          "vi": "Học từ đầu luôn dẫn trước"
+        },
+        "explanation": {
+          "en": "Scratch must learn visual features.",
+          "vi": "Học từ đầu phải học đặc trưng thị giác."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Slower rise then overtakes",
+          "vi": "Tăng chậm rồi vượt"
+        },
+        "explanation": {
+          "en": "Transfer should accelerate early learning.",
+          "vi": "Chuyển giao thường giúp ngay giai đoạn đầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.3",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "White cells mean high activation. What does gradient ascent maximizing all four channel-3 cells produce?",
+      "vi": "Ô trắng là kích hoạt cao. Tối đa hóa tổng bốn ô kênh 3 bằng tăng gradient cho ảnh nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "Filled objects suppress cells.",
+          "vi": "Vật thể đặc làm giảm kích hoạt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "Texture also occupies space.",
+          "vi": "Họa tiết cũng chiếm chỗ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "Channel 3 fires in empty quadrants, so a blank image maximizes it.",
+          "vi": "Kênh 3 sáng ở góc trống nên ảnh trắng tối đa hóa nó."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "Triangles occupy multiple quadrants.",
+          "vi": "Tam giác chiếm nhiều góc."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/10-7.png",
+        "caption": {
+          "en": "Three input images with their activation maps for channels 1 to 3.",
+          "vi": "Ba ảnh đầu vào và bản đồ kích hoạt của các kênh 1 tới 3."
+        }
+      },
+      {
+        "src": "/exams/10-7-choices.png",
+        "caption": {
+          "en": "Candidate images 1 to 4, from left to right.",
+          "vi": "Bốn ảnh lựa chọn 1 tới 4, từ trái sang phải."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.4",
+    "page": 9,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Assume unlimited parallel resources, constant parallel reductions and sequential dependencies. Which times stay approximately unchanged from n to 2n tokens?",
+      "vi": "Giả sử song song vô hạn, phép gộp đồng thời có thời gian hằng và phải chờ phụ thuộc tuần tự. Khi tăng n lên 2n token, thời gian nào gần như giữ nguyên?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Transformer encoding",
+          "vi": "Mã hóa transformer"
+        },
+        "explanation": {
+          "en": "All queries run in parallel.",
+          "vi": "Mọi truy vấn chạy đồng thời."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "RNN encoding",
+          "vi": "Mã hóa RNN"
+        },
+        "explanation": {
+          "en": "Each state needs its predecessor.",
+          "vi": "Mỗi trạng thái cần trạng thái trước."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Autoregressive transformer decoding",
+          "vi": "Giải mã tự hồi quy transformer"
+        },
+        "explanation": {
+          "en": "One generated token conditions the next.",
+          "vi": "Token sinh trước quyết định token tiếp."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "RNN decoding",
+          "vi": "Giải mã RNN"
+        },
+        "explanation": {
+          "en": "Hidden states are sequential.",
+          "vi": "Trạng thái ẩn tuần tự."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1.a",
+    "page": 10,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If B doubles, how does dominant attention memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi B gấp đôi, bộ nhớ chính của attention tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 0. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 0. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "2BN² / BN² = 2",
+          "vi": "2BN² / BN² = 2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 2. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 2. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 3. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "2BN² / BN² = 2",
+      "vi": "2BN² / BN² = 2"
+    }
+  },
+  {
+    "id": "3.1.b",
+    "page": 10,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If N doubles, how does dominant attention memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi N gấp đôi, bộ nhớ chính của attention tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 0. Sequence length occurs on both map axes.",
+          "vi": "Hệ số này giả định số mũ 0. Độ dài chuỗi xuất hiện trên cả hai trục bản đồ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 1. Sequence length occurs on both map axes.",
+          "vi": "Hệ số này giả định số mũ 1. Độ dài chuỗi xuất hiện trên cả hai trục bản đồ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "B(2N)² / BN² = 4",
+          "vi": "B(2N)² / BN² = 4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. Sequence length occurs on both map axes.",
+          "vi": "Hệ số này giả định số mũ 3. Độ dài chuỗi xuất hiện trên cả hai trục bản đồ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "B(2N)² / BN² = 4",
+      "vi": "B(2N)² / BN² = 4"
+    }
+  },
+  {
+    "id": "3.1.c",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If D doubles, how does dominant attention memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi D gấp đôi, bộ nhớ chính của attention tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "BN² / BN² = 1",
+          "vi": "BN² / BN² = 1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 1. The dominant map is independent of D.",
+          "vi": "Hệ số này giả định số mũ 1. Bản đồ chính độc lập với D."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 2. The dominant map is independent of D.",
+          "vi": "Hệ số này giả định số mũ 2. Bản đồ chính độc lập với D."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. The dominant map is independent of D.",
+          "vi": "Hệ số này giả định số mũ 3. Bản đồ chính độc lập với D."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "BN² / BN² = 1",
+      "vi": "BN² / BN² = 1"
+    }
+  },
+  {
+    "id": "3.2.a",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If B doubles, how does dominant MLP memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi B gấp đôi, bộ nhớ chính của MLP tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 0. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 0. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "2BND / BND = 2",
+          "vi": "2BND / BND = 2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 2. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 2. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 3. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "2BND / BND = 2",
+      "vi": "2BND / BND = 2"
+    }
+  },
+  {
+    "id": "3.2.b",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If N doubles, how does dominant MLP memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi N gấp đôi, bộ nhớ chính của MLP tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 0. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 0. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "B(2N)D / BND = 2",
+          "vi": "B(2N)D / BND = 2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 2. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 2. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 3. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "B(2N)D / BND = 2",
+      "vi": "B(2N)D / BND = 2"
+    }
+  },
+  {
+    "id": "3.2.c",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "B×N×D activations, N ≫ B,D. Single head, explicit maps, D→D→D MLP. Ignore weights. If D doubles, how does dominant MLP memory scale?",
+      "vi": "Kích hoạt B×N×D, N ≫ B,D. Một đầu, lưu bản đồ, MLP D→D→D. Bỏ qua trọng số. Khi D gấp đôi, bộ nhớ chính của MLP tăng mấy lần?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×",
+          "vi": "1×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 0. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 0. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×",
+          "vi": "2×"
+        },
+        "explanation": {
+          "en": "BN(2D) / BND = 2",
+          "vi": "BN(2D) / BND = 2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×",
+          "vi": "4×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 2. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 2. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×",
+          "vi": "8×"
+        },
+        "explanation": {
+          "en": "This factor assumes power 3. The doubled dimension occurs once.",
+          "vi": "Hệ số này giả định số mũ 3. Chiều tăng gấp đôi xuất hiện một lần."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "BN(2D) / BND = 2",
+      "vi": "BN(2D) / BND = 2"
+    }
+  },
+  {
+    "id": "4.1",
+    "page": 13,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Each position predicts the expression value. Operands are 1 or 2. Length is known. 1 + 1 + 1 = · unmasked · distribution at F (A is first)?",
+      "vi": "Mỗi vị trí dự đoán kết quả biểu thức. Toán hạng là 1 hoặc 2. Biết độ dài chuỗi. 1 + 1 + 1 = · không che · phân phối tại F (A đầu tiên)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "The visible sum exceeds 2 by one.",
+          "vi": "Tổng nhìn thấy lớn hơn 2 một đơn vị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "1+1+1 = 3. All tokens visible.",
+          "vi": "1+1+1 = 3. Thấy mọi token."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "The expression totals one less than 4.",
+          "vi": "Kết quả nhỏ hơn 4 một đơn vị."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 and 4 equally",
+          "vi": "3 và 4 gần bằng nhau"
+        },
+        "explanation": {
+          "en": "All operands are visible, so the result is determined.",
+          "vi": "Đã thấy đủ toán hạng nên kết quả xác định."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "1+1+1 = 3. All tokens visible.",
+      "vi": "1+1+1 = 3. Thấy mọi token."
+    }
+  },
+  {
+    "id": "4.2",
+    "page": 13,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Each position predicts the expression value. Operands are 1 or 2. Length is known. 1 + 1 + 1 = · unmasked · distribution at A (A is first)?",
+      "vi": "Mỗi vị trí dự đoán kết quả biểu thức. Toán hạng là 1 hoặc 2. Biết độ dài chuỗi. 1 + 1 + 1 = · không che · phân phối tại A (A đầu tiên)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "The visible sum exceeds 2 by one.",
+          "vi": "Tổng nhìn thấy lớn hơn 2 một đơn vị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "Full attention sees 1+1+1 = 3.",
+          "vi": "Attention đầy đủ thấy 1+1+1 = 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "The expression totals one less than 4.",
+          "vi": "Kết quả nhỏ hơn 4 một đơn vị."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 and 4 equally",
+          "vi": "3 và 4 gần bằng nhau"
+        },
+        "explanation": {
+          "en": "All operands are visible, so the result is determined.",
+          "vi": "Đã thấy đủ toán hạng nên kết quả xác định."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Full attention sees 1+1+1 = 3.",
+      "vi": "Attention đầy đủ thấy 1+1+1 = 3."
+    }
+  },
+  {
+    "id": "4.3",
+    "page": 14,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Each position predicts the expression value. Operands are 1 or 2. Length is known. 2 + 1 = · causal · distribution at B (A is first)?",
+      "vi": "Mỗi vị trí dự đoán kết quả biểu thức. Toán hạng là 1 hoặc 2. Biết độ dài chuỗi. 2 + 1 = · nhân quả · phân phối tại B (A đầu tiên)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "The smallest possible sum is 3.",
+          "vi": "Tổng nhỏ nhất là 3."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "Assumes the unseen operand is 1.",
+          "vi": "Giả định toán hạng ẩn là 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "Assumes the unseen operand is 2.",
+          "vi": "Giả định toán hạng ẩn là 2."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 and 4 equally",
+          "vi": "3 và 4 gần bằng nhau"
+        },
+        "explanation": {
+          "en": "Only 2 + is visible, giving 2+1 or 2+2.",
+          "vi": "Chỉ thấy 2 + nên có thể là 2+1 hoặc 2+2."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Only 2 + is visible, giving 2+1 or 2+2.",
+      "vi": "Chỉ thấy 2 + nên có thể là 2+1 hoặc 2+2."
+    }
+  },
+  {
+    "id": "4.4",
+    "page": 14,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Each position predicts the expression value. Operands are 1 or 2. Length is known. 2 + 1 = · causal · distribution at D (A is first)?",
+      "vi": "Mỗi vị trí dự đoán kết quả biểu thức. Toán hạng là 1 hoặc 2. Biết độ dài chuỗi. 2 + 1 = · nhân quả · phân phối tại D (A đầu tiên)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "The visible sum exceeds 2 by one.",
+          "vi": "Tổng nhìn thấy lớn hơn 2 một đơn vị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "D sees 2+1 = 3.",
+          "vi": "D thấy 2+1 = 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "The expression totals one less than 4.",
+          "vi": "Kết quả nhỏ hơn 4 một đơn vị."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 and 4 equally",
+          "vi": "3 và 4 gần bằng nhau"
+        },
+        "explanation": {
+          "en": "All operands are visible, so the result is determined.",
+          "vi": "Đã thấy đủ toán hạng nên kết quả xác định."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "D sees 2+1 = 3.",
+      "vi": "D thấy 2+1 = 3."
+    }
+  },
+  {
+    "id": "4.5",
+    "page": 14,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Each position predicts the expression value. Operands are 1 or 2. Length is known. 1 + 1 − 2 = (positions / vị trí 4,1,2,3,0,5) · unmasked · distribution at B (A is first)?",
+      "vi": "Mỗi vị trí dự đoán kết quả biểu thức. Toán hạng là 1 hoặc 2. Biết độ dài chuỗi. 1 + 1 − 2 = (positions / vị trí 4,1,2,3,0,5) · không che · phân phối tại B (A đầu tiên)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "Order by position: 2+1−1 = 2.",
+          "vi": "Sắp xếp theo vị trí được 2+1−1 = 2."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "3 is the intermediate sum before subtraction.",
+          "vi": "3 là tổng trước khi trừ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "The last operation subtracts 1.",
+          "vi": "Phép cuối trừ 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 and 4 equally",
+          "vi": "3 và 4 gần bằng nhau"
+        },
+        "explanation": {
+          "en": "Every token is visible and has an encoded position.",
+          "vi": "Mọi token đều khả kiến và có mã vị trí."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Order by position: 2+1−1 = 2.",
+      "vi": "Sắp xếp theo vị trí được 2+1−1 = 2."
+    }
+  }
+]

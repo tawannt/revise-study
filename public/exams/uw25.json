@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "1.1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which softmax statements hold?",
+      "vi": "Nhận định nào đúng về softmax?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Constant shifts preserve outputs.",
+          "vi": "Cộng hằng số chung giữ đầu ra."
+        },
+        "explanation": {
+          "en": "exp(α) cancels.",
+          "vi": "exp(α) triệt tiêu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Ties break differentiability.",
+          "vi": "Bằng điểm làm mất khả vi."
+        },
+        "explanation": {
+          "en": "Exponentials and division remain smooth.",
+          "vi": "Hàm mũ và phép chia vẫn trơn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Total CE = −Σ log p(yᵢ)",
+          "vi": "Tổng CE = −Σ log p(yᵢ)"
+        },
+        "explanation": {
+          "en": "Sum negative log likelihoods.",
+          "vi": "Cộng các log hợp lý âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Probabilities sum above 1.",
+          "vi": "Tổng xác suất lớn hơn 1."
+        },
+        "explanation": {
+          "en": "Normalization gives exactly 1.",
+          "vi": "Chuẩn hóa cho đúng 1."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Likely effect of an excessive full-batch learning rate?",
+      "vi": "Tốc độ học toàn lô quá lớn thường dẫn đến gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Very slow small steps",
+          "vi": "Bước nhỏ rất chậm"
+        },
+        "explanation": {
+          "en": "Tiny steps suggest a low rate.",
+          "vi": "Bước nhỏ thường do tốc độ thấp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Divergence or oscillation",
+          "vi": "Phân kỳ hoặc dao động"
+        },
+        "explanation": {
+          "en": "Updates overshoot the valley.",
+          "vi": "Bước cập nhật vượt đáy."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Guaranteed global minimum",
+          "vi": "Chắc chắn đạt cực tiểu toàn cục"
+        },
+        "explanation": {
+          "en": "May miss a minimum.",
+          "vi": "Có thể vượt cực tiểu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Gradient always zero",
+          "vi": "Gradient luôn bằng 0"
+        },
+        "explanation": {
+          "en": "Large steps do not imply stationarity.",
+          "vi": "Bước lớn không đảm bảo điểm dừng."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which definitions hold?",
+      "vi": "Định nghĩa nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "ReLU = max(x,0)",
+          "vi": "ReLU = max(x,0)"
+        },
+        "explanation": {
+          "en": "Negative inputs map to 0.",
+          "vi": "Đầu vào âm về 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Leaky ReLU = max(0.01,x)",
+          "vi": "Leaky ReLU = max(0.01,x)"
+        },
+        "explanation": {
+          "en": "Use 0.01x.",
+          "vi": "Phải dùng 0.01x."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "LayerNorm uses batch statistics at test.",
+          "vi": "LayerNorm dùng thống kê lô khi kiểm tra."
+        },
+        "explanation": {
+          "en": "It normalizes each sample.",
+          "vi": "Chuẩn hóa từng mẫu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "BatchNorm uses running statistics at test.",
+          "vi": "BatchNorm dùng thống kê tích lũy khi kiểm tra."
+        },
+        "explanation": {
+          "en": "Uses training estimates.",
+          "vi": "Dùng ước lượng lúc học."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Why use convolutions for images?",
+      "vi": "Vì sao dùng tích chập cho ảnh?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "More parameters",
+          "vi": "Nhiều tham số hơn"
+        },
+        "explanation": {
+          "en": "Sharing saves parameters.",
+          "vi": "Chia sẻ tiết kiệm tham số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Locality and weight sharing",
+          "vi": "Tính cục bộ và chia sẻ trọng số"
+        },
+        "explanation": {
+          "en": "Same filter detects local patterns anywhere.",
+          "vi": "Cùng bộ lọc phát hiện mẫu cục bộ mọi nơi."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "All pixels connected globally",
+          "vi": "Nối toàn bộ pixel"
+        },
+        "explanation": {
+          "en": "Kernels see patches.",
+          "vi": "Bộ lọc nhìn vùng nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Nondifferentiability",
+          "vi": "Không khả vi"
+        },
+        "explanation": {
+          "en": "Convolution is differentiable.",
+          "vi": "Tích chập khả vi."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Select INCORRECT statements about recurrent networks.",
+      "vi": "Chọn nhận định SAI về mạng hồi quy."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Vanilla RNN gradients can vanish.",
+          "vi": "Gradient RNN có thể tiêu biến."
+        },
+        "explanation": {
+          "en": "True from repeated products.",
+          "vi": "Đúng do tích lặp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Clipping worsens explosions.",
+          "vi": "Cắt gradient làm bùng nổ nặng hơn."
+        },
+        "explanation": {
+          "en": "Clipping caps the norm.",
+          "vi": "Cắt chặn chuẩn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Forget gate lies in (0,1).",
+          "vi": "Cổng quên thuộc (0,1)."
+        },
+        "explanation": {
+          "en": "Sigmoid ensures this.",
+          "vi": "Sigmoid đảm bảo điều này."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Explicit positions are required.",
+          "vi": "Bắt buộc mã hóa vị trí."
+        },
+        "explanation": {
+          "en": "Recurrence encodes order.",
+          "vi": "Hồi quy mã hóa thứ tự."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.6",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Select INCORRECT scaled dot-product attention statements.",
+      "vi": "Chọn nhận định SAI về attention tích vô hướng có chia tỷ lệ."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Dividing by √d limits saturation.",
+          "vi": "Chia √d hạn chế bão hòa."
+        },
+        "explanation": {
+          "en": "Controls logit variance.",
+          "vi": "Kiểm soát phương sai logits."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Q and K share feature width.",
+          "vi": "Q và K cùng chiều đặc trưng."
+        },
+        "explanation": {
+          "en": "Needed for the dot product.",
+          "vi": "Cần cho tích vô hướng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Positions cannot be learned.",
+          "vi": "Không thể học vị trí."
+        },
+        "explanation": {
+          "en": "Position tables are trainable.",
+          "vi": "Bảng vị trí có thể học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Heads are concatenated.",
+          "vi": "Ghép nối các đầu."
+        },
+        "explanation": {
+          "en": "Standard multi-head output joins heads.",
+          "vi": "Đầu ra chuẩn nối các đầu."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1.a",
+    "page": 5,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. (z₁,a₁,z₂,a₂,ŷ)?",
+      "vi": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. (z₁,a₁,z₂,a₂,ŷ)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(1,1,−2,0,2)",
+          "vi": "(1,1,−2,0,2)"
+        },
+        "explanation": {
+          "en": "ReLU(−2)=0 → ŷ = 2(1+0) = 2.",
+          "vi": "ReLU(−2)=0 → ŷ = 2(1+0) = 2."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(1,1,−2,−2,−2)",
+          "vi": "(1,1,−2,−2,−2)"
+        },
+        "explanation": {
+          "en": "Negative z₂ is clipped at zero.",
+          "vi": "z₂ âm bị chặn ở 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(1,1,2,2,6)",
+          "vi": "(1,1,2,2,6)"
+        },
+        "explanation": {
+          "en": "The second weight is negative.",
+          "vi": "Trọng số thứ hai âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(1,1,−2,0,1)",
+          "vi": "(1,1,−2,0,1)"
+        },
+        "explanation": {
+          "en": "Missing the output multiplier w₃=2.",
+          "vi": "Thiếu hệ số đầu ra w₃=2."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "ReLU(−2)=0 → ŷ = 2(1+0) = 2.",
+      "vi": "ReLU(−2)=0 → ŷ = 2(1+0) = 2."
+    }
+  },
+  {
+    "id": "2.1.b",
+    "page": 7,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. ∇w L?",
+      "vi": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. ∇w L?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(2,0,1)",
+          "vi": "(2,0,1)"
+        },
+        "explanation": {
+          "en": "Missing x=2 in the first gradient.",
+          "vi": "Thiếu x=2 trong gradient đầu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(4,4,1)",
+          "vi": "(4,4,1)"
+        },
+        "explanation": {
+          "en": "The second ReLU is inactive.",
+          "vi": "ReLU thứ hai không hoạt động."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(4,0,1)",
+          "vi": "(4,0,1)"
+        },
+        "explanation": {
+          "en": "ŷ−1=1 → (1×2×2, 1×2×0, 1×(1+0)).",
+          "vi": "ŷ−1=1 → (1×2×2, 1×2×0, 1×(1+0))."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(4,0,2)",
+          "vi": "(4,0,2)"
+        },
+        "explanation": {
+          "en": "The sum entering w₃ is 1, not 2.",
+          "vi": "Tổng đi vào w₃ bằng 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "ŷ−1=1 → (1×2×2, 1×2×0, 1×(1+0)).",
+      "vi": "ŷ−1=1 → (1×2×2, 1×2×0, 1×(1+0))."
+    }
+  },
+  {
+    "id": "2.2",
+    "page": 8,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. SGD η = 0.1 → w?",
+      "vi": "x = 2, w = (0.5,−1,2), zᵢ = wᵢx, aᵢ = ReLU(zᵢ), ŷ = w₃(a₁+a₂), L = (ŷ−1)²/2. SGD η = 0.1 → w?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(0.9,−1,2.1)",
+          "vi": "(0.9,−1,2.1)"
+        },
+        "explanation": {
+          "en": "This performs ascent.",
+          "vi": "Đây là bước tăng gradient."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(0.1,−1,1.9)",
+          "vi": "(0.1,−1,1.9)"
+        },
+        "explanation": {
+          "en": "w − 0.1(4,0,1) = (0.1,−1,1.9).",
+          "vi": "w − 0.1(4,0,1) = (0.1,−1,1.9)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(0.3,−1,1.9)",
+          "vi": "(0.3,−1,1.9)"
+        },
+        "explanation": {
+          "en": "The first gradient includes both x and w₃.",
+          "vi": "Gradient đầu chứa cả x và w₃."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(0.1,−1.4,1.9)",
+          "vi": "(0.1,−1.4,1.9)"
+        },
+        "explanation": {
+          "en": "The second weight has zero gradient.",
+          "vi": "Trọng số hai có gradient bằng 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "w − 0.1(4,0,1) = (0.1,−1,1.9).",
+      "vi": "w − 0.1(4,0,1) = (0.1,−1,1.9)."
+    }
+  },
+  {
+    "id": "3.1",
+    "page": 9,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "4×4 input, 2×2 filter, padding 0, stride 1. Output size?",
+      "vi": "Đầu vào 4×4, lọc 2×2, đệm 0, bước 1. Cỡ đầu ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×1",
+          "vi": "1×1"
+        },
+        "explanation": {
+          "en": "A 2×2 filter has multiple valid positions.",
+          "vi": "Bộ lọc 2×2 có nhiều vị trí hợp lệ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×2",
+          "vi": "2×2"
+        },
+        "explanation": {
+          "en": "Counts moves instead of positions.",
+          "vi": "Chỉ đếm số lần dịch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3×3",
+          "vi": "3×3"
+        },
+        "explanation": {
+          "en": "4−2+1=3.",
+          "vi": "4−2+1=3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4×4",
+          "vi": "4×4"
+        },
+        "explanation": {
+          "en": "A fourth start would overrun the edge.",
+          "vi": "Vị trí thứ tư vượt biên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "4−2+1=3.",
+      "vi": "4−2+1=3."
+    }
+  },
+  {
+    "id": "3.2",
+    "page": 9,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "4×4 input, 2×2 filter, padding 1, stride 2. Output size?",
+      "vi": "Đầu vào 4×4, lọc 2×2, đệm 1, bước 2. Cỡ đầu ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×1",
+          "vi": "1×1"
+        },
+        "explanation": {
+          "en": "The padded width is six.",
+          "vi": "Chiều rộng sau đệm là sáu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2×2",
+          "vi": "2×2"
+        },
+        "explanation": {
+          "en": "Omits the two padded borders.",
+          "vi": "Bỏ hai biên đệm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3×3",
+          "vi": "3×3"
+        },
+        "explanation": {
+          "en": "(4+2−2)/2+1=3. Padding covers edges while stride skips positions.",
+          "vi": "(4+2−2)/2+1=3. Đệm phủ biên còn bước lớn bỏ qua vị trí."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4×4",
+          "vi": "4×4"
+        },
+        "explanation": {
+          "en": "Stride two permits starts at 0,2,4 only.",
+          "vi": "Bước hai chỉ cho vị trí 0,2,4."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(4+2−2)/2+1=3. Padding covers edges while stride skips positions.",
+      "vi": "(4+2−2)/2+1=3. Đệm phủ biên còn bước lớn bỏ qua vị trí."
+    }
+  },
+  {
+    "id": "3.3",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "I = [[1,0,2,1],[2,1,0,0],[1,2,1,2],[0,1,2,1]]. MaxPool 2×2, stride = 2, p = 0?",
+      "vi": "I = [[1,0,2,1],[2,1,0,0],[1,2,1,2],[0,1,2,1]]. MaxPool 2×2, bước = 2, p = 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "[[1,2],[1,1]]",
+          "vi": "[[1,2],[1,1]]"
+        },
+        "explanation": {
+          "en": "The top left patch contains a 2.",
+          "vi": "Vùng trên trái có số 2."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "[[2,1],[2,1]]",
+          "vi": "[[2,1],[2,1]]"
+        },
+        "explanation": {
+          "en": "Both right patches contain 2.",
+          "vi": "Cả hai vùng bên phải đều có số 2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "[[1,1],[1,1]]",
+          "vi": "[[1,1],[1,1]]"
+        },
+        "explanation": {
+          "en": "Pooling takes maxima, not representative values.",
+          "vi": "Gộp lấy cực đại, không lấy giá trị đại diện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "[[2,2],[2,2]]",
+          "vi": "[[2,2],[2,2]]"
+        },
+        "explanation": {
+          "en": "Each disjoint quadrant contains 2 and nothing larger.",
+          "vi": "Mỗi góc rời nhau đều có 2 và không có số lớn hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each disjoint quadrant contains 2 and nothing larger.",
+      "vi": "Mỗi góc rời nhau đều có 2 và không có số lớn hơn."
+    }
+  },
+  {
+    "id": "3.4",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which tradeoff describes downsampling?",
+      "vi": "Đánh đổi nào đúng khi giảm mẫu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Strided conv learns features but may alias, max pooling tolerates shifts but loses detail.",
+          "vi": "Tích chập bước lớn học đặc trưng nhưng có thể gây răng cưa, gộp cực đại chịu dịch nhỏ nhưng mất chi tiết."
+        },
+        "explanation": {
+          "en": "Learned sampling vs fixed aggregation.",
+          "vi": "Lấy mẫu có học so với gộp cố định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Pooling learns filters",
+          "vi": "Pooling học bộ lọc"
+        },
+        "explanation": {
+          "en": "Max has no weights.",
+          "vi": "Max không có trọng số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Stride guarantees no aliasing",
+          "vi": "Bước lớn đảm bảo không méo phổ"
+        },
+        "explanation": {
+          "en": "Skipping can lose high frequencies.",
+          "vi": "Bỏ mẫu có thể mất tần số cao."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Pooling is reversible",
+          "vi": "Pooling khả nghịch"
+        },
+        "explanation": {
+          "en": "Nonmaximal values disappear.",
+          "vi": "Giá trị ngoài cực đại bị mất."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.1",
+    "page": 12,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "RNN training loss falls but validation collapses beyond 50 steps. Which two diagnostics and remedies fit?",
+      "vi": "Loss học RNN giảm nhưng kiểm định sụp sau 50 bước. Hai cách kiểm tra và khắc phục nào phù hợp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Only inspect final loss",
+          "vi": "Chỉ xem loss cuối"
+        },
+        "explanation": {
+          "en": "Hides time dependence.",
+          "vi": "Che mất phụ thuộc thời gian."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Track gradient by time and try gates, split accuracy by length and train progressively longer sequences",
+          "vi": "Theo dõi gradient theo bước và thử cổng, tách độ chính xác theo độ dài và tăng dần độ dài khi học"
+        },
+        "explanation": {
+          "en": "Tests vanishing gradients and short-sequence overfitting.",
+          "vi": "Kiểm tra tiêu biến gradient và quá khớp chuỗi ngắn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Shuffle token order",
+          "vi": "Trộn thứ tự token"
+        },
+        "explanation": {
+          "en": "Destroys dependencies.",
+          "vi": "Phá phụ thuộc."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Train only shorter sequences",
+          "vi": "Chỉ học chuỗi ngắn hơn"
+        },
+        "explanation": {
+          "en": "Widens the length gap.",
+          "vi": "Tăng chênh lệch độ dài."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.2",
+    "page": 12,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Early gradients vanish, recent ones spike. Which pair helps?",
+      "vi": "Gradient đầu chuỗi tiêu biến, cuối chuỗi tăng vọt. Cặp nào hữu ích?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Raise learning rate twice",
+          "vi": "Tăng đôi tốc độ học"
+        },
+        "explanation": {
+          "en": "Can worsen spikes.",
+          "vi": "Có thể tăng đột biến."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Clip only tiny gradients",
+          "vi": "Chỉ cắt gradient nhỏ"
+        },
+        "explanation": {
+          "en": "Weakens early signals.",
+          "vi": "Làm yếu tín hiệu đầu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Clip large norms and add residual paths or LayerNorm",
+          "vi": "Cắt chuẩn lớn và thêm nhánh tắt hoặc LayerNorm"
+        },
+        "explanation": {
+          "en": "Clipping limits spikes, skip paths aid gradient flow.",
+          "vi": "Cắt hạn chế đột biến, nhánh tắt hỗ trợ truyền gradient."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Remove memory and lengthen chains",
+          "vi": "Bỏ bộ nhớ và kéo dài chuỗi"
+        },
+        "explanation": {
+          "en": "More products worsen decay.",
+          "vi": "Nhân nhiều hơn làm suy giảm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.1",
+    "page": 14,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Greedy longest match (␣ = space). Which IDs?",
+      "vi": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Khớp tiền tố dài nhất (␣ là khoảng trắng). Dãy ID nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2,3,5,1,6,1,7,1,3,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,1,3,9,1,10,11"
+        },
+        "explanation": {
+          "en": "Both dog tokens consume trailing spaces. After the, emit 1 then 3.",
+          "vi": "Cả hai dog ăn khoảng trắng sau. Sau the xuất 1 rồi 3."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2,4,1,5,1,6,1,7,1,3,9,1,10,11",
+          "vi": "2,4,1,5,1,6,1,7,1,3,9,1,10,11"
+        },
+        "explanation": {
+          "en": "Token 3 matches a longer first dog prefix than 4.",
+          "vi": "Token 3 khớp tiền tố dog đầu dài hơn 4."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2,3,5,1,6,1,7,4,1,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,4,1,9,1,10,11"
+        },
+        "explanation": {
+          "en": "Token 4 cannot consume the space after the.",
+          "vi": "Token 4 không ăn được khoảng trắng sau the."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2,3,5,1,6,1,7,4,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,4,9,1,10,11"
+        },
+        "explanation": {
+          "en": "Omits the leading space and misses token 3.",
+          "vi": "Bỏ khoảng trắng trước và bỏ lỡ token 3."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Both dog tokens consume trailing spaces. After the, emit 1 then 3.",
+      "vi": "Cả hai dog ăn khoảng trắng sau. Sau the xuất 1 rồi 3."
+    }
+  },
+  {
+    "id": "5.2",
+    "page": 15,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Can unmasked attention without positions distinguish the two dog occurrences?",
+      "vi": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Attention không che, không mã hóa vị trí có phân biệt được hai lần dog?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "No, identical token",
+          "vi": "Không, cùng token"
+        },
+        "explanation": {
+          "en": "Both IDs are 3, so Q,K,V match.",
+          "vi": "Cả hai ID là 3 nên Q,K,V trùng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Yes, distinct token IDs",
+          "vi": "Có, ID khác nhau"
+        },
+        "explanation": {
+          "en": "Both greedy matches use 3.",
+          "vi": "Cả hai lần tham lam đều dùng 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Yes, via absolute order",
+          "vi": "Có, nhờ thứ tự tuyệt đối"
+        },
+        "explanation": {
+          "en": "No position information was supplied.",
+          "vi": "Không cung cấp vị trí."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "No, all words collapse",
+          "vi": "Không, mọi từ giống nhau"
+        },
+        "explanation": {
+          "en": "Other vocabulary items retain their own embeddings.",
+          "vi": "Các mục khác vẫn có embedding riêng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Both IDs are 3, so Q,K,V match.",
+      "vi": "Cả hai ID là 3 nên Q,K,V trùng."
+    }
+  },
+  {
+    "id": "5.3",
+    "page": 15,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=␣dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Greedy longest match (␣ = space). Which IDs?",
+      "vi": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=␣dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Khớp tiền tố dài nhất (␣ là khoảng trắng). Dãy ID nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2,3,5,1,6,1,7,1,3,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,1,3,9,1,10,11"
+        },
+        "explanation": {
+          "en": "Token 4 beats the single space after the.",
+          "vi": "Token 4 dài hơn một khoảng trắng sau the."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2,4,1,5,1,6,1,7,1,3,9,1,10,11",
+          "vi": "2,4,1,5,1,6,1,7,1,3,9,1,10,11"
+        },
+        "explanation": {
+          "en": "The first dog has no leading space left after token 2.",
+          "vi": "Sau token 2 không còn khoảng trắng trước dog đầu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2,3,5,1,6,1,7,4,1,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,4,1,9,1,10,11"
+        },
+        "explanation": {
+          "en": "After the, token 4 consumes only the leading space and dog, so 1 must precede 9.",
+          "vi": "Sau the, token 4 chỉ ăn khoảng trắng trước và dog nên phải có 1 trước 9."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2,3,5,1,6,1,7,4,9,1,10,11",
+          "vi": "2,3,5,1,6,1,7,4,9,1,10,11"
+        },
+        "explanation": {
+          "en": "This is the PDF sequence, but token 4 lacks a trailing space.",
+          "vi": "Đây là dãy trong PDF nhưng token 4 không chứa khoảng trắng sau."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The PDF omits the remaining space after token 4. The displayed answer follows the dictionary.",
+      "vi": "PDF bỏ sót khoảng trắng sau token 4. Đáp án hiển thị theo từ điển."
+    },
+    "solution": {
+      "en": "After the, token 4 consumes only the leading space and dog, so 1 must precede 9.",
+      "vi": "Sau the, token 4 chỉ ăn khoảng trắng trước và dog nên phải có 1 trước 9."
+    }
+  },
+  {
+    "id": "5.4",
+    "page": 16,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=␣dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Can unmasked attention without positions distinguish the two dog occurrences?",
+      "vi": "The dog that chased the dog was tired.\n\n1=␣, 2=The␣, 3=dog␣, 4=␣dog, 5=that, 6=chased, 7=the, 8=dog., 9=was, 10=tired, 11=. Attention không che, không mã hóa vị trí có phân biệt được hai lần dog?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "No, identical token",
+          "vi": "Không, cùng token"
+        },
+        "explanation": {
+          "en": "Leading and trailing spaces produce distinct IDs.",
+          "vi": "Khoảng trắng trước và sau cho ID khác nhau."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Yes, distinct token IDs",
+          "vi": "Có, ID khác nhau"
+        },
+        "explanation": {
+          "en": "IDs 3 and 4 can learn different embeddings.",
+          "vi": "ID 3 và 4 có thể học embedding khác nhau."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Yes, via absolute order",
+          "vi": "Có, nhờ thứ tự tuyệt đối"
+        },
+        "explanation": {
+          "en": "The distinction comes from token identity, not position.",
+          "vi": "Khác biệt do ID token, không do vị trí."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "No, all words collapse",
+          "vi": "Không, mọi từ giống nhau"
+        },
+        "explanation": {
+          "en": "Distinct IDs can have different embeddings.",
+          "vi": "Các ID có thể có embedding khác nhau."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "IDs 3 and 4 can learn different embeddings.",
+      "vi": "ID 3 và 4 có thể học embedding khác nhau."
+    }
+  },
+  {
+    "id": "5.5",
+    "page": 16,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Why still encode positions for distinct tokens?",
+      "vi": "Vì sao vẫn mã hóa vị trí khi token khác nhau?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Shrink vocabulary",
+          "vi": "Giảm từ vựng"
+        },
+        "explanation": {
+          "en": "IDs are unchanged.",
+          "vi": "ID không đổi."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Force uniform attention",
+          "vi": "Ép attention đều"
+        },
+        "explanation": {
+          "en": "Weights can differ.",
+          "vi": "Trọng số có thể khác."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Remove embeddings",
+          "vi": "Bỏ embedding"
+        },
+        "explanation": {
+          "en": "Content remains essential.",
+          "vi": "Nội dung vẫn cần thiết."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Represent order and distance",
+          "vi": "Biểu diễn thứ tự và khoảng cách"
+        },
+        "explanation": {
+          "en": "Self-attention alone is permutation equivariant.",
+          "vi": "Self-attention đơn thuần đẳng biến với hoán vị."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  }
+]

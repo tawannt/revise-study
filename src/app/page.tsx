@@ -1,10 +1,11 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
-import ReactMarkdown from 'react-markdown'
-import rehypeKatex from 'rehype-katex'
-import remarkMath from 'remark-math'
+import Markdown from './markdown'
+import Exams from './exams'
+import catalog from '@/data/exams/catalog.json'
 import {
+  Files,
   ArrowLeft,
   ArrowRight,
   BarChart3,
@@ -55,7 +56,7 @@ type SavedState = {
   locale?: 'en' | 'vi'
   theme?: 'light' | 'dark'
 }
-type View = 'home' | 'quiz' | 'summary'
+type View = 'exams' | 'home' | 'quiz' | 'summary'
 
 const questions = questionData as Question[]
 const subjects = [...new Set(questions.map((question) => question.category))]
@@ -112,7 +113,7 @@ const copy = {
     pickUp: 'PICK UP WHERE YOU LEFT OFF', keepGoing: 'Keep your momentum going.', nextIdea: 'Your next good idea starts here.', continueCopy: 'Continue through your question set at your own pace.',
     continue: 'Continue studying', start: 'Start studying', learningPath: 'YOUR LEARNING PATH', explore: 'Explore your subjects', chooseTopic: 'Choose a topic to focus your next session.',
     shuffle: 'Shuffle order', viewAll: 'View all questions', done: 'done', thoughtful: 'Made for thoughtful learning.', progressLocal: 'Your progress stays in this browser', reset: 'Reset progress',
-    confirmReset: 'Clear all saved answers and progress on this device?', backOverview: 'Back to overview', selectAll: 'Select all that apply', question: 'Question',
+    confirmReset: 'Clear subject practice progress? Exam attempts will be kept.', backOverview: 'Back to overview', selectAll: 'Select all that apply', question: 'Question',
     questionLabel: 'QUESTION', multipleAnswers: 'Multiple answers', singleAnswer: 'Single answer', chooseSome: 'Choose one or more options', chooseBest: 'Choose the best answer',
     correct: 'Correct', yourAnswer: 'Your answer', needsClarification: 'Needs clarification · not scored', right: 'That’s right. Nice work.', notQuite: 'Not quite — review the reasoning.',
     explanationHint: 'Each option includes a short explanation to help you understand the answer.', previous: 'Previous', reviewQuestion: 'Review question', checkAnswer: 'Check answer',
@@ -135,7 +136,7 @@ const copy = {
     pickUp: 'TIẾP TỤC TỪ CHỖ BẠN ĐÃ DỪNG', keepGoing: 'Tiếp tục giữ nhịp học nhé.', nextIdea: 'Bắt đầu lượt ôn tập tiếp theo.', continueCopy: 'Ôn bộ câu hỏi theo nhịp độ của riêng bạn.',
     continue: 'Tiếp tục ôn tập', start: 'Bắt đầu ôn tập', learningPath: 'LỘ TRÌNH HỌC TẬP', explore: 'Khám phá các chủ đề', chooseTopic: 'Chọn chủ đề cho lượt ôn tiếp theo.',
     shuffle: 'Xáo trộn câu hỏi', viewAll: 'Xem tất cả câu hỏi', done: 'đã xong', thoughtful: 'Dành cho việc học tập tập trung.', progressLocal: 'Tiến độ được lưu trong trình duyệt này', reset: 'Xóa tiến độ',
-    confirmReset: 'Xóa tất cả câu trả lời và tiến độ đã lưu trên thiết bị này?', backOverview: 'Về trang tổng quan', selectAll: 'Chọn tất cả đáp án đúng', question: 'Câu hỏi',
+    confirmReset: 'Xóa tiến độ ôn theo chủ đề? Các lượt làm đề thi vẫn được giữ.', backOverview: 'Về trang tổng quan', selectAll: 'Chọn tất cả đáp án đúng', question: 'Câu hỏi',
     questionLabel: 'CÂU HỎI', multipleAnswers: 'Có thể chọn nhiều đáp án', singleAnswer: 'Chọn một đáp án', chooseSome: 'Chọn một hoặc nhiều phương án', chooseBest: 'Chọn phương án phù hợp nhất',
     correct: 'Chính xác', yourAnswer: 'Bạn đã chọn', needsClarification: 'Cần xem lại · không tính điểm', right: 'Chính xác rồi, làm tốt lắm!', notQuite: 'Chưa chính xác — hãy xem phần giải thích.',
     explanationHint: 'Mỗi phương án có lời giải thích ngắn để giúp bạn hiểu đáp án.', previous: 'Câu trước', reviewQuestion: 'Xem câu hỏi', checkAnswer: 'Kiểm tra đáp án',
@@ -156,16 +157,6 @@ function displaySubject(subject: string, locale: 'en' | 'vi') {
 
 function sameAnswers(selected: string[], correct: string[]) {
   return selected.length === correct.length && selected.every((answer) => correct.includes(answer))
-}
-
-function Markdown({ children, className = '' }: { children: string; className?: string }) {
-  return (
-    <div className={`markdown ${className}`}>
-      <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
-        {children}
-      </ReactMarkdown>
-    </div>
-  )
 }
 
 export default function HomePage() {
@@ -205,6 +196,7 @@ export default function HomePage() {
     } catch {
       localStorage.removeItem(STORAGE_KEY)
     }
+    if (window.location.hash === '#exams') setView('exams')
     setHydrated(true)
   }, [])
 
@@ -225,6 +217,13 @@ export default function HomePage() {
     }
     localStorage.setItem(STORAGE_KEY, JSON.stringify(value))
   }, [answers, sessionIds, sessionIndex, activeCategory, locale, theme, hydrated])
+
+  useEffect(() => {
+    if (!hydrated) return
+    if (view === 'exams') history.replaceState(null, '', '#exams')
+    else if (location.hash === '#exams') history.replaceState(null, '', location.pathname + location.search)
+    window.scrollTo(0, 0)
+  }, [view, hydrated])
 
   const activeQuestion = useMemo(() => {
     const id = sessionIds[sessionIndex]
@@ -329,6 +328,9 @@ export default function HomePage() {
         <button className={`nav-item ${view === 'home' ? 'nav-item-active' : ''}`} onClick={() => { setView('home'); setSidebarOpen(false) }}>
           <BookOpen size={18} /><span>{t.overview}</span>
         </button>
+        <button className={`nav-item ${view === 'exams' ? 'nav-item-active' : ''}`} onClick={() => { setView('exams'); setSidebarOpen(false) }}>
+          <Files size={18} /><span>{locale === 'vi' ? 'Đề thi' : 'Exams'}</span><span className="nav-count">{catalog.length}</span>
+        </button>
         <div className="sidebar-caption subject-label">{t.subjectsCaps}</div>
         <nav className="subject-nav" aria-label={t.subjectsCaps}>
           {subjects.map((subject) => {
@@ -355,7 +357,7 @@ export default function HomePage() {
       <main className="main-area">
         <header className="topbar">
           <button className="mobile-menu icon-button" onClick={() => setSidebarOpen(true)} aria-label={t.openMenu}><Menu size={20} /></button>
-          <div className="breadcrumb"><span>{t.studySpace}</span><ChevronRight size={14} /><strong>{view === 'quiz' ? displaySubject(activeQuestion?.category ?? '', locale) : view === 'summary' ? t.results : t.overview}</strong></div>
+          <div className="breadcrumb"><span>{t.studySpace}</span><ChevronRight size={14} /><strong>{view === 'quiz' ? displaySubject(activeQuestion?.category ?? '', locale) : view === 'summary' ? t.results : view === 'exams' ? (locale === 'vi' ? 'Đề thi' : 'Exams') : t.overview}</strong></div>
           <div className="topbar-right">
             <span className="local-badge"><span className="local-dot" />{t.saved}</span>
             <button className="theme-toggle" onClick={() => setTheme((current) => current === 'light' ? 'dark' : 'light')} aria-label={t.switchTheme(theme === 'light' ? 'dark' : 'light')} title={t.switchTheme(theme === 'light' ? 'dark' : 'light')}>
@@ -364,6 +366,8 @@ export default function HomePage() {
             <button className="language-toggle" onClick={() => setLocale((current) => current === 'en' ? 'vi' : 'en')} aria-label={t.switchLanguage} title={t.switchLanguage}>{locale === 'en' ? 'VI' : 'EN'}</button>
           </div>
         </header>
+
+        {view === 'exams' && <Exams locale={locale} />}
 
         {view === 'home' && (
           <div className="page-content home-content">

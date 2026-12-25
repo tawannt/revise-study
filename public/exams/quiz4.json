@@ -1,0 +1,710 @@
+[
+  {
+    "id": "1.1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Autoregressive decoder-only models use causal attention in training and inference.",
+      "vi": "Mô hình tự hồi quy chỉ có decoder dùng attention nhân quả khi học và suy luận."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Future tokens must be excluded from next-token predictions.",
+          "vi": "Dự đoán token tiếp theo phải loại thông tin tương lai."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Future tokens must be excluded from next-token predictions.",
+          "vi": "Dự đoán token tiếp theo phải loại thông tin tương lai."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "90% vs 20% on different pretext tasks guarantees better transfer for the first model.",
+      "vi": "Đạt 90% so với 20% trên hai tác vụ tiền huấn luyện khác nhau đảm bảo mô hình đầu chuyển giao tốt hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Transfer depends on task alignment, and the scores are not directly comparable.",
+          "vi": "Chuyển giao phụ thuộc độ tương đồng tác vụ, hai điểm không so sánh trực tiếp được."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Transfer depends on task alignment, and the scores are not directly comparable.",
+          "vi": "Chuyển giao phụ thuộc độ tương đồng tác vụ, hai điểm không so sánh trực tiếp được."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Prompting with worked reasoning examples is in-context learning.",
+      "vi": "Đưa ví dụ có lập luận từng bước vào prompt là học trong ngữ cảnh."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Examples guide predictions without weight updates.",
+          "vi": "Ví dụ hướng dẫn dự đoán mà không cập nhật trọng số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Examples guide predictions without weight updates.",
+          "vi": "Ví dụ hướng dẫn dự đoán mà không cập nhật trọng số."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "CLIP needs at least 50 individual encodings for 10 images and 4 shared class prompts with unlimited memory.",
+      "vi": "CLIP cần ít nhất 50 lượt mã hóa cho 10 ảnh và 4 prompt lớp dùng chung khi bộ nhớ vô hạn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Cache four text vectors once: 10 + 4 = 14.",
+          "vi": "Lưu bốn vector văn bản một lần, tổng là 10 + 4 = 14."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Cache four text vectors once: 10 + 4 = 14.",
+          "vi": "Lưu bốn vector văn bản một lần, tổng là 10 + 4 = 14."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Each dot is a completed run. Colours indicate fixed FLOPs. Read final training loss versus parameter count.",
+      "vi": "Mỗi điểm là một lần huấn luyện. Màu thể hiện ngân sách FLOP. Đọc loss cuối theo số tham số."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A and B have similar size.",
+          "vi": "A và B cùng cỡ."
+        },
+        "explanation": {
+          "en": "Different x coordinates.",
+          "vi": "Hoành độ khác nhau."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B and C have similar size.",
+          "vi": "B và C cùng cỡ."
+        },
+        "explanation": {
+          "en": "Both are near 3B.",
+          "vi": "Cả hai gần 3 tỷ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "At 6e18 choose just under 300M.",
+          "vi": "Với 6e18 chọn dưới 300 triệu một chút."
+        },
+        "explanation": {
+          "en": "The lightest curve bottoms out left of 300M.",
+          "vi": "Đáy đường sáng nhất nằm bên trái 300 triệu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "At 1e21 choose just above 6B.",
+          "vi": "Với 1e21 chọn hơn 6 tỷ một chút."
+        },
+        "explanation": {
+          "en": "The minimum is left of 3B.",
+          "vi": "Cực tiểu nằm bên trái 3 tỷ."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "More training at fixed size lowers loss.",
+          "vi": "Cùng cỡ, học thêm làm giảm loss."
+        },
+        "explanation": {
+          "en": "Compare colours vertically at one x.",
+          "vi": "So màu theo chiều dọc tại cùng x."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Always choose the largest model.",
+          "vi": "Luôn chọn mô hình lớn nhất."
+        },
+        "explanation": {
+          "en": "The curves rise again past an interior minimum.",
+          "vi": "Các đường cong tăng lại sau cực tiểu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "images": [
+      {
+        "src": "/exams/6-4.png",
+        "caption": {
+          "en": "Final training loss versus model size for each compute budget.",
+          "vi": "Loss huấn luyện cuối theo số tham số ứng với từng ngân sách tính toán."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2.a",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Only the new dog-breed classifier head is trained. Which pretraining best explains line 1?",
+      "vi": "Chỉ huấn luyện đầu phân loại giống chó mới. Cách tiền huấn luyện nào phù hợp nhất với đường 1?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "CLIP · 1B image–text pairs",
+          "vi": "CLIP · 1 tỷ cặp ảnh và chữ"
+        },
+        "explanation": {
+          "en": "Line 1 finishes highest with broad features despite a slow start.",
+          "vi": "Đường 1 khởi đầu chậm nhưng cao nhất nhờ đặc trưng đa dạng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1M cat breeds images",
+          "vi": "1 triệu ảnh giống mèo"
+        },
+        "explanation": {
+          "en": "Line 3 transfers some fine-grained animal features.",
+          "vi": "Đường 3 chuyển được một số đặc trưng phân biệt động vật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "MNIST · 1M digits",
+          "vi": "MNIST · 1 triệu chữ số"
+        },
+        "explanation": {
+          "en": "Line 4 suffers the largest domain shift.",
+          "vi": "Đường 4 có chênh lệch miền lớn nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1M animal images including dogs",
+          "vi": "1 triệu ảnh động vật có chó"
+        },
+        "explanation": {
+          "en": "Line 2 starts fast owing to dog features but has less data.",
+          "vi": "Đường 2 tăng nhanh do có đặc trưng chó nhưng ít dữ liệu hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/6-5.png",
+        "caption": {
+          "en": "Dog-breed test accuracy versus training iteration for four pretrained models.",
+          "vi": "Độ chính xác kiểm tra giống chó theo vòng học của bốn mô hình đã huấn luyện trước."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2.b",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Only the new dog-breed classifier head is trained. Which pretraining best explains line 2?",
+      "vi": "Chỉ huấn luyện đầu phân loại giống chó mới. Cách tiền huấn luyện nào phù hợp nhất với đường 2?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "CLIP · 1B image–text pairs",
+          "vi": "CLIP · 1 tỷ cặp ảnh và chữ"
+        },
+        "explanation": {
+          "en": "Line 1 finishes highest with broad features despite a slow start.",
+          "vi": "Đường 1 khởi đầu chậm nhưng cao nhất nhờ đặc trưng đa dạng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1M cat breeds images",
+          "vi": "1 triệu ảnh giống mèo"
+        },
+        "explanation": {
+          "en": "Line 3 transfers some fine-grained animal features.",
+          "vi": "Đường 3 chuyển được một số đặc trưng phân biệt động vật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "MNIST · 1M digits",
+          "vi": "MNIST · 1 triệu chữ số"
+        },
+        "explanation": {
+          "en": "Line 4 suffers the largest domain shift.",
+          "vi": "Đường 4 có chênh lệch miền lớn nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1M animal images including dogs",
+          "vi": "1 triệu ảnh động vật có chó"
+        },
+        "explanation": {
+          "en": "Line 2 starts fast owing to dog features but has less data.",
+          "vi": "Đường 2 tăng nhanh do có đặc trưng chó nhưng ít dữ liệu hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/6-5.png",
+        "caption": {
+          "en": "Dog-breed test accuracy versus training iteration for four pretrained models.",
+          "vi": "Độ chính xác kiểm tra giống chó theo vòng học của bốn mô hình đã huấn luyện trước."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2.c",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Only the new dog-breed classifier head is trained. Which pretraining best explains line 3?",
+      "vi": "Chỉ huấn luyện đầu phân loại giống chó mới. Cách tiền huấn luyện nào phù hợp nhất với đường 3?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "CLIP · 1B image–text pairs",
+          "vi": "CLIP · 1 tỷ cặp ảnh và chữ"
+        },
+        "explanation": {
+          "en": "Line 1 finishes highest with broad features despite a slow start.",
+          "vi": "Đường 1 khởi đầu chậm nhưng cao nhất nhờ đặc trưng đa dạng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1M cat breeds images",
+          "vi": "1 triệu ảnh giống mèo"
+        },
+        "explanation": {
+          "en": "Line 3 transfers some fine-grained animal features.",
+          "vi": "Đường 3 chuyển được một số đặc trưng phân biệt động vật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "MNIST · 1M digits",
+          "vi": "MNIST · 1 triệu chữ số"
+        },
+        "explanation": {
+          "en": "Line 4 suffers the largest domain shift.",
+          "vi": "Đường 4 có chênh lệch miền lớn nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1M animal images including dogs",
+          "vi": "1 triệu ảnh động vật có chó"
+        },
+        "explanation": {
+          "en": "Line 2 starts fast owing to dog features but has less data.",
+          "vi": "Đường 2 tăng nhanh do có đặc trưng chó nhưng ít dữ liệu hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/6-5.png",
+        "caption": {
+          "en": "Dog-breed test accuracy versus training iteration for four pretrained models.",
+          "vi": "Độ chính xác kiểm tra giống chó theo vòng học của bốn mô hình đã huấn luyện trước."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2.d",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Only the new dog-breed classifier head is trained. Which pretraining best explains line 4?",
+      "vi": "Chỉ huấn luyện đầu phân loại giống chó mới. Cách tiền huấn luyện nào phù hợp nhất với đường 4?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "CLIP · 1B image–text pairs",
+          "vi": "CLIP · 1 tỷ cặp ảnh và chữ"
+        },
+        "explanation": {
+          "en": "Line 1 finishes highest with broad features despite a slow start.",
+          "vi": "Đường 1 khởi đầu chậm nhưng cao nhất nhờ đặc trưng đa dạng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1M cat breeds images",
+          "vi": "1 triệu ảnh giống mèo"
+        },
+        "explanation": {
+          "en": "Line 3 transfers some fine-grained animal features.",
+          "vi": "Đường 3 chuyển được một số đặc trưng phân biệt động vật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "MNIST · 1M digits",
+          "vi": "MNIST · 1 triệu chữ số"
+        },
+        "explanation": {
+          "en": "Line 4 suffers the largest domain shift.",
+          "vi": "Đường 4 có chênh lệch miền lớn nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1M animal images including dogs",
+          "vi": "1 triệu ảnh động vật có chó"
+        },
+        "explanation": {
+          "en": "Line 2 starts fast owing to dog features but has less data.",
+          "vi": "Đường 2 tăng nhanh do có đặc trưng chó nhưng ít dữ liệu hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/6-5.png",
+        "caption": {
+          "en": "Dog-breed test accuracy versus training iteration for four pretrained models.",
+          "vi": "Độ chính xác kiểm tra giống chó theo vòng học của bốn mô hình đã huấn luyện trước."
+        }
+      }
+    ]
+  },
+  {
+    "id": "3.1.1",
+    "page": 7,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "One causal attention layer, no cache. For “I love to”, which operations are required only to predict “go”?",
+      "vi": "Một tầng attention nhân quả, không có bộ đệm. Với “I love to”, cần phép tính nào để chỉ dự đoán “go”?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Only the last K,V,Q",
+          "vi": "Chỉ K,V,Q cuối"
+        },
+        "explanation": {
+          "en": "The last query can use 3 values.",
+          "vi": "Truy vấn cuối có thể dùng 3 giá trị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "All Q and only last K,V",
+          "vi": "Mọi Q và chỉ K,V cuối"
+        },
+        "explanation": {
+          "en": "Earlier queries do not supply context to this row.",
+          "vi": "Truy vấn trước không cung cấp ngữ cảnh cho hàng này."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "All K,V and last Q, its scores and weighted sum",
+          "vi": "Mọi K,V và Q cuối, các điểm và tổng có trọng số của nó"
+        },
+        "explanation": {
+          "en": "Compute softmax of the last query against every key, then combine values.",
+          "vi": "Tính softmax truy vấn cuối với mọi khóa rồi tổng hợp giá trị."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Every triangular score is required",
+          "vi": "Cần mọi điểm trong tam giác"
+        },
+        "explanation": {
+          "en": "Earlier output rows are unused.",
+          "vi": "Các hàng đầu ra trước không được dùng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1.2",
+    "page": 8,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "One causal attention layer, no cache. For “I love to go”, which operations are required only to predict “to”?",
+      "vi": "Một tầng attention nhân quả, không có bộ đệm. Với “I love to go”, cần phép tính nào để chỉ dự đoán “to”?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Only the last K,V,Q",
+          "vi": "Chỉ K,V,Q cuối"
+        },
+        "explanation": {
+          "en": "The last query can use 4 values.",
+          "vi": "Truy vấn cuối có thể dùng 4 giá trị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "All Q and only last K,V",
+          "vi": "Mọi Q và chỉ K,V cuối"
+        },
+        "explanation": {
+          "en": "Earlier queries do not supply context to this row.",
+          "vi": "Truy vấn trước không cung cấp ngữ cảnh cho hàng này."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "All K,V and last Q, its scores and weighted sum",
+          "vi": "Mọi K,V và Q cuối, các điểm và tổng có trọng số của nó"
+        },
+        "explanation": {
+          "en": "Compute softmax of the last query against every key, then combine values.",
+          "vi": "Tính softmax truy vấn cuối với mọi khóa rồi tổng hợp giá trị."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Every triangular score is required",
+          "vi": "Cần mọi điểm trong tam giác"
+        },
+        "explanation": {
+          "en": "Earlier output rows are unused.",
+          "vi": "Các hàng đầu ra trước không được dùng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1.3",
+    "page": 8,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "What repeated work can be cached for exact causal decoding?",
+      "vi": "Có thể lưu phép tính lặp nào để giải mã nhân quả chính xác?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Old softmax weights",
+          "vi": "Trọng số softmax cũ"
+        },
+        "explanation": {
+          "en": "Each new query changes scores.",
+          "vi": "Truy vấn mới đổi điểm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Only logits",
+          "vi": "Chỉ logits"
+        },
+        "explanation": {
+          "en": "Logits cannot recover past context vectors.",
+          "vi": "Logits không khôi phục được vector ngữ cảnh."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Only past queries",
+          "vi": "Chỉ truy vấn cũ"
+        },
+        "explanation": {
+          "en": "New rows use a new query.",
+          "vi": "Hàng mới dùng truy vấn mới."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Past keys and values",
+          "vi": "Khóa và giá trị trước"
+        },
+        "explanation": {
+          "en": "Causality keeps old K,V unchanged. Append one pair per step per layer.",
+          "vi": "Tính nhân quả giữ K,V cũ cố định. Thêm một cặp mỗi bước ở mỗi tầng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  }
+]

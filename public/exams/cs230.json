@@ -1,0 +1,3725 @@
+[
+  {
+    "id": "1.a",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A GAN successfully generates apples. Which claim is false?",
+      "vi": "GAN sinh ảnh táo thành công. Nhận định nào sai?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "G learns the apple distribution.",
+          "vi": "G học phân phối ảnh táo."
+        },
+        "explanation": {
+          "en": "G approximates training data.",
+          "vi": "G xấp xỉ dữ liệu học."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "D classifies apple vs non-apple.",
+          "vi": "D phân loại táo và không phải táo."
+        },
+        "explanation": {
+          "en": "D distinguishes real from generated samples.",
+          "vi": "D phân biệt mẫu thật và mẫu sinh."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "D loss stabilizes at equilibrium.",
+          "vi": "Loss D ổn định ở cân bằng."
+        },
+        "explanation": {
+          "en": "At ideal balance D approaches 0.5.",
+          "vi": "Ở cân bằng lý tưởng D gần 0,5."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "G can create unseen apples.",
+          "vi": "G tạo được ảnh táo mới."
+        },
+        "explanation": {
+          "en": "Novel latent inputs allow new samples.",
+          "vi": "Đầu vào ẩn mới cho mẫu mới."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.b",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Which activation can cause vanishing gradients?",
+      "vi": "Kích hoạt nào có thể gây tiêu biến gradient?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "ReLU",
+          "vi": "ReLU"
+        },
+        "explanation": {
+          "en": "Positive slope is 1, but negative units can die.",
+          "vi": "Phía dương có độ dốc 1, nhưng neuron âm có thể chết."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Tanh",
+          "vi": "Tanh"
+        },
+        "explanation": {
+          "en": "Both tails saturate and derivatives approach zero.",
+          "vi": "Hai đuôi bão hòa, đạo hàm gần 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Leaky ReLU",
+          "vi": "Leaky ReLU"
+        },
+        "explanation": {
+          "en": "Small negative slopes can still shrink products.",
+          "vi": "Độ dốc nhỏ phía âm vẫn có thể làm tích co lại."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "None",
+          "vi": "Không ý nào"
+        },
+        "explanation": {
+          "en": "Tanh clearly saturates.",
+          "vi": "Tanh rõ ràng bão hòa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The PDF selects tanh. Other choices can also suppress gradients in some regimes.",
+      "vi": "PDF chọn tanh. Các phương án khác cũng có thể làm suy giảm gradient trong một số điều kiện."
+    }
+  },
+  {
+    "id": "1.c",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "ŷ = wx, x ∈ ℝ¹ˣᵐ, J = ‖ŷ−y‖²/m. ∂J/∂w?",
+      "vi": "ŷ = wx, x ∈ ℝ¹ˣᵐ, J = ‖ŷ−y‖²/m. ∂J/∂w?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(ŷ−y)xᵀ/m",
+          "vi": "(ŷ−y)xᵀ/m"
+        },
+        "explanation": {
+          "en": "Missing factor 2.",
+          "vi": "Thiếu hệ số 2."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(ŷ−y)x/m",
+          "vi": "(ŷ−y)x/m"
+        },
+        "explanation": {
+          "en": "Row product and factor are wrong.",
+          "vi": "Sai tích hàng và hệ số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "2(ŷ−y)xᵀ/m",
+          "vi": "2(ŷ−y)xᵀ/m"
+        },
+        "explanation": {
+          "en": "Differentiate the square and sum over m examples.",
+          "vi": "Đạo hàm bình phương rồi cộng m mẫu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2(ŷ−y)x/m",
+          "vi": "2(ŷ−y)x/m"
+        },
+        "explanation": {
+          "en": "Transpose x to get a scalar.",
+          "vi": "Cần chuyển vị x để được vô hướng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.d",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Non-saturating GAN generator cost?",
+      "vi": "Chi phí bộ sinh GAN không bão hòa?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "E log(1−D(G(z)))",
+          "vi": "E log(1−D(G(z)))"
+        },
+        "explanation": {
+          "en": "Original minimax saturates.",
+          "vi": "Minimax gốc bị bão hòa."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−E log D(G(z))",
+          "vi": "−E log D(G(z))"
+        },
+        "explanation": {
+          "en": "Maximizes the log real probability of generated samples.",
+          "vi": "Tối đa log xác suất mẫu sinh được xem là thật."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "E log(1−G(D(z)))",
+          "vi": "E log(1−G(D(z)))"
+        },
+        "explanation": {
+          "en": "D takes images, not noise.",
+          "vi": "D nhận ảnh, không nhận nhiễu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "−E log G(D(z))",
+          "vi": "−E log G(D(z))"
+        },
+        "explanation": {
+          "en": "The generator must run first.",
+          "vi": "Phải chạy bộ sinh trước."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.e",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "100% train vs 42% test accuracy. Common remedy?",
+      "vi": "Đúng 100% khi học và 42% khi kiểm tra. Biện pháp phổ biến?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "GAN",
+          "vi": "GAN"
+        },
+        "explanation": {
+          "en": "Generation alone does not regularize the classifier.",
+          "vi": "Sinh dữ liệu không tự điều chuẩn bộ phân loại."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Dropout",
+          "vi": "Dropout"
+        },
+        "explanation": {
+          "en": "Random masking reduces co-adaptation.",
+          "vi": "Che ngẫu nhiên giảm đồng thích nghi."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Sigmoid",
+          "vi": "Sigmoid"
+        },
+        "explanation": {
+          "en": "Changing activation need not improve generalization.",
+          "vi": "Đổi kích hoạt chưa chắc giúp tổng quát hóa."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "RMSProp",
+          "vi": "RMSProp"
+        },
+        "explanation": {
+          "en": "Adaptive steps address optimization.",
+          "vi": "Bước thích nghi hỗ trợ tối ưu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.f",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Which is true of BatchNorm?",
+      "vi": "Điều nào đúng về BatchNorm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Equivalent to dropout",
+          "vi": "Tương đương dropout"
+        },
+        "explanation": {
+          "en": "No random mask.",
+          "vi": "Không có mặt nạ ngẫu nhiên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Can speed training",
+          "vi": "Có thể tăng tốc học"
+        },
+        "explanation": {
+          "en": "Controlled statistics can permit larger steps.",
+          "vi": "Thống kê ổn định có thể cho phép bước lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Mean across features per example",
+          "vi": "Lấy trung bình đặc trưng từng mẫu"
+        },
+        "explanation": {
+          "en": "That describes LayerNorm.",
+          "vi": "Đó là LayerNorm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Nonlinear centering of the whole dataset",
+          "vi": "Đưa toàn bộ tập về tâm bằng phi tuyến"
+        },
+        "explanation": {
+          "en": "Normalizes channels using batch statistics.",
+          "vi": "Chuẩn hóa kênh theo thống kê lô."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.g",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "What holds for Xavier initialization?",
+      "vi": "Điều nào đúng với khởi tạo Xavier?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Dense layers only",
+          "vi": "Chỉ tầng kết nối đầy đủ"
+        },
+        "explanation": {
+          "en": "Also used in convolutions.",
+          "vi": "Cũng dùng cho tích chập."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Scales weight mean",
+          "vi": "Đổi trung bình trọng số"
+        },
+        "explanation": {
+          "en": "It sets variance.",
+          "vi": "Điều chỉnh phương sai."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Standard logistic regression technique",
+          "vi": "Kỹ thuật chuẩn hồi quy logistic"
+        },
+        "explanation": {
+          "en": "Designed for signal propagation in deep networks.",
+          "vi": "Thiết kế cho truyền tín hiệu mạng sâu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Assumptions concern initialization",
+          "vi": "Giả thiết xét lúc khởi tạo"
+        },
+        "explanation": {
+          "en": "Learning changes independence and variance.",
+          "vi": "Quá trình học làm đổi tính độc lập và phương sai."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.h",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "When is multitask learning attractive?",
+      "vi": "Khi nào nên học đa nhiệm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Many classes alone",
+          "vi": "Chỉ có nhiều lớp"
+        },
+        "explanation": {
+          "en": "Multiclass can be one task.",
+          "vi": "Đa lớp vẫn có thể là một nhiệm vụ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Same dataset alone",
+          "vi": "Chỉ chung dữ liệu"
+        },
+        "explanation": {
+          "en": "Sharing data need not give related tasks.",
+          "vi": "Chung dữ liệu không đảm bảo liên quan."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Small task benefits from related large task",
+          "vi": "Tác vụ nhỏ hưởng lợi từ tác vụ lớn liên quan"
+        },
+        "explanation": {
+          "en": "Shared features transfer statistical strength.",
+          "vi": "Đặc trưng chung giúp tận dụng nhiều mẫu hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Different formats alone",
+          "vi": "Chỉ khác định dạng"
+        },
+        "explanation": {
+          "en": "Format alone does not ensure alignment.",
+          "vi": "Định dạng không đảm bảo liên quan."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.i",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Advantages of end-to-end learning?",
+      "vi": "Ưu điểm học đầu cuối?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Usually less data",
+          "vi": "Thường ít dữ liệu hơn"
+        },
+        "explanation": {
+          "en": "Feature learning often needs more data.",
+          "vi": "Học đặc trưng thường cần thêm dữ liệu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No handcrafted features required",
+          "vi": "Không cần đặc trưng thủ công"
+        },
+        "explanation": {
+          "en": "Features adapt to the objective.",
+          "vi": "Đặc trưng thích nghi mục tiêu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Often lower bias",
+          "vi": "Thường giảm độ chệch"
+        },
+        "explanation": {
+          "en": "Fewer hand-designed constraints can reduce bias.",
+          "vi": "Bớt ràng buộc thủ công có thể giảm độ chệch."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "None",
+          "vi": "Không ý nào"
+        },
+        "explanation": {
+          "en": "B and C are listed in the source.",
+          "vi": "Nguồn ghi B và C."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.j",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "For a standard convolution with bias, which are true?",
+      "vi": "Với tích chập chuẩn có bias, phát biểu nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Weights depend on input depth.",
+          "vi": "Trọng số phụ thuộc số kênh vào."
+        },
+        "explanation": {
+          "en": "K² × C_in × C_out.",
+          "vi": "K² × C_in × C_out."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "One bias per filter",
+          "vi": "Một bias mỗi bộ lọc"
+        },
+        "explanation": {
+          "en": "Each filter shifts one channel.",
+          "vi": "Mỗi bộ lọc dịch một kênh."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Stride changes parameter count.",
+          "vi": "Bước làm đổi số tham số."
+        },
+        "explanation": {
+          "en": "Stride changes output positions.",
+          "vi": "Bước đổi vị trí đầu ra."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Padding changes parameter count.",
+          "vi": "Đệm làm đổi số tham số."
+        },
+        "explanation": {
+          "en": "Padding changes the input extent.",
+          "vi": "Đệm đổi phạm vi đầu vào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.k",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "What is error analysis?",
+      "vi": "Phân tích lỗi là gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Report precision, recall, F1",
+          "vi": "Báo cáo precision, recall, F1"
+        },
+        "explanation": {
+          "en": "Metrics summarize frequency.",
+          "vi": "Chỉ số tóm tắt tần suất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Inspect misclassified examples for weaknesses",
+          "vi": "Xem mẫu sai để tìm điểm yếu"
+        },
+        "explanation": {
+          "en": "Grouping mistakes exposes failure patterns.",
+          "vi": "Gom lỗi giúp thấy mẫu sai."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Tune hyperparameters",
+          "vi": "Chỉnh siêu tham số"
+        },
+        "explanation": {
+          "en": "Tuning changes settings.",
+          "vi": "Tinh chỉnh thay đổi cấu hình."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Attribute errors to model components",
+          "vi": "Quy lỗi cho thành phần mô hình"
+        },
+        "explanation": {
+          "en": "Attribution alone misses data patterns.",
+          "vi": "Chỉ quy lỗi bỏ qua mẫu dữ liệu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.l",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Which listed method generates adversarial examples in one step?",
+      "vi": "Phương pháp nào tạo mẫu đối kháng trong một bước?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Non-saturating cost",
+          "vi": "Chi phí không bão hòa"
+        },
+        "explanation": {
+          "en": "GAN objective.",
+          "vi": "Mục tiêu GAN."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Iterative input optimization",
+          "vi": "Tối ưu đầu vào lặp"
+        },
+        "explanation": {
+          "en": "Requires iterations.",
+          "vi": "Cần nhiều vòng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Adversarial training",
+          "vi": "Huấn luyện đối kháng"
+        },
+        "explanation": {
+          "en": "Training strategy.",
+          "vi": "Chiến lược huấn luyện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Logit pairing",
+          "vi": "Ghép logits"
+        },
+        "explanation": {
+          "en": "Consistency penalty.",
+          "vi": "Phạt tính nhất quán."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Fast Gradient Sign Method",
+          "vi": "Fast Gradient Sign Method"
+        },
+        "explanation": {
+          "en": "FGSM is the single-step method listed.",
+          "vi": "FGSM là phương pháp một bước trong danh sách."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Real-time cryptographic dropout",
+          "vi": "Dropout mật mã thời gian thực"
+        },
+        "explanation": {
+          "en": "Distractor in the source.",
+          "vi": "Phương án nhiễu trong đề."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.a",
+    "page": 6,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which split result suggests overfitting?",
+      "vi": "Kết quả chia tập nào gợi ý quá khớp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "High error everywhere",
+          "vi": "Lỗi mọi tập cao"
+        },
+        "explanation": {
+          "en": "Suggests underfitting.",
+          "vi": "Gợi ý học chưa đủ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Low error everywhere",
+          "vi": "Lỗi mọi tập thấp"
+        },
+        "explanation": {
+          "en": "Suggests generalization.",
+          "vi": "Gợi ý tổng quát hóa."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Low train and high dev error on matched distributions",
+          "vi": "Lỗi học thấp, dev cao trên cùng phân phối"
+        },
+        "explanation": {
+          "en": "Comparable held-out data reveal the gap. Reserve test for final evaluation.",
+          "vi": "Dữ liệu giữ lại tương đồng cho thấy chênh lệch. Dành test để đánh giá cuối."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "High dev error under domain shift alone",
+          "vi": "Chỉ lỗi dev cao khi lệch miền"
+        },
+        "explanation": {
+          "en": "Mismatch confounds the comparison.",
+          "vi": "Lệch miền gây nhiễu so sánh."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.b",
+    "page": 6,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which penalty promotes exact weight sparsity?",
+      "vi": "Hình phạt nào khuyến khích trọng số đúng bằng 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "L1",
+          "vi": "L1"
+        },
+        "explanation": {
+          "en": "A kink at zero supports exact zeros.",
+          "vi": "Điểm gãy tại 0 tạo nghiệm bằng 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "L2",
+          "vi": "L2"
+        },
+        "explanation": {
+          "en": "Shrinkage weakens near 0.",
+          "vi": "Lực co yếu dần gần 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Early stopping",
+          "vi": "Dừng sớm"
+        },
+        "explanation": {
+          "en": "Limits steps only.",
+          "vi": "Chỉ giới hạn bước."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "BatchNorm",
+          "vi": "BatchNorm"
+        },
+        "explanation": {
+          "en": "Normalizes activations.",
+          "vi": "Chuẩn hóa kích hoạt."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.c",
+    "page": 6,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Driver fatigue detection. Avoid missing tired drivers. Primary metric?",
+      "vi": "Phát hiện tài xế mệt. Ưu tiên tránh bỏ sót. Chỉ số chính?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Accuracy",
+          "vi": "Accuracy"
+        },
+        "explanation": {
+          "en": "Can hide rare positives.",
+          "vi": "Có thể che khuất ca dương hiếm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Precision",
+          "vi": "Precision"
+        },
+        "explanation": {
+          "en": "Measures false alerts among alerts.",
+          "vi": "Xét báo nhầm trong các cảnh báo."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Recall",
+          "vi": "Recall"
+        },
+        "explanation": {
+          "en": "TP/(TP+FN) penalizes misses.",
+          "vi": "TP/(TP+FN) phạt bỏ sót."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Loss",
+          "vi": "Loss"
+        },
+        "explanation": {
+          "en": "Depends on the chosen objective.",
+          "vi": "Tùy hàm mục tiêu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.d",
+    "page": 6,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "X ∈ ℝⁿˣᵐ, ŷ = σ(WX+b). Summed binary CE gradient ∂J/∂W?",
+      "vi": "X ∈ ℝⁿˣᵐ, ŷ = σ(WX+b). Gradient tổng CE nhị phân ∂J/∂W?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(y−ŷ)Xᵀ",
+          "vi": "(y−ŷ)Xᵀ"
+        },
+        "explanation": {
+          "en": "Sign reversed.",
+          "vi": "Đảo dấu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(ŷ−y)Xᵀ",
+          "vi": "(ŷ−y)Xᵀ"
+        },
+        "explanation": {
+          "en": "CE and sigmoid give ŷ−y, then multiply by Xᵀ.",
+          "vi": "CE với sigmoid cho ŷ−y rồi nhân Xᵀ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(ŷ−y)Xᵀ/m",
+          "vi": "(ŷ−y)Xᵀ/m"
+        },
+        "explanation": {
+          "en": "This averages examples.",
+          "vi": "Đây là trung bình."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(ŷ−y)X",
+          "vi": "(ŷ−y)X"
+        },
+        "explanation": {
+          "en": "Incompatible dimensions.",
+          "vi": "Không khớp chiều."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.e",
+    "page": 7,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "High converged training loss on 20 examples. Is collecting 10,000 the first fix?",
+      "vi": "Loss học vẫn cao sau hội tụ trên 20 mẫu. Có nên ưu tiên thu 10.000 mẫu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Yes, always",
+          "vi": "Luôn nên"
+        },
+        "explanation": {
+          "en": "More data mainly helps variance.",
+          "vi": "Thêm mẫu chủ yếu giảm phương sai."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Reduce capacity",
+          "vi": "Giảm dung lượng"
+        },
+        "explanation": {
+          "en": "May worsen bias.",
+          "vi": "Có thể tăng độ chệch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Increase penalties",
+          "vi": "Tăng phạt"
+        },
+        "explanation": {
+          "en": "Makes fitting harder.",
+          "vi": "Khó khớp hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Check optimization and increase capacity if underfitting",
+          "vi": "Kiểm tra tối ưu và tăng dung lượng nếu học chưa đủ"
+        },
+        "explanation": {
+          "en": "Failure to fit even 20 suggests bias or poor optimization.",
+          "vi": "Không khớp nổi 20 mẫu gợi ý độ chệch cao hoặc tối ưu kém."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.f",
+    "page": 8,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Two visual benefits of CNNs over dense layers?",
+      "vi": "Hai lợi thế CNN so với tầng đầy đủ cho ảnh?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Local context and shared weights",
+          "vi": "Ngữ cảnh cục bộ và chia sẻ trọng số"
+        },
+        "explanation": {
+          "en": "Reusing local detectors saves parameters.",
+          "vi": "Dùng lại bộ phát hiện cục bộ giảm tham số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Global links and unique filters per pixel",
+          "vi": "Nối toàn cục và lọc riêng từng pixel"
+        },
+        "explanation": {
+          "en": "Describes dense connectivity.",
+          "vi": "Mô tả kết nối đầy đủ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "No parameters and no data",
+          "vi": "Không tham số và dữ liệu"
+        },
+        "explanation": {
+          "en": "Filters are learned.",
+          "vi": "Bộ lọc cần học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Automatic rotation and scale invariance",
+          "vi": "Tự bất biến xoay và tỷ lệ"
+        },
+        "explanation": {
+          "en": "Neither invariance is guaranteed.",
+          "vi": "Không đảm bảo hai bất biến này."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.g",
+    "page": 8,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Related D₁ has 1M labels and D₂ has 100. How to reduce D₂ overfit?",
+      "vi": "D₁ liên quan có 1 triệu nhãn, D₂ có 100. Giảm quá khớp D₂ thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Large random model on D₂",
+          "vi": "Mạng lớn ngẫu nhiên trên D₂"
+        },
+        "explanation": {
+          "en": "Too few examples.",
+          "vi": "Quá ít mẫu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Discard D₁",
+          "vi": "Bỏ D₁"
+        },
+        "explanation": {
+          "en": "Loses useful features.",
+          "vi": "Mất đặc trưng hữu ích."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Pretrain D₁ and freeze early layers on D₂",
+          "vi": "Học trước D₁ rồi đóng băng tầng đầu trên D₂"
+        },
+        "explanation": {
+          "en": "Reuse features with fewer trainable weights.",
+          "vi": "Tái dùng đặc trưng với ít trọng số phải học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Fit more parameters to D₂",
+          "vi": "Học thêm tham số trên D₂"
+        },
+        "explanation": {
+          "en": "Adds variance risk.",
+          "vi": "Tăng nguy cơ phương sai cao."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.h",
+    "page": 8,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Cat if σ(ReLU(z)) ≥ 0.5. What happens?",
+      "vi": "Dự đoán mèo nếu σ(ReLU(z)) ≥ 0,5. Kết quả?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Never cat",
+          "vi": "Không bao giờ"
+        },
+        "explanation": {
+          "en": "Even negative z gives 0.5.",
+          "vi": "Ngay cả z âm cũng cho 0,5."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Always cat",
+          "vi": "Luôn là mèo"
+        },
+        "explanation": {
+          "en": "ReLU(z) ≥ 0 → σ(ReLU(z)) ≥ σ(0) = 0.5.",
+          "vi": "ReLU(z) ≥ 0 → σ(ReLU(z)) ≥ σ(0) = 0.5."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Cat only for z>0",
+          "vi": "Chỉ khi z>0"
+        },
+        "explanation": {
+          "en": "The threshold includes equality at 0.5.",
+          "vi": "Ngưỡng gồm cả trường hợp bằng 0,5."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Only if z=0",
+          "vi": "Chỉ khi z=0"
+        },
+        "explanation": {
+          "en": "All positive z also pass.",
+          "vi": "Mọi z dương cũng vượt ngưỡng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "ReLU(z) ≥ 0 → σ(ReLU(z)) ≥ σ(0) = 0.5.",
+      "vi": "ReLU(z) ≥ 0 → σ(ReLU(z)) ≥ σ(0) = 0.5."
+    }
+  },
+  {
+    "id": "2.i",
+    "page": 8,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "How does pretrained VGG-16 support style transfer?",
+      "vi": "VGG-16 huấn luyện trước hỗ trợ chuyển phong cách thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Class labels only",
+          "vi": "Chỉ nhãn lớp"
+        },
+        "explanation": {
+          "en": "Labels lose structure.",
+          "vi": "Nhãn mất cấu trúc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Gram for content, logits for style",
+          "vi": "Gram cho nội dung, logits cho phong cách"
+        },
+        "explanation": {
+          "en": "Logits miss texture correlations.",
+          "vi": "Logits thiếu tương quan kết cấu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Average pixels",
+          "vi": "Trung bình pixel"
+        },
+        "explanation": {
+          "en": "No learned features.",
+          "vi": "Không dùng đặc trưng đã học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Feature activations for content, Gram correlations for style",
+          "vi": "Kích hoạt cho nội dung, tương quan Gram cho phong cách"
+        },
+        "explanation": {
+          "en": "Intermediate maps preserve layout, correlations capture texture.",
+          "vi": "Bản đồ trung gian giữ bố cục, tương quan giữ kết cấu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.j",
+    "page": 9,
+    "section": 1,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "NumPy dense forward uses z = W * a_prev + b before sigmoid. Correct it.",
+      "vi": "Tầng đầy đủ NumPy dùng z = W * a_prev + b trước sigmoid. Sửa thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "W * a_prev − b",
+          "vi": "W * a_prev − b"
+        },
+        "explanation": {
+          "en": "Still elementwise.",
+          "vi": "Vẫn theo phần tử."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "W @ a_prev + b",
+          "vi": "W @ a_prev + b"
+        },
+        "explanation": {
+          "en": "Matrix multiplication sums weighted inputs.",
+          "vi": "Nhân ma trận cộng các đầu vào có trọng số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "W + a_prev + b",
+          "vi": "W + a_prev + b"
+        },
+        "explanation": {
+          "en": "Missing multiplication.",
+          "vi": "Thiếu phép nhân."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "W / a_prev + b",
+          "vi": "W / a_prev + b"
+        },
+        "explanation": {
+          "en": "Division is not a dot product.",
+          "vi": "Chia không phải tích vô hướng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.a.i",
+    "page": 10,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Why choose resolution carefully?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Vì sao cần chọn độ phân giải?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "It fixes labels",
+          "vi": "Quyết định nhãn"
+        },
+        "explanation": {
+          "en": "Dates determine labels.",
+          "vi": "Niên đại quyết định nhãn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Detail vs compute",
+          "vi": "Chi tiết và chi phí"
+        },
+        "explanation": {
+          "en": "Fine details aid recognition but require larger maps.",
+          "vi": "Chi tiết giúp nhận diện nhưng cần bản đồ lớn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More always wins",
+          "vi": "Càng lớn luôn tốt"
+        },
+        "explanation": {
+          "en": "Returns can diminish.",
+          "vi": "Lợi ích có thể giảm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Pixels have no cost",
+          "vi": "Pixel không tốn chi phí"
+        },
+        "explanation": {
+          "en": "Map cost grows with area.",
+          "vi": "Chi phí tăng theo diện tích."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.a.ii",
+    "page": 10,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. One hour to choose a resolution. Quick pilot?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Có một giờ chọn độ phân giải. Thử nhanh thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Tune on test",
+          "vi": "Chỉnh trên test"
+        },
+        "explanation": {
+          "en": "Leaks test information.",
+          "vi": "Rò rỉ test."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Use 1 pixel",
+          "vi": "Dùng 1 pixel"
+        },
+        "explanation": {
+          "en": "No object detail.",
+          "vi": "Mất chi tiết."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Train many huge nets",
+          "vi": "Học nhiều mạng lớn"
+        },
+        "explanation": {
+          "en": "Too expensive.",
+          "vi": "Quá tốn thời gian."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Compare human recognition across resolutions",
+          "vi": "So khả năng nhận diện của người ở nhiều độ phân giải"
+        },
+        "explanation": {
+          "en": "Check when era cues remain visible.",
+          "vi": "Kiểm tra khi nào còn thấy dấu hiệu thời kỳ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.b.i",
+    "page": 10,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Which train/dev/test split supports independent tuning and evaluation?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Chia học/dev/test thế nào để tinh chỉnh và đánh giá độc lập?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "100/0/0",
+          "vi": "100/0/0"
+        },
+        "explanation": {
+          "en": "No evaluation.",
+          "vi": "Không đánh giá."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "80/0/20",
+          "vi": "80/0/20"
+        },
+        "explanation": {
+          "en": "No dev set.",
+          "vi": "Thiếu dev."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "64/16/20",
+          "vi": "64/16/20"
+        },
+        "explanation": {
+          "en": "3200/800/1000, tune on dev.",
+          "vi": "3200/800/1000, chỉnh trên dev."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "64/36/0",
+          "vi": "64/36/0"
+        },
+        "explanation": {
+          "en": "No final test.",
+          "vi": "Thiếu test cuối."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.b.ii",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Train has only day images, dev only night. Target is mixed. Fix?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Tập học chỉ ban ngày, dev chỉ ban đêm. Đích hỗn hợp. Sửa thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Keep split",
+          "vi": "Giữ nguyên"
+        },
+        "explanation": {
+          "en": "Shift confounds tuning.",
+          "vi": "Lệch miền gây nhiễu tinh chỉnh."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Mix and resplit disjointly",
+          "vi": "Trộn rồi chia lại không trùng"
+        },
+        "explanation": {
+          "en": "Both sets represent the target.",
+          "vi": "Hai tập đại diện miền đích."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Duplicate dev into train",
+          "vi": "Chép dev vào học"
+        },
+        "explanation": {
+          "en": "Causes leakage.",
+          "vi": "Gây rò rỉ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Discard night images",
+          "vi": "Bỏ ảnh đêm"
+        },
+        "explanation": {
+          "en": "Misses a target domain.",
+          "vi": "Thiếu một miền đích."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.c",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Which three augmentations can preserve era?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Ba phép tăng cường nào có thể giữ thời kỳ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Small rotations, safe crops, brightness changes",
+          "vi": "Xoay nhẹ, cắt hợp lý, đổi độ sáng"
+        },
+        "explanation": {
+          "en": "Preserve identifying features.",
+          "vi": "Giữ dấu hiệu nhận diện."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Relabel, blur fully, erase object",
+          "vi": "Đổi nhãn, làm mờ hết, xóa vật"
+        },
+        "explanation": {
+          "en": "Destroys target cues.",
+          "vi": "Phá dấu hiệu lớp."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Shuffle labels, dates, pixels",
+          "vi": "Trộn nhãn, ngày, pixel"
+        },
+        "explanation": {
+          "en": "Breaks correspondence.",
+          "vi": "Mất liên hệ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Resize, relabel, erase",
+          "vi": "Đổi cỡ, đổi nhãn, xóa"
+        },
+        "explanation": {
+          "en": "Relabeling changes the target.",
+          "vi": "Đổi nhãn thay mục tiêu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.d.1",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "128×128×3 → Conv 9×9, 32, p0 s1. Output, weights, biases?",
+      "vi": "128×128×3 → Conv 9×9, 32, p0 s1. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "120×120×32, 9²×3×32, 32",
+          "vi": "120×120×32, 9²×3×32, 32"
+        },
+        "explanation": {
+          "en": "128−9+1=120, W=9²×3×32, b=32.",
+          "vi": "128−9+1=120, W=9²×3×32, b=32."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "120×120×32, 9²×3×32, 33",
+          "vi": "120×120×32, 9²×3×32, 33"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "128×128×3, 0, 0",
+          "vi": "128×128×3, 0, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "120×120×32, 32, 32",
+          "vi": "120×120×32, 32, 32"
+        },
+        "explanation": {
+          "en": "One weight per output ignores the receptive field and input channels.",
+          "vi": "Một trọng số mỗi đầu ra bỏ qua vùng nhìn và số kênh vào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "128−9+1=120, W=9²×3×32, b=32.",
+      "vi": "128−9+1=120, W=9²×3×32, b=32."
+    }
+  },
+  {
+    "id": "3.d.2",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "120×120×32 → Pool 2×2 s2. Output, weights, biases?",
+      "vi": "120×120×32 → Pool 2×2 s2. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "60×60×32, 0, 1",
+          "vi": "60×60×32, 0, 1"
+        },
+        "explanation": {
+          "en": "Pooling has no bias.",
+          "vi": "Pooling không có bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60×60×32, 0, 0",
+          "vi": "60×60×32, 0, 0"
+        },
+        "explanation": {
+          "en": "120÷2=60, W=b=0.",
+          "vi": "120÷2=60, W=b=0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "120×120×32, 0, 0",
+          "vi": "120×120×32, 0, 0"
+        },
+        "explanation": {
+          "en": "Pooling with stride two halves spatial sizes.",
+          "vi": "Pooling bước hai giảm nửa kích thước không gian."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "60×60×32, 32, 32",
+          "vi": "60×60×32, 32, 32"
+        },
+        "explanation": {
+          "en": "Max pooling has no learned coefficients.",
+          "vi": "Gộp cực đại không có hệ số học được."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "120÷2=60, W=b=0.",
+      "vi": "120÷2=60, W=b=0."
+    }
+  },
+  {
+    "id": "3.d.3",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "60×60×32 → Conv 5×5, 64, p0 s1. Output, weights, biases?",
+      "vi": "60×60×32 → Conv 5×5, 64, p0 s1. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "56×56×64, 5²×32×64, 65",
+          "vi": "56×56×64, 5²×32×64, 65"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60×60×32, 0, 0",
+          "vi": "60×60×32, 0, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "56×56×64, 5²×32×64, 64",
+          "vi": "56×56×64, 5²×32×64, 64"
+        },
+        "explanation": {
+          "en": "60−5+1=56, W=5²×32×64, b=64.",
+          "vi": "60−5+1=56, W=5²×32×64, b=64."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "56×56×64, 64, 64",
+          "vi": "56×56×64, 64, 64"
+        },
+        "explanation": {
+          "en": "One weight per output ignores the receptive field and input channels.",
+          "vi": "Một trọng số mỗi đầu ra bỏ qua vùng nhìn và số kênh vào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "60−5+1=56, W=5²×32×64, b=64.",
+      "vi": "60−5+1=56, W=5²×32×64, b=64."
+    }
+  },
+  {
+    "id": "3.d.4",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "56×56×64 → Pool 2×2 s2. Output, weights, biases?",
+      "vi": "56×56×64 → Pool 2×2 s2. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "28×28×64, 0, 1",
+          "vi": "28×28×64, 0, 1"
+        },
+        "explanation": {
+          "en": "Pooling has no bias.",
+          "vi": "Pooling không có bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "56×56×64, 0, 0",
+          "vi": "56×56×64, 0, 0"
+        },
+        "explanation": {
+          "en": "Pooling with stride two halves spatial sizes.",
+          "vi": "Pooling bước hai giảm nửa kích thước không gian."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "28×28×64, 64, 64",
+          "vi": "28×28×64, 64, 64"
+        },
+        "explanation": {
+          "en": "Max pooling has no learned coefficients.",
+          "vi": "Gộp cực đại không có hệ số học được."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "28×28×64, 0, 0",
+          "vi": "28×28×64, 0, 0"
+        },
+        "explanation": {
+          "en": "56÷2=28, W=b=0.",
+          "vi": "56÷2=28, W=b=0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "56÷2=28, W=b=0.",
+      "vi": "56÷2=28, W=b=0."
+    }
+  },
+  {
+    "id": "3.d.5",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "28×28×64 → Conv 5×5, 64, p0 s1. Output, weights, biases?",
+      "vi": "28×28×64 → Conv 5×5, 64, p0 s1. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "24×24×64, 5²×64×64, 64",
+          "vi": "24×24×64, 5²×64×64, 64"
+        },
+        "explanation": {
+          "en": "28−5+1=24, W=5²×64×64, b=64.",
+          "vi": "28−5+1=24, W=5²×64×64, b=64."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "24×24×64, 5²×64×64, 65",
+          "vi": "24×24×64, 5²×64×64, 65"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "28×28×64, 0, 0",
+          "vi": "28×28×64, 0, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "24×24×64, 64, 64",
+          "vi": "24×24×64, 64, 64"
+        },
+        "explanation": {
+          "en": "One weight per output ignores the receptive field and input channels.",
+          "vi": "Một trọng số mỗi đầu ra bỏ qua vùng nhìn và số kênh vào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "28−5+1=24, W=5²×64×64, b=64.",
+      "vi": "28−5+1=24, W=5²×64×64, b=64."
+    }
+  },
+  {
+    "id": "3.d.6",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "24×24×64 → Pool 2×2 s2. Output, weights, biases?",
+      "vi": "24×24×64 → Pool 2×2 s2. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "12×12×64, 0, 1",
+          "vi": "12×12×64, 0, 1"
+        },
+        "explanation": {
+          "en": "Pooling has no bias.",
+          "vi": "Pooling không có bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "12×12×64, 0, 0",
+          "vi": "12×12×64, 0, 0"
+        },
+        "explanation": {
+          "en": "24÷2=12, W=b=0.",
+          "vi": "24÷2=12, W=b=0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "24×24×64, 0, 0",
+          "vi": "24×24×64, 0, 0"
+        },
+        "explanation": {
+          "en": "Pooling with stride two halves spatial sizes.",
+          "vi": "Pooling bước hai giảm nửa kích thước không gian."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "12×12×64, 64, 64",
+          "vi": "12×12×64, 64, 64"
+        },
+        "explanation": {
+          "en": "Max pooling has no learned coefficients.",
+          "vi": "Gộp cực đại không có hệ số học được."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "24÷2=12, W=b=0.",
+      "vi": "24÷2=12, W=b=0."
+    }
+  },
+  {
+    "id": "3.d.7",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "12×12×64 → FC-3. Output, weights, biases?",
+      "vi": "12×12×64 → FC-3. Đầu ra, trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3, 12²×64×3, 4",
+          "vi": "3, 12²×64×3, 4"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "12×12×64, 0, 0",
+          "vi": "12×12×64, 0, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3, 12²×64×3, 3",
+          "vi": "3, 12²×64×3, 3"
+        },
+        "explanation": {
+          "en": "12−12+1=1, W=12²×64×3, b=3.",
+          "vi": "12−12+1=1, W=12²×64×3, b=3."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3, 3, 3",
+          "vi": "3, 3, 3"
+        },
+        "explanation": {
+          "en": "One weight per output ignores the receptive field and input channels.",
+          "vi": "Một trọng số mỗi đầu ra bỏ qua vùng nhìn và số kênh vào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "12−12+1=1, W=12²×64×3, b=3.",
+      "vi": "12−12+1=1, W=12²×64×3, b=3."
+    }
+  },
+  {
+    "id": "3.e",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Why interleave nonlinearities?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Vì sao xen kẽ phi tuyến?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Remove features",
+          "vi": "Bỏ đặc trưng"
+        },
+        "explanation": {
+          "en": "Preserves useful patterns.",
+          "vi": "Giữ mẫu hữu ích."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Shrink every tensor",
+          "vi": "Thu nhỏ mọi tensor"
+        },
+        "explanation": {
+          "en": "ReLU preserves shape.",
+          "vi": "ReLU giữ cỡ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Force convexity",
+          "vi": "Ép tính lồi"
+        },
+        "explanation": {
+          "en": "Nonconvexity remains.",
+          "vi": "Vẫn không lồi."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Learn beyond affine maps",
+          "vi": "Học ngoài ánh xạ affine"
+        },
+        "explanation": {
+          "en": "Affine layers alone compose to one affine map.",
+          "vi": "Chỉ các tầng affine hợp lại thành một affine."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.f",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. FC-3 gives (0.3,0.3,0.3). Which probability output?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. FC-3 cho (0,3; 0,3; 0,3). Đầu ra xác suất nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Softmax (⅓,⅓,⅓)",
+          "vi": "Softmax (⅓,⅓,⅓)"
+        },
+        "explanation": {
+          "en": "exp(0.3)/(3 exp(0.3)) = 1/3.",
+          "vi": "exp(0.3)/(3 exp(0.3)) = 1/3."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "ReLU (0.3,0.3,0.3)",
+          "vi": "ReLU (0.3,0.3,0.3)"
+        },
+        "explanation": {
+          "en": "The sum is 0.9.",
+          "vi": "Tổng là 0,9."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Sigmoid (0.57,0.57,0.57)",
+          "vi": "Sigmoid (0.57,0.57,0.57)"
+        },
+        "explanation": {
+          "en": "Independent sigmoids sum above 1 here.",
+          "vi": "Các sigmoid riêng ở đây có tổng lớn hơn 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Softmax (1,0,0)",
+          "vi": "Softmax (1,0,0)"
+        },
+        "explanation": {
+          "en": "Equal logits cannot favour class one.",
+          "vi": "Logits bằng nhau không thể thiên về lớp một."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "exp(0.3)/(3 exp(0.3)) = 1/3.",
+      "vi": "exp(0.3)/(3 exp(0.3)) = 1/3."
+    }
+  },
+  {
+    "id": "3.g.i",
+    "page": 13,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. Reuse weights learned on 1M related objects. Name the method.",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Tái dùng trọng số học trên 1 triệu vật liên quan. Tên phương pháp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Bagging",
+          "vi": "Bagging"
+        },
+        "explanation": {
+          "en": "Combines predictors.",
+          "vi": "Kết hợp bộ dự đoán."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Dropout",
+          "vi": "Dropout"
+        },
+        "explanation": {
+          "en": "Masks activations.",
+          "vi": "Che kích hoạt."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Transfer learning",
+          "vi": "Học chuyển giao"
+        },
+        "explanation": {
+          "en": "Transfers learned representations.",
+          "vi": "Chuyển biểu diễn đã học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Pooling",
+          "vi": "Pooling"
+        },
+        "explanation": {
+          "en": "Aggregates regions.",
+          "vi": "Gộp vùng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.g.ii",
+    "page": 14,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "5,000 RGB images, three historical eras. What new choices arise when transferring weights?",
+      "vi": "5.000 ảnh RGB, ba thời kỳ lịch sử. Cần chọn thêm gì khi chuyển trọng số?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Test labels",
+          "vi": "Nhãn test"
+        },
+        "explanation": {
+          "en": "Labels are held out.",
+          "vi": "Nhãn được giữ riêng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Layers to freeze, add and initialize from pretraining",
+          "vi": "Các tầng đóng băng, thêm và khởi tạo từ mạng cũ"
+        },
+        "explanation": {
+          "en": "Controls reuse and adaptation.",
+          "vi": "Kiểm soát tái dùng và thích nghi."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Historical dates",
+          "vi": "Niên đại"
+        },
+        "explanation": {
+          "en": "Dates define targets.",
+          "vi": "Niên đại định nghĩa nhãn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Only image format",
+          "vi": "Chỉ định dạng ảnh"
+        },
+        "explanation": {
+          "en": "Format alone ignores layer choices.",
+          "vi": "Định dạng bỏ qua lựa chọn tầng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.a",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "For fixed traffic-sign classifier f, which objective represents the PDF’s STOP target experiment?",
+      "vi": "Với bộ phân loại biển báo f cố định, mục tiêu nào mô tả thí nghiệm nhãn STOP trong PDF?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Fit weights to STOP",
+          "vi": "Học trọng số theo STOP"
+        },
+        "explanation": {
+          "en": "f is fixed.",
+          "vi": "f cố định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Minimize input norm alone",
+          "vi": "Chỉ giảm chuẩn đầu vào"
+        },
+        "explanation": {
+          "en": "No class preference.",
+          "vi": "Không hướng tới lớp."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Minimize ½‖f(x)−y_STOP‖² over x",
+          "vi": "Tối thiểu ½‖f(x)−y_STOP‖² theo x"
+        },
+        "explanation": {
+          "en": "Output discrepancy measures the target error for x.",
+          "vi": "Độ lệch đầu ra đo sai số mục tiêu của x."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Maximize distance to STOP",
+          "vi": "Tăng khoảng cách đến STOP"
+        },
+        "explanation": {
+          "en": "Opposite objective.",
+          "vi": "Ngược mục tiêu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.b",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Does a high STOP score alone imply a realistic image?",
+      "vi": "Chỉ riêng điểm STOP cao đảm bảo ảnh thật không?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Yes by accuracy",
+          "vi": "Có do độ chính xác"
+        },
+        "explanation": {
+          "en": "Test scores concern natural data.",
+          "vi": "Điểm test xét dữ liệu tự nhiên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No, noise can also score highly",
+          "vi": "Không, nhiễu cũng có thể đạt điểm cao"
+        },
+        "explanation": {
+          "en": "The decision region extends beyond realistic images.",
+          "vi": "Vùng quyết định vượt tập ảnh tự nhiên."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Yes by softmax",
+          "vi": "Có do softmax"
+        },
+        "explanation": {
+          "en": "Normalization does not enforce visual quality.",
+          "vi": "Chuẩn hóa không đảm bảo chất lượng ảnh."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Only RGB guarantees realism",
+          "vi": "RGB đảm bảo ảnh thật"
+        },
+        "explanation": {
+          "en": "Channel count imposes no semantics.",
+          "vi": "Số kênh không đảm bảo ngữ nghĩa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.c",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which term in the source objective encourages similarity to the reference sign x₀ alongside target error, λ>0?",
+      "vi": "Số hạng nào trong mục tiêu gốc khuyến khích giống biển tham chiếu x₀ bên cạnh sai số đích, λ>0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "+λ‖x−x₀‖²",
+          "vi": "+λ‖x−x₀‖²"
+        },
+        "explanation": {
+          "en": "Deviation increases cost.",
+          "vi": "Độ lệch tăng chi phí."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−λ‖x−x₀‖²",
+          "vi": "−λ‖x−x₀‖²"
+        },
+        "explanation": {
+          "en": "Rewards deviation.",
+          "vi": "Khuyến khích lệch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "+λ‖x‖²",
+          "vi": "+λ‖x‖²"
+        },
+        "explanation": {
+          "en": "Encourages small inputs.",
+          "vi": "Khuyến khích đầu vào nhỏ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "+λ‖x₀‖²",
+          "vi": "+λ‖x₀‖²"
+        },
+        "explanation": {
+          "en": "Constant in x.",
+          "vi": "Hằng theo x."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "4.d",
+    "page": 16,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which pair strengthens classifier robustness?",
+      "vi": "Cặp nào tăng độ bền bộ phân loại?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Trust accuracy and remove checks",
+          "vi": "Tin độ chính xác và bỏ kiểm tra"
+        },
+        "explanation": {
+          "en": "Average accuracy hides failures.",
+          "vi": "Độ chính xác trung bình che lỗi."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Discard hard cases and test less",
+          "vi": "Bỏ ca khó và giảm kiểm thử"
+        },
+        "explanation": {
+          "en": "Reduces coverage.",
+          "vi": "Giảm độ bao phủ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Change labels and ignore uncertainty",
+          "vi": "Đổi nhãn và bỏ qua bất định"
+        },
+        "explanation": {
+          "en": "Removes reliable supervision.",
+          "vi": "Mất giám sát tin cậy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Adversarial training and an independent safety check",
+          "vi": "Huấn luyện đối kháng và kiểm tra an toàn độc lập"
+        },
+        "explanation": {
+          "en": "Train on challenging examples and add a fallback.",
+          "vi": "Học trên ca khó và thêm phương án dự phòng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.a",
+    "page": 17,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Sketch absolute and squared error against residual x.",
+      "vi": "Phác họa sai số tuyệt đối và bình phương theo phần dư x."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Two parabolas",
+          "vi": "Hai parabol"
+        },
+        "explanation": {
+          "en": "abs(x) is piecewise linear.",
+          "vi": "abs(x) tuyến tính từng đoạn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Two straight lines",
+          "vi": "Hai đường thẳng"
+        },
+        "explanation": {
+          "en": "x² has curvature.",
+          "vi": "x² có độ cong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "V and parabola meeting at −1,0,1",
+          "vi": "Chữ V và parabol gặp tại −1,0,1"
+        },
+        "explanation": {
+          "en": "abs(x)=x² ⇔ abs(x) ∈ {0,1}.",
+          "vi": "abs(x)=x² ⇔ abs(x) ∈ {0,1}."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Parabola then V",
+          "vi": "Parabol rồi chữ V"
+        },
+        "explanation": {
+          "en": "The order is reversed.",
+          "vi": "Thứ tự bị đảo."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.b",
+    "page": 17,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which regression loss limits large outlier gradients?",
+      "vi": "Loss hồi quy nào hạn chế gradient của ngoại lệ lớn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Absolute error",
+          "vi": "Sai số tuyệt đối"
+        },
+        "explanation": {
+          "en": "Derivative magnitude is 1 away from zero.",
+          "vi": "Độ lớn đạo hàm bằng 1 ngoài 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Squared error",
+          "vi": "Sai số bình phương"
+        },
+        "explanation": {
+          "en": "2x is unbounded.",
+          "vi": "2x không bị chặn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Both equivalent",
+          "vi": "Cả hai như nhau"
+        },
+        "explanation": {
+          "en": "Growth rates differ.",
+          "vi": "Tốc độ tăng khác nhau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Fourth power",
+          "vi": "Lũy thừa bốn"
+        },
+        "explanation": {
+          "en": "4x³ grows even faster.",
+          "vi": "4x³ tăng nhanh hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.c",
+    "page": 17,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "L1 regression loss guarantees sparse weights?",
+      "vi": "L1 trên phần dư đảm bảo trọng số thưa?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Yes, directly penalizes weights",
+          "vi": "Có, phạt trực tiếp trọng số"
+        },
+        "explanation": {
+          "en": "Weights are not the loss argument.",
+          "vi": "Trọng số không phải đối số bị phạt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No, penalizes residuals",
+          "vi": "Không, phạt phần dư"
+        },
+        "explanation": {
+          "en": "Residual penalties control prediction error. Weight penalties require regularization.",
+          "vi": "Phạt phần dư kiểm soát lỗi dự đoán. Phạt trọng số cần điều chuẩn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Yes, constrains layer width",
+          "vi": "Có, giới hạn chiều rộng tầng"
+        },
+        "explanation": {
+          "en": "Architecture is unchanged.",
+          "vi": "Kiến trúc giữ nguyên."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Yes, clips parameters",
+          "vi": "Có, cắt tham số"
+        },
+        "explanation": {
+          "en": "There is no clipping step.",
+          "vi": "Không có bước cắt."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.d",
+    "page": 17,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "L2 regression loss forces small weights?",
+      "vi": "L2 trên phần dư bắt buộc trọng số nhỏ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Yes, directly penalizes weights",
+          "vi": "Có, phạt trực tiếp trọng số"
+        },
+        "explanation": {
+          "en": "Weights are not the loss argument.",
+          "vi": "Trọng số không phải đối số bị phạt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "No, penalizes residuals",
+          "vi": "Không, phạt phần dư"
+        },
+        "explanation": {
+          "en": "Residual penalties control prediction error. Weight penalties require regularization.",
+          "vi": "Phạt phần dư kiểm soát lỗi dự đoán. Phạt trọng số cần điều chuẩn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Yes, constrains layer width",
+          "vi": "Có, giới hạn chiều rộng tầng"
+        },
+        "explanation": {
+          "en": "Architecture is unchanged.",
+          "vi": "Kiến trúc giữ nguyên."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Yes, clips parameters",
+          "vi": "Có, cắt tham số"
+        },
+        "explanation": {
+          "en": "There is no clipping step.",
+          "vi": "Không có bước cắt."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "5.e.i",
+    "page": 19,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Rewrite B.",
+      "vi": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Viết lại B."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "log₂ σ(yf)",
+          "vi": "log₂ σ(yf)"
+        },
+        "explanation": {
+          "en": "Missing the negative sign, giving a nonpositive value.",
+          "vi": "Thiếu dấu âm nên cho giá trị không dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−log₂ σ(yf)",
+          "vi": "−log₂ σ(yf)"
+        },
+        "explanation": {
+          "en": "σ(yf) = 1/(1+exp(−yf)) → B = −log₂ σ(yf).",
+          "vi": "σ(yf) = 1/(1+exp(−yf)) → B = −log₂ σ(yf)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "−log₂ σ(−yf)",
+          "vi": "−log₂ σ(−yf)"
+        },
+        "explanation": {
+          "en": "Reverses the signed margin.",
+          "vi": "Đảo dấu biên."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1−σ(yf)",
+          "vi": "1−σ(yf)"
+        },
+        "explanation": {
+          "en": "This is bounded, unlike logistic loss.",
+          "vi": "Giá trị này bị chặn còn loss logistic không bị chặn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "σ(yf) = 1/(1+exp(−yf)) → B = −log₂ σ(yf).",
+      "vi": "σ(yf) = 1/(1+exp(−yf)) → B = −log₂ σ(yf)."
+    }
+  },
+  {
+    "id": "5.e.ii",
+    "page": 19,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. For y = −1, where does B approach its infimum?",
+      "vi": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Với y = −1, B tiến về cận dưới ở đâu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "f → −∞",
+          "vi": "f → −∞"
+        },
+        "explanation": {
+          "en": "log₂(1+exp(f)) → 0 ⇔ f → −∞.",
+          "vi": "log₂(1+exp(f)) → 0 ⇔ f → −∞."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "f = −1",
+          "vi": "f = −1"
+        },
+        "explanation": {
+          "en": "A finite negative score still gives positive loss.",
+          "vi": "Điểm âm hữu hạn vẫn cho loss dương."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "f = 0",
+          "vi": "f = 0"
+        },
+        "explanation": {
+          "en": "At zero B = log₂ 2 = 1.",
+          "vi": "Tại 0, B = log₂ 2 = 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "f → +∞",
+          "vi": "f → +∞"
+        },
+        "explanation": {
+          "en": "Loss grows without bound in this direction.",
+          "vi": "Loss tăng vô hạn theo hướng này."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "log₂(1+exp(f)) → 0 ⇔ f → −∞.",
+      "vi": "log₂(1+exp(f)) → 0 ⇔ f → −∞."
+    }
+  },
+  {
+    "id": "5.e.iii",
+    "page": 19,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. For y = −1, largest minimizer of A?",
+      "vi": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Với y = −1, f lớn nhất tối thiểu hóa A?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0",
+          "vi": "0"
+        },
+        "explanation": {
+          "en": "At zero the hinge is 1.",
+          "vi": "Tại 0 hinge bằng 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "At one the hinge is 2.",
+          "vi": "Tại 1 hinge bằng 2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "−1",
+          "vi": "−1"
+        },
+        "explanation": {
+          "en": "max(0,1+f) = 0 ⇔ f ≤ −1.",
+          "vi": "max(0,1+f) = 0 ⇔ f ≤ −1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "−2",
+          "vi": "−2"
+        },
+        "explanation": {
+          "en": "Also minimizes A, but −1 is larger.",
+          "vi": "Cũng cực tiểu hóa A nhưng −1 lớn hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "max(0,1+f) = 0 ⇔ f ≤ −1.",
+      "vi": "max(0,1+f) = 0 ⇔ f ≤ −1."
+    }
+  },
+  {
+    "id": "5.f",
+    "page": 20,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. From this plot, which penalizes extreme negative margins less?",
+      "vi": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Theo hình, hàm nào phạt biên âm rất lớn ít hơn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A",
+          "vi": "A"
+        },
+        "explanation": {
+          "en": "A grows with slope magnitude 1.",
+          "vi": "A tăng với độ dốc tuyệt đối 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B",
+          "vi": "B"
+        },
+        "explanation": {
+          "en": "B grows at 1/ln(2) ≈ 1.44.",
+          "vi": "B tăng với độ dốc 1/ln(2) ≈ 1,44."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Equal",
+          "vi": "Bằng nhau"
+        },
+        "explanation": {
+          "en": "The base-2 scaling matters.",
+          "vi": "Cơ số 2 tạo khác biệt."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither grows",
+          "vi": "Không hàm nào tăng"
+        },
+        "explanation": {
+          "en": "Both grow without bound.",
+          "vi": "Cả hai tăng vô hạn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/1-20.png",
+        "caption": {
+          "en": "Hinge loss A and base-2 logistic loss B versus the signed score.",
+          "vi": "Hàm hinge A và logistic cơ số 2 B theo điểm có dấu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "5.g",
+    "page": 20,
+    "section": 4,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Which supports probabilistic interpretation?",
+      "vi": "A = max(0,1−yf), B = log₂(1+exp(−yf)), y ∈ {−1,1}. Hàm nào cho phép diễn giải xác suất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A directly",
+          "vi": "Trực tiếp A"
+        },
+        "explanation": {
+          "en": "Hinge scores are margins.",
+          "vi": "Điểm hinge là biên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B via sigmoid",
+          "vi": "B qua sigmoid"
+        },
+        "explanation": {
+          "en": "B is negative log probability under a sigmoid model.",
+          "vi": "B là log xác suất âm của mô hình sigmoid."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A via its zero region",
+          "vi": "A qua vùng bằng 0"
+        },
+        "explanation": {
+          "en": "Many scores have zero loss.",
+          "vi": "Nhiều điểm có loss 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không hàm nào"
+        },
+        "explanation": {
+          "en": "Logistic loss has this interpretation.",
+          "vi": "Loss logistic có cách hiểu này."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "6.a.i",
+    "page": 21,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "One control changes the noise from A through C. Most plausible hyperparameter?",
+      "vi": "Một nút đổi mức nhiễu từ A tới C. Siêu tham số nào hợp lý nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Class count",
+          "vi": "Số lớp"
+        },
+        "explanation": {
+          "en": "Labels stay fixed.",
+          "vi": "Nhãn cố định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Input dimension",
+          "vi": "Chiều đầu vào"
+        },
+        "explanation": {
+          "en": "Feature shape stays fixed.",
+          "vi": "Kích thước đặc trưng cố định."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Output width",
+          "vi": "Chiều đầu ra"
+        },
+        "explanation": {
+          "en": "Task stays fixed.",
+          "vi": "Tác vụ cố định."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Batch size",
+          "vi": "Cỡ lô"
+        },
+        "explanation": {
+          "en": "Larger batches average more gradient noise.",
+          "vi": "Lô lớn lấy trung bình nhiều gradient nên giảm nhiễu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/1-21.png",
+        "caption": {
+          "en": "Training loss versus iteration in experiments A, B and C.",
+          "vi": "Loss huấn luyện theo vòng lặp trong ba thí nghiệm A, B và C."
+        }
+      }
+    ]
+  },
+  {
+    "id": "6.a.ii",
+    "page": 21,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Which experiment likely has the largest batch?",
+      "vi": "Thí nghiệm nào có lô lớn nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A",
+          "vi": "A"
+        },
+        "explanation": {
+          "en": "Most noise.",
+          "vi": "Nhiễu nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B",
+          "vi": "B"
+        },
+        "explanation": {
+          "en": "Intermediate noise.",
+          "vi": "Nhiễu vừa."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "C",
+          "vi": "C"
+        },
+        "explanation": {
+          "en": "Smoothest trajectory suggests lowest variance.",
+          "vi": "Đường mượt nhất gợi ý phương sai nhỏ nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Equal",
+          "vi": "Bằng nhau"
+        },
+        "explanation": {
+          "en": "Noise levels differ.",
+          "vi": "Mức nhiễu khác nhau."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/1-21.png",
+        "caption": {
+          "en": "Training loss versus iteration in experiments A, B and C.",
+          "vi": "Loss huấn luyện theo vòng lặp trong ba thí nghiệm A, B và C."
+        }
+      }
+    ]
+  },
+  {
+    "id": "6.a.iii",
+    "page": 22,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Why prefer B over the smoother C?",
+      "vi": "Vì sao chọn B thay vì C mượt hơn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Less memory and faster individual updates",
+          "vi": "Ít bộ nhớ và cập nhật từng bước nhanh hơn"
+        },
+        "explanation": {
+          "en": "Minibatches need fewer simultaneous activations.",
+          "vi": "Lô nhỏ cần ít kích hoạt đồng thời."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Zero variance",
+          "vi": "Phương sai 0"
+        },
+        "explanation": {
+          "en": "B still fluctuates.",
+          "vi": "B vẫn dao động."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More data per step",
+          "vi": "Nhiều mẫu mỗi bước hơn"
+        },
+        "explanation": {
+          "en": "B likely uses fewer samples.",
+          "vi": "B có thể dùng ít mẫu hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Guaranteed optimum",
+          "vi": "Đảm bảo tối ưu"
+        },
+        "explanation": {
+          "en": "No global guarantee.",
+          "vi": "Không đảm bảo toàn cục."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/1-21.png",
+        "caption": {
+          "en": "Training loss versus iteration in experiments A, B and C.",
+          "vi": "Loss huấn luyện theo vòng lặp trong ba thí nghiệm A, B và C."
+        }
+      }
+    ]
+  },
+  {
+    "id": "6.b",
+    "page": 22,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Adam after 100 updates, β₁ falls from 0.9 to 0.4, β₂ = 0.999. Likely distribution change?",
+      "vi": "Adam sau 100 cập nhật, β₁ giảm từ 0,9 xuống 0,4, β₂ = 0,999. Phân phối có thể đổi thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Narrower and taller",
+          "vi": "Hẹp và cao hơn"
+        },
+        "explanation": {
+          "en": "Requires more smoothing.",
+          "vi": "Cần làm mượt mạnh hơn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Wider and lower peak",
+          "vi": "Rộng và đỉnh thấp hơn"
+        },
+        "explanation": {
+          "en": "Less averaging increases variance, unit area often lowers the peak.",
+          "vi": "Giảm làm mượt tăng phương sai, diện tích 1 thường làm đỉnh thấp hơn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Identical",
+          "vi": "Giữ nguyên"
+        },
+        "explanation": {
+          "en": "The first moment changes.",
+          "vi": "Moment đầu thay đổi."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Variance becomes zero",
+          "vi": "Phương sai về 0"
+        },
+        "explanation": {
+          "en": "Noise remains.",
+          "vi": "Vẫn có nhiễu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/1-22.png",
+        "caption": {
+          "en": "Distribution of Adam updates for β₁ = 0.9.",
+          "vi": "Phân phối cập nhật Adam khi β₁ = 0,9."
+        }
+      }
+    ]
+  },
+  {
+    "id": "6.c.i",
+    "page": 23,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. Expand for i = 1,…,t.",
+      "vi": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. Khai triển với i = 1,…,t."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Σ gᵢ²",
+          "vi": "Σ gᵢ²"
+        },
+        "explanation": {
+          "en": "No exponential decay.",
+          "vi": "Thiếu suy giảm mũ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "βΣ gᵢ²",
+          "vi": "βΣ gᵢ²"
+        },
+        "explanation": {
+          "en": "All gradients incorrectly share a coefficient.",
+          "vi": "Mọi gradient bị gán cùng hệ số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(1−β)Σ βᵗ⁻ⁱ gᵢ²",
+          "vi": "(1−β)Σ βᵗ⁻ⁱ gᵢ²"
+        },
+        "explanation": {
+          "en": "Each substitution adds a factor β to older gradients, newest weight = 1−β.",
+          "vi": "Mỗi lần thế thêm β vào gradient cũ, trọng số mới nhất là 1−β."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(1−β)Σ βⁱ gᵢ²",
+          "vi": "(1−β)Σ βⁱ gᵢ²"
+        },
+        "explanation": {
+          "en": "This gives older terms more weight.",
+          "vi": "Cách này ưu tiên các số hạng cũ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each substitution adds a factor β to older gradients, newest weight = 1−β.",
+      "vi": "Mỗi lần thế thêm β vào gradient cũ, trọng số mới nhất là 1−β."
+    }
+  },
+  {
+    "id": "6.c.ii",
+    "page": 23,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. IID gradients with E[g²]=v. E[sₜ]?",
+      "vi": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. Gradient độc lập cùng phân phối với E[g²]=v. E[sₜ]?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "v",
+          "vi": "v"
+        },
+        "explanation": {
+          "en": "This is the long-run limit.",
+          "vi": "Đây là giới hạn dài hạn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "βᵗv",
+          "vi": "βᵗv"
+        },
+        "explanation": {
+          "en": "This is the missing mass times v.",
+          "vi": "Đây là phần khối lượng còn thiếu nhân v."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "tv",
+          "vi": "tv"
+        },
+        "explanation": {
+          "en": "An unweighted sum would grow linearly.",
+          "vi": "Tổng không trọng số mới tăng tuyến tính."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(1−βᵗ)v",
+          "vi": "(1−βᵗ)v"
+        },
+        "explanation": {
+          "en": "(1−β)v(1+β+…+βᵗ⁻¹) = (1−βᵗ)v.",
+          "vi": "(1−β)v(1+β+…+βᵗ⁻¹) = (1−βᵗ)v."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(1−β)v(1+β+…+βᵗ⁻¹) = (1−βᵗ)v.",
+      "vi": "(1−β)v(1+β+…+βᵗ⁻¹) = (1−βᵗ)v."
+    }
+  },
+  {
+    "id": "6.c.iii",
+    "page": 24,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. Effect of skipping bias correction?",
+      "vi": "s₀=0, sₜ=βsₜ₋₁+(1−β)gₜ², β=β₂. Bỏ hiệu chỉnh độ chệch có tác dụng gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Permanent overestimate",
+          "vi": "Luôn ước lượng cao"
+        },
+        "explanation": {
+          "en": "1−βᵗ < 1.",
+          "vi": "1−βᵗ < 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Initially biased low, especially for high β",
+          "vi": "Ban đầu thấp, nhất là β lớn"
+        },
+        "explanation": {
+          "en": "Zero initialization depresses early estimates until βᵗ decays.",
+          "vi": "Khởi tạo 0 kéo thấp ước lượng đầu đến khi βᵗ giảm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "No effect",
+          "vi": "Không ảnh hưởng"
+        },
+        "explanation": {
+          "en": "Early bias is nonzero.",
+          "vi": "Ban đầu có độ chệch."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Explodes inevitably",
+          "vi": "Chắc chắn bùng nổ"
+        },
+        "explanation": {
+          "en": "Weights sum to less than one.",
+          "vi": "Tổng trọng số nhỏ hơn 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "6.d",
+    "page": 25,
+    "section": 5,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Initially abs(w₁) ≫ abs(w₂). Compare first Adam update magnitudes with ε>0.",
+      "vi": "Ban đầu abs(w₁) ≫ abs(w₂). So độ lớn cập nhật Adam đầu với ε>0."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1 > 2",
+          "vi": "1 > 2"
+        },
+        "explanation": {
+          "en": "Large weights need not have large gradients.",
+          "vi": "Trọng số lớn chưa chắc gradient lớn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1 < 2",
+          "vi": "1 < 2"
+        },
+        "explanation": {
+          "en": "The smaller weight need not dominate.",
+          "vi": "Trọng số nhỏ không nhất thiết chi phối."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Always equal",
+          "vi": "Luôn bằng nhau"
+        },
+        "explanation": {
+          "en": "Zero and nonzero gradients differ.",
+          "vi": "Gradient 0 và khác 0 cho bước khác nhau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Insufficient information",
+          "vi": "Thiếu thông tin"
+        },
+        "explanation": {
+          "en": "The first normalized step depends on g and ε, not weight magnitude alone.",
+          "vi": "Bước đầu phụ thuộc g và ε, chỉ biết độ lớn trọng số chưa đủ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  }
+]

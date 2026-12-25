@@ -1,0 +1,629 @@
+[
+  {
+    "id": "1.1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "KNN always achieves 100% training accuracy for every k.",
+      "vi": "KNN luôn đạt độ chính xác 100% trên tập huấn luyện với mọi k."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "For k > 1, neighbours of another class can outvote the point itself.",
+          "vi": "Khi k > 1, các láng giềng khác lớp có thể chiếm đa số ngay cả tại điểm huấn luyện."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "For k > 1, neighbours of another class can outvote the point itself.",
+          "vi": "Khi k > 1, các láng giềng khác lớp có thể chiếm đa số ngay cả tại điểm huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "ReLU is linear but softmax is not.",
+      "vi": "ReLU tuyến tính còn softmax phi tuyến."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "ReLU changes slope at zero, so both functions are nonlinear.",
+          "vi": "ReLU đổi hệ số góc tại 0 nên cả hai hàm đều phi tuyến."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "ReLU changes slope at zero, so both functions are nonlinear.",
+          "vi": "ReLU đổi hệ số góc tại 0 nên cả hai hàm đều phi tuyến."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "With average classification loss plus $\\lambda \\lVert w\\rVert^2$ and λ = −1, does every w admit a lower loss with no better accuracy?",
+      "vi": "Với loss phân loại trung bình cộng $\\lambda \\lVert w\\rVert^2$ và λ = −1, mọi w đều có thể giảm loss mà không tăng độ chính xác?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "The key scales linear logits by a positive factor. This preserves argmax while the negative quadratic dominates cross-entropy.",
+          "vi": "Đáp án gốc nhân logits tuyến tính với hệ số dương, giữ nguyên argmax trong khi số hạng bậc hai âm lấn át cross-entropy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "The key scales linear logits by a positive factor. This preserves argmax while the negative quadratic dominates cross-entropy.",
+          "vi": "Đáp án gốc nhân logits tuyến tính với hệ số dương, giữ nguyên argmax trong khi số hạng bậc hai âm lấn át cross-entropy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The source assumes nonzero weights and a suitable loss. The universal claim needs extra assumptions.",
+      "vi": "Đề chưa nêu điều kiện trọng số khác 0 và dạng loss cần thiết cho kết luận tổng quát."
+    }
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Increasing k generally makes KNN boundaries more complex.",
+      "vi": "Tăng k thường làm biên KNN phức tạp hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "A larger neighbourhood smooths local fluctuations.",
+          "vi": "Bỏ phiếu trên vùng rộng hơn làm mượt biến động cục bộ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "A larger neighbourhood smooths local fluctuations.",
+          "vi": "Bỏ phiếu trên vùng rộng hơn làm mượt biến động cục bộ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Forward values are above each edge and gradients below. Gates can add, multiply or apply ReLU. Which statements hold?",
+      "vi": "Giá trị truyền xuôi ở trên cạnh, gradient ở dưới. Các cổng cộng, nhân hoặc ReLU. Chọn các nhận định đúng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "E is addition",
+          "vi": "E là phép cộng"
+        },
+        "explanation": {
+          "en": "Both inputs receive gradient 1 unchanged.",
+          "vi": "Hai đầu vào cùng nhận nguyên gradient 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "H = 2",
+          "vi": "H = 2"
+        },
+        "explanation": {
+          "en": "ReLU(4 − 2) = 2.",
+          "vi": "ReLU(4 − 2) = 2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A = 4",
+          "vi": "A = 4"
+        },
+        "explanation": {
+          "en": "A = 1 × W₁ = 1.",
+          "vi": "A = 1 × W₁ = 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A = C = D",
+          "vi": "A = C = D"
+        },
+        "explanation": {
+          "en": "Addition copies 1 to C and D, and W₁ = 1.",
+          "vi": "Phép cộng truyền 1 cho C và D, còn W₁ = 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/3-4.png",
+        "caption": {
+          "en": "Input branches merge at E before ReLU. Letters denote missing values or operations.",
+          "vi": "Các nhánh nhập tại E trước ReLU. Chữ cái chỉ giá trị hoặc phép toán còn thiếu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Use Euclidean distance for the KNN training set shown.",
+      "vi": "Dùng khoảng cách Euclid với tập huấn luyện KNN trong hình."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(2,2) → ○, k = 3",
+          "vi": "(2,2) → ○, k = 3"
+        },
+        "explanation": {
+          "en": "The nearest two are circles.",
+          "vi": "Hai điểm gần nhất là hình tròn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(0,1) → ○, k = 3",
+          "vi": "(0,1) → ○, k = 3"
+        },
+        "explanation": {
+          "en": "Two of the three points above the axis are circles.",
+          "vi": "Hai trong ba điểm phía trên trục ngang là hình tròn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Adding ■ at (0,0) never changes predictions.",
+          "vi": "Thêm ■ tại (0,0) không bao giờ đổi dự đoán."
+        },
+        "explanation": {
+          "en": "At (0,1) with k = 3 the new square changes the vote.",
+          "vi": "Tại (0,1) với k = 3, hình vuông mới đổi kết quả."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "All predictions are ■ at k = 5.",
+          "vi": "Mọi dự đoán đều là ■ khi k = 5."
+        },
+        "explanation": {
+          "en": "All five vote, with three squares.",
+          "vi": "Cả năm bỏ phiếu, trong đó có ba hình vuông."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/3-5.png",
+        "caption": {
+          "en": "KNN samples. Circles and squares represent different classes.",
+          "vi": "Mẫu KNN. Hình tròn và vuông là hai lớp khác nhau."
+        }
+      }
+    ]
+  },
+  {
+    "id": "3.1.1",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Scores for temperature x and size y are A = y, B = x + y, C = x. Which class wins at (1,−1)?",
+      "vi": "Với nhiệt độ x và kích thước y, điểm A = y, B = x + y, C = x. Điểm (1,−1) thuộc lớp nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A",
+          "vi": "A"
+        },
+        "explanation": {
+          "en": "A = −1 < 1.",
+          "vi": "A = −1 < 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B",
+          "vi": "B"
+        },
+        "explanation": {
+          "en": "B = 0 < 1.",
+          "vi": "B = 0 < 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "C",
+          "vi": "C"
+        },
+        "explanation": {
+          "en": "(A,B,C) = (−1,0,1). The maximum is C.",
+          "vi": "(A,B,C) = (−1,0,1). C lớn nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A = C",
+          "vi": "A = C"
+        },
+        "explanation": {
+          "en": "A − C = −2 ≠ 0.",
+          "vi": "A − C = −2 ≠ 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(A,B,C) = (−1,0,1). The maximum is C.",
+      "vi": "(A,B,C) = (−1,0,1). C lớn nhất."
+    }
+  },
+  {
+    "id": "3.1.2",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Scores for temperature x and size y are A = y, B = x + y, C = x. How many pairwise boundaries?",
+      "vi": "Với nhiệt độ x và kích thước y, điểm A = y, B = x + y, C = x. Có bao nhiêu biên từng cặp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        },
+        "explanation": {
+          "en": "Misses one pair.",
+          "vi": "Thiếu một cặp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        },
+        "explanation": {
+          "en": "AB, AC, BC → 3 × 2 / 2 = 3.",
+          "vi": "AB, AC, BC → 3 × 2 / 2 = 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        },
+        "explanation": {
+          "en": "Counts both orientations.",
+          "vi": "Đếm cả hai thứ tự."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "9",
+          "vi": "9"
+        },
+        "explanation": {
+          "en": "Includes self-pairs and duplicates.",
+          "vi": "Tính cả cặp trùng và tự ghép."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "AB, AC, BC → 3 × 2 / 2 = 3.",
+      "vi": "AB, AC, BC → 3 × 2 / 2 = 3."
+    }
+  },
+  {
+    "id": "3.1.3",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Scores for temperature x and size y are A = y, B = x + y, C = x. Which class ties A on x = 0?",
+      "vi": "Với nhiệt độ x và kích thước y, điểm A = y, B = x + y, C = x. Lớp nào bằng điểm A trên x = 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "C",
+          "vi": "C"
+        },
+        "explanation": {
+          "en": "C ties A on x=y.",
+          "vi": "C bằng A khi x=y."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B",
+          "vi": "B"
+        },
+        "explanation": {
+          "en": "B − A = x = 0. C − A = −y.",
+          "vi": "B − A = x = 0. C − A = −y."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "B & C",
+          "vi": "B & C"
+        },
+        "explanation": {
+          "en": "A triple tie occurs only at the origin.",
+          "vi": "Ba lớp chỉ bằng nhau tại gốc."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không lớp nào"
+        },
+        "explanation": {
+          "en": "A and B have identical scores for all y here.",
+          "vi": "A và B bằng nhau với mọi y ở đây."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "B − A = x = 0. C − A = −y.",
+      "vi": "B − A = x = 0. C − A = −y."
+    }
+  },
+  {
+    "id": "3.1.4",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Scores for temperature x and size y are A = y, B = x + y, C = x. Which inequalities describe the remaining two boundaries and their winning sides?",
+      "vi": "Với nhiệt độ x và kích thước y, điểm A = y, B = x + y, C = x. Bất đẳng thức nào mô tả hai biên còn lại và phía thắng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A > C ⇔ x > y, B > C ⇔ y > 0",
+          "vi": "A > C ⇔ x > y, B > C ⇔ y > 0"
+        },
+        "explanation": {
+          "en": "x>y favours C.",
+          "vi": "x>y nghiêng về C."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A > C ⇔ y > x, B > C ⇔ x > 0",
+          "vi": "A > C ⇔ y > x, B > C ⇔ x > 0"
+        },
+        "explanation": {
+          "en": "The x terms cancel in B−C.",
+          "vi": "Các số hạng x triệt tiêu trong B−C."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A > C ⇔ x > y, B > C ⇔ y < 0",
+          "vi": "A > C ⇔ x > y, B > C ⇔ y < 0"
+        },
+        "explanation": {
+          "en": "Both comparisons are reversed.",
+          "vi": "Đảo chiều cả hai so sánh."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A > C ⇔ y > x, B > C ⇔ y > 0",
+          "vi": "A > C ⇔ y > x, B > C ⇔ y > 0"
+        },
+        "explanation": {
+          "en": "A − C = y − x, B − C = y.",
+          "vi": "A − C = y − x, B − C = y."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A − C = y − x, B − C = y.",
+      "vi": "A − C = y − x, B − C = y."
+    }
+  },
+  {
+    "id": "3.1.5",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Scores for temperature x and size y are A = y, B = x + y, C = x. Where does C win strictly?",
+      "vi": "Với nhiệt độ x và kích thước y, điểm A = y, B = x + y, C = x. C thắng tuyệt đối ở vùng nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "x > y, y < 0",
+          "vi": "x > y, y < 0"
+        },
+        "explanation": {
+          "en": "C − A = x − y > 0, C − B = −y > 0.",
+          "vi": "C − A = x − y > 0, C − B = −y > 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "x > y, y > 0",
+          "vi": "x > y, y > 0"
+        },
+        "explanation": {
+          "en": "y>0 gives B>C.",
+          "vi": "y>0 cho B>C."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "y > x, y < 0",
+          "vi": "y > x, y < 0"
+        },
+        "explanation": {
+          "en": "y>x gives A>C.",
+          "vi": "y>x cho A>C."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "x < 0, y > 0",
+          "vi": "x < 0, y > 0"
+        },
+        "explanation": {
+          "en": "Both A and B exceed C in this region.",
+          "vi": "Cả A và B đều lớn hơn C trong vùng này."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "C − A = x − y > 0, C − B = −y > 0.",
+      "vi": "C − A = x − y > 0, C − B = −y > 0."
+    }
+  }
+]

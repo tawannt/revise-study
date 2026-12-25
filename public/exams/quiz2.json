@@ -1,0 +1,578 @@
+[
+  {
+    "id": "1.1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Equal training and validation accuracy guarantees good training.",
+      "vi": "Độ chính xác huấn luyện và kiểm định bằng nhau đảm bảo mô hình học tốt."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Both can be low due to underfitting.",
+          "vi": "Cả hai có thể thấp do học chưa đủ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Both can be low due to underfitting.",
+          "vi": "Cả hai có thể thấp do học chưa đủ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Unlike sigmoid, ReLU is zero-centred.",
+      "vi": "Khác sigmoid, ReLU có đầu ra cân quanh 0."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Both produce nonnegative outputs.",
+          "vi": "Cả hai đều cho đầu ra không âm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Both produce nonnegative outputs.",
+          "vi": "Cả hai đều cho đầu ra không âm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "For even dimensions, 2×2 max pooling with stride 2 and no padding leaves ⅛ of the elements.",
+      "vi": "Với các chiều chẵn, max pooling 2×2 bước 2 không đệm còn ⅛ số phần tử."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Channels stay fixed, so (W/2)(H/2)C = WHC/4.",
+          "vi": "Số kênh giữ nguyên nên (W/2)(H/2)C = WHC/4."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Channels stay fixed, so (W/2)(H/2)C = WHC/4.",
+          "vi": "Số kênh giữ nguyên nên (W/2)(H/2)C = WHC/4."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Saliency maps differentiate class scores with respect to pixels to identify important pixels.",
+      "vi": "Bản đồ độ nổi bật lấy đạo hàm điểm lớp theo pixel để xác định pixel quan trọng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "A large absolute derivative indicates sensitivity to that pixel.",
+          "vi": "Đạo hàm có độ lớn cao cho thấy điểm lớp nhạy với pixel đó."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "A large absolute derivative indicates sensitivity to that pixel.",
+          "vi": "Đạo hàm có độ lớn cao cho thấy điểm lớp nhạy với pixel đó."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 3,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Two samples satisfy A₂ = 2A₁. Which properties always hold for normalized outputs B₁,B₂? Assume nonzero variance and ignore ε.",
+      "vi": "Hai mẫu có A₂ = 2A₁. Tính chất nào luôn đúng với đầu ra chuẩn hóa B₁,B₂? Giả sử phương sai dương và bỏ qua ε."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "LayerNorm → B₁ = B₂",
+          "vi": "LayerNorm → B₁ = B₂"
+        },
+        "explanation": {
+          "en": "Per sample, both mean and standard deviation double and the factor cancels.",
+          "vi": "Theo từng mẫu, trung bình và độ lệch chuẩn đều gấp đôi nên hệ số triệt tiêu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "BatchNorm → B₁ = B₂",
+          "vi": "BatchNorm → B₁ = B₂"
+        },
+        "explanation": {
+          "en": "Batch statistics are shared, so the inputs remain distinct.",
+          "vi": "Hai mẫu dùng chung thống kê nên vẫn khác nhau."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "InstanceNorm → B₁ = B₂",
+          "vi": "InstanceNorm → B₁ = B₂"
+        },
+        "explanation": {
+          "en": "Scaling cancels separately in each channel of each sample.",
+          "vi": "Hệ số triệt tiêu riêng theo từng kênh của từng mẫu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "LayerNorm → ‖B₁‖₂ < ‖A₁‖₂",
+          "vi": "LayerNorm → ‖B₁‖₂ < ‖A₁‖₂"
+        },
+        "explanation": {
+          "en": "Standardization can amplify a small input.",
+          "vi": "Chuẩn hóa có thể khuếch đại đầu vào nhỏ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 3,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which optimization statements hold for fixed learning rate and, for C–D, constant nonzero gradient?",
+      "vi": "Nhận định nào đúng khi tốc độ học cố định và gradient ở C–D không đổi, khác 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Momentum can speed convergence.",
+          "vi": "Momentum có thể giúp hội tụ nhanh."
+        },
+        "explanation": {
+          "en": "Aligned gradients accumulate velocity.",
+          "vi": "Các gradient cùng hướng tích lũy vận tốc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Momentum can slow convergence.",
+          "vi": "Momentum có thể làm hội tụ chậm."
+        },
+        "explanation": {
+          "en": "Overshooting can delay convergence. The original marking accepted either answer here.",
+          "vi": "Vượt quá cực tiểu có thể làm chậm hội tụ. Đề gốc chấp nhận cả hai cách chọn ý này."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "AdaGrad steps shrink.",
+          "vi": "Bước AdaGrad giảm."
+        },
+        "explanation": {
+          "en": "The denominator grows as √t.",
+          "vi": "Mẫu số tăng theo √t."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Plain SGD steps grow.",
+          "vi": "Bước SGD cơ bản tăng."
+        },
+        "explanation": {
+          "en": "The update −ηg is constant.",
+          "vi": "Cập nhật −ηg không đổi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1.1",
+    "page": 5,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "What is the shape of activation A in the voting CNNs?",
+      "vi": "Tensor A trong CNN bỏ phiếu có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "6×6×5",
+          "vi": "6×6×5"
+        },
+        "explanation": {
+          "en": "No padding, so width shrinks.",
+          "vi": "Không đệm nên chiều rộng giảm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4×4×5",
+          "vi": "4×4×5"
+        },
+        "explanation": {
+          "en": "6 − 3 + 1 = 4, 5 filters",
+          "vi": "6 − 3 + 1 = 4, 5 bộ lọc"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×4×7",
+          "vi": "4×4×7"
+        },
+        "explanation": {
+          "en": "Seven filters belong to the next layer.",
+          "vi": "Bảy bộ lọc thuộc tầng sau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2×2×5",
+          "vi": "2×2×5"
+        },
+        "explanation": {
+          "en": "A uses one valid convolution, not two.",
+          "vi": "A mới qua một tích chập hợp lệ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/4-5.png",
+        "caption": {
+          "en": "Voting networks. Both start from 6×6×1. The upper network uses two convolutions and the lower one uses a single 4×4 filter bank with stride 4.",
+          "vi": "Hai mạng bỏ phiếu cùng nhận ảnh 6×6×1. Mạng trên dùng hai tầng tích chập, mạng dưới dùng một tầng lọc 4×4 bước 4."
+        }
+      }
+    ],
+    "solution": {
+      "en": "6 − 3 + 1 = 4, 5 filters",
+      "vi": "6 − 3 + 1 = 4, 5 bộ lọc"
+    }
+  },
+  {
+    "id": "3.1.2",
+    "page": 5,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "What is the shape of activation C in the voting CNNs?",
+      "vi": "Tensor C trong CNN bỏ phiếu có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2×7",
+          "vi": "2×7"
+        },
+        "explanation": {
+          "en": "Count both spatial axes.",
+          "vi": "Cần tính cả hai trục không gian."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "16×7",
+          "vi": "16×7"
+        },
+        "explanation": {
+          "en": "16 locations precede the second convolution.",
+          "vi": "16 vị trí là trước tích chập thứ hai."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4×7",
+          "vi": "4×7"
+        },
+        "explanation": {
+          "en": "4 − 3 + 1 = 2 → 2² × 7 = 4 × 7",
+          "vi": "4 − 3 + 1 = 2 → 2² × 7 = 4 × 7"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4×5",
+          "vi": "4×5"
+        },
+        "explanation": {
+          "en": "The second layer has seven output channels.",
+          "vi": "Tầng hai có bảy kênh ra."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/4-5.png",
+        "caption": {
+          "en": "Voting networks. Both start from 6×6×1. The upper network uses two convolutions and the lower one uses a single 4×4 filter bank with stride 4.",
+          "vi": "Hai mạng bỏ phiếu cùng nhận ảnh 6×6×1. Mạng trên dùng hai tầng tích chập, mạng dưới dùng một tầng lọc 4×4 bước 4."
+        }
+      }
+    ],
+    "solution": {
+      "en": "4 − 3 + 1 = 2 → 2² × 7 = 4 × 7",
+      "vi": "4 − 3 + 1 = 2 → 2² × 7 = 4 × 7"
+    }
+  },
+  {
+    "id": "3.1.3",
+    "page": 5,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "What is the shape of activation E in the voting CNNs?",
+      "vi": "Tensor E trong CNN bỏ phiếu có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1×7",
+          "vi": "1×7"
+        },
+        "explanation": {
+          "en": "Padding permits two windows on each axis.",
+          "vi": "Đệm cho hai cửa sổ mỗi trục."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4×5",
+          "vi": "4×5"
+        },
+        "explanation": {
+          "en": "E retains seven channels after reshaping.",
+          "vi": "E giữ bảy kênh sau đổi dạng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "9×7",
+          "vi": "9×7"
+        },
+        "explanation": {
+          "en": "Three windows would extend past the padded image.",
+          "vi": "Ba cửa sổ sẽ vượt ảnh đã đệm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4×7",
+          "vi": "4×7"
+        },
+        "explanation": {
+          "en": "⌊(6 + 2 − 4)/4⌋ + 1 = 2 → 2² × 7",
+          "vi": "⌊(6 + 2 − 4)/4⌋ + 1 = 2 → 2² × 7"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/4-5.png",
+        "caption": {
+          "en": "Voting networks. Both start from 6×6×1. The upper network uses two convolutions and the lower one uses a single 4×4 filter bank with stride 4.",
+          "vi": "Hai mạng bỏ phiếu cùng nhận ảnh 6×6×1. Mạng trên dùng hai tầng tích chập, mạng dưới dùng một tầng lọc 4×4 bước 4."
+        }
+      }
+    ],
+    "solution": {
+      "en": "⌊(6 + 2 − 4)/4⌋ + 1 = 2 → 2² × 7",
+      "vi": "⌊(6 + 2 − 4)/4⌋ + 1 = 2 → 2² × 7"
+    }
+  },
+  {
+    "id": "3.1.4",
+    "page": 6,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Both CNNs recognize A. Why does network 2 vote 75% for zero on B while network 1 succeeds?",
+      "vi": "Cả hai nhận đúng A. Vì sao mạng 2 bỏ 75% phiếu cho số 0 ở B còn mạng 1 đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Overfitting",
+          "vi": "Quá khớp"
+        },
+        "explanation": {
+          "en": "Both generalize well on test data.",
+          "vi": "Cả hai đều tốt trên tập kiểm tra."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Stride 4 isolates the digit in one patch",
+          "vi": "Bước 4 khiến chỉ một vùng thấy chữ số"
+        },
+        "explanation": {
+          "en": "Three windows miss the corner. Stacked stride-1 filters give overlapping receptive fields.",
+          "vi": "Ba cửa sổ bỏ lỡ góc ảnh. Các bộ lọc bước 1 xếp chồng tạo vùng nhìn chồng lấn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More classes",
+          "vi": "Nhiều lớp nhãn hơn"
+        },
+        "explanation": {
+          "en": "Both vote on the same labels.",
+          "vi": "Cả hai dùng cùng nhãn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Reshaping erases pixels",
+          "vi": "Đổi dạng xóa pixel"
+        },
+        "explanation": {
+          "en": "Reshaping preserves values.",
+          "vi": "Đổi dạng giữ nguyên giá trị."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/4-5.png",
+        "caption": {
+          "en": "Voting networks. Both start from 6×6×1. The upper network uses two convolutions and the lower one uses a single 4×4 filter bank with stride 4.",
+          "vi": "Hai mạng bỏ phiếu cùng nhận ảnh 6×6×1. Mạng trên dùng hai tầng tích chập, mạng dưới dùng một tầng lọc 4×4 bước 4."
+        }
+      },
+      {
+        "src": "/exams/4-6.png",
+        "caption": {
+          "en": "Digit 1 in the centre of image A and in the corner of image B.",
+          "vi": "Chữ số 1 ở giữa ảnh A và góc ảnh B."
+        }
+      }
+    ]
+  }
+]

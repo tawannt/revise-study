@@ -1,0 +1,1495 @@
+[
+  {
+    "id": "1.1",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Two-dimensional linear inputs allow at most four classes.",
+      "vi": "Đầu vào hai chiều cho phép phân loại tuyến tính tối đa bốn lớp."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "A C×2 matrix yields C scores for arbitrary C.",
+          "vi": "Ma trận C×2 tạo C điểm với C tùy ý."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "A C×2 matrix yields C scores for arbitrary C.",
+          "vi": "Ma trận C×2 tạo C điểm với C tùy ý."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Can a correct prediction have higher SVM loss than an incorrect one on the same example?",
+      "vi": "Dự đoán đúng có thể có loss SVM cao hơn dự đoán sai trên cùng mẫu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "B: [1,1.2,1] → 0.8+0.8 = 1.6 > 1.5 ← [2,1.5,0], Δ = 1.",
+          "vi": "B: [1,1.2,1] → 0.8+0.8 = 1.6 > 1.5 ← [2,1.5,0], Δ = 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "B: [1,1.2,1] → 0.8+0.8 = 1.6 > 1.5 ← [2,1.5,0], Δ = 1.",
+          "vi": "B: [1,1.2,1] → 0.8+0.8 = 1.6 > 1.5 ← [2,1.5,0], Δ = 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Can a correct prediction have higher softmax CE loss than an incorrect one on the same example?",
+      "vi": "Dự đoán đúng có thể có loss softmax CE cao hơn dự đoán sai trên cùng mẫu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "B: [0.31,0.38,0.31] → −ln(0.38) > −ln(0.4) ← [0.5,0.4,0.1].",
+          "vi": "B: [0.31,0.38,0.31] → −ln(0.38) > −ln(0.4) ← [0.5,0.4,0.1]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "B: [0.31,0.38,0.31] → −ln(0.38) > −ln(0.4) ← [0.5,0.4,0.1].",
+          "vi": "B: [0.31,0.38,0.31] → −ln(0.38) > −ln(0.4) ← [0.5,0.4,0.1]."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Two SGD steps on the same linear softmax example equal one double-rate step.",
+      "vi": "Hai bước SGD trên cùng mẫu softmax tuyến tính bằng một bước tốc độ gấp đôi."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Probabilities and thus gradients change after step one.",
+          "vi": "Sau bước đầu, xác suất và gradient thay đổi."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Probabilities and thus gradients change after step one.",
+          "vi": "Sau bước đầu, xác suất và gradient thay đổi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Gradients from branches multiply when they meet.",
+      "vi": "Gradient từ các nhánh nhân nhau khi gặp nhau."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "The multivariate chain rule sums paths.",
+          "vi": "Quy tắc dây chuyền nhiều biến cộng các đường."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "The multivariate chain rule sums paths.",
+          "vi": "Quy tắc dây chuyền nhiều biến cộng các đường."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.6",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Training on all class-1 labels gives about 0% test accuracy on balanced CIFAR-10.",
+      "vi": "Học toàn nhãn 1 cho độ chính xác kiểm tra gần 0% trên CIFAR-10 cân bằng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Always predicting 1 gets 1/10 = 10%.",
+          "vi": "Luôn đoán 1 vẫn đúng 1/10 = 10%."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Always predicting 1 gets 1/10 = 10%.",
+          "vi": "Luôn đoán 1 vẫn đúng 1/10 = 10%."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.7",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Downsampling pooling reduces spatial dimensions.",
+      "vi": "Pooling giảm mẫu làm giảm kích thước không gian."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "One summary replaces each window.",
+          "vi": "Mỗi cửa sổ được thay bằng một giá trị."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "One summary replaces each window.",
+          "vi": "Mỗi cửa sổ được thay bằng một giá trị."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which outputs are zero-centred for standard normal inputs (normalization β = 0, unit scale)?",
+      "vi": "Đầu ra nào có trung bình 0 với đầu vào chuẩn tắc (β = 0, hệ số 1)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Sigmoid",
+          "vi": "Sigmoid"
+        },
+        "explanation": {
+          "en": "Mean 0.5",
+          "vi": "Trung bình 0,5"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Tanh",
+          "vi": "Tanh"
+        },
+        "explanation": {
+          "en": "Odd function, symmetric input",
+          "vi": "Hàm lẻ, đầu vào đối xứng"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "ReLU",
+          "vi": "ReLU"
+        },
+        "explanation": {
+          "en": "Negative half clipped",
+          "vi": "Cắt nửa âm"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "BatchNorm",
+          "vi": "BatchNorm"
+        },
+        "explanation": {
+          "en": "Subtracts batch mean",
+          "vi": "Trừ trung bình lô"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "LayerNorm",
+          "vi": "LayerNorm"
+        },
+        "explanation": {
+          "en": "Subtracts sample mean",
+          "vi": "Trừ trung bình mẫu"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Softmax",
+          "vi": "Softmax"
+        },
+        "explanation": {
+          "en": "Positive probabilities",
+          "vi": "Xác suất dương"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D",
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Parameters occupy M bytes. Include full gradients and optimizer states at equal precision, ignore activations. Peak memory?",
+      "vi": "Tham số chiếm M byte. Tính cả gradient đầy đủ và trạng thái tối ưu cùng độ chính xác, bỏ qua kích hoạt. Bộ nhớ đỉnh?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Inference M",
+          "vi": "Suy luận M"
+        },
+        "explanation": {
+          "en": "Weights only",
+          "vi": "Chỉ trọng số"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Inference 2M",
+          "vi": "Suy luận 2M"
+        },
+        "explanation": {
+          "en": "No gradients",
+          "vi": "Không có gradient"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "SGD M",
+          "vi": "SGD M"
+        },
+        "explanation": {
+          "en": "Missing gradients",
+          "vi": "Thiếu gradient"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "SGD 2M",
+          "vi": "SGD 2M"
+        },
+        "explanation": {
+          "en": "Weights + gradients",
+          "vi": "Trọng số + gradient"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "SGD 3M",
+          "vi": "SGD 3M"
+        },
+        "explanation": {
+          "en": "No momentum buffer",
+          "vi": "Không lưu động lượng"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Adam 4M",
+          "vi": "Adam 4M"
+        },
+        "explanation": {
+          "en": "Weights, gradients, two moments",
+          "vi": "Trọng số, gradient, hai moment"
+        }
+      },
+      {
+        "id": "G",
+        "text": {
+          "en": "Adam 5M",
+          "vi": "Adam 5M"
+        },
+        "explanation": {
+          "en": "Only two moment buffers",
+          "vi": "Chỉ hai bộ đệm moment"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "D",
+      "F"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.3",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which operations can change between training and inference?",
+      "vi": "Phép nào có thể thay đổi giữa học và suy luận?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Dropout",
+          "vi": "Dropout"
+        },
+        "explanation": {
+          "en": "Masks during training",
+          "vi": "Che khi huấn luyện"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "BatchNorm",
+          "vi": "BatchNorm"
+        },
+        "explanation": {
+          "en": "Batch vs running statistics",
+          "vi": "Thống kê lô và tích lũy"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "LayerNorm",
+          "vi": "LayerNorm"
+        },
+        "explanation": {
+          "en": "Always per sample",
+          "vi": "Luôn theo mẫu"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "ReLU",
+          "vi": "ReLU"
+        },
+        "explanation": {
+          "en": "max(0,x)",
+          "vi": "max(0,x)"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Softmax",
+          "vi": "Softmax"
+        },
+        "explanation": {
+          "en": "exp(xᵢ)/Σ exp(xⱼ)",
+          "vi": "exp(xᵢ)/Σ exp(xⱼ)"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "Max pooling",
+          "vi": "Max pooling"
+        },
+        "explanation": {
+          "en": "Same window maximum",
+          "vi": "Cùng phép lấy cực đại"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.4",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which (kernel, stride, padding) preserve 7×7?",
+      "vi": "Bộ (cỡ lọc, bước, đệm) nào giữ 7×7?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(3,1,1)",
+          "vi": "(3,1,1)"
+        },
+        "explanation": {
+          "en": "⌊(7+2−3)/1⌋+1 = 7",
+          "vi": "⌊(7+2−3)/1⌋+1 = 7"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(5,1,2)",
+          "vi": "(5,1,2)"
+        },
+        "explanation": {
+          "en": "⌊(7+4−5)/1⌋+1 = 7",
+          "vi": "⌊(7+4−5)/1⌋+1 = 7"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(3,1,0)",
+          "vi": "(3,1,0)"
+        },
+        "explanation": {
+          "en": "⌊(7+0−3)/1⌋+1 = 5",
+          "vi": "⌊(7+0−3)/1⌋+1 = 5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(5,1,1)",
+          "vi": "(5,1,1)"
+        },
+        "explanation": {
+          "en": "⌊(7+2−5)/1⌋+1 = 5",
+          "vi": "⌊(7+2−5)/1⌋+1 = 5"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "(7,1,3)",
+          "vi": "(7,1,3)"
+        },
+        "explanation": {
+          "en": "⌊(7+6−7)/1⌋+1 = 7",
+          "vi": "⌊(7+6−7)/1⌋+1 = 7"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "(3,2,1)",
+          "vi": "(3,2,1)"
+        },
+        "explanation": {
+          "en": "⌊(7+2−3)/2⌋+1 = 4",
+          "vi": "⌊(7+2−3)/2⌋+1 = 4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.5",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Apply one fixed permutation of all flattened RGB entries to train and test before reshaping. Which models typically suffer?",
+      "vi": "Hoán vị cố định mọi phần tử RGB đã trải phẳng trên cả tập học và kiểm tra trước khi đổi dạng. Mô hình nào thường bị ảnh hưởng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Conv 3×3",
+          "vi": "Conv 3×3"
+        },
+        "explanation": {
+          "en": "Neighbours are destroyed.",
+          "vi": "Mất quan hệ lân cận."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Conv 1×1",
+          "vi": "Conv 1×1"
+        },
+        "explanation": {
+          "en": "RGB triples are scrambled.",
+          "vi": "Bộ ba RGB bị xáo trộn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Dense HW3 → Z",
+          "vi": "Dense HW3 → Z"
+        },
+        "explanation": {
+          "en": "Rows can be permuted back.",
+          "vi": "Có thể đổi hàng trọng số tương ứng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "ΣᵢΣ꜀ xᵢ꜀ Wᵢ꜀𝓏",
+          "vi": "ΣᵢΣ꜀ xᵢ꜀ Wᵢ꜀𝓏"
+        },
+        "explanation": {
+          "en": "Independent weights make this dense too.",
+          "vi": "Trọng số độc lập nên cũng là lớp kết nối đầy đủ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1",
+    "page": 9,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "C = AB with shapes 2×3 and 3×5. Size of ∂C/∂A in elements?",
+      "vi": "C = AB với kích thước 2×3 và 3×5. ∂C/∂A có bao nhiêu phần tử?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "10",
+          "vi": "10"
+        },
+        "explanation": {
+          "en": "Counts only outputs.",
+          "vi": "Chỉ đếm đầu ra."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60",
+          "vi": "60"
+        },
+        "explanation": {
+          "en": "(2×5) × (2×3) = 60.",
+          "vi": "(2×5) × (2×3) = 60."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "30",
+          "vi": "30"
+        },
+        "explanation": {
+          "en": "Counts potentially nonzero entries only.",
+          "vi": "Chỉ đếm phần tử có thể khác 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "90",
+          "vi": "90"
+        },
+        "explanation": {
+          "en": "Multiplies input sizes instead of output and input sizes.",
+          "vi": "Nhân hai kích thước đầu vào với nhau."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(2×5) × (2×3) = 60.",
+      "vi": "(2×5) × (2×3) = 60."
+    }
+  },
+  {
+    "id": "3.2",
+    "page": 9,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "C = AB with shapes 2×3 and 3×5. How many entries of ∂C/∂A are structurally zero?",
+      "vi": "C = AB với kích thước 2×3 và 3×5. Có bao nhiêu phần tử ∂C/∂A luôn bằng 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "10",
+          "vi": "10"
+        },
+        "explanation": {
+          "en": "Each of ten outputs has three structural zeros.",
+          "vi": "Mỗi đầu ra trong số mười có ba số 0 cấu trúc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60",
+          "vi": "60"
+        },
+        "explanation": {
+          "en": "Half the entries can depend on B.",
+          "vi": "Một nửa phần tử có thể phụ thuộc B."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "30",
+          "vi": "30"
+        },
+        "explanation": {
+          "en": "Each output depends on one row only, leaving 10 × 3 = 30 zeros.",
+          "vi": "Mỗi đầu ra chỉ phụ thuộc một hàng nên có 10 × 3 = 30 số 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "90",
+          "vi": "90"
+        },
+        "explanation": {
+          "en": "Exceeds the 60 total entries.",
+          "vi": "Vượt tổng 60 phần tử."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each output depends on one row only, leaving 10 × 3 = 30 zeros.",
+      "vi": "Mỗi đầu ra chỉ phụ thuộc một hàng nên có 10 × 3 = 30 số 0."
+    }
+  },
+  {
+    "id": "4.1",
+    "page": 10,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Initial boundary?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Biên ban đầu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "y = x",
+          "vi": "y = x"
+        },
+        "explanation": {
+          "en": "This gives positive slope.",
+          "vi": "Đường này có hệ số góc dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "x = 0",
+          "vi": "x = 0"
+        },
+        "explanation": {
+          "en": "Ignores the 2y difference.",
+          "vi": "Bỏ qua chênh lệch 2y."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "y = −2x",
+          "vi": "y = −2x"
+        },
+        "explanation": {
+          "en": "Swaps the coefficients of x and y.",
+          "vi": "Đảo hệ số x và y."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "y = −x/2",
+          "vi": "y = −x/2"
+        },
+        "explanation": {
+          "en": "A = B ⇔ x + 2y = 0.",
+          "vi": "A = B ⇔ x + 2y = 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/9-12.png",
+        "caption": {
+          "en": "Weight on the horizontal axis, chapter count on the vertical axis. Squares are hardcover and circles softcover.",
+          "vi": "Trục ngang là khối lượng, trục dọc là số chương. Vuông là bìa cứng, tròn là bìa mềm."
+        }
+      }
+    ],
+    "solution": {
+      "en": "A = B ⇔ x + 2y = 0.",
+      "vi": "A = B ⇔ x + 2y = 0."
+    }
+  },
+  {
+    "id": "4.2",
+    "page": 10,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Initial accuracy?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Độ chính xác ban đầu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "50%",
+          "vi": "50%"
+        },
+        "explanation": {
+          "en": "Would require five errors, but only three points lie on the wrong side.",
+          "vi": "Cần năm lỗi nhưng chỉ ba điểm nằm sai phía."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60%",
+          "vi": "60%"
+        },
+        "explanation": {
+          "en": "Counts an extra error. Assign x+2y>0 to A.",
+          "vi": "Đếm thừa một lỗi. Gán x+2y>0 cho A."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "70%",
+          "vi": "70%"
+        },
+        "explanation": {
+          "en": "x+2y > 0 → A, 7/10 = 70%.",
+          "vi": "x+2y > 0 → A, 7/10 = 70%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "80%",
+          "vi": "80%"
+        },
+        "explanation": {
+          "en": "Misses one of the three misclassifications.",
+          "vi": "Bỏ sót một trong ba lỗi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/9-12.png",
+        "caption": {
+          "en": "Weight on the horizontal axis, chapter count on the vertical axis. Squares are hardcover and circles softcover.",
+          "vi": "Trục ngang là khối lượng, trục dọc là số chương. Vuông là bìa cứng, tròn là bìa mềm."
+        }
+      }
+    ],
+    "solution": {
+      "en": "x+2y > 0 → A, 7/10 = 70%.",
+      "vi": "x+2y > 0 → A, 7/10 = 70%."
+    }
+  },
+  {
+    "id": "4.3",
+    "page": 10,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Prediction before training?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Dự đoán trước cập nhật?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A",
+          "vi": "A"
+        },
+        "explanation": {
+          "en": "A = 0+3 = 3 > B = 1.",
+          "vi": "A = 0+3 = 3 > B = 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B",
+          "vi": "B"
+        },
+        "explanation": {
+          "en": "The true label B has the lower score 1.",
+          "vi": "Nhãn thật B chỉ có điểm 1 thấp hơn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A = B",
+          "vi": "A = B"
+        },
+        "explanation": {
+          "en": "The score gap is 2.",
+          "vi": "Chênh lệch điểm bằng 2."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Undefined",
+          "vi": "Không xác định"
+        },
+        "explanation": {
+          "en": "There is a unique largest score.",
+          "vi": "Có đúng một điểm cao nhất."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A = 0+3 = 3 > B = 1.",
+      "vi": "A = 0+3 = 3 > B = 1."
+    }
+  },
+  {
+    "id": "4.4",
+    "page": 11,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Complete the computational graph. Which loss?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Hoàn thiện đồ thị. Loss nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "max(0,B−A+1)",
+          "vi": "max(0,B−A+1)"
+        },
+        "explanation": {
+          "en": "Swaps the true and rival scores.",
+          "vi": "Đảo điểm lớp thật và lớp cạnh tranh."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "max(0,A−B+1)",
+          "vi": "max(0,A−B+1)"
+        },
+        "explanation": {
+          "en": "Hinge = max(0, wrong − true + 1).",
+          "vi": "Hinge = max(0, điểm sai − điểm đúng + 1)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "max(0,A+B)",
+          "vi": "max(0,A+B)"
+        },
+        "explanation": {
+          "en": "The true score must be subtracted.",
+          "vi": "Phải trừ điểm lớp thật."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "max(0,B−A)",
+          "vi": "max(0,B−A)"
+        },
+        "explanation": {
+          "en": "Reverses scores and drops the margin.",
+          "vi": "Đảo điểm và bỏ biên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Hinge = max(0, wrong − true + 1).",
+      "vi": "Hinge = max(0, điểm sai − điểm đúng + 1)."
+    }
+  },
+  {
+    "id": "4.5",
+    "page": 11,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Forward (A,B,loss)?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Truyền xuôi (A,B,loss)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(3,1,2)",
+          "vi": "(3,1,2)"
+        },
+        "explanation": {
+          "en": "Missing the unit margin.",
+          "vi": "Thiếu biên bằng 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(1,3,0)",
+          "vi": "(1,3,0)"
+        },
+        "explanation": {
+          "en": "Swaps A and B.",
+          "vi": "Đảo A và B."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(0,1,0)",
+          "vi": "(0,1,0)"
+        },
+        "explanation": {
+          "en": "Leaves out 3y in the hardcover score.",
+          "vi": "Bỏ 3y ở điểm bìa cứng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(3,1,3)",
+          "vi": "(3,1,3)"
+        },
+        "explanation": {
+          "en": "(0+3,0+1,max(0,3−1+1)) = (3,1,3).",
+          "vi": "(0+3,0+1,max(0,3−1+1)) = (3,1,3)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(0+3,0+1,max(0,3−1+1)) = (3,1,3).",
+      "vi": "(0+3,0+1,max(0,3−1+1)) = (3,1,3)."
+    }
+  },
+  {
+    "id": "4.6",
+    "page": 11,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Gradient rows for A and B?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Các hàng gradient của A và B?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "[1,0], [−1,0]",
+          "vi": "[1,0], [−1,0]"
+        },
+        "explanation": {
+          "en": "x=0 makes both first entries zero.",
+          "vi": "x=0 khiến cả hai phần tử đầu bằng 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "[0,1], [0,−1]",
+          "vi": "[0,1], [0,−1]"
+        },
+        "explanation": {
+          "en": "Active hinge gives +1 and −1 times [0,1].",
+          "vi": "Hinge dương cho +1 và −1 nhân với [0,1]."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "[0,−1], [0,1]",
+          "vi": "[0,−1], [0,1]"
+        },
+        "explanation": {
+          "en": "The true B score has a negative derivative.",
+          "vi": "Đạo hàm theo điểm B thật mang dấu âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "[0,0], [0,0]",
+          "vi": "[0,0], [0,0]"
+        },
+        "explanation": {
+          "en": "The margin is violated, so the hinge is active.",
+          "vi": "Vi phạm biên nên hinge đang hoạt động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Active hinge gives +1 and −1 times [0,1].",
+      "vi": "Hinge dương cho +1 và −1 nhân với [0,1]."
+    }
+  },
+  {
+    "id": "4.7",
+    "page": 11,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Updated weight rows?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Hai hàng trọng số mới?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "[1,2], [0,2]",
+          "vi": "[1,2], [0,2]"
+        },
+        "explanation": {
+          "en": "[1,3]−[0,1] = [1,2], [0,1]−[0,−1] = [0,2].",
+          "vi": "[1,3]−[0,1] = [1,2], [0,1]−[0,−1] = [0,2]."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "[1,4], [0,0]",
+          "vi": "[1,4], [0,0]"
+        },
+        "explanation": {
+          "en": "Adds the gradient instead of subtracting it.",
+          "vi": "Cộng gradient thay vì trừ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "[1,3], [0,1]",
+          "vi": "[1,3], [0,1]"
+        },
+        "explanation": {
+          "en": "These are the old weights.",
+          "vi": "Đây là trọng số cũ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "[0,2], [1,2]",
+          "vi": "[0,2], [1,2]"
+        },
+        "explanation": {
+          "en": "The x column cannot change because x=0.",
+          "vi": "Cột x không thể đổi vì x=0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "[1,3]−[0,1] = [1,2], [0,1]−[0,−1] = [0,2].",
+      "vi": "[1,3]−[0,1] = [1,2], [0,1]−[0,−1] = [0,2]."
+    }
+  },
+  {
+    "id": "4.8",
+    "page": 12,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Updated boundary?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Biên sau cập nhật?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "x+2y = 0",
+          "vi": "x+2y = 0"
+        },
+        "explanation": {
+          "en": "This is the old boundary.",
+          "vi": "Đây là biên cũ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "y = 0",
+          "vi": "y = 0"
+        },
+        "explanation": {
+          "en": "The updated chapter coefficients cancel.",
+          "vi": "Hệ số số chương mới triệt tiêu."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "x = 0",
+          "vi": "x = 0"
+        },
+        "explanation": {
+          "en": "x + 2y = 2y ⇔ x = 0.",
+          "vi": "x + 2y = 2y ⇔ x = 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "x = y",
+          "vi": "x = y"
+        },
+        "explanation": {
+          "en": "The updated score gap contains no y.",
+          "vi": "Chênh lệch điểm mới không chứa y."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/9-12.png",
+        "caption": {
+          "en": "Weight on the horizontal axis, chapter count on the vertical axis. Squares are hardcover and circles softcover.",
+          "vi": "Trục ngang là khối lượng, trục dọc là số chương. Vuông là bìa cứng, tròn là bìa mềm."
+        }
+      }
+    ],
+    "solution": {
+      "en": "x + 2y = 2y ⇔ x = 0.",
+      "vi": "x + 2y = 2y ⇔ x = 0."
+    }
+  },
+  {
+    "id": "4.9",
+    "page": 12,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Accuracy after one step?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Độ chính xác sau một bước?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "50%",
+          "vi": "50%"
+        },
+        "explanation": {
+          "en": "Four hardcovers and three softcovers are correct, more than five.",
+          "vi": "Bốn bìa cứng và ba bìa mềm đúng, nhiều hơn năm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "60%",
+          "vi": "60%"
+        },
+        "explanation": {
+          "en": "Three softcovers lie on the left and four hardcovers on the right.",
+          "vi": "Ba bìa mềm bên trái và bốn bìa cứng bên phải."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "70%",
+          "vi": "70%"
+        },
+        "explanation": {
+          "en": "x > 0 → A, 7/10 = 70%.",
+          "vi": "x > 0 → A, 7/10 = 70%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "80%",
+          "vi": "80%"
+        },
+        "explanation": {
+          "en": "Two hardcovers on the left and one softcover on the right are wrong.",
+          "vi": "Hai bìa cứng bên trái và một bìa mềm bên phải bị sai."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/9-12.png",
+        "caption": {
+          "en": "Weight on the horizontal axis, chapter count on the vertical axis. Squares are hardcover and circles softcover.",
+          "vi": "Trục ngang là khối lượng, trục dọc là số chương. Vuông là bìa cứng, tròn là bìa mềm."
+        }
+      }
+    ],
+    "solution": {
+      "en": "x > 0 → A, 7/10 = 70%.",
+      "vi": "x > 0 → A, 7/10 = 70%."
+    }
+  },
+  {
+    "id": "4.10",
+    "page": 12,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Book weight x, chapters y. Hardcover A scores x+3y, softcover B scores y. Train on B at (0,1) using unit-margin hinge loss and η = 1. Which interpretation is more plausible?",
+      "vi": "Khối lượng sách x, số chương y. Bìa cứng A có điểm x+3y, bìa mềm B có điểm y. Học mẫu B tại (0,1) với hinge margin 1 và η = 1. Cách diễn giải nào hợp lý hơn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Old, chapters determine binding",
+          "vi": "Cũ, số chương quyết định bìa"
+        },
+        "explanation": {
+          "en": "Chapters describe content.",
+          "vi": "Số chương mô tả nội dung."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "New, weight is more relevant",
+          "vi": "Mới, khối lượng liên quan hơn"
+        },
+        "explanation": {
+          "en": "Binding changes mass without changing chapters.",
+          "vi": "Đổi bìa làm đổi khối lượng mà không đổi số chương."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "New, accuracy doubles",
+          "vi": "Mới, độ chính xác gấp đôi"
+        },
+        "explanation": {
+          "en": "Both score 70%.",
+          "vi": "Cả hai đạt 70%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Both ignore weight",
+          "vi": "Cả hai bỏ qua khối lượng"
+        },
+        "explanation": {
+          "en": "Both use x.",
+          "vi": "Cả hai dùng x."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  }
+]

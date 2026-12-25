@@ -1,0 +1,2367 @@
+[
+  {
+    "id": "1.1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Handcrafted features beat raw pixels for every model.",
+      "vi": "Đặc trưng thủ công tốt hơn pixel thô với mọi mô hình."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Deep models can learn richer features from enough raw data.",
+          "vi": "Mạng sâu có thể học đặc trưng phong phú hơn từ đủ dữ liệu thô."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Deep models can learn richer features from enough raw data.",
+          "vi": "Mạng sâu có thể học đặc trưng phong phú hơn từ đủ dữ liệu thô."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "For separable data unregularized softmax reaches exactly zero training loss at finite weights.",
+      "vi": "Với dữ liệu tách được, softmax không điều chuẩn đạt loss đúng 0 ở trọng số hữu hạn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Finite logits give p < 1, so −log p > 0.",
+          "vi": "Logits hữu hạn cho p < 1 nên −log p > 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Finite logits give p < 1, so −log p > 0.",
+          "vi": "Logits hữu hạn cho p < 1 nên −log p > 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Training loss plateaus high very early. Is raising the learning rate worth trying?",
+      "vi": "Loss học đi ngang ở mức cao rất sớm. Có nên thử tăng tốc độ học?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "The key assumes overshooting and suggests lowering it.",
+          "vi": "Đáp án gốc giả định bước quá lớn và gợi ý giảm tốc độ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "The key assumes overshooting and suggests lowering it.",
+          "vi": "Đáp án gốc giả định bước quá lớn và gợi ý giảm tốc độ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "A plateau alone cannot determine the cause.",
+      "vi": "Chỉ dựa vào đoạn đi ngang chưa thể kết luận nguyên nhân."
+    }
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "SGD always reaches a global minimum on convex loss.",
+      "vi": "SGD luôn đạt cực tiểu toàn cục trên loss lồi."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Excessive step sizes can diverge even on a quadratic.",
+          "vi": "Bước quá lớn có thể phân kỳ ngay cả với hàm bậc hai."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Excessive step sizes can diverge even on a quadratic.",
+          "vi": "Bước quá lớn có thể phân kỳ ngay cả với hàm bậc hai."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Unlike sigmoid, tanh never has vanishing gradients.",
+      "vi": "Khác sigmoid, tanh không bao giờ tiêu biến gradient."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "1 − tanh²(x) → 0 as x → ±∞.",
+          "vi": "1 − tanh²(x) → 0 khi x → ±∞."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "1 − tanh²(x) → 0 as x → ±∞.",
+          "vi": "1 − tanh²(x) → 0 khi x → ±∞."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.6",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A general local convolution can express any dense map.",
+      "vi": "Tích chập cục bộ có thể biểu diễn mọi ánh xạ kết nối đầy đủ."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Shared local weights constrain the matrix.",
+          "vi": "Chia sẻ trọng số cục bộ ràng buộc ma trận."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Shared local weights constrain the matrix.",
+          "vi": "Chia sẻ trọng số cục bộ ràng buộc ma trận."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.7",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Lower test loss implies higher test accuracy.",
+      "vi": "Loss kiểm tra thấp hơn kéo theo độ chính xác cao hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "One confident mistake can cost more than several near ties.",
+          "vi": "Một lỗi rất tự tin có thể tốn hơn nhiều lỗi sát biên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "One confident mistake can cost more than several near ties.",
+          "vi": "Một lỗi rất tự tin có thể tốn hơn nhiều lỗi sát biên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.8",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A negative weight immediately before ReLU guarantees zero gradient for that weight.",
+      "vi": "Trọng số âm ngay trước ReLU chắc chắn có gradient bằng 0."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "ReLU gates the full preactivation, which may be positive.",
+          "vi": "ReLU xét tổng trước kích hoạt, tổng này có thể dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "ReLU gates the full preactivation, which may be positive.",
+          "vi": "ReLU xét tổng trước kích hoạt, tổng này có thể dương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.9",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "4×4×3 → two 2×2 filters → 2×2×2 → 10 has more weights than 4×4×3 → 10.",
+      "vi": "4×4×3 → hai bộ lọc 2×2 → 2×2×2 → 10 có nhiều trọng số hơn 4×4×3 → 10."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "2×2×3×2 + 8×10 = 104 < 48×10 = 480.",
+          "vi": "2×2×3×2 + 8×10 = 104 < 48×10 = 480."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "2×2×3×2 + 8×10 = 104 < 48×10 = 480.",
+          "vi": "2×2×3×2 + 8×10 = 104 < 48×10 = 480."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.10",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "L2 regularization tends to shrink weights.",
+      "vi": "Điều chuẩn L2 thường làm nhỏ trọng số."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "The penalty grows quadratically with magnitude.",
+          "vi": "Phạt tăng bậc hai theo độ lớn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "The penalty grows quadratically with magnitude.",
+          "vi": "Phạt tăng bậc hai theo độ lớn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.1",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Compare KNN with linear SVM.",
+      "vi": "So sánh KNN và SVM tuyến tính."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "KNN is cheaper at test time.",
+          "vi": "KNN rẻ hơn khi kiểm tra."
+        },
+        "explanation": {
+          "en": "Brute-force search scans all points.",
+          "vi": "Tìm trực tiếp phải duyệt mọi điểm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "KNN often handles nonlinear data better.",
+          "vi": "KNN thường xử lý dữ liệu phi tuyến tốt hơn."
+        },
+        "explanation": {
+          "en": "Local votes give flexible regions.",
+          "vi": "Bỏ phiếu cục bộ tạo vùng linh hoạt."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "KNN stores less training data.",
+          "vi": "KNN lưu ít dữ liệu học hơn."
+        },
+        "explanation": {
+          "en": "KNN retains training examples.",
+          "vi": "KNN giữ các mẫu học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Larger k smooths boundaries.",
+          "vi": "k lớn làm mượt biên."
+        },
+        "explanation": {
+          "en": "More votes reduce local noise.",
+          "vi": "Nhiều phiếu giảm nhiễu cục bộ."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.2",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which claims hold for W₂ f(W₁x+b₁)+b₂?",
+      "vi": "Phát biểu nào đúng với W₂ f(W₁x+b₁)+b₂?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Affine f overfits more than ReLU.",
+          "vi": "f affine quá khớp hơn ReLU."
+        },
+        "explanation": {
+          "en": "An affine stack remains affine.",
+          "vi": "Hợp affine vẫn affine."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Affine f likely beats identity in training.",
+          "vi": "f affine thường học tốt hơn đồng nhất."
+        },
+        "explanation": {
+          "en": "No extra nonlinear capacity.",
+          "vi": "Không thêm khả năng phi tuyến."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "ReLU(−x) is much worse.",
+          "vi": "ReLU(−x) kém hơn nhiều."
+        },
+        "explanation": {
+          "en": "Negate earlier weights.",
+          "vi": "Có thể đảo dấu trọng số trước."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Leaky ReLU may introduce vanishing gradients.",
+          "vi": "Leaky ReLU có thể gây tiêu biến gradient."
+        },
+        "explanation": {
+          "en": "A nonzero negative slope avoids dead units but repeated small factors can shrink gradients.",
+          "vi": "Độ dốc âm khác 0 tránh neuron chết nhưng nhân nhiều hệ số nhỏ vẫn giảm gradient."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "ReLU(x³) trains better.",
+          "vi": "ReLU(x³) học tốt hơn."
+        },
+        "explanation": {
+          "en": "Cubic slopes may explode.",
+          "vi": "Độ dốc hàm bậc ba có thể bùng nổ."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "None of these",
+          "vi": "Không ý nào"
+        },
+        "explanation": {
+          "en": "This is the PDF key.",
+          "vi": "Đây là đáp án PDF."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "F"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "D depends on depth and interpretation. The official key selects F.",
+      "vi": "D phụ thuộc độ sâu và cách hiểu. Đáp án gốc chọn F."
+    }
+  },
+  {
+    "id": "2.3",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Spatial size > 10. Which reduce both dimensions?",
+      "vi": "Kích thước không gian > 10. Phép nào giảm cả hai chiều?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Conv 1×1 s1",
+          "vi": "Conv 1×1 s1"
+        },
+        "explanation": {
+          "en": "One output per pixel",
+          "vi": "Mỗi pixel một đầu ra"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "AvgPool s2",
+          "vi": "AvgPool s2"
+        },
+        "explanation": {
+          "en": "Stride halves resolution",
+          "vi": "Bước 2 giảm nửa độ phân giải"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Conv 3×3 p1 s1",
+          "vi": "Conv 3×3 p1 s1"
+        },
+        "explanation": {
+          "en": "Padding preserves size",
+          "vi": "Đệm bảo toàn cỡ"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "BatchNorm",
+          "vi": "BatchNorm"
+        },
+        "explanation": {
+          "en": "Only rescales values",
+          "vi": "Chỉ biến đổi giá trị"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Conv 5×5 p2 s2",
+          "vi": "Conv 5×5 p2 s2"
+        },
+        "explanation": {
+          "en": "Stride skips alternate locations",
+          "vi": "Bước nhảy bỏ cách vị trí"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.4",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Grey points train, hollow points test. Shape is class. Which statements hold?",
+      "vi": "Điểm xám để học, rỗng để kiểm tra. Hình dạng là lớp. Chọn ý đúng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Linear SVM can fit all training points.",
+          "vi": "SVM tuyến tính có thể đúng hết tập học."
+        },
+        "explanation": {
+          "en": "One circle can be isolated.",
+          "vi": "Có thể tách riêng một hình tròn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Linear SVM can fit all test points.",
+          "vi": "SVM tuyến tính có thể đúng hết tập kiểm tra."
+        },
+        "explanation": {
+          "en": "Diagonal classes form XOR.",
+          "vi": "Hai lớp chéo nhau dạng XOR."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1-NN beats 4-NN on test.",
+          "vi": "1-NN tốt hơn 4-NN khi kiểm tra."
+        },
+        "explanation": {
+          "en": "75% > 50%.",
+          "vi": "75% > 50%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1-NN beats 4-NN on train.",
+          "vi": "1-NN tốt hơn 4-NN trên tập học."
+        },
+        "explanation": {
+          "en": "100% > 75%.",
+          "vi": "100% > 75%."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-7.png",
+        "caption": {
+          "en": "Filled training examples and hollow test examples in the feature plane.",
+          "vi": "Mẫu học tô xám và mẫu kiểm tra để trống trên mặt phẳng đặc trưng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.5",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "L = −log(a exp(b sᵧ)/Σⱼ exp(sⱼ)) + c. Which changes can increase a component of ∂L/∂W?",
+      "vi": "L = −log(a exp(b sᵧ)/Σⱼ exp(sⱼ)) + c. Thay đổi nào có thể tăng một phần tử ∂L/∂W?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "a ↑",
+          "vi": "a ↑"
+        },
+        "explanation": {
+          "en": "−log a is constant in W.",
+          "vi": "−log a là hằng theo W."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "a ↓",
+          "vi": "a ↓"
+        },
+        "explanation": {
+          "en": "∂(−log a)/∂W = 0.",
+          "vi": "∂(−log a)/∂W = 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "b ↑",
+          "vi": "b ↑"
+        },
+        "explanation": {
+          "en": "−b ∂sᵧ/∂W grows for negative derivatives.",
+          "vi": "−b ∂sᵧ/∂W tăng khi đạo hàm âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "b ↓",
+          "vi": "b ↓"
+        },
+        "explanation": {
+          "en": "A positive score derivative reverses the effect.",
+          "vi": "Đạo hàm điểm dương đảo chiều tác động."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "c ↑",
+          "vi": "c ↑"
+        },
+        "explanation": {
+          "en": "∂c/∂W = 0.",
+          "vi": "∂c/∂W = 0."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "c ↓",
+          "vi": "c ↓"
+        },
+        "explanation": {
+          "en": "Changing the offset preserves gradients.",
+          "vi": "Đổi hằng cộng giữ gradient."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.6",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Identify AdaGrad and plain GD in the contour plot.",
+      "vi": "Nhận diện AdaGrad và GD thường trên đồ thị đồng mức."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "O1 AdaGrad, O2 GD",
+          "vi": "O1 AdaGrad, O2 GD"
+        },
+        "explanation": {
+          "en": "Coordinate scaling damps steep oscillations.",
+          "vi": "Chia tỷ lệ từng chiều giảm dao động dốc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "O1 GD, O2 AdaGrad",
+          "vi": "O1 GD, O2 AdaGrad"
+        },
+        "explanation": {
+          "en": "O2 zigzags like plain GD.",
+          "vi": "O2 dao động như GD thường."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "O1 more direct",
+          "vi": "O1 trực tiếp hơn"
+        },
+        "explanation": {
+          "en": "O1 points toward the centre.",
+          "vi": "O1 hướng về tâm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "O2 more direct",
+          "vi": "O2 trực tiếp hơn"
+        },
+        "explanation": {
+          "en": "O2 spends steps crossing the valley.",
+          "vi": "O2 tốn bước băng qua thung lũng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-8.png",
+        "caption": {
+          "en": "Paths O1 and O2 across the loss contours. The vertical axis is steeper.",
+          "vi": "Đường O1 và O2 trên các đường đồng mức loss. Trục dọc dốc hơn."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.7",
+    "page": 9,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Order the learning rates by size.",
+      "vi": "Xếp tốc độ học từ lớn tới nhỏ."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1 > 2 > 3 > 4",
+          "vi": "1 > 2 > 3 > 4"
+        },
+        "explanation": {
+          "en": "2 falls slowest.",
+          "vi": "2 giảm chậm nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2 > 3 > 1 > 4",
+          "vi": "2 > 3 > 1 > 4"
+        },
+        "explanation": {
+          "en": "2 is smallest.",
+          "vi": "2 nhỏ nhất."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1 > 3 > 4 > 2",
+          "vi": "1 > 3 > 4 > 2"
+        },
+        "explanation": {
+          "en": "1 diverges, 3 stalls early, 4 converges, 2 crawls.",
+          "vi": "1 phân kỳ, 3 chững sớm, 4 hội tụ, 2 chậm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 > 1 > 2 > 4",
+          "vi": "3 > 1 > 2 > 4"
+        },
+        "explanation": {
+          "en": "1 diverges more than 3.",
+          "vi": "1 phân kỳ mạnh hơn 3."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-9.png",
+        "caption": {
+          "en": "Loss over epochs for learning rates 1 to 4.",
+          "vi": "Loss theo epoch với các tốc độ học từ 1 tới 4."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.8",
+    "page": 9,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "What helps a vanilla RNN with vanishing gradients?",
+      "vi": "Cách nào giảm tiêu biến gradient RNN thường?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Clipping",
+          "vi": "Cắt gradient"
+        },
+        "explanation": {
+          "en": "Limits large gradients.",
+          "vi": "Hạn chế gradient lớn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "More layers",
+          "vi": "Thêm tầng"
+        },
+        "explanation": {
+          "en": "Adds more products.",
+          "vi": "Tăng số phép nhân."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More data",
+          "vi": "Thêm dữ liệu"
+        },
+        "explanation": {
+          "en": "Does not shorten paths.",
+          "vi": "Không rút ngắn đường truyền."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "LSTM / GRU",
+          "vi": "LSTM / GRU"
+        },
+        "explanation": {
+          "en": "Gates preserve state and gradient paths.",
+          "vi": "Cổng giữ trạng thái và đường truyền gradient."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1",
+    "page": 11,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). Products, sum, biased sum, scaled value, output?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). Các tích, tổng, tổng có bias, giá trị nhân hệ số, đầu ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−3,6,3,−5,−20,0",
+          "vi": "−3,6,3,−5,−20,0"
+        },
+        "explanation": {
+          "en": "Two negatives multiply to positive 3.",
+          "vi": "Hai số âm nhân nhau ra dương 3."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3,6,9,1,4,5",
+          "vi": "3,6,9,1,4,5"
+        },
+        "explanation": {
+          "en": "(−1)(−3)=3, 3×2=6, 9−8=1, max(4×1+1,0)=5.",
+          "vi": "(−1)(−3)=3, 3×2=6, 9−8=1, max(4×1+1,0)=5."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3,6,9,17,68,69",
+          "vi": "3,6,9,17,68,69"
+        },
+        "explanation": {
+          "en": "Bias is −8, not +8.",
+          "vi": "Bias bằng −8, không phải +8."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3,6,9,1,4,4",
+          "vi": "3,6,9,1,4,4"
+        },
+        "explanation": {
+          "en": "The final bias adds 1.",
+          "vi": "Bias cuối cộng thêm 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "(−1)(−3)=3, 3×2=6, 9−8=1, max(4×1+1,0)=5.",
+      "vi": "(−1)(−3)=3, 3×2=6, 9−8=1, max(4×1+1,0)=5."
+    }
+  },
+  {
+    "id": "3.2.a",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "g = x+y, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?",
+      "vi": "g = x+y, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(u,u)",
+          "vi": "(u,u)"
+        },
+        "explanation": {
+          "en": "∇f = u ∇g = u (1,1)",
+          "vi": "∇f = u ∇g = u (1,1)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(uy,ux)",
+          "vi": "(uy,ux)"
+        },
+        "explanation": {
+          "en": "This is the product rule.",
+          "vi": "Đây là quy tắc tích."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(ux,uy)",
+          "vi": "(ux,uy)"
+        },
+        "explanation": {
+          "en": "The derivatives of addition do not depend on x,y.",
+          "vi": "Đạo hàm phép cộng độc lập với x,y."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(u,0)",
+          "vi": "(u,0)"
+        },
+        "explanation": {
+          "en": "The second input also has unit derivative.",
+          "vi": "Đầu vào hai cũng có đạo hàm bằng 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "∇f = u ∇g = u (1,1)",
+      "vi": "∇f = u ∇g = u (1,1)"
+    }
+  },
+  {
+    "id": "3.2.b",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "g = xy, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?",
+      "vi": "g = xy, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(u,u)",
+          "vi": "(u,u)"
+        },
+        "explanation": {
+          "en": "This routes gradients as addition would.",
+          "vi": "Đây là cách truyền gradient của phép cộng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(uy,ux)",
+          "vi": "(uy,ux)"
+        },
+        "explanation": {
+          "en": "∇f = u ∇g = u (y,x)",
+          "vi": "∇f = u ∇g = u (y,x)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(ux,uy)",
+          "vi": "(ux,uy)"
+        },
+        "explanation": {
+          "en": "Each partial uses the other operand.",
+          "vi": "Mỗi đạo hàm riêng dùng toán hạng kia."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(u,0)",
+          "vi": "(u,0)"
+        },
+        "explanation": {
+          "en": "Only max would block the smaller branch.",
+          "vi": "Chỉ max mới chặn nhánh nhỏ hơn ở đây."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "∇f = u ∇g = u (y,x)",
+      "vi": "∇f = u ∇g = u (y,x)"
+    }
+  },
+  {
+    "id": "3.2.c",
+    "page": 12,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "g = max(x,y), x>y, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?",
+      "vi": "g = max(x,y), x>y, u = ∂f/∂g. (∂f/∂x, ∂f/∂y)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(u,u)",
+          "vi": "(u,u)"
+        },
+        "explanation": {
+          "en": "The smaller operand has zero derivative.",
+          "vi": "Toán hạng bé hơn có đạo hàm 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(uy,ux)",
+          "vi": "(uy,ux)"
+        },
+        "explanation": {
+          "en": "These factors belong to multiplication.",
+          "vi": "Đây là hệ số của phép nhân."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(ux,uy)",
+          "vi": "(ux,uy)"
+        },
+        "explanation": {
+          "en": "The winning branch has slope one, not x.",
+          "vi": "Nhánh thắng có độ dốc 1 thay vì x."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(u,0)",
+          "vi": "(u,0)"
+        },
+        "explanation": {
+          "en": "∇f = u ∇g = u (1,0)",
+          "vi": "∇f = u ∇g = u (1,0)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "∇f = u ∇g = u (1,0)",
+      "vi": "∇f = u ∇g = u (1,0)"
+    }
+  },
+  {
+    "id": "3.3.a",
+    "page": 13,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₀?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₀?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−12",
+          "vi": "−12"
+        },
+        "explanation": {
+          "en": "4×(−3)=−12",
+          "vi": "4×(−3)=−12"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "4×1 = 4 → ∂f/∂b₀.",
+          "vi": "4×1 = 4 → ∂f/∂b₀."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "1 = ∂f/∂b₁ = ∂f/∂w₂.",
+          "vi": "1 = ∂f/∂b₁ = ∂f/∂w₂."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        },
+        "explanation": {
+          "en": "4×x₁ = 8 → ∂f/∂w₁.",
+          "vi": "4×x₁ = 8 → ∂f/∂w₁."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "4×(−3)=−12",
+      "vi": "4×(−3)=−12"
+    }
+  },
+  {
+    "id": "3.3.b",
+    "page": 13,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₁?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₁?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−12",
+          "vi": "−12"
+        },
+        "explanation": {
+          "en": "4×x₀ = −12 → ∂f/∂w₀.",
+          "vi": "4×x₀ = −12 → ∂f/∂w₀."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "4×1 = 4 → ∂f/∂b₀.",
+          "vi": "4×1 = 4 → ∂f/∂b₀."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "1 = ∂f/∂b₁ = ∂f/∂w₂.",
+          "vi": "1 = ∂f/∂b₁ = ∂f/∂w₂."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        },
+        "explanation": {
+          "en": "4×2=8",
+          "vi": "4×2=8"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "4×2=8",
+      "vi": "4×2=8"
+    }
+  },
+  {
+    "id": "3.3.w2",
+    "page": 13,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₂?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂w₂?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−12",
+          "vi": "−12"
+        },
+        "explanation": {
+          "en": "4×x₀ = −12 → ∂f/∂w₀.",
+          "vi": "4×x₀ = −12 → ∂f/∂w₀."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "4×1 = 4 → ∂f/∂b₀.",
+          "vi": "4×1 = 4 → ∂f/∂b₀."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "3+6−8=1",
+          "vi": "3+6−8=1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        },
+        "explanation": {
+          "en": "4×x₁ = 8 → ∂f/∂w₁.",
+          "vi": "4×x₁ = 8 → ∂f/∂w₁."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "3+6−8=1",
+      "vi": "3+6−8=1"
+    }
+  },
+  {
+    "id": "3.3.c",
+    "page": 13,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂b₀?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂b₀?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−12",
+          "vi": "−12"
+        },
+        "explanation": {
+          "en": "4×x₀ = −12 → ∂f/∂w₀.",
+          "vi": "4×x₀ = −12 → ∂f/∂w₀."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "4×1=4",
+          "vi": "4×1=4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "1 = ∂f/∂b₁ = ∂f/∂w₂.",
+          "vi": "1 = ∂f/∂b₁ = ∂f/∂w₂."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        },
+        "explanation": {
+          "en": "4×x₁ = 8 → ∂f/∂w₁.",
+          "vi": "4×x₁ = 8 → ∂f/∂w₁."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "4×1=4",
+      "vi": "4×1=4"
+    }
+  },
+  {
+    "id": "3.3.d",
+    "page": 14,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂b₁?",
+      "vi": "f = max(w₂(w₀x₀ + w₁x₁ + b₀) + b₁,0), w = (−1,3,4), x = (−3,2), b = (−8,1). ∂f/∂b₁?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "−12",
+          "vi": "−12"
+        },
+        "explanation": {
+          "en": "4×x₀ = −12 → ∂f/∂w₀.",
+          "vi": "4×x₀ = −12 → ∂f/∂w₀."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        },
+        "explanation": {
+          "en": "4×1 = 4 → ∂f/∂b₀.",
+          "vi": "4×1 = 4 → ∂f/∂b₀."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        },
+        "explanation": {
+          "en": "ReLU′(5)=1",
+          "vi": "ReLU′(5)=1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        },
+        "explanation": {
+          "en": "4×x₁ = 8 → ∂f/∂w₁.",
+          "vi": "4×x₁ = 8 → ∂f/∂w₁."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "ReLU′(5)=1",
+      "vi": "ReLU′(5)=1"
+    }
+  },
+  {
+    "id": "4.1.1",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "3×8×64×64 → Conv5-16 p2 s1. Video output (C,T,H,W), weights, biases?",
+      "vi": "3×8×64×64 → Conv5-16 p2 s1. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16×8×64×64, 5³×3×16, 17",
+          "vi": "16×8×64×64, 5³×3×16, 17"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3×8×64×64, 1, 0",
+          "vi": "3×8×64×64, 1, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "16×8×64×64, 5³×3×16, 16",
+          "vi": "16×8×64×64, 5³×3×16, 16"
+        },
+        "explanation": {
+          "en": "16×8×64×64 · W = 5³×3×16, b = 16.",
+          "vi": "16×8×64×64 · W = 5³×3×16, b = 16."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "16×8×64×64, 2×(5³×3×16+1), 16",
+          "vi": "16×8×64×64, 2×(5³×3×16+1), 16"
+        },
+        "explanation": {
+          "en": "Doubling the kernel count and adding constants overcounts weights.",
+          "vi": "Nhân đôi số trọng số và thêm hằng số gây đếm thừa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "16×8×64×64 · W = 5³×3×16, b = 16.",
+      "vi": "16×8×64×64 · W = 5³×3×16, b = 16."
+    }
+  },
+  {
+    "id": "4.1.2",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "16×8×64×64 → Pool2 s2. Video output (C,T,H,W), weights, biases?",
+      "vi": "16×8×64×64 → Pool2 s2. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16×4×32×32, 0, 1",
+          "vi": "16×4×32×32, 0, 1"
+        },
+        "explanation": {
+          "en": "Pooling has no bias.",
+          "vi": "Pooling không có bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "16×8×64×64, 1, 0",
+          "vi": "16×8×64×64, 1, 0"
+        },
+        "explanation": {
+          "en": "Pooling with stride two halves spatial sizes.",
+          "vi": "Pooling bước hai giảm nửa kích thước không gian."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "16×4×32×32, 2×(0+1), 0",
+          "vi": "16×4×32×32, 2×(0+1), 0"
+        },
+        "explanation": {
+          "en": "Max pooling has no learned coefficients.",
+          "vi": "Gộp cực đại không có hệ số học được."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "16×4×32×32, 0, 0",
+          "vi": "16×4×32×32, 0, 0"
+        },
+        "explanation": {
+          "en": "16×4×32×32 · Pooling halves T,H,W without parameters.",
+          "vi": "Pooling giảm nửa T,H,W và không có tham số."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "16×4×32×32 · Pooling halves T,H,W without parameters.",
+      "vi": "Pooling giảm nửa T,H,W và không có tham số."
+    }
+  },
+  {
+    "id": "4.1.3",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "16×4×32×32 → Conv3-16 p1 s1. Video output (C,T,H,W), weights, biases?",
+      "vi": "16×4×32×32 → Conv3-16 p1 s1. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16×4×32×32, 3³×16×16, 16",
+          "vi": "16×4×32×32, 3³×16×16, 16"
+        },
+        "explanation": {
+          "en": "16×4×32×32 · W = 3³×16×16, b = 16.",
+          "vi": "16×4×32×32 · W = 3³×16×16, b = 16."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "16×4×32×32, 3³×16×16, 17",
+          "vi": "16×4×32×32, 3³×16×16, 17"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "16×4×32×32, 1, 0",
+          "vi": "16×4×32×32, 1, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "16×4×32×32, 2×(3³×16×16+1), 16",
+          "vi": "16×4×32×32, 2×(3³×16×16+1), 16"
+        },
+        "explanation": {
+          "en": "Doubling the kernel count and adding constants overcounts weights.",
+          "vi": "Nhân đôi số trọng số và thêm hằng số gây đếm thừa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "16×4×32×32 · W = 3³×16×16, b = 16.",
+      "vi": "16×4×32×32 · W = 3³×16×16, b = 16."
+    }
+  },
+  {
+    "id": "4.1.4",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "16×4×32×32 → Pool2 s2. Video output (C,T,H,W), weights, biases?",
+      "vi": "16×4×32×32 → Pool2 s2. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16×2×16×16, 0, 1",
+          "vi": "16×2×16×16, 0, 1"
+        },
+        "explanation": {
+          "en": "Pooling has no bias.",
+          "vi": "Pooling không có bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "16×2×16×16, 0, 0",
+          "vi": "16×2×16×16, 0, 0"
+        },
+        "explanation": {
+          "en": "16×2×16×16 · Pooling halves T,H,W without parameters.",
+          "vi": "Pooling giảm nửa T,H,W và không có tham số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "16×4×32×32, 1, 0",
+          "vi": "16×4×32×32, 1, 0"
+        },
+        "explanation": {
+          "en": "Pooling with stride two halves spatial sizes.",
+          "vi": "Pooling bước hai giảm nửa kích thước không gian."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "16×2×16×16, 2×(0+1), 0",
+          "vi": "16×2×16×16, 2×(0+1), 0"
+        },
+        "explanation": {
+          "en": "Max pooling has no learned coefficients.",
+          "vi": "Gộp cực đại không có hệ số học được."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "16×2×16×16 · Pooling halves T,H,W without parameters.",
+      "vi": "Pooling giảm nửa T,H,W và không có tham số."
+    }
+  },
+  {
+    "id": "4.1.5",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "16×2×16×16 → Conv3-32 p1 s2. Video output (C,T,H,W), weights, biases?",
+      "vi": "16×2×16×16 → Conv3-32 p1 s2. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "32×1×8×8, 3³×16×32, 33",
+          "vi": "32×1×8×8, 3³×16×32, 33"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "16×2×16×16, 1, 0",
+          "vi": "16×2×16×16, 1, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "32×1×8×8, 3³×16×32, 32",
+          "vi": "32×1×8×8, 3³×16×32, 32"
+        },
+        "explanation": {
+          "en": "32×1×8×8 · W = 3³×16×32, b = 32.",
+          "vi": "32×1×8×8 · W = 3³×16×32, b = 32."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "32×1×8×8, 2×(3³×16×32+1), 32",
+          "vi": "32×1×8×8, 2×(3³×16×32+1), 32"
+        },
+        "explanation": {
+          "en": "Doubling the kernel count and adding constants overcounts weights.",
+          "vi": "Nhân đôi số trọng số và thêm hằng số gây đếm thừa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "32×1×8×8 · W = 3³×16×32, b = 32.",
+      "vi": "32×1×8×8 · W = 3³×16×32, b = 32."
+    }
+  },
+  {
+    "id": "4.1.6",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "32×1×8×8 → FC256. Video output (C,T,H,W), weights, biases?",
+      "vi": "32×1×8×8 → FC256. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "256, 2048×256, 257",
+          "vi": "256, 2048×256, 257"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "32×1×8×8, 1, 0",
+          "vi": "32×1×8×8, 1, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "256, 2×(2048×256+1), 256",
+          "vi": "256, 2×(2048×256+1), 256"
+        },
+        "explanation": {
+          "en": "Doubling the kernel count and adding constants overcounts weights.",
+          "vi": "Nhân đôi số trọng số và thêm hằng số gây đếm thừa."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "256, 2048×256, 256",
+          "vi": "256, 2048×256, 256"
+        },
+        "explanation": {
+          "en": "256 · W = 2048×256, b = 256.",
+          "vi": "256 · W = 2048×256, b = 256."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "256 · W = 2048×256, b = 256.",
+      "vi": "256 · W = 2048×256, b = 256."
+    }
+  },
+  {
+    "id": "4.1.7",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "256 → FC10. Video output (C,T,H,W), weights, biases?",
+      "vi": "256 → FC10. Đầu ra video (C,T,H,W), trọng số, bias?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "10, 256×10, 10",
+          "vi": "10, 256×10, 10"
+        },
+        "explanation": {
+          "en": "10 · W = 256×10, b = 10.",
+          "vi": "10 · W = 256×10, b = 10."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "10, 256×10, 11",
+          "vi": "10, 256×10, 11"
+        },
+        "explanation": {
+          "en": "One extra bias is counted.",
+          "vi": "Đếm thừa một bias."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "256, 1, 0",
+          "vi": "256, 1, 0"
+        },
+        "explanation": {
+          "en": "This keeps the input shape and misses the layer operation.",
+          "vi": "Giữ nguyên đầu vào và bỏ qua phép biến đổi tầng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "10, 2×(256×10+1), 10",
+          "vi": "10, 2×(256×10+1), 10"
+        },
+        "explanation": {
+          "en": "Doubling the kernel count and adding constants overcounts weights.",
+          "vi": "Nhân đôi số trọng số và thêm hằng số gây đếm thừa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "10 · W = 256×10, b = 10.",
+      "vi": "10 · W = 256×10, b = 10."
+    }
+  },
+  {
+    "id": "4.2",
+    "page": 15,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "3D BatchNorm after convolutions with 16,16,32 channels. Parameters per layer?",
+      "vi": "BatchNorm 3D sau tích chập có 16,16,32 kênh. Tham số từng tầng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16,16,32",
+          "vi": "16,16,32"
+        },
+        "explanation": {
+          "en": "This counts only one parameter per channel.",
+          "vi": "Chỉ đếm một tham số mỗi kênh."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "64,64,128",
+          "vi": "64,64,128"
+        },
+        "explanation": {
+          "en": "Running mean and variance are not trainable.",
+          "vi": "Trung bình và phương sai tích lũy không phải tham số học."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "32,32,64",
+          "vi": "32,32,64"
+        },
+        "explanation": {
+          "en": "Each channel has γ and β, hence 2C.",
+          "vi": "Mỗi kênh có γ và β nên cần 2C."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0,0,0",
+          "vi": "0,0,0"
+        },
+        "explanation": {
+          "en": "BatchNorm learns scale and shift.",
+          "vi": "BatchNorm học hệ số nhân và độ dịch."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each channel has γ and β, hence 2C.",
+      "vi": "Mỗi kênh có γ và β nên cần 2C."
+    }
+  },
+  {
+    "id": "4.3.1",
+    "page": 16,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "3×64×64, K=3², C_out=16, s=1, SAME. Multiplications?",
+      "vi": "3×64×64, K=3², C_out=16, s=1, SAME. Số phép nhân?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3²×64²×3×16",
+          "vi": "3²×64²×3×16"
+        },
+        "explanation": {
+          "en": "64² × 16 × (3²×3).",
+          "vi": "64² × 16 × (3²×3)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3²×64²×16",
+          "vi": "3²×64²×16"
+        },
+        "explanation": {
+          "en": "Omits the three input channels.",
+          "vi": "Bỏ ba kênh đầu vào."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3²×64²×3",
+          "vi": "3²×64²×3"
+        },
+        "explanation": {
+          "en": "Missing the number of filters.",
+          "vi": "Thiếu số bộ lọc."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "64²×3×16",
+          "vi": "64²×3×16"
+        },
+        "explanation": {
+          "en": "Missing kernel area or volume.",
+          "vi": "Thiếu diện tích hoặc thể tích bộ lọc."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "64² × 16 × (3²×3).",
+      "vi": "64² × 16 × (3²×3)."
+    }
+  },
+  {
+    "id": "4.3.2",
+    "page": 16,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "3×64×64, K=5², C_out=32, s=1, SAME. Multiplications?",
+      "vi": "3×64×64, K=5², C_out=32, s=1, SAME. Số phép nhân?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "5²×64²×32",
+          "vi": "5²×64²×32"
+        },
+        "explanation": {
+          "en": "Omits the three input channels.",
+          "vi": "Bỏ ba kênh đầu vào."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "5²×64²×3×32",
+          "vi": "5²×64²×3×32"
+        },
+        "explanation": {
+          "en": "64² × 32 × (5²×3).",
+          "vi": "64² × 32 × (5²×3)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "5²×64²×3",
+          "vi": "5²×64²×3"
+        },
+        "explanation": {
+          "en": "Missing the number of filters.",
+          "vi": "Thiếu số bộ lọc."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "64²×3×32",
+          "vi": "64²×3×32"
+        },
+        "explanation": {
+          "en": "Missing kernel area or volume.",
+          "vi": "Thiếu diện tích hoặc thể tích bộ lọc."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "64² × 32 × (5²×3).",
+      "vi": "64² × 32 × (5²×3)."
+    }
+  },
+  {
+    "id": "4.3.3",
+    "page": 16,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "3×8×64×64, K=5³, C_out=32, s=1, SAME. Multiplications?",
+      "vi": "3×8×64×64, K=5³, C_out=32, s=1, SAME. Số phép nhân?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "5³×8×64²×32",
+          "vi": "5³×8×64²×32"
+        },
+        "explanation": {
+          "en": "Omits the three input channels.",
+          "vi": "Bỏ ba kênh đầu vào."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "5³×8×64²×3",
+          "vi": "5³×8×64²×3"
+        },
+        "explanation": {
+          "en": "Missing the number of filters.",
+          "vi": "Thiếu số bộ lọc."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "5³×8×64²×3×32",
+          "vi": "5³×8×64²×3×32"
+        },
+        "explanation": {
+          "en": "8×64² × 32 × (5³×3).",
+          "vi": "8×64² × 32 × (5³×3)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "8×64²×3×32",
+          "vi": "8×64²×3×32"
+        },
+        "explanation": {
+          "en": "Missing kernel area or volume.",
+          "vi": "Thiếu diện tích hoặc thể tích bộ lọc."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "8×64² × 32 × (5³×3).",
+      "vi": "8×64² × 32 × (5³×3)."
+    }
+  },
+  {
+    "id": "4.4",
+    "page": 16,
+    "section": 3,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Rank temporal reach on long videos. A = 3D CNN, B = stacked independent frames, C = 2D CNN + LSTM.",
+      "vi": "Xếp tầm nhìn thời gian video dài. A = CNN 3D, B = xếp khung độc lập, C = CNN 2D + LSTM."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A>B>C",
+          "vi": "A>B>C"
+        },
+        "explanation": {
+          "en": "Fixed kernels limit A.",
+          "vi": "Bộ lọc cố định giới hạn A."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "B>C>A",
+          "vi": "B>C>A"
+        },
+        "explanation": {
+          "en": "B lacks temporal fusion.",
+          "vi": "B thiếu tổng hợp thời gian."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "C>A>B",
+          "vi": "C>A>B"
+        },
+        "explanation": {
+          "en": "C propagates state, A aggregates locally, B processes frames independently.",
+          "vi": "C truyền trạng thái, A gộp cục bộ, B xử lý từng khung."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "C>B>A",
+          "vi": "C>B>A"
+        },
+        "explanation": {
+          "en": "A combines nearby frames unlike B.",
+          "vi": "A kết hợp khung gần nhau còn B không."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  }
+]

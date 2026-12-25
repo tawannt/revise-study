@@ -1,0 +1,309 @@
+[
+  {
+    "id": "uw26a",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Winter 2026 · Exam 1",
+      "vi": "CSE 493 G1 · Đông 2026 · Đề 1"
+    },
+    "minutes": 80,
+    "source": "cse493g1-26wi-exam1-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Jacobians",
+        "vi": "Ma trận Jacobi"
+      },
+      {
+        "en": "Linear classifier",
+        "vi": "Phân loại tuyến tính"
+      }
+    ],
+    "count": 24
+  },
+  {
+    "id": "uw26b",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Winter 2026 · Exam 2",
+      "vi": "CSE 493 G1 · Đông 2026 · Đề 2"
+    },
+    "minutes": 80,
+    "source": "cse493g1-26wi-exam2-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Transformer memory",
+        "vi": "Bộ nhớ transformer"
+      },
+      {
+        "en": "Arithmetic",
+        "vi": "Số học"
+      }
+    ],
+    "count": 25
+  },
+  {
+    "id": "uw25",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Spring 2025 · Exam",
+      "vi": "CSE 493 G1 · Xuân 2025 · Đề thi"
+    },
+    "minutes": 80,
+    "source": "cse493g1-25sp-exam-solutions.pdf",
+    "sections": [
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Backpropagation",
+        "vi": "Lan truyền ngược"
+      },
+      {
+        "en": "Convolution & pooling",
+        "vi": "Tích chập và gộp"
+      },
+      {
+        "en": "RNN diagnostics",
+        "vi": "Chẩn đoán RNN"
+      },
+      {
+        "en": "Tokenization",
+        "vi": "Tách token"
+      }
+    ],
+    "count": 20
+  },
+  {
+    "id": "uw25practice",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Spring 2025 · Practice Exam",
+      "vi": "CSE 493 G1 · Xuân 2025 · Đề luyện tập"
+    },
+    "minutes": 80,
+    "source": "cse493g1-25sp-practiceExam-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Backpropagation",
+        "vi": "Lan truyền ngược"
+      },
+      {
+        "en": "Video CNN",
+        "vi": "CNN video"
+      }
+    ],
+    "count": 39
+  },
+  {
+    "id": "quiz1",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Autumn 2024 · Quiz 1",
+      "vi": "CSE 493 G1 · Thu 2024 · Bài kiểm tra 1"
+    },
+    "minutes": 30,
+    "source": "cse493g1-24au-quiz1-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Linear classifier",
+        "vi": "Phân loại tuyến tính"
+      }
+    ],
+    "count": 11
+  },
+  {
+    "id": "quiz2",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Autumn 2024 · Quiz 2",
+      "vi": "CSE 493 G1 · Thu 2024 · Bài kiểm tra 2"
+    },
+    "minutes": 30,
+    "source": "cse493g1-24au-quiz2-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "CNN activations",
+        "vi": "Đầu ra CNN"
+      }
+    ],
+    "count": 10
+  },
+  {
+    "id": "quiz3",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Autumn 2024 · Quiz 3",
+      "vi": "CSE 493 G1 · Thu 2024 · Bài kiểm tra 3"
+    },
+    "minutes": 30,
+    "source": "cse493g1-24au-quiz3-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Sequence reversal",
+        "vi": "Đảo chuỗi"
+      }
+    ],
+    "count": 9
+  },
+  {
+    "id": "quiz4",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Autumn 2024 · Quiz 4",
+      "vi": "CSE 493 G1 · Thu 2024 · Bài kiểm tra 4"
+    },
+    "minutes": 30,
+    "source": "cse493g1-24au-quiz4-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Decoder caching",
+        "vi": "Bộ nhớ đệm decoder"
+      }
+    ],
+    "count": 12
+  },
+  {
+    "id": "uw23",
+    "school": "UW",
+    "title": {
+      "en": "CSE 493 G1 · Spring 2023 · Midterm",
+      "vi": "CSE 493 G1 · Xuân 2023 · Giữa kỳ"
+    },
+    "minutes": 80,
+    "source": "cse493g1-23sp-midterm-solutions.pdf",
+    "sections": [
+      {
+        "en": "True / False",
+        "vi": "Đúng / Sai"
+      },
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Short answers",
+        "vi": "Trả lời ngắn"
+      }
+    ],
+    "count": 41
+  },
+  {
+    "id": "cs230",
+    "school": "Stanford",
+    "title": {
+      "en": "CS230 · Winter 2019 Midterm",
+      "vi": "CS230 · Giữa kỳ Đông 2019"
+    },
+    "minutes": 180,
+    "source": "cs230exam_win19_soln.pdf",
+    "sections": [
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Short answers",
+        "vi": "Trả lời ngắn"
+      },
+      {
+        "en": "CNN",
+        "vi": "CNN"
+      },
+      {
+        "en": "Adversarial robustness",
+        "vi": "Độ bền trước nhiễu đối kháng"
+      },
+      {
+        "en": "Loss functions",
+        "vi": "Hàm mất mát"
+      },
+      {
+        "en": "Adam",
+        "vi": "Adam"
+      }
+    ],
+    "count": 59
+  },
+  {
+    "id": "tum20",
+    "school": "TUM",
+    "title": {
+      "en": "I2DL · Mock Exam 2020",
+      "vi": "I2DL · Đề mẫu 2020"
+    },
+    "minutes": 31,
+    "source": "Mock_Exam_Solutions.pdf",
+    "sections": [
+      {
+        "en": "Multiple choice",
+        "vi": "Trắc nghiệm"
+      },
+      {
+        "en": "Short answers",
+        "vi": "Trả lời ngắn"
+      },
+      {
+        "en": "Backpropagation",
+        "vi": "Lan truyền ngược"
+      }
+    ],
+    "count": 18
+  }
+]

@@ -24,3 +24,13 @@ The build regenerates `src/data/questions.json` from both Markdown files and exp
 `src/data/solutions.json` stores the answer key and option-level explanations for questions 1–50. Questions 51–98 include their answer and explanation blocks in `new-question.md`; the build script parses those together with the question text and choices. Image links are intentionally omitted. Questions 6, 14, 15, and 24 are marked as needing clarification and are excluded from the score until their wording or answer key is resolved.
 
 Progress is stored in `localStorage` on the current browser only. Since the answer key ships in frontend assets, this app is for self-study and is not suitable for secure exams.
+
+## Exams
+
+Open `/#exams` or use **Exams** in the sidebar. The 11 papers contain 268 bilingual items, including 154 multiple-choice adaptations of written questions. Prompts are condensed for practice. Each item retains the source exercise identifier and the one-based PDF page of the question. Explanations include editorial reasoning and numerical work based on the supplied keys. Nine ambiguous or conflicting items include review notes and are excluded from scoring.
+
+Practice reveals solutions on checking. Timed attempts use the original durations, allow revisions until submission, and use an absolute deadline. A closed browser grades expired attempts when Exams opens again. Each exact match earns one point. Misses and blanks earn zero, including unchecked practice selections when ending a session. This scoring differs from some PDF rubrics. Attempts and history use the separate browser key `revise-exams-v1`.
+
+The manifest lives in `src/data/exams/catalog.json`. Each corresponding `public/exams/<id>.json` is loaded on demand. The JSON files and extracted figures are the maintained content. The local PDFs in `Test/` are reference material and are not copied into the static export. Replacing a PDF does not update questions automatically.
+
+Run `npm run exams:check` to validate IDs, bilingual fields, figures, keys and counts. Run `npm test` with Node 22.17 or later for the scoring and selection tests. The production build runs content validation automatically.

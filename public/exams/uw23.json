@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "1.1",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Lower test loss implies higher test accuracy.",
+      "vi": "Loss kiểm tra thấp hơn kéo theo độ chính xác cao hơn."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "One confident mistake can cost more than several near ties.",
+          "vi": "Một lỗi rất tự tin có thể tốn hơn nhiều lỗi sát biên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "One confident mistake can cost more than several near ties.",
+          "vi": "Một lỗi rất tự tin có thể tốn hơn nhiều lỗi sát biên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.2",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "High training loss signals overfitting.",
+      "vi": "Loss huấn luyện cao báo hiệu quá khớp."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "High training loss suggests underfitting. Overfitting usually has low training loss and poor validation.",
+          "vi": "Loss học cao gợi ý học chưa đủ. Quá khớp thường có loss học thấp và kiểm định kém."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "High training loss suggests underfitting. Overfitting usually has low training loss and poor validation.",
+          "vi": "Loss học cao gợi ý học chưa đủ. Quá khớp thường có loss học thấp và kiểm định kém."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.3",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A negative weight immediately before ReLU guarantees zero gradient for that weight.",
+      "vi": "Trọng số âm ngay trước ReLU chắc chắn có gradient bằng 0."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "ReLU gates the full preactivation, which may be positive.",
+          "vi": "ReLU xét tổng trước kích hoạt, tổng này có thể dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "ReLU gates the full preactivation, which may be positive.",
+          "vi": "ReLU xét tổng trước kích hoạt, tổng này có thể dương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.4",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "4×4×3 → two 2×2 filters → 2×2×2 → 10 has more weights than 4×4×3 → 10.",
+      "vi": "4×4×3 → hai bộ lọc 2×2 → 2×2×2 → 10 có nhiều trọng số hơn 4×4×3 → 10."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "2×2×3×2 + 8×10 = 104 < 48×10 = 480.",
+          "vi": "2×2×3×2 + 8×10 = 104 < 48×10 = 480."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "2×2×3×2 + 8×10 = 104 < 48×10 = 480.",
+          "vi": "2×2×3×2 + 8×10 = 104 < 48×10 = 480."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.5",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "LSTM runtime is quadratic in sequence length.",
+      "vi": "Thời gian LSTM bậc hai theo độ dài chuỗi."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Fixed work per step gives O(T).",
+          "vi": "Mỗi bước có chi phí cố định nên tổng O(T)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Fixed work per step gives O(T).",
+          "vi": "Mỗi bước có chi phí cố định nên tổng O(T)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.6",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Maximizing cosine similarity between two images paired by ImageNet category is self-supervised.",
+      "vi": "Tối đa cosine giữa hai ảnh ghép theo nhãn ImageNet là tự giám sát."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Category labels supply supervision.",
+          "vi": "Nhãn lớp cung cấp giám sát."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Category labels supply supervision.",
+          "vi": "Nhãn lớp cung cấp giám sát."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.7",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Initialization can influence convergence speed and the cost reached.",
+      "vi": "Khởi tạo có thể ảnh hưởng tốc độ hội tụ và chi phí cuối."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Different initializations can enter different basins of a nonconvex loss.",
+          "vi": "Khởi tạo khác nhau có thể vào các vùng cực tiểu khác nhau của loss không lồi."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Different initializations can enter different basins of a nonconvex loss.",
+          "vi": "Khởi tạo khác nhau có thể vào các vùng cực tiểu khác nhau của loss không lồi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The 2023 key says False but conflicts with standard analysis. Check the assumptions.",
+      "vi": "Đáp án 2023 ghi Sai nhưng mâu thuẫn với phân tích thông thường. Cần xem lại giả thiết."
+    }
+  },
+  {
+    "id": "1.8",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Early stopping is generally theoretically equivalent to weight decay.",
+      "vi": "Dừng sớm nói chung tương đương lý thuyết với suy giảm trọng số."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "Stopping limits steps, decay changes the update. Equivalence needs special conditions.",
+          "vi": "Dừng sớm giới hạn số bước, suy giảm đổi cập nhật. Tương đương cần điều kiện riêng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "Stopping limits steps, decay changes the update. Equivalence needs special conditions.",
+          "vi": "Dừng sớm giới hạn số bước, suy giảm đổi cập nhật. Tương đương cần điều kiện riêng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "1.9",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A ReLU bias of 0.1 instead of 0 can reduce inactivity at initialization.",
+      "vi": "Bias ReLU bằng 0,1 thay vì 0 có thể giảm bất hoạt khi khởi tạo."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "A positive shift can move near-zero inputs onto the active side, without guaranteeing activity.",
+          "vi": "Dịch dương có thể đưa đầu vào gần 0 sang vùng hoạt động nhưng không đảm bảo luôn hoạt động."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "A positive shift can move near-zero inputs onto the active side, without guaranteeing activity.",
+          "vi": "Dịch dương có thể đưa đầu vào gần 0 sang vùng hoạt động nhưng không đảm bảo luôn hoạt động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The 2023 key says False but conflicts with standard analysis. Check the assumptions.",
+      "vi": "Đáp án 2023 ghi Sai nhưng mâu thuẫn với phân tích thông thường. Cần xem lại giả thiết."
+    }
+  },
+  {
+    "id": "1.10",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "L2 regularization tends to shrink weights.",
+      "vi": "Điều chuẩn L2 thường làm nhỏ trọng số."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        },
+        "explanation": {
+          "en": "The penalty grows quadratically with magnitude.",
+          "vi": "Phạt tăng bậc hai theo độ lớn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        },
+        "explanation": {
+          "en": "The penalty grows quadratically with magnitude.",
+          "vi": "Phạt tăng bậc hai theo độ lớn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "reviewNote": {
+      "en": "The 2023 key says False, the identical 2025 practice question says True. The latter matches L2 shrinkage.",
+      "vi": "Đề 2023 ghi Sai, đề luyện 2025 cùng câu ghi Đúng. Đáp án sau phù hợp tác dụng co trọng số của L2."
+    }
+  },
+  {
+    "id": "2.1",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Grey points train, hollow points test. Shape is class. Which statements hold?",
+      "vi": "Điểm xám để học, rỗng để kiểm tra. Hình dạng là lớp. Chọn ý đúng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Linear SVM can fit all training points.",
+          "vi": "SVM tuyến tính có thể đúng hết tập học."
+        },
+        "explanation": {
+          "en": "One circle can be isolated.",
+          "vi": "Có thể tách riêng một hình tròn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Linear SVM can fit all test points.",
+          "vi": "SVM tuyến tính có thể đúng hết tập kiểm tra."
+        },
+        "explanation": {
+          "en": "Diagonal classes form XOR.",
+          "vi": "Hai lớp chéo nhau dạng XOR."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1-NN beats 4-NN on test.",
+          "vi": "1-NN tốt hơn 4-NN khi kiểm tra."
+        },
+        "explanation": {
+          "en": "75% > 50%.",
+          "vi": "75% > 50%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1-NN beats 4-NN on train.",
+          "vi": "1-NN tốt hơn 4-NN trên tập học."
+        },
+        "explanation": {
+          "en": "100% > 75%.",
+          "vi": "100% > 75%."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không ý nào ở trên"
+        },
+        "explanation": {
+          "en": "At least one option meets the question.",
+          "vi": "Có phương án thỏa yêu cầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-7.png",
+        "caption": {
+          "en": "Filled training examples and hollow test examples in the feature plane.",
+          "vi": "Mẫu học tô xám và mẫu kiểm tra để trống trên mặt phẳng đặc trưng."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.2",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Why prefer a softmax neural network to raw KNN on a large training set?",
+      "vi": "Vì sao chọn mạng softmax thay KNN dữ liệu thô trên tập lớn?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Nonlinear data",
+          "vi": "Dữ liệu phi tuyến"
+        },
+        "explanation": {
+          "en": "KNN is nonlinear too.",
+          "vi": "KNN cũng phi tuyến."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Fast training",
+          "vi": "Học nhanh"
+        },
+        "explanation": {
+          "en": "KNN needs little fitting.",
+          "vi": "KNN hầu như không cần học."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Fast evaluation",
+          "vi": "Đánh giá nhanh"
+        },
+        "explanation": {
+          "en": "Fixed network cost independent of sample count.",
+          "vi": "Chi phí mạng cố định theo số mẫu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Low inference memory",
+          "vi": "Ít bộ nhớ suy luận"
+        },
+        "explanation": {
+          "en": "Store weights instead of all examples.",
+          "vi": "Chỉ cần lưu trọng số."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Poor handcrafted features",
+          "vi": "Đặc trưng thủ công kém"
+        },
+        "explanation": {
+          "en": "The network learns its own features.",
+          "vi": "Mạng tự học đặc trưng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D",
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.3",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Why might training cross-entropy rise after an SGD step?",
+      "vi": "Vì sao cross-entropy học có thể tăng sau bước SGD?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Overfitting",
+          "vi": "Quá khớp"
+        },
+        "explanation": {
+          "en": "Typically hurts validation first.",
+          "vi": "Thường làm kiểm định xấu trước."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Different batch",
+          "vi": "Lô khác"
+        },
+        "explanation": {
+          "en": "Batches differ in difficulty.",
+          "vi": "Độ khó từng lô khác nhau."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Step too large near optimum",
+          "vi": "Bước quá lớn gần tối ưu"
+        },
+        "explanation": {
+          "en": "The step overshoots.",
+          "vi": "Bước vượt cực tiểu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Vanishing gradients",
+          "vi": "Gradient tiêu biến"
+        },
+        "explanation": {
+          "en": "Tiny updates imply little change.",
+          "vi": "Cập nhật nhỏ ít gây thay đổi."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Regularizer tradeoff",
+          "vi": "Đánh đổi với điều chuẩn"
+        },
+        "explanation": {
+          "en": "Total objective can fall while CE rises.",
+          "vi": "Tổng mục tiêu có thể giảm khi CE tăng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.4",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "x₀ = Conv3(input), x₁ = ReLU(x₀), out = Conv2(x₀), no padding. Read the numbered cells.",
+      "vi": "x₀ = Conv3(đầu vào), x₁ = ReLU(x₀), đầu ra = Conv2(x₀), không đệm. Xét các ô đánh số."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "shape(x₁) = shape(x₀)",
+          "vi": "shape(x₁) = shape(x₀)"
+        },
+        "explanation": {
+          "en": "ReLU is pointwise.",
+          "vi": "ReLU theo phần tử."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "stride₁ = 1",
+          "vi": "stride₁ = 1"
+        },
+        "explanation": {
+          "en": "9→3 with kernel 3 uses stride 3.",
+          "vi": "9→3 với lọc 3 dùng bước 3."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "stride₂ = 1",
+          "vi": "stride₂ = 1"
+        },
+        "explanation": {
+          "en": "3→2 with kernel 2 uses stride 1.",
+          "vi": "3→2 với lọc 2 dùng bước 1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1 affects 4",
+          "vi": "1 ảnh hưởng 4"
+        },
+        "explanation": {
+          "en": "4 covers the middle top patch.",
+          "vi": "4 phủ vùng giữa phía trên."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "1 affects 5",
+          "vi": "1 ảnh hưởng 5"
+        },
+        "explanation": {
+          "en": "5 covers the first 6×6 area.",
+          "vi": "5 phủ vùng 6×6 đầu."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "2 affects 5",
+          "vi": "2 ảnh hưởng 5"
+        },
+        "explanation": {
+          "en": "2 lies within that 6×6 area.",
+          "vi": "2 nằm trong vùng 6×6 đó."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "E",
+      "F"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-8.png",
+        "caption": {
+          "en": "Numbered cells in the input, intermediate feature maps and output.",
+          "vi": "Các ô đánh số ở đầu vào, bản đồ đặc trưng trung gian và đầu ra."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.5",
+    "page": 10,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "L = −log(a exp(b sᵧ)/Σⱼ exp(sⱼ)) + c. Which changes can increase a component of ∂L/∂W?",
+      "vi": "L = −log(a exp(b sᵧ)/Σⱼ exp(sⱼ)) + c. Thay đổi nào có thể tăng một phần tử ∂L/∂W?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "a ↑",
+          "vi": "a ↑"
+        },
+        "explanation": {
+          "en": "−log a is constant in W.",
+          "vi": "−log a là hằng theo W."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "a ↓",
+          "vi": "a ↓"
+        },
+        "explanation": {
+          "en": "∂(−log a)/∂W = 0.",
+          "vi": "∂(−log a)/∂W = 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "b ↑",
+          "vi": "b ↑"
+        },
+        "explanation": {
+          "en": "−b ∂sᵧ/∂W grows for negative derivatives.",
+          "vi": "−b ∂sᵧ/∂W tăng khi đạo hàm âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "b ↓",
+          "vi": "b ↓"
+        },
+        "explanation": {
+          "en": "A positive score derivative reverses the effect.",
+          "vi": "Đạo hàm điểm dương đảo chiều tác động."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "c ↑",
+          "vi": "c ↑"
+        },
+        "explanation": {
+          "en": "∂c/∂W = 0.",
+          "vi": "∂c/∂W = 0."
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "c ↓",
+          "vi": "c ↓"
+        },
+        "explanation": {
+          "en": "Changing the offset preserves gradients.",
+          "vi": "Đổi hằng cộng giữ gradient."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.6",
+    "page": 10,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Identify authors with supervised RNN classification or contrastive training using same-book positives and other-book negatives, then nearest author example. Which hold?",
+      "vi": "Nhận diện tác giả bằng RNN có giám sát hoặc học tương phản với cặp dương cùng sách và âm khác sách rồi tìm mẫu tác giả gần nhất. Chọn ý đúng."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Unknown authors favour contrastive learning.",
+          "vi": "Thiếu nhãn tác giả ưu tiên tương phản."
+        },
+        "explanation": {
+          "en": "Book identity suffices.",
+          "vi": "Chỉ cần biết sách."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Adding authors favours supervised training.",
+          "vi": "Thêm tác giả ưu tiên có giám sát."
+        },
+        "explanation": {
+          "en": "New prototypes need no new output head.",
+          "vi": "Mẫu mới không cần đổi đầu ra."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "One dominant author favours supervision.",
+          "vi": "Một tác giả áp đảo ưu tiên có giám sát."
+        },
+        "explanation": {
+          "en": "Different books yield false negatives for the same author.",
+          "vi": "Khác sách có thể tạo cặp âm giả cùng tác giả."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "10 queries and 20 authors require 210 vs 10 passes with caching.",
+          "vi": "10 truy vấn và 20 tác giả cần 210 so với 10 lượt khi có bộ đệm."
+        },
+        "explanation": {
+          "en": "Cache 20 prototypes, then 10 queries = 30.",
+          "vi": "Lưu 20 mẫu rồi thêm 10 truy vấn là 30."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.7",
+    "page": 12,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Identify AdaGrad and plain GD in the contour plot.",
+      "vi": "Nhận diện AdaGrad và GD thường trên đồ thị đồng mức."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "O1 AdaGrad, O2 GD",
+          "vi": "O1 AdaGrad, O2 GD"
+        },
+        "explanation": {
+          "en": "Coordinate scaling damps steep oscillations.",
+          "vi": "Chia tỷ lệ từng chiều giảm dao động dốc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "O1 GD, O2 AdaGrad",
+          "vi": "O1 GD, O2 AdaGrad"
+        },
+        "explanation": {
+          "en": "O2 zigzags like plain GD.",
+          "vi": "O2 dao động như GD thường."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "O1 more direct",
+          "vi": "O1 trực tiếp hơn"
+        },
+        "explanation": {
+          "en": "O1 points toward the centre.",
+          "vi": "O1 hướng về tâm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "O2 more direct",
+          "vi": "O2 trực tiếp hơn"
+        },
+        "explanation": {
+          "en": "O2 spends steps crossing the valley.",
+          "vi": "O2 tốn bước băng qua thung lũng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-8.png",
+        "caption": {
+          "en": "Paths O1 and O2 across the loss contours. The vertical axis is steeper.",
+          "vi": "Đường O1 và O2 trên các đường đồng mức loss. Trục dọc dốc hơn."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.8",
+    "page": 12,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Order the learning rates by size.",
+      "vi": "Xếp tốc độ học từ lớn tới nhỏ."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1 > 2 > 3 > 4",
+          "vi": "1 > 2 > 3 > 4"
+        },
+        "explanation": {
+          "en": "2 falls slowest.",
+          "vi": "2 giảm chậm nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2 > 3 > 1 > 4",
+          "vi": "2 > 3 > 1 > 4"
+        },
+        "explanation": {
+          "en": "2 is smallest.",
+          "vi": "2 nhỏ nhất."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1 > 3 > 4 > 2",
+          "vi": "1 > 3 > 4 > 2"
+        },
+        "explanation": {
+          "en": "1 diverges, 3 stalls early, 4 converges, 2 crawls.",
+          "vi": "1 phân kỳ, 3 chững sớm, 4 hội tụ, 2 chậm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3 > 1 > 2 > 4",
+          "vi": "3 > 1 > 2 > 4"
+        },
+        "explanation": {
+          "en": "1 diverges more than 3.",
+          "vi": "1 phân kỳ mạnh hơn 3."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/8-9.png",
+        "caption": {
+          "en": "Loss over epochs for learning rates 1 to 4.",
+          "vi": "Loss theo epoch với các tốc độ học từ 1 tới 4."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2.9",
+    "page": 14,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "What helps a vanilla RNN with vanishing gradients?",
+      "vi": "Cách nào giảm tiêu biến gradient RNN thường?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Clipping",
+          "vi": "Cắt gradient"
+        },
+        "explanation": {
+          "en": "Limits large gradients.",
+          "vi": "Hạn chế gradient lớn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "More layers",
+          "vi": "Thêm tầng"
+        },
+        "explanation": {
+          "en": "Adds more products.",
+          "vi": "Tăng số phép nhân."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More data",
+          "vi": "Thêm dữ liệu"
+        },
+        "explanation": {
+          "en": "Does not shorten paths.",
+          "vi": "Không rút ngắn đường truyền."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "LSTM / GRU",
+          "vi": "LSTM / GRU"
+        },
+        "explanation": {
+          "en": "Gates preserve state and gradient paths.",
+          "vi": "Cổng giữ trạng thái và đường truyền gradient."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": []
+  },
+  {
+    "id": "2.10",
+    "page": 14,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Rain prediction tuning. What primarily determines babysitting one model vs parallel trials?",
+      "vi": "Tinh chỉnh dự báo mưa. Yếu tố chính quyết định theo dõi một mô hình hay thử song song?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Batch type",
+          "vi": "Loại lô"
+        },
+        "explanation": {
+          "en": "Either strategy supports batches.",
+          "vi": "Cả hai hỗ trợ học theo lô."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Saddle points",
+          "vi": "Điểm yên ngựa"
+        },
+        "explanation": {
+          "en": "Both face the same landscape.",
+          "vi": "Cả hai gặp cùng địa hình loss."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Available compute",
+          "vi": "Tài nguyên tính toán"
+        },
+        "explanation": {
+          "en": "Parallel trials require simultaneous resources.",
+          "vi": "Thử song song cần tài nguyên đồng thời."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Hyperparameter count",
+          "vi": "Số siêu tham số"
+        },
+        "explanation": {
+          "en": "Even one parameter can need many trials.",
+          "vi": "Một tham số cũng có thể cần nhiều thử nghiệm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.1.1.a",
+    "page": 15,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "0% accuracy on balanced CIFAR-10. Likely random initialization alone?",
+      "vi": "Đúng 0% trên CIFAR-10 cân bằng. Có thể chỉ vì khởi tạo ngẫu nhiên?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Yes, chance is 0%",
+          "vi": "Có, ngẫu nhiên 0%"
+        },
+        "explanation": {
+          "en": "Random guesses sometimes match.",
+          "vi": "Đoán ngẫu nhiên vẫn có lúc đúng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Unlikely, chance is 10%",
+          "vi": "Khó, ngẫu nhiên 10%"
+        },
+        "explanation": {
+          "en": "P(correct) ≈ 1/10 = 10%.",
+          "vi": "P(đúng) ≈ 1/10 = 10%."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Chance is 50%",
+          "vi": "Ngẫu nhiên 50%"
+        },
+        "explanation": {
+          "en": "50% assumes two balanced labels.",
+          "vi": "50% giả định hai nhãn cân bằng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Chance is 90%",
+          "vi": "Ngẫu nhiên 90%"
+        },
+        "explanation": {
+          "en": "90% is the expected error rate.",
+          "vi": "90% là tỷ lệ sai kỳ vọng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "P(correct) ≈ 1/10 = 10%.",
+      "vi": "P(đúng) ≈ 1/10 = 10%."
+    }
+  },
+  {
+    "id": "3.1.1.b",
+    "page": 15,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "CIFAR-10, 0% → 10% Which strategy on balanced labels?",
+      "vi": "CIFAR-10, 0% → 10% Chiến lược nào với nhãn cân bằng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Constant class",
+          "vi": "Luôn đoán cùng lớp"
+        },
+        "explanation": {
+          "en": "1/10 = 10%",
+          "vi": "1/10 = 10%"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flip binary predictions",
+          "vi": "Đảo dự đoán nhị phân"
+        },
+        "explanation": {
+          "en": "This is a ten-class task.",
+          "vi": "Đây là bài toán mười lớp."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Keep predictions",
+          "vi": "Giữ dự đoán"
+        },
+        "explanation": {
+          "en": "No change keeps accuracy at zero.",
+          "vi": "Giữ dự đoán vẫn đúng 0%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Scale logits by 2",
+          "vi": "Nhân logits với 2"
+        },
+        "explanation": {
+          "en": "Positive scaling preserves argmax.",
+          "vi": "Nhân số dương giữ argmax."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "1/10 = 10%",
+      "vi": "1/10 = 10%"
+    }
+  },
+  {
+    "id": "3.1.2.a",
+    "page": 15,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Binary, 20% → 50% Which strategy on balanced labels?",
+      "vi": "Nhị phân, 20% → 50% Chiến lược nào với nhãn cân bằng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Constant class",
+          "vi": "Luôn đoán cùng lớp"
+        },
+        "explanation": {
+          "en": "1/2 = 50%",
+          "vi": "1/2 = 50%"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flip binary predictions",
+          "vi": "Đảo dự đoán nhị phân"
+        },
+        "explanation": {
+          "en": "Inversion reaches 80%, not the requested 50%.",
+          "vi": "Đảo nhãn đạt 80%, vượt mục tiêu 50%."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Keep predictions",
+          "vi": "Giữ dự đoán"
+        },
+        "explanation": {
+          "en": "Stays at 20%.",
+          "vi": "Vẫn 20%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Scale logits by 2",
+          "vi": "Nhân logits với 2"
+        },
+        "explanation": {
+          "en": "Positive scaling leaves predictions unchanged.",
+          "vi": "Nhân dương giữ dự đoán."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "1/2 = 50%",
+      "vi": "1/2 = 50%"
+    }
+  },
+  {
+    "id": "3.1.2.b",
+    "page": 15,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Binary, 20% → 80% Which strategy on balanced labels?",
+      "vi": "Nhị phân, 20% → 80% Chiến lược nào với nhãn cân bằng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Constant class",
+          "vi": "Luôn đoán cùng lớp"
+        },
+        "explanation": {
+          "en": "Constant guessing reaches only 50%.",
+          "vi": "Đoán hằng chỉ đạt 50%."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flip binary predictions",
+          "vi": "Đảo dự đoán nhị phân"
+        },
+        "explanation": {
+          "en": "1 − 0.2 = 0.8",
+          "vi": "1 − 0.2 = 0.8"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Keep predictions",
+          "vi": "Giữ dự đoán"
+        },
+        "explanation": {
+          "en": "Still 20%.",
+          "vi": "Vẫn 20%."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Scale logits by 2",
+          "vi": "Nhân logits với 2"
+        },
+        "explanation": {
+          "en": "The label ordering is unchanged.",
+          "vi": "Thứ tự điểm nhãn không đổi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "1 − 0.2 = 0.8",
+      "vi": "1 − 0.2 = 0.8"
+    }
+  },
+  {
+    "id": "3.2",
+    "page": 15,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Unit vectors with cosine similarity c. Euclidean distance?",
+      "vi": "Hai vector đơn vị có cosine c. Khoảng cách Euclid?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1−c",
+          "vi": "1−c"
+        },
+        "explanation": {
+          "en": "This is cosine distance.",
+          "vi": "Đây là khoảng cách cosine."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2−2c",
+          "vi": "2−2c"
+        },
+        "explanation": {
+          "en": "This is squared Euclidean distance.",
+          "vi": "Đây là bình phương khoảng cách Euclid."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "√(2−2c)",
+          "vi": "√(2−2c)"
+        },
+        "explanation": {
+          "en": "‖x−y‖² = 1+1−2xᵀy = 2−2c.",
+          "vi": "‖x−y‖² = 1+1−2xᵀy = 2−2c."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "√(2+2c)",
+          "vi": "√(2+2c)"
+        },
+        "explanation": {
+          "en": "Plus corresponds to the norm of x+y.",
+          "vi": "Dấu cộng cho chuẩn của x+y."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "‖x−y‖² = 1+1−2xᵀy = 2−2c.",
+      "vi": "‖x−y‖² = 1+1−2xᵀy = 2−2c."
+    }
+  },
+  {
+    "id": "3.3",
+    "page": 17,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "One scalar per channel, batch size 1. When is standard BatchNorm problematic?",
+      "vi": "Mỗi kênh một số, lô 1. Khi nào BatchNorm chuẩn gặp vấn đề?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Test only",
+          "vi": "Chỉ kiểm tra"
+        },
+        "explanation": {
+          "en": "Test uses running statistics.",
+          "vi": "Kiểm tra dùng thống kê tích lũy."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Training only",
+          "vi": "Chỉ học"
+        },
+        "explanation": {
+          "en": "Training variance degenerates with one value.",
+          "vi": "Phương sai lúc học suy biến vì một giá trị."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Both",
+          "vi": "Cả hai"
+        },
+        "explanation": {
+          "en": "Test has saved estimates.",
+          "vi": "Lúc kiểm tra có ước lượng đã lưu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không lúc nào"
+        },
+        "explanation": {
+          "en": "Training lacks variation.",
+          "vi": "Lúc học thiếu biến thiên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.4",
+    "page": 17,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Three-layer CNN test accuracy peaks then falls as filters increase. Why?",
+      "vi": "Độ chính xác kiểm tra CNN ba tầng tăng rồi giảm khi thêm bộ lọc. Vì sao?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Fewer parameters",
+          "vi": "Ít tham số"
+        },
+        "explanation": {
+          "en": "More kernels add weights.",
+          "vi": "Thêm bộ lọc tăng trọng số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Reduced capacity",
+          "vi": "Giảm dung lượng"
+        },
+        "explanation": {
+          "en": "Width increases capacity.",
+          "vi": "Tăng chiều rộng tăng dung lượng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Overfitting",
+          "vi": "Quá khớp"
+        },
+        "explanation": {
+          "en": "Excess capacity may memorize noise.",
+          "vi": "Dư dung lượng có thể ghi nhớ nhiễu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Fewer training images by definition",
+          "vi": "Tự động giảm số ảnh học"
+        },
+        "explanation": {
+          "en": "Data size is independent.",
+          "vi": "Cỡ dữ liệu độc lập."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": []
+  },
+  {
+    "id": "3.5.1.1",
+    "page": 18,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "(0,1,1) in Bip, Bop, Beep order. Prediction?",
+      "vi": "(0,1,1) theo thứ tự Bip, Bop, Beep. Dự đoán?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Zom",
+          "vi": "Zom"
+        },
+        "explanation": {
+          "en": "Zom scores 0, below 1.",
+          "vi": "Điểm Zom là 0, thấp hơn 1."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flom",
+          "vi": "Flom"
+        },
+        "explanation": {
+          "en": "h = (1,0,0), s = (0,1,−1).",
+          "vi": "h = (1,0,0), s = (0,1,−1)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Nom",
+          "vi": "Nom"
+        },
+        "explanation": {
+          "en": "Nom scores −1, the lowest.",
+          "vi": "Nom có điểm −1 thấp nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Three-way tie",
+          "vi": "Ba lớp bằng nhau"
+        },
+        "explanation": {
+          "en": "Only Flom scores 1.",
+          "vi": "Chỉ Flom đạt 1."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "h = (1,0,0), s = (0,1,−1).",
+      "vi": "h = (1,0,0), s = (0,1,−1)."
+    }
+  },
+  {
+    "id": "3.5.1.2",
+    "page": 18,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "(−1,0,1) in Bip, Bop, Beep order. Prediction?",
+      "vi": "(−1,0,1) theo thứ tự Bip, Bop, Beep. Dự đoán?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Zom",
+          "vi": "Zom"
+        },
+        "explanation": {
+          "en": "Zom does not exceed Flom.",
+          "vi": "Zom không vượt Flom."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flom",
+          "vi": "Flom"
+        },
+        "explanation": {
+          "en": "Flom does not exceed Nom.",
+          "vi": "Flom không vượt Nom."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Nom",
+          "vi": "Nom"
+        },
+        "explanation": {
+          "en": "Nom does not exceed Zom.",
+          "vi": "Nom không vượt Zom."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Three-way tie",
+          "vi": "Ba lớp bằng nhau"
+        },
+        "explanation": {
+          "en": "h = ReLU(0,0,−1) = 0 → s = (0,0,0).",
+          "vi": "h = ReLU(0,0,−1) = 0 → s = (0,0,0)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "h = ReLU(0,0,−1) = 0 → s = (0,0,0).",
+      "vi": "h = ReLU(0,0,−1) = 0 → s = (0,0,0)."
+    }
+  },
+  {
+    "id": "3.5.2.3.Bip",
+    "page": 19,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Only Bip = x varies, others zero. Zom curve?",
+      "vi": "Chỉ Bip = x thay đổi, còn lại bằng 0. Đường điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "min(x,0)",
+          "vi": "min(x,0)"
+        },
+        "explanation": {
+          "en": "Misses the penalty at positive x.",
+          "vi": "Bỏ phạt khi x dương."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−abs(x)",
+          "vi": "−abs(x)"
+        },
+        "explanation": {
+          "en": "−ReLU(−x)−ReLU(x) = −abs(x).",
+          "vi": "−ReLU(−x)−ReLU(x) = −abs(x)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0",
+          "vi": "0"
+        },
+        "explanation": {
+          "en": "At x=1 the score is −1.",
+          "vi": "Tại x=1 điểm bằng −1."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "max(x,0)",
+          "vi": "max(x,0)"
+        },
+        "explanation": {
+          "en": "The score cannot be positive.",
+          "vi": "Điểm không thể dương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "−ReLU(−x)−ReLU(x) = −abs(x).",
+      "vi": "−ReLU(−x)−ReLU(x) = −abs(x)."
+    }
+  },
+  {
+    "id": "3.5.2.3.Bop",
+    "page": 19,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Only Bop = x varies, others zero. Zom curve?",
+      "vi": "Chỉ Bop = x thay đổi, còn lại bằng 0. Đường điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "min(x,0)",
+          "vi": "min(x,0)"
+        },
+        "explanation": {
+          "en": "Negative Bop is clipped.",
+          "vi": "Bop âm bị chặn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−abs(x)",
+          "vi": "−abs(x)"
+        },
+        "explanation": {
+          "en": "Neither sign has a nonzero output weight.",
+          "vi": "Cả hai dấu đều không có trọng số đầu ra khác 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0",
+          "vi": "0"
+        },
+        "explanation": {
+          "en": "0 × ReLU(x) = 0.",
+          "vi": "0 × ReLU(x) = 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "max(x,0)",
+          "vi": "max(x,0)"
+        },
+        "explanation": {
+          "en": "The first hidden unit has zero Zom weight.",
+          "vi": "Neuron ẩn đầu có trọng số Zom bằng 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "0 × ReLU(x) = 0.",
+      "vi": "0 × ReLU(x) = 0."
+    }
+  },
+  {
+    "id": "3.5.2.3.Beep",
+    "page": 19,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Only Beep = x varies, others zero. Zom curve?",
+      "vi": "Chỉ Beep = x thay đổi, còn lại bằng 0. Đường điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "min(x,0)",
+          "vi": "min(x,0)"
+        },
+        "explanation": {
+          "en": "−ReLU(−x) = min(x,0).",
+          "vi": "−ReLU(−x) = min(x,0)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−abs(x)",
+          "vi": "−abs(x)"
+        },
+        "explanation": {
+          "en": "Positive Beep contributes zero.",
+          "vi": "Beep dương đóng góp 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0",
+          "vi": "0"
+        },
+        "explanation": {
+          "en": "Negative Beep activates the second unit.",
+          "vi": "Beep âm kích hoạt neuron thứ hai."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "max(x,0)",
+          "vi": "max(x,0)"
+        },
+        "explanation": {
+          "en": "The sign of the active half is reversed.",
+          "vi": "Đảo dấu nửa hoạt động."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "−ReLU(−x) = min(x,0).",
+      "vi": "−ReLU(−x) = min(x,0)."
+    }
+  },
+  {
+    "id": "3.5.2.4.Bip",
+    "page": 19,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Vary only Bip from zero. What lowers Zom?",
+      "vi": "Chỉ đổi Bip từ 0. Điều gì làm giảm điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Either sign",
+          "vi": "Cả hai dấu"
+        },
+        "explanation": {
+          "en": "−abs(x) < 0, x ≠ 0.",
+          "vi": "−abs(x) < 0, x ≠ 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Negative only",
+          "vi": "Chỉ âm"
+        },
+        "explanation": {
+          "en": "Positive values also lower the score.",
+          "vi": "Giá trị dương cũng làm giảm điểm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Positive only",
+          "vi": "Chỉ dương"
+        },
+        "explanation": {
+          "en": "Negative values also lower it.",
+          "vi": "Giá trị âm cũng làm giảm điểm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không dấu nào"
+        },
+        "explanation": {
+          "en": "Both branches have negative output weights.",
+          "vi": "Cả hai nhánh có trọng số ra âm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "−abs(x) < 0, x ≠ 0.",
+      "vi": "−abs(x) < 0, x ≠ 0."
+    }
+  },
+  {
+    "id": "3.5.2.4.Bop",
+    "page": 20,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Vary only Bop from zero. What lowers Zom?",
+      "vi": "Chỉ đổi Bop từ 0. Điều gì làm giảm điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Either sign",
+          "vi": "Cả hai dấu"
+        },
+        "explanation": {
+          "en": "The relevant weight is zero.",
+          "vi": "Trọng số tương ứng bằng 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Negative only",
+          "vi": "Chỉ âm"
+        },
+        "explanation": {
+          "en": "Negative values are clipped.",
+          "vi": "Giá trị âm bị chặn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Positive only",
+          "vi": "Chỉ dương"
+        },
+        "explanation": {
+          "en": "Positive values are multiplied by zero.",
+          "vi": "Giá trị dương nhân với 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không dấu nào"
+        },
+        "explanation": {
+          "en": "0 × ReLU(x) = 0.",
+          "vi": "0 × ReLU(x) = 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "0 × ReLU(x) = 0.",
+      "vi": "0 × ReLU(x) = 0."
+    }
+  },
+  {
+    "id": "3.5.2.4.Beep",
+    "page": 20,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Vary only Beep from zero. What lowers Zom?",
+      "vi": "Chỉ đổi Beep từ 0. Điều gì làm giảm điểm Zom?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Either sign",
+          "vi": "Cả hai dấu"
+        },
+        "explanation": {
+          "en": "Positive inputs leave the score at zero.",
+          "vi": "Đầu vào dương giữ điểm 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Negative only",
+          "vi": "Chỉ âm"
+        },
+        "explanation": {
+          "en": "min(x,0) < 0 ⇔ x < 0.",
+          "vi": "min(x,0) < 0 ⇔ x < 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Positive only",
+          "vi": "Chỉ dương"
+        },
+        "explanation": {
+          "en": "Positive inputs are clipped after negation.",
+          "vi": "Đầu vào dương bị chặn sau đổi dấu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Neither",
+          "vi": "Không dấu nào"
+        },
+        "explanation": {
+          "en": "Negative inputs yield a negative score.",
+          "vi": "Đầu vào âm cho điểm âm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "min(x,0) < 0 ⇔ x < 0.",
+      "vi": "min(x,0) < 0 ⇔ x < 0."
+    }
+  },
+  {
+    "id": "3.5.3.5",
+    "page": 21,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "SVM Δ=1, x=(−1,1,0), y=Flom. Gradient signs by row of W₁ (output layer)?",
+      "vi": "SVM Δ=1, x=(−1,1,0), y=Flom. Dấu gradient theo hàng W₁ (tầng ra)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "000 / 000 / 000",
+          "vi": "000 / 000 / 000"
+        },
+        "explanation": {
+          "en": "h=(1,1,0), s=(−1,2,−2). All margins satisfied.",
+          "vi": "h=(1,1,0), s=(−1,2,−2). Đạt mọi biên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−−0 / ++0 / −−0",
+          "vi": "−−0 / ++0 / −−0"
+        },
+        "explanation": {
+          "en": "No rival violates the unit margin.",
+          "vi": "Không lớp cạnh tranh nào vi phạm biên 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "++0 / −−0 / ++0",
+          "vi": "++0 / −−0 / ++0"
+        },
+        "explanation": {
+          "en": "These are cross-entropy signs.",
+          "vi": "Đây là dấu của cross-entropy."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "+++ / −−− / +++",
+          "vi": "+++ / −−− / +++"
+        },
+        "explanation": {
+          "en": "The last hidden value is zero, so the last column vanishes.",
+          "vi": "Giá trị ẩn cuối bằng 0 nên cột cuối triệt tiêu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "h=(1,1,0), s=(−1,2,−2). All margins satisfied.",
+      "vi": "h=(1,1,0), s=(−1,2,−2). Đạt mọi biên."
+    }
+  },
+  {
+    "id": "3.5.3.6",
+    "page": 21,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "Softmax CE, x=(−1,1,0), y=Flom. Gradient signs by row of W₁ (output layer)?",
+      "vi": "Softmax CE, x=(−1,1,0), y=Flom. Dấu gradient theo hàng W₁ (tầng ra)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "000 / 000 / 000",
+          "vi": "000 / 000 / 000"
+        },
+        "explanation": {
+          "en": "Finite logits give nonzero errors for active units.",
+          "vi": "Logits hữu hạn cho sai số khác 0 ở các neuron hoạt động."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "−−0 / ++0 / −−0",
+          "vi": "−−0 / ++0 / −−0"
+        },
+        "explanation": {
+          "en": "The Flom derivative is negative, not positive.",
+          "vi": "Đạo hàm Flom âm thay vì dương."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "++0 / −−0 / ++0",
+          "vi": "++0 / −−0 / ++0"
+        },
+        "explanation": {
+          "en": "(p−y)hᵀ, sign(p−y)=(+,−,+), h=(1,1,0).",
+          "vi": "(p−y)hᵀ, sign(p−y)=(+,−,+), h=(1,1,0)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "+++ / −−− / +++",
+          "vi": "+++ / −−− / +++"
+        },
+        "explanation": {
+          "en": "The third hidden value is zero.",
+          "vi": "Giá trị ẩn thứ ba bằng 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [
+      {
+        "src": "/exams/2-18.png",
+        "caption": {
+          "en": "Bip, Bop, Beep → first matrix → ReLU → second matrix → Zom, Flom, Nom.",
+          "vi": "Bip, Bop, Beep → ma trận đầu → ReLU → ma trận sau → Zom, Flom, Nom."
+        }
+      }
+    ],
+    "solution": {
+      "en": "(p−y)hᵀ, sign(p−y)=(+,−,+), h=(1,1,0).",
+      "vi": "(p−y)hᵀ, sign(p−y)=(+,−,+), h=(1,1,0)."
+    }
+  },
+  {
+    "id": "3.6.1.1",
+    "page": 23,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "d = sⱼ − sᵧ. L = a max(d+Δ,0)² (d≤0), b(d+Δ/2) (d>0). ∂L/∂sⱼ (d<−Δ, −Δ<d<0, d>0)?",
+      "vi": "d = sⱼ − sᵧ. L = a max(d+Δ,0)² (d≤0), b(d+Δ/2) (d>0). ∂L/∂sⱼ (d<−Δ, −Δ<d<0, d>0)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0,a,b",
+          "vi": "0,a,b"
+        },
+        "explanation": {
+          "en": "The quadratic branch has varying slope.",
+          "vi": "Nhánh bậc hai có độ dốc thay đổi."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0,2ad,b",
+          "vi": "0,2ad,b"
+        },
+        "explanation": {
+          "en": "The quadratic argument includes Δ.",
+          "vi": "Đối số bậc hai có Δ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1,2a(d+Δ),0",
+          "vi": "1,2a(d+Δ),0"
+        },
+        "explanation": {
+          "en": "Inactive slope is zero and linear slope is b.",
+          "vi": "Độ dốc vùng tắt bằng 0 và vùng tuyến tính bằng b."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0,2a(d+Δ),b",
+          "vi": "0,2a(d+Δ),b"
+        },
+        "explanation": {
+          "en": "∂d/∂sⱼ = 1 → (0, 2a(d+Δ), b).",
+          "vi": "∂d/∂sⱼ = 1 → (0, 2a(d+Δ), b)."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "∂d/∂sⱼ = 1 → (0, 2a(d+Δ), b).",
+      "vi": "∂d/∂sⱼ = 1 → (0, 2a(d+Δ), b)."
+    }
+  },
+  {
+    "id": "3.6.1.2",
+    "page": 23,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "d = sⱼ − sᵧ. L = a max(d+Δ,0)² (d≤0), b(d+Δ/2) (d>0). Smooth join at zero?",
+      "vi": "d = sⱼ − sᵧ. L = a max(d+Δ,0)² (d≤0), b(d+Δ/2) (d>0). Điều kiện trơn tại 0?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "b=aΔ",
+          "vi": "b=aΔ"
+        },
+        "explanation": {
+          "en": "Differentiating the square produces a factor two.",
+          "vi": "Đạo hàm bình phương sinh hệ số hai."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "b=2aΔ",
+          "vi": "b=2aΔ"
+        },
+        "explanation": {
+          "en": "aΔ² = bΔ/2, 2aΔ = b.",
+          "vi": "aΔ² = bΔ/2, 2aΔ = b."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "a=2bΔ",
+          "vi": "a=2bΔ"
+        },
+        "explanation": {
+          "en": "The slope from the left is 2aΔ, not a/(2Δ).",
+          "vi": "Độ dốc trái bằng 2aΔ, không phải a/(2Δ)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "b=0",
+          "vi": "b=0"
+        },
+        "explanation": {
+          "en": "Zero slope fails for positive a and Δ.",
+          "vi": "Độ dốc 0 không đúng khi a và Δ dương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "aΔ² = bΔ/2, 2aΔ = b.",
+      "vi": "aΔ² = bΔ/2, 2aΔ = b."
+    }
+  },
+  {
+    "id": "3.6.2.1",
+    "page": 24,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "max(maxⱼ≠ᵧ sⱼ − sᵧ,0). S=Σⱼ≠ᵧ exp(sⱼ). Smooth both maxima by log-sum-exp.",
+      "vi": "max(maxⱼ≠ᵧ sⱼ − sᵧ,0). S=Σⱼ≠ᵧ exp(sⱼ). Làm trơn hai phép max bằng log-sum-exp."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "log(1+S exp(−sᵧ))",
+          "vi": "log(1+S exp(−sᵧ))"
+        },
+        "explanation": {
+          "en": "log(1+exp(log S−sᵧ)) = −log softmax(s)ᵧ.",
+          "vi": "log(1+exp(log S−sᵧ)) = −log softmax(s)ᵧ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "log(S)−sᵧ",
+          "vi": "log(S)−sᵧ"
+        },
+        "explanation": {
+          "en": "Only smooths the inner maximum.",
+          "vi": "Chỉ làm trơn max bên trong."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "log(1+S exp(Δ−sᵧ))",
+          "vi": "log(1+S exp(Δ−sᵧ))"
+        },
+        "explanation": {
+          "en": "Adds a margin absent from this expression.",
+          "vi": "Thêm biên không có trong biểu thức."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "log(1+S exp(−Δ−sᵧ))",
+          "vi": "log(1+S exp(−Δ−sᵧ))"
+        },
+        "explanation": {
+          "en": "Subtracts an unstated margin.",
+          "vi": "Trừ biên không có trong đề."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "log(1+exp(log S−sᵧ)) = −log softmax(s)ᵧ.",
+      "vi": "log(1+exp(log S−sᵧ)) = −log softmax(s)ᵧ."
+    }
+  },
+  {
+    "id": "3.6.2.2",
+    "page": 25,
+    "section": 2,
+    "adapted": true,
+    "type": "single",
+    "prompt": {
+      "en": "max(maxⱼ≠ᵧ sⱼ − sᵧ + Δ,0). S=Σⱼ≠ᵧ exp(sⱼ). Smooth both maxima by log-sum-exp.",
+      "vi": "max(maxⱼ≠ᵧ sⱼ − sᵧ + Δ,0). S=Σⱼ≠ᵧ exp(sⱼ). Làm trơn hai phép max bằng log-sum-exp."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "log(1+S exp(−sᵧ))",
+          "vi": "log(1+S exp(−sᵧ))"
+        },
+        "explanation": {
+          "en": "Drops Δ.",
+          "vi": "Bỏ Δ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "log(S)−sᵧ",
+          "vi": "log(S)−sᵧ"
+        },
+        "explanation": {
+          "en": "Omits the outer maximum and margin.",
+          "vi": "Bỏ max ngoài và biên."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "log(1+S exp(Δ−sᵧ))",
+          "vi": "log(1+S exp(Δ−sᵧ))"
+        },
+        "explanation": {
+          "en": "log(1+exp(log S−sᵧ+Δ)) = log(1+S exp(Δ−sᵧ)).",
+          "vi": "log(1+exp(log S−sᵧ+Δ)) = log(1+S exp(Δ−sᵧ))."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "log(1+S exp(−Δ−sᵧ))",
+          "vi": "log(1+S exp(−Δ−sᵧ))"
+        },
+        "explanation": {
+          "en": "The margin must increase rival scores relative to the target.",
+          "vi": "Biên phải làm tăng điểm đối thủ tương đối với lớp thật."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "log(1+exp(log S−sᵧ+Δ)) = log(1+S exp(Δ−sᵧ)).",
+      "vi": "log(1+exp(log S−sᵧ+Δ)) = log(1+S exp(Δ−sᵧ))."
+    }
+  }
+]

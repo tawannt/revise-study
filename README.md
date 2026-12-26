@@ -1,23 +1,30 @@
 # Revise
 
-A static, frontend-only study app built from `cau-hoi-on-tap.md` and `new-question.md` (98 questions total). It presents questions by subject, supports single- and multiple-answer practice, explains answers after checking, and stores progress in the current browser.
+A study app built with Next.js. It presents questions by subject, supports single- and multiple-answer practice, explains answers after checking, and stores progress in the current browser.
 
 ## Run locally
+
+Set `REVISE_AUTH_USERNAME` and `REVISE_AUTH_PASSWORD` in `.env.local`. Git ignores local environment files.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open `http://localhost:3000`. The browser prompts for the shared account.
 
 ## Build and deploy
 
 ```bash
 npm run build
+npm start
 ```
 
-The build regenerates `src/data/questions.json` from both Markdown files and exports a static site to `out/`. There are no API routes, database, login, or environment variables. Push the project to a GitHub repository, import it into Vercel, and deploy with the default Next.js settings. The Vercel Hobby plan is intended for personal, non-commercial projects.
+The build regenerates `src/data/questions.json` from both Markdown files. Deploy with the default Next.js preset and its default output directory so server middleware can run.
+
+In Vercel project settings, add `REVISE_AUTH_USERNAME` and `REVISE_AUTH_PASSWORD` as **Secret** environment variables for Production. Set them for Preview too if you want to open preview deployments with the shared account. Save the variables before deploying and use the HTTPS site. Missing credentials leave the deployment closed.
+
+Server-side HTTP Basic authentication checks the page, question JSON and asset requests. Anyone with access to the GitHub repository can read its checked-in question data. To restrict earlier Vercel deployment URLs, review the project's Deployment Protection settings.
 
 ## Question data
 
@@ -41,6 +48,6 @@ English translations of the new Vietnamese content are offline machine translati
 
 Practice reveals solutions on checking. Timed attempts use the original durations, allow revisions until submission, and use an absolute deadline. A closed browser grades expired attempts when Exams opens again. Each exact match earns one point. Misses and blanks earn zero, including unchecked practice selections when ending a session. This scoring differs from some PDF rubrics. Attempts and history use the separate browser key `revise-exams-v1`.
 
-The manifest lives in `src/data/exams/catalog.json`. Each corresponding `public/exams/<id>.json` is loaded on demand. The JSON files and extracted figures are the maintained content. The local files in `Test/`, `practice/` and `question_bank/` are reference material and are not copied into the static export. Replacing a PDF does not update questions automatically.
+The manifest lives in `src/data/exams/catalog.json`. Each corresponding `public/exams/<id>.json` is loaded on demand. The JSON files and extracted figures are the maintained content. The local files in `Test/`, `practice/` and `question_bank/` are reference material and stay outside the site's assets. Replacing a PDF does not update questions automatically.
 
 Run `npm run exams:check` to validate IDs, bilingual fields, figures, keys and counts. Run `npm test` with Node 22.17 or later for the scoring and selection tests. The production build runs content validation automatically.

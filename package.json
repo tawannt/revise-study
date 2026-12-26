@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "start": "next start",
     "questions:build": "node scripts/build-question-data.mjs",
     "exams:check": "node scripts/check-exams.mjs",
     "test": "npm run exams:check && node --experimental-strip-types --test scripts/exams.test.mjs",
@@ -13,7 +14,7 @@
   "dependencies": {
     "katex": "^0.16.22",
     "lucide-react": "^0.468.0",
-    "next": "^15.2.4",
+    "next": "15.5.31",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-markdown": "^9.0.3",

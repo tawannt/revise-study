@@ -13,7 +13,9 @@ const bankMeta = { id:'bank', title:{en:'Question Bank',vi:'Ngân hàng câu h�
   minutes:45, count:topics.reduce((n,t) => n+t.count,0), sections:topics.map(t => t.title) }
 const bankStorage = 'revise-bank-v1'
 const groups = ['Viettel', 'AI Vietnam', 'HUB', 'Olympic']
+const bonusSchool = 'NewGen'
 function group(school: string) {
+  if (school === bonusSchool) return 'bonus'
   return !groups.includes(school) ? 'international' : ['HUB','Olympic'].includes(school) ? 'academic' : school
 }
 const durations = (ms: number) => {
@@ -157,10 +159,11 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
       const data = bank && paper.length ? paper : await readPaper(id)
       if (previous && previous.ids.some(key => !data.some(q => q.id === key))) throw Error('Paper version mismatch')
       const start = Date.now()
-      const minutes = limit ?? catalog.find(e => e.id === id)!.minutes
+      const entry = catalog.find(e => e.id === id)!
+      const minutes = limit ?? entry.minutes
       const run: Attempt = previous ?? {
         exam: id, mode, start, deadline: mode === 'timed' ? start + minutes * 60000 : undefined,
-        order: mixOptions ? optionOrder(data.filter(q => !subset || subset.includes(q.id))) : undefined,
+        order: mixOptions && entry.school !== bonusSchool ? optionOrder(data.filter(q => !subset || subset.includes(q.id))) : undefined,
         ids: subset ?? data.map(item => item.id), index: 0, answers: {}, checked: [], flags: [],
       }
       setPaper(data)
@@ -182,7 +185,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
         resume={run => open('bank',run.mode,run)}/> :
         <button className="exam-outline" onClick={() => window.location.reload()}>{t('Reload','Tải lại')}</button>}
     </div>
-    const schools = [['',t('All','Tất cả')],['Viettel','Viettel'],['AI Vietnam','AI Vietnam'],['academic',t('University & Olympic','Đại học & Olympic')],['international',t('International','Quốc tế')]]
+    const schools = [['',t('All','Tất cả')],['bonus','Bonus'],['Viettel','Viettel'],['AI Vietnam','AI Vietnam'],['academic',t('University & Olympic','Đại học & Olympic')],['international',t('International','Quốc tế')]]
     const collections = [['vt-ai-', 'AI Engineer 2025'], ['vt-ds-', 'Data Scientist 2026']]
     const latest = catalog.map(e => log[e.id]?.find(r => r.end && r.mode === 'timed')).filter((r): r is Attempt => !!r)
     const total = latest.reduce((n, r) => n + (r.total ?? 0), 0)
@@ -196,7 +199,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
         [latest.length, t('Exams submitted', 'Đề đã thi')], [total ? Math.round(100 * points / total) + '%' : '—', t('Accuracy across latest attempts', 'Độ chính xác các lần thi gần nhất')],
       ].map(([n, title]) => <div key={title}><strong>{n}</strong>{title}</div>)}</div>
       <div className="exam-row filters">{schools.map(([s,name]) => <button key={s} aria-pressed={school === s} onClick={() => { setSchool(s); setCollection('') }}>{name}</button>)}</div>
-      <label className="exam-row mix-options"><input type="checkbox" checked={mix} onChange={() => setMix(!mix)}/>{t('Shuffle independent options on new attempts','Trộn đáp án độc lập cho lượt làm mới')}</label>
+      {school !== 'bonus' && <label className="exam-row mix-options"><input type="checkbox" checked={mix} onChange={() => setMix(!mix)}/>{t('Shuffle independent options on new attempts','Trộn đáp án độc lập cho lượt làm mới')}</label>}
       {collection && <button className="button-quiet" onClick={() => setCollection('')}><ArrowLeft size={15}/>{t('All collections','Tất cả bộ đề')}</button>}
       <div className="exam-grid">
         {!collection && (!school || school === 'Viettel') && collections.map(([prefix,name]) => {
@@ -218,9 +221,9 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
         const done = study?.checked.length ?? 0
         const history = runs.filter(r => r.end || r.mode === 'retry')
         return <article className="exam-box" key={e.id}>
-          <div className="exam-row spread"><b className="eyebrow">{e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : e.school === 'Stanford' ? 'Stanford University' : e.school}</b><span><Clock3 size={14}/> {e.minutes} {t('min','phút')}</span></div>
+          <div className="exam-row spread"><b className="eyebrow">{e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : e.school === 'Stanford' ? 'Stanford University' : e.school}</b><span><Clock3 size={14}/> {e.minutes} {e.school === bonusSchool ? t('min practice time', 'phút thi thử') : t('min','phút')}</span></div>
           <h2>{e.title[l]}</h2>
-          <p>{e.sections.map(s => s[l]).join(' · ')}</p>
+          <p>{e.school === bonusSchool ? t('AI and machine learning', 'AI và học máy') : e.sections.map(s => s[l]).join(' · ')}</p>
           <div className="exam-row spread"><span>{done}/{e.count} {t('reviewed','câu đã ôn')}</span><span>{t('Best','Cao nhất')} {best.length ? Math.max(...best)+'%' : '—'}</span></div>
           <progress max={e.count} value={done} />
           <div className="exam-row exam-buttons">
@@ -276,7 +279,16 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
   const item = items[run.index]
   const picked = run.answers[item.id] ?? []
   const reveal = graded || (!testing && checked(item.id))
+  const bonus = meta.school === bonusSchool
   const localSource = bank || groups.includes(meta.school)
+  const table = item.table?.[l]
+  const code = item.code && <figure>
+    <pre className="exam-code" tabIndex={0} aria-label={t('Python code','Mã Python')}>
+      <span aria-hidden="true" className="exam-code-lines">{item.code.text.split('\n').map((_, index) => index + 1).join('\n')}</span>
+      <code>{item.code.text}</code>
+    </pre>
+    {item.code.note && <figcaption>{item.code.note[l]}</figcaption>}
+  </figure>
   const multi = item.type === 'multiple'
   const allowNone = multi && ['tum20','uw26a','uw26b'].includes(meta.id)
   const noneLabel = t('None of these','Không phương án nào đúng')
@@ -287,7 +299,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
   const letter = (id: string) => order ? String.fromCharCode(65 + order.indexOf(id)) : id
   const status = { right, wrong, blank, excluded }
   const attribution = bank ? t('Revise explanation based on the supplied key','Revise giải thích dựa theo khóa đáp án')
-    : ['HUB','Olympic'].includes(meta.school) ? t('Suggested solution by Revise','Lời giải tham khảo của Revise')
+    : bonus || ['HUB','Olympic'].includes(meta.school) ? t('Suggested solution by Revise','Lời giải tham khảo của Revise')
     : t('Revise notes based on the supplied solutions','Revise biên soạn theo lời giải nguồn')
   const options = [...item.options.map(o => ({ id:o.id, text:o.text[l], reason:o.explanation?.[l] }))]
   if (order) options.sort((a,b) => order.indexOf(a.id) - order.indexOf(b.id))
@@ -295,7 +307,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
   return <div className="page-content exams">
     {warning}{failure}{heading}
     <div className="exam-row spread exam-tools">
-      <b>{meta.sections[item.section][l]} · {item.id}</b>
+      <b>{meta.sections[item.section][l]} · {bonus ? t('Q. ', 'Câu ') + item.page : item.id}</b>
       {testing && !graded && <strong role="timer">{durations(run.deadline! - now)}</strong>}
       <button className="exam-outline" aria-pressed={marked} onClick={() => bank ? setFlags(toggle(flags,item.id)) : change({flags: toggle(run.flags,item.id)})}><Flag size={14}/>{marked ? t('Flagged','Đã đánh dấu') : t('Flag','Đánh dấu')}</button>
     </div>
@@ -305,7 +317,17 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
         {item.reviewNote && <small>{excluded} </small>}
         {meta.id === 'aio25-m04' && <small>{t('Adapted from the module exam','Biên soạn lại từ đề cuối học phần')}</small>}
         {item.adapted && <small>{t('Adapted from free response','Chuyển từ tự luận')}</small>}
+        {item.code?.position === 'before' && code}
         <Markdown className="question-prompt">{item.prompt[l]}</Markdown>
+        {item.code?.position === 'after' && code}
+        {table && <div className="exam-table" role="region" tabIndex={0} aria-label={t('Question data','Dữ liệu của câu hỏi')}>
+          <table>
+            <thead><tr>{table.columns.map((value, index) => <th key={index} scope="col">{value}</th>)}</tr></thead>
+            <tbody>{table.rows.map((row, index) => <tr key={index}>{row.map((value, column) =>
+              <td key={column}>{value}</td>
+            )}</tr>)}</tbody>
+          </table>
+        </div>}
         {localSource && l === 'en' && <details className="exam-original" key={item.id}>
           <summary>View Vietnamese original · English is machine-translated</summary>
           <Markdown>{item.prompt.vi}</Markdown>
@@ -327,11 +349,11 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
             <span className="option-content"><Markdown>{o.text}</Markdown>{reveal && <span className="exam-reason"><b>{item.reviewNote ? (good ? t('Suggested','Tham khảo') : '') : good ? right : wrong}{order && ' · '+t('Original ','Gốc ')+o.id}{active && t(' · Your choice',' · Bạn chọn')}</b>{o.reason && <Markdown>{o.reason}</Markdown>}</span>}</span>
           </button>
         })}</div>
-        {reveal && <div className="exam-feedback" role="status"><strong>{status[outcome(item,run)]} · {t('Answer','Đáp án')} {key[0] === 'none' ? noneLabel : key.map(letter).join(', ')}</strong>
+        {reveal && <div className="exam-feedback" role="status"><strong>{status[outcome(item,run)]} · {item.reviewNote && bonus ? t('Suggested answer','Đáp án tham khảo') : t('Answer','Đáp án')} {key[0] === 'none' ? noneLabel : key.map(letter).join(', ')}</strong>
           {bank && <small>{t('Attempts','Số lần làm')} · {progress[item.id]?.attempts ?? 0}</small>}
           {item.reviewNote && <Markdown>{item.reviewNote[l]}</Markdown>}
           {item.solution && !item.options.some(o => o.explanation?.[l] === item.solution?.[l]) && <Markdown>{item.solution[l]}</Markdown>}
-          <small>{attribution} · {bank ? topics[item.section].id+'_improved.json' : meta.source+' · '+t('p.','trang')+' '+item.page}</small></div>}
+          <small>{attribution} · {bank ? topics[item.section].id+'_improved.json' : meta.source+' · '+(bonus ? t('Q.', 'Câu') : t('p.','trang'))+' '+item.page}</small></div>}
         <div className="exam-row spread question-actions">
           <button className="button-quiet" disabled={!run.index} onClick={() => change({index:run.index-1})}><ArrowLeft size={16}/>{t('Previous','Câu trước')}</button>
           {!reveal && !testing && <button className="button-primary" disabled={!picked.length} onClick={() => change({checked:[...run.checked,item.id],checkedAt:{...run.checkedAt,[item.id]:Date.now()}})}>{t('Check answer','Kiểm tra')}</button>}

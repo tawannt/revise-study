@@ -1,0 +1,2301 @@
+[
+  {
+    "id": "bonus_0001",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You use k-nearest neighbors to label parts as defective or fine. Each neighbor gets one equal vote. Why is an odd k often chosen?",
+      "vi": "Bạn dùng k láng giềng gần nhất để phân loại linh kiện thành hai nhóm, lỗi hoặc đạt. Mỗi láng giềng có một phiếu với trọng số như nhau. Vì sao người ta thường chọn k lẻ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "An odd k removes the need to scale the features first.",
+          "vi": "Chọn k lẻ giúp bỏ qua bước chuẩn hóa thang đo đặc trưng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "With an odd k, a vote between two classes cannot be tied.",
+          "vi": "Với k lẻ, hai lớp không thể nhận số phiếu bằng nhau."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "An odd k raises recall for the defective class every time.",
+          "vi": "Chọn k lẻ luôn làm tăng recall của lớp linh kiện lỗi."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Distances to an odd number of neighbors are faster to compute.",
+          "vi": "Tính khoảng cách đến một số lẻ láng giềng sẽ nhanh hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "With two classes, a tie requires each class to receive k/2 votes. That is impossible when k is odd and every neighbor casts one vote.",
+      "vi": "Nếu hai lớp hòa nhau thì mỗi lớp phải nhận k/2 phiếu. Điều này không thể xảy ra khi k lẻ và mỗi láng giềng đóng góp đúng một phiếu."
+    }
+  },
+  {
+    "id": "bonus_0002",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A logistic regression predicts late deliveries. Its coefficient for package weight is 0. What does this mean?",
+      "vi": "Một mô hình hồi quy logistic dự đoán khả năng giao hàng trễ. Hệ số của biến khối lượng kiện hàng bằng 0. Điều đó có nghĩa gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Heavier packages always get a probability of exactly 0.5.",
+          "vi": "Kiện hàng nặng hơn luôn có xác suất giao trễ đúng bằng 0,5."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Weight was dropped from the data before the model was trained.",
+          "vi": "Biến khối lượng đã bị loại khỏi dữ liệu trước khi huấn luyện."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Each delivery gets a predicted probability of zero of being late.",
+          "vi": "Mọi đơn hàng đều được dự đoán có xác suất giao trễ bằng 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Changing weight alone does not change the predicted log-odds.",
+          "vi": "Nếu chỉ thay đổi khối lượng thì log-odds dự đoán không đổi."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Package weight contributes 0 × weight to the predicted log-odds. Holding the other inputs fixed, changing the weight leaves the prediction unchanged. The feature can still be present in the training data.",
+      "vi": "Trong mô hình tuyến tính theo log-odds, đóng góp của biến này là 0 × khối lượng. Khi các biến khác giữ nguyên, thay đổi khối lượng không làm thay đổi dự đoán. Hệ số bằng 0 không chứng minh biến đã bị loại khỏi dữ liệu."
+    }
+  },
+  {
+    "id": "bonus_0003",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Daily picks for warehouse items include one value 200 times larger than the rest, from a logging fault. Before k-means, each feature is standardized with its mean and standard deviation. Which statements are true?",
+      "vi": "Do lỗi ghi dữ liệu, số lượt lấy hàng mỗi ngày của một mặt hàng trong kho cao gấp 200 lần các mặt hàng còn lại. Trước khi chạy k-means, mỗi đặc trưng được chuẩn hóa bằng trung bình và độ lệch chuẩn của chính nó. Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "That item may get a cluster of its own, using up one of the k clusters.",
+          "vi": "Mặt hàng đó có thể chiếm riêng một cụm trong số k cụm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Standardizing removes that item's pull on the cluster centers.",
+          "vi": "Chuẩn hóa sẽ loại bỏ ảnh hưởng của mặt hàng đó lên các tâm cụm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The extreme value inflates the standard deviation, squeezing other items together.",
+          "vi": "Giá trị cực đoan làm tăng độ lệch chuẩn, khiến các mặt hàng còn lại xích gần nhau sau chuẩn hóa."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Scaling by median and interquartile range would be less affected by it.",
+          "vi": "Dùng trung vị và khoảng tứ phân vị để đổi thang đo sẽ ít bị ảnh hưởng hơn bởi giá trị này."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "k-means ignores extreme values, since each center is a median of its items.",
+          "vi": "K-means bỏ qua các giá trị cực đoan vì tâm cụm là trung vị của các phần tử trong cụm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "K-means uses means as centers and minimizes squared distances. An extreme point can still pull a center after standardization and may occupy a cluster by itself. It inflates the standard deviation, compressing differences among the ordinary values on that feature. Scaling with the median and interquartile range is less sensitive to the outlier.",
+      "vi": "K-means dùng trung bình làm tâm và tối thiểu hóa tổng bình phương khoảng cách. Chuẩn hóa theo trung bình và độ lệch chuẩn vẫn để ngoại lệ tác động lên tâm cụm, thậm chí ngoại lệ có thể chiếm riêng một cụm. Độ lệch chuẩn tăng khiến khoảng cách giữa các giá trị thông thường trên đặc trưng này nhỏ đi sau chuẩn hóa. Trung vị và khoảng tứ phân vị ít bị ngoại lệ chi phối hơn."
+    }
+  },
+  {
+    "id": "bonus_0004",
+    "page": 2,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Faults are 3% of readings. Your team must catch at least 90% of faults and wants as few false alarms as possible. The table shows a model's results on validation data. Which threshold do you choose?",
+      "vi": "Các lần đo có lỗi chiếm 3% tổng số lần đo. Nhóm của bạn phải phát hiện ít nhất 90% số lỗi và muốn giảm tối đa số báo động giả. Bảng dưới đây là kết quả của mô hình trên tập xác thực. Bạn chọn ngưỡng nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.5",
+          "vi": "0.5"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.4",
+          "vi": "0.4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0.2",
+          "vi": "0.2"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.3",
+          "vi": "0.3"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Only 0.2 and 0.3 meet the 90% recall requirement. For every 100 actual faults, false positives equal the number of detected faults × (1/precision − 1). At 0.2, this is 98 × (1/0.15 − 1) ≈ 555 false alarms. At 0.3, it is 93 × (1/0.25 − 1) = 279, so choose 0.3.",
+      "vi": "Chỉ các ngưỡng 0,2 và 0,3 đạt recall ít nhất 90%. Tính trên cùng 100 lỗi thật, số báo động giả bằng số lỗi phát hiện được × (1/precision − 1). Ngưỡng 0,2 cho 98 × (1/0,15 − 1) ≈ 555 báo động giả. Ngưỡng 0,3 chỉ cho 93 × (1/0,25 − 1) = 279 báo động giả nên chọn 0,3."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Threshold",
+          "Precision",
+          "Recall"
+        ],
+        "rows": [
+          [
+            "0.2",
+            "0.15",
+            "0.98"
+          ],
+          [
+            "0.3",
+            "0.25",
+            "0.93"
+          ],
+          [
+            "0.4",
+            "0.40",
+            "0.88"
+          ],
+          [
+            "0.5",
+            "0.55",
+            "0.80"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Ngưỡng",
+          "Precision",
+          "Recall"
+        ],
+        "rows": [
+          [
+            "0.2",
+            "0.15",
+            "0.98"
+          ],
+          [
+            "0.3",
+            "0.25",
+            "0.93"
+          ],
+          [
+            "0.4",
+            "0.40",
+            "0.88"
+          ],
+          [
+            "0.5",
+            "0.55",
+            "0.80"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus_0005",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Sensor readings in three features lie along a thin sheet rolled up like a spiral. Readings close together along the sheet are similar; readings on neighboring turns are not. Why can PCA down to two components fail here?",
+      "vi": "Các số đo cảm biến có ba đặc trưng nằm trên một mặt mỏng cuộn xoắn ốc. Các điểm gần nhau dọc theo mặt này thì tương tự nhau, còn các điểm trên hai vòng cuộn kề nhau thì khác nhau. Vì sao PCA giảm xuống hai thành phần có thể thất bại?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "It finds only straight-line directions, so different turns overlap",
+          "vi": "PCA chỉ tìm các hướng tuyến tính nên các vòng cuộn khác nhau có thể chồng lên nhau khi chiếu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It needs class labels to know which turn each reading is on",
+          "vi": "PCA cần nhãn lớp để biết mỗi điểm thuộc vòng cuộn nào."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Its components always match the original features, only put in a new order",
+          "vi": "Các thành phần của PCA luôn là các đặc trưng gốc được sắp xếp lại."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "It cannot run when the data has three or more features to start with",
+          "vi": "PCA không chạy được nếu dữ liệu ban đầu có từ ba đặc trưng trở lên."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "PCA projects onto a linear subspace with high variance. A flat projection can make distant points along the rolled sheet look close together because different turns overlap.",
+      "vi": "PCA chiếu dữ liệu lên một không gian con tuyến tính có phương sai lớn. Phép chiếu này không trải phẳng được mặt cuộn nên có thể đưa các điểm ở xa nhau dọc theo mặt đến gần nhau trên hình chiếu."
+    }
+  },
+  {
+    "id": "bonus_0006",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "This function should train a random forest. grow_full_tree considers every feature at each split. What is wrong with it?",
+      "vi": "Hàm dưới đây dùng để huấn luyện một rừng ngẫu nhiên. Hàm grow_full_tree xét mọi đặc trưng ở mỗi lần chia nút. Đoạn mã có vấn đề gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Each tree sees too few rows, so every tree underfits the data",
+          "vi": "Mỗi cây được học trên quá ít dòng nên tất cả các cây đều bị thiếu khớp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Adding fully grown trees makes the forest overfit as n_trees grows",
+          "vi": "Thêm các cây phát triển hết độ sâu làm rừng quá khớp khi n_trees tăng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Every tree gets the same rows, so the trees are nearly identical",
+          "vi": "Mọi cây đều nhận cùng tập dòng dữ liệu nên các cây gần như giống hệt nhau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The trees must be trained in sequence on earlier trees' errors",
+          "vi": "Các cây phải được huấn luyện tuần tự dựa trên lỗi của những cây trước."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "C follows if line 4 samples exactly len(rows) rows. A sample of that size without replacement contains every row, though the order can change. Each split also considers every feature, so the trees will be nearly identical. If line 4 samples fewer rows, each tree could receive a different subset and C would need reconsideration.",
+      "vi": "C là đáp án phù hợp nhất nếu dòng 4 lấy đúng len(rows) dòng. Khi lấy đủ số dòng mà không hoàn lại, mỗi cây thấy toàn bộ dữ liệu, chỉ thứ tự có thể khác nhau. Mỗi nút lại xét mọi đặc trưng nên các cây gần như giống nhau. Nếu lấy ít hơn len(rows) dòng, các cây có thể nhận các tập con khác nhau và chưa thể kết luận C."
+    },
+    "code": {
+      "text": "def train_forest(rows, n_trees):\n    trees = []\n    for i in range(n_trees):\n        sample = draw_without_replacement(rows, le…\n        trees.append(grow_full_tree(sample))\n    return trees",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    },
+    "reviewNote": {
+      "en": "The source image cuts off line 4 after draw_without_replacement(rows, le…. The suggested answer assumes the second argument is len(rows).",
+      "vi": "Ảnh chỉ hiển thị đến draw_without_replacement(rows, le… ở dòng 4. Cần xác nhận đối số thứ hai là len(rows) trước khi dùng đáp án C để chấm tự động."
+    }
+  },
+  {
+    "id": "bonus_0007",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Each tree in a random forest is trained on a bootstrap sample: as many rows as the training set, drawn with replacement. With a large training set, about what share of the rows does a given tree never see?",
+      "vi": "Mỗi cây trong rừng ngẫu nhiên được huấn luyện trên một mẫu bootstrap có số dòng bằng số dòng của tập huấn luyện, được lấy mẫu có hoàn lại. Với tập huấn luyện lớn, khoảng bao nhiêu phần trăm số dòng không được một cây cụ thể nhìn thấy lần nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "About 37%",
+          "vi": "Khoảng 37%"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "About 50%",
+          "vi": "Khoảng 50%"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "About 10%",
+          "vi": "Khoảng 10%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "About 25%",
+          "vi": "Khoảng 25%"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The chance of missing a specific row on one draw is 1 − 1/n. Across n independent draws with replacement, the chance of never drawing that row is (1 − 1/n)ⁿ, which approaches 1/e, or about 36.8%.",
+      "vi": "Mỗi lượt lấy mẫu có xác suất 1 − 1/n bỏ qua một dòng cụ thể. Sau n lượt độc lập, xác suất dòng đó chưa từng được chọn là (1 − 1/n)ⁿ, tiến tới 1/e ≈ 36,8%."
+    }
+  },
+  {
+    "id": "bonus_0008",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A model predicts delivery times in minutes. Its mean squared error on held-out deliveries is 16. What is its root mean squared error?",
+      "vi": "Một mô hình dự đoán thời gian giao hàng theo phút. Sai số bình phương trung bình trên các đơn được giữ riêng để đánh giá là 16. Căn bậc hai của sai số bình phương trung bình (RMSE) bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "16 minutes",
+          "vi": "16 phút"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "256 minutes",
+          "vi": "256 phút"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4 minutes",
+          "vi": "4 phút"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4 squared minutes",
+          "vi": "4 phút bình phương"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The MSE is 16 square minutes. Taking the square root gives an RMSE of 4 minutes.",
+      "vi": "MSE có đơn vị phút². Lấy căn bậc hai của 16 phút² được RMSE bằng 4 phút."
+    }
+  },
+  {
+    "id": "bonus_0009",
+    "page": 9,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "What is wrong with the error this script reports?",
+      "vi": "Sai số mà đoạn mã này báo cáo có vấn đề gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "It is too optimistic, since the test set chose the penalty strength.",
+          "vi": "Sai số quá lạc quan vì tập kiểm tra đã được dùng để chọn hệ số phạt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It is fine, since each model is scored on rows it never trained on.",
+          "vi": "Sai số hợp lệ vì từng mô hình được chấm trên các dòng chưa dùng để huấn luyện."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "It is invalid, since MSE cannot compare different penalty strengths.",
+          "vi": "Sai số không hợp lệ vì MSE không thể so sánh các mức phạt khác nhau."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "It is too pessimistic, since lasso always overfits its training set.",
+          "vi": "Sai số quá bi quan vì Lasso luôn quá khớp tập huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The script evaluates four penalty strengths on the same test set and reports the lowest MSE. Using the test set for model selection biases the reported error downward. Choose the strength using validation data or cross-validation, then evaluate on an independent test set.",
+      "vi": "Chương trình thử bốn hệ số phạt trên cùng tập kiểm tra rồi báo cáo MSE nhỏ nhất. Việc chọn theo kết quả kiểm tra gây thiên lệch lạc quan. Nên chọn hệ số bằng tập xác thực hoặc kiểm định chéo, sau đó đánh giá một lần trên tập kiểm tra độc lập."
+    },
+    "code": {
+      "text": "train, test = split_data(load_sensor_readings())\nbest = None\nfor strength in [0.01, 0.1, 1, 10]:\n    model = fit_lasso(train, penalty_strength=stre…\n    error = mean_squared_error(model, test)\n    if best is None or error < best[0]:\n        best = (error, strength)\nprint(\"test error:\", best[0])",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0010",
+    "page": 10,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "The model will forecast next month's energy use, and fit_ridge standardizes the features. Validation picks 0.01, but next month's error is far higher. What is the most likely cause?",
+      "vi": "Mô hình sẽ dự báo mức tiêu thụ năng lượng tháng tới và hàm fit_ridge đã chuẩn hóa các đặc trưng. Tập xác thực cho kết quả tốt nhất với hệ số 0,01, nhưng sai số thực tế tháng sau lại cao hơn nhiều. Nguyên nhân nào có khả năng nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Ridge cannot forecast over time; a lasso penalty is needed for that.",
+          "vi": "Ridge không thể dự báo theo thời gian, phải dùng hàm phạt Lasso."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The validation set is too small to give a stable error.",
+          "vi": "Tập xác thực quá nhỏ để ước lượng sai số ổn định."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Shuffled validation hours sit between training hours, unlike future hours.",
+          "vi": "Sau khi xáo trộn, các giờ dùng để xác thực nằm xen giữa các giờ huấn luyện, khác với tình huống dự báo tương lai."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Four penalty strengths are too few to find the best one.",
+          "vi": "Bốn mức phạt là quá ít để tìm ra mức tốt nhất."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Shuffling can place training hours both before and after the validation hours. This gives a different evaluation setting from forecasting a future month. A chronological split lets the model train on earlier hours and validate on a later period.",
+      "vi": "Xáo trộn khiến dữ liệu huấn luyện có thể chứa cả những giờ ngay trước và ngay sau giờ cần dự đoán. Để mô phỏng dự báo tháng tới, nên huấn luyện trên quá khứ và xác thực trên một khoảng thời gian sau đó."
+    },
+    "code": {
+      "text": "rows = load_hourly_energy()  # two years of hourly…\ntrain, val = shuffle_and_split(rows)\nfor strength in [0.01, 0.1, 1, 10]:\n    model = fit_ridge(train, strength)\n    print(strength, error(model, val))",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0011",
+    "page": 12,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A logistic regression flags a machine reading as a fault when its predicted probability is at least 0.5. You raise this threshold to 0.8 and change nothing else. Which statements are true?",
+      "vi": "Một mô hình hồi quy logistic đánh dấu số đo của máy là lỗi khi xác suất dự đoán từ 0,5 trở lên. Bạn tăng ngưỡng lên 0,8 và giữ nguyên mọi thứ khác. Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The coefficients are refit to match the new threshold.",
+          "vi": "Các hệ số được ước lượng lại để phù hợp với ngưỡng mới."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The model's ROC AUC on validation readings rises.",
+          "vi": "ROC AUC trên các số đo của tập xác thực tăng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Recall for faults stays the same or falls.",
+          "vi": "Recall của lớp lỗi giữ nguyên hoặc giảm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "No more readings are flagged as faults than before.",
+          "vi": "Số lần đo bị đánh dấu lỗi không nhiều hơn trước."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "The false positive rate on normal readings rises.",
+          "vi": "Tỷ lệ báo động giả trên các số đo bình thường tăng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Every reading scored at least 0.8 was already flagged at 0.5. Raising the threshold removes only readings scored from 0.5 up to, but below, 0.8. The number flagged, recall and false positive rate can only stay the same or fall. The fitted coefficients, scores and ROC AUC stay the same.",
+      "vi": "Mọi số đo có xác suất từ 0,8 trở lên đều đã được đánh dấu lỗi ở ngưỡng 0,5. Chỉ các số đo có xác suất từ 0,5 đến dưới 0,8 bị bỏ khỏi danh sách. Vì vậy số lần báo lỗi, recall và tỷ lệ báo động giả đều chỉ có thể giữ nguyên hoặc giảm. Mô hình không được huấn luyện lại nên các hệ số, xác suất dự đoán và ROC AUC giữ nguyên."
+    }
+  },
+  {
+    "id": "bonus_0012",
+    "page": 13,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Plotted on two scaled features, defective parts form a ring around the fine parts. Which approaches can separate the two classes well?",
+      "vi": "Khi biểu diễn trên hai đặc trưng đã chuẩn hóa thang đo, các linh kiện lỗi tạo thành một vòng bao quanh các linh kiện đạt. Những cách nào có thể phân tách tốt hai lớp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Logistic regression on the two original features alone",
+          "vi": "Hồi quy logistic chỉ dùng hai đặc trưng gốc."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A k-nearest neighbors classifier with a moderate k",
+          "vi": "Bộ phân loại k láng giềng gần nhất với k vừa phải."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A support vector machine with an RBF kernel",
+          "vi": "Máy vector hỗ trợ (SVM) dùng kernel RBF."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A linear model with distance from the center added as a feature",
+          "vi": "Mô hình tuyến tính được bổ sung đặc trưng khoảng cách đến tâm."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "A linear support vector machine with a much larger C",
+          "vi": "SVM tuyến tính với tham số C lớn hơn nhiều."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "K-nearest neighbors with a moderate k and an RBF SVM can learn curved boundaries. Adding distance from the center lets a linear model separate the classes with a threshold on radius. Logistic regression and a linear SVM using the original two features still draw straight boundaries, even with a large C.",
+      "vi": "K-NN với k vừa phải và SVM dùng kernel RBF có thể học đường biên cong. Thêm khoảng cách đến tâm cho phép mô hình tuyến tính đặt ngưỡng theo bán kính để tách vòng ngoài khỏi vùng trong. Nếu chỉ dùng hai đặc trưng gốc, cả hồi quy logistic lẫn SVM tuyến tính đều có đường biên thẳng, kể cả khi tăng C."
+    }
+  },
+  {
+    "id": "bonus_0013",
+    "page": 14,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "What is the mistake in this script?",
+      "vi": "Đoạn mã này mắc lỗi gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Ridge needs the target scaled too, with the same scaler as the features",
+          "vi": "Ridge yêu cầu chuẩn hóa cả biến đích bằng cùng bộ chuẩn hóa với các đặc trưng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The test features should not be scaled at all before the model predicts",
+          "vi": "Hoàn toàn không nên chuẩn hóa đặc trưng của tập kiểm tra trước khi dự đoán."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The scaler should be fitted once on all the data, before splitting it",
+          "vi": "Cần khớp bộ chuẩn hóa một lần trên toàn bộ dữ liệu trước khi chia tập."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Test rows are scaled with their own statistics, not the training ones",
+          "vi": "Các dòng kiểm tra được chuẩn hóa bằng thống kê của chính tập kiểm tra thay vì thống kê của tập huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Line 4 fits a separate scaler on the test set. Apply the scaler fitted on the training features to both sets so that their features are on the same scale and each prediction is independent of the other test rows.",
+      "vi": "Dòng 4 tạo một bộ chuẩn hóa riêng từ tập kiểm tra. Cần dùng train_scaler cho cả hai tập để các giá trị đầu vào có cùng thang đo và việc dự đoán không phụ thuộc vào những mẫu kiểm tra khác."
+    },
+    "code": {
+      "text": "train, test = split_data(load_sensor_readings())\ntrain_scaler = fit_scaler(train.features)\nmodel = fit_ridge(apply_scaler(train_scaler, train…\ntest_scaler = fit_scaler(test.features)\npredictions = model.predict(apply_scaler(test_scal…\nprint(mean_squared_error(test.target, predictions)…",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0014",
+    "page": 15,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A sensor reading lies halfway between two clusters. Unlike k-means, what does a Gaussian mixture model give this reading?",
+      "vi": "Một số đo cảm biến nằm chính giữa hai cụm. Khác với k-means, mô hình hỗn hợp Gaussian cung cấp thông tin gì cho số đo này?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A noise label, since it lies outside both clusters",
+          "vi": "Nhãn nhiễu vì điểm nằm ngoài cả hai cụm."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A fixed label for whichever of the two clusters was found first",
+          "vi": "Nhãn cố định của cụm được tìm thấy trước."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A probability of belonging to each of the two clusters",
+          "vi": "Xác suất thuộc về từng cụm trong hai cụm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A cluster of its own, since it fits neither group",
+          "vi": "Một cụm riêng vì điểm không phù hợp với nhóm nào."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A Gaussian mixture model gives a posterior membership probability for each component. A point halfway between two centers can have unequal probabilities when the components have different weights or covariances.",
+      "vi": "Mô hình hỗn hợp Gaussian tính xác suất hậu nghiệm của từng thành phần cho mỗi điểm. Nằm giữa hai tâm chưa chắc cho xác suất 50–50 vì hai thành phần có thể có trọng số và ma trận hiệp phương sai khác nhau."
+    }
+  },
+  {
+    "id": "bonus_0015",
+    "page": 2,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A model must find every car in photos of a parking lot and draw a rectangle around each one. Which task type fits?",
+      "vi": "Một mô hình cần tìm từng chiếc ô tô trong ảnh bãi đỗ xe và vẽ một khung chữ nhật quanh mỗi chiếc. Đây là dạng bài toán nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Image generation",
+          "vi": "Sinh ảnh"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Image classification",
+          "vi": "Phân loại ảnh"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Semantic segmentation",
+          "vi": "Phân đoạn ngữ nghĩa"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Object detection",
+          "vi": "Phát hiện đối tượng"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Object detection predicts the class and bounding box for each car. Image classification predicts labels for the whole image, and semantic segmentation labels individual pixels.",
+      "vi": "Phát hiện đối tượng xác định vị trí và lớp của từng vật thể bằng khung bao. Phân loại ảnh chỉ gán nhãn cho ảnh, còn phân đoạn ngữ nghĩa gán nhãn cho từng điểm ảnh."
+    }
+  },
+  {
+    "id": "bonus_0016",
+    "page": 3,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A network was pretrained on photos scaled to 0 to 1, then normalized with per-channel mean and standard deviation from its pretraining data. You will fine-tune it on your photos. How should your photos be preprocessed?",
+      "vi": "Một mạng được tiền huấn luyện trên ảnh có giá trị điểm ảnh được đưa về đoạn [0, 1], sau đó chuẩn hóa từng kênh bằng trung bình và độ lệch chuẩn của dữ liệu tiền huấn luyện. Bạn sẽ tinh chỉnh mạng trên ảnh của mình. Nên tiền xử lý những ảnh này như thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Scale to 0 to 1, then normalize each photo with its own mean and deviation",
+          "vi": "Đưa về [0, 1] rồi chuẩn hóa từng ảnh bằng trung bình và độ lệch chuẩn của chính ảnh đó."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Scale to 0 to 1, then normalize with the mean and deviation of your test set",
+          "vi": "Đưa về [0, 1] rồi chuẩn hóa bằng trung bình và độ lệch chuẩn của tập kiểm tra."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Scale to 0 to 1, then normalize with the pretraining mean and deviation",
+          "vi": "Đưa về [0, 1] rồi chuẩn hóa bằng trung bình và độ lệch chuẩn của dữ liệu tiền huấn luyện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Keep the 0 to 255 values, then normalize with the pretraining mean and deviation",
+          "vi": "Giữ các giá trị trong đoạn [0, 255] rồi chuẩn hóa bằng trung bình và độ lệch chuẩn của dữ liệu tiền huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The pretrained filters expect inputs processed in a specific way. Rescale to [0, 1] and use the pretraining per-channel means and standard deviations to keep inputs compatible with the learned weights.",
+      "vi": "Các bộ lọc đã học trên đầu vào được xử lý theo một quy trình cụ thể. Lặp lại cả bước đổi thang đo lẫn bước chuẩn hóa từng kênh giúp giữ đầu vào tương thích với trọng số đã học."
+    }
+  },
+  {
+    "id": "bonus_0017",
+    "page": 4,
+    "section": 2,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "At the current weight w, the gradient of the loss is dL/dw = -2. The learning rate is 0.1. Which statements are true?",
+      "vi": "Tại trọng số w hiện tại, đạo hàm của hàm mất mát là dL/dw = −2. Tốc độ học bằng 0,1. Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "One plain gradient descent step lowers w by 0.2.",
+          "vi": "Một bước hạ gradient cơ bản làm w giảm 0,2."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A learning rate of 0.2 would make the step twice as large.",
+          "vi": "Tốc độ học 0,2 sẽ làm độ lớn bước cập nhật tăng gấp đôi."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The current w must already sit at a minimum of the loss.",
+          "vi": "Giá trị w hiện tại chắc chắn đã ở một điểm cực tiểu của hàm mất mát."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "One plain gradient descent step adds 0.2 to w.",
+          "vi": "Một bước hạ gradient cơ bản làm w tăng 0,2."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "A small increase in w lowers the loss.",
+          "vi": "Tăng w một lượng đủ nhỏ sẽ làm giảm mất mát."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The update is Δw = −η × dL/dw = −0.1 × (−2) = +0.2. With η = 0.2, it becomes +0.4. The negative derivative also implies that increasing w by a sufficiently small amount lowers the loss, so the current w is not a local minimum.",
+      "vi": "Một bước hạ gradient cho Δw = −η × dL/dw = −0,1 × (−2) = +0,2, nên w tăng. Đổi η thành 0,2 cho Δw = +0,4, gấp đôi bước cũ. Đạo hàm âm cho biết tăng w một lượng đủ nhỏ sẽ làm giảm mất mát, nên w hiện tại chưa phải điểm cực tiểu."
+    }
+  },
+  {
+    "id": "bonus_0018",
+    "page": 2,
+    "section": 3,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A deep recurrent model for sales forecasting gives these losses. Its gradient norm spikes into the thousands at epoch 3. Which changes are likely to help?",
+      "vi": "Một mạng hồi tiếp sâu dùng để dự báo doanh số có các giá trị mất mát như trong bảng. Tại epoch 3, chuẩn của gradient tăng vọt lên hàng nghìn. Những thay đổi nào có khả năng giúp ổn định quá trình huấn luyện?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Add data augmentation",
+          "vi": "Bổ sung các phép tăng cường dữ liệu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Lower the learning rate",
+          "vi": "Giảm tốc độ học."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Clip gradients by their global norm",
+          "vi": "Cắt ngưỡng gradient theo chuẩn toàn cục."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Train for more epochs at the same settings",
+          "vi": "Huấn luyện thêm nhiều epoch với cùng cấu hình."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Raise the dropout rate",
+          "vi": "Tăng tỷ lệ dropout."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The gradient norm spikes at epoch 3. Both losses rise sharply and become NaN at epoch 4. This pattern suggests exploding gradients. A smaller learning rate shrinks the update, and global-norm clipping caps the gradient magnitude. Augmentation and dropout primarily address overfitting. Continuing with the same settings leaves the instability unresolved.",
+      "vi": "Ở epoch 3, chuẩn gradient tăng vọt, cả hai giá trị mất mát cùng tăng mạnh rồi chuyển thành NaN ở epoch 4. Đây là dấu hiệu bùng nổ gradient. Giảm tốc độ học giúp thu nhỏ bước cập nhật. Cắt gradient theo chuẩn toàn cục giới hạn độ lớn của gradient. Tăng cường dữ liệu và dropout chủ yếu giúp giảm quá khớp, còn tiếp tục huấn luyện với cùng cấu hình không xử lý nguyên nhân gây NaN."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Epoch",
+          "Training loss",
+          "Validation loss"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.10",
+            "1.12"
+          ],
+          [
+            "2",
+            "0.85",
+            "0.88"
+          ],
+          [
+            "3",
+            "6.40",
+            "6.55"
+          ],
+          [
+            "4",
+            "NaN",
+            "NaN"
+          ],
+          [
+            "5",
+            "NaN",
+            "NaN"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Epoch",
+          "Mất mát huấn luyện",
+          "Mất mát xác thực"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.10",
+            "1.12"
+          ],
+          [
+            "2",
+            "0.85",
+            "0.88"
+          ],
+          [
+            "3",
+            "6.40",
+            "6.55"
+          ],
+          [
+            "4",
+            "NaN",
+            "NaN"
+          ],
+          [
+            "5",
+            "NaN",
+            "NaN"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus_0019",
+    "page": 3,
+    "section": 3,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Carlos ends his defect detection CNN with global average pooling over its last feature maps, shaped (batch, 256, 7, 7). Which statements are true?",
+      "vi": "Carlos đặt lớp gộp trung bình toàn cục ở cuối mạng CNN phát hiện lỗi, áp dụng lên các bản đồ đặc trưng có kích thước (batch, 256, 7, 7). Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "It adds no learned weights to the network",
+          "vi": "Phép gộp không thêm trọng số cần học vào mạng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It lets the classifier take features from images of other sizes",
+          "vi": "Phép gộp cho phép bộ phân loại nhận đặc trưng từ ảnh có kích thước khác."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "It outputs one value per channel, giving a (batch, 256) result",
+          "vi": "Phép gộp cho một giá trị trên mỗi kênh, tạo kết quả có kích thước (batch, 256)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "It doubles the number of channels passed on to the classifier",
+          "vi": "Phép gộp làm tăng gấp đôi số kênh truyền tới bộ phân loại."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "It keeps track of where each feature was strongest in the image",
+          "vi": "Phép gộp giữ lại vị trí mà mỗi đặc trưng có phản hồi mạnh nhất trong ảnh."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Global average pooling averages the 7 × 7 values in each channel without learned weights. Removing the two singleton spatial dimensions yields (batch, 256). If the earlier layers accept different image sizes, the spatial average still gives 256 values per image. It discards the locations of the strongest responses.",
+      "vi": "Mỗi kênh được rút gọn thành trung bình của 7 × 7 giá trị mà không cần học trọng số. Kết quả có 256 giá trị cho mỗi ảnh, tức (batch, 256) sau khi bỏ hai chiều không gian có kích thước 1. Nếu phần trước của mạng hỗ trợ kích thước ảnh khác, trung bình trên mỗi kênh vẫn cho 256 giá trị. Phép gộp này không lưu vị trí có phản hồi mạnh nhất."
+    }
+  },
+  {
+    "id": "bonus_0020",
+    "page": 4,
+    "section": 3,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A model sorts photos of a single hand, palm toward the camera, into two classes: left hand or right hand. Which training augmentations keep each photo's label correct?",
+      "vi": "Một mô hình phân loại ảnh chụp một bàn tay, lòng bàn tay hướng về máy ảnh, thành hai lớp tay trái và tay phải. Những phép tăng cường dữ liệu nào giữ nguyên nhãn đúng của mỗi ảnh?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Flipping each photo top to bottom",
+          "vi": "Lật ảnh theo chiều trên xuống dưới."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Flipping each photo left to right",
+          "vi": "Lật ảnh theo chiều trái sang phải."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Changing the brightness slightly",
+          "vi": "Thay đổi nhẹ độ sáng."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Zooming in slightly on the hand",
+          "vi": "Phóng to nhẹ vùng bàn tay."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Rotating each photo by 180 degrees",
+          "vi": "Xoay ảnh 180 độ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C",
+      "D",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Small brightness and scale changes preserve which hand is shown. A 180° rotation also preserves handedness and is equivalent to reflecting along both axes. A single horizontal or vertical flip mirrors the hand and reverses its apparent handedness when the palm faces the camera.",
+      "vi": "Thay đổi nhẹ độ sáng hoặc tỉ lệ vẫn giữ nguyên bên tay. Xoay 180° tương đương thực hiện hai phép phản chiếu nên cũng bảo toàn bên tay. Lật riêng theo một trục tạo ảnh gương và đảo tính trái–phải khi lòng bàn tay vẫn hướng về máy ảnh."
+    }
+  },
+  {
+    "id": "bonus_0021",
+    "page": 5,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Ines's 6-class shipment router trains, but its loss falls slowly and levels off high. What explains it?",
+      "vi": "Mô hình định tuyến kiện hàng vào 6 lớp của Ines vẫn chạy huấn luyện, nhưng mất mát giảm chậm rồi chững lại ở mức cao. Điều gì giải thích hiện tượng này?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Line 3 has too few units for six classes, so the network cannot separate them",
+          "vi": "Dòng 3 có quá ít nơ-ron cho sáu lớp nên mạng không thể phân biệt các lớp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Line 5 needs a seventh unit, since softmax always reserves one output",
+          "vi": "Dòng 5 cần thêm nơ-ron thứ bảy vì softmax luôn dành riêng một đầu ra."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Line 4 sets negative values to zero, which blocks the gradient to all six classes at once",
+          "vi": "Dòng 4 đặt các giá trị âm về 0 nên chặn đồng thời gradient tới cả sáu lớp."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Line 6 keeps the loss's inputs between 0 and 1, so its probabilities stay near uniform",
+          "vi": "Dòng 6 giới hạn đầu vào của hàm mất mát trong khoảng từ 0 đến 1, khiến các xác suất tính bên trong hàm này gần với phân phối đều."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The cross-entropy function in the question already applies softmax. Line 6 applies it first. Even if the first softmax gives probability 1 to one class and 0 to the other five, the second gives the top class only e/(e + 5) ≈ 0.352. Pass the raw logits from line 5 directly to cross-entropy.",
+      "vi": "Hàm cross_entropy trong đề đã áp dụng softmax. Dòng 6 khiến softmax được áp dụng hai lần. Ngay cả khi lần đầu cho một lớp xác suất 1 và năm lớp còn lại bằng 0, lần thứ hai chỉ cho lớp đó e/(e + 5) ≈ 0,352. Cần bỏ dòng 6 và truyền trực tiếp logits ở dòng 5."
+    },
+    "code": {
+      "text": "# convention: cross_entropy(z, y) applies softmax…\n# so z must be raw logits\nh = dense(x, units=128)     # (batch, 128)\nh = relu(h)\nz = dense(h, units=6)       # (batch, 6)\nz = softmax(z)\nloss = cross_entropy(z, y)",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0022",
+    "page": 7,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "In gradient descent with momentum, what does the momentum term do?",
+      "vi": "Trong thuật toán hạ gradient có động lượng, thành phần động lượng có tác dụng gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Each update divides the gradient by the current batch size.",
+          "vi": "Mỗi lần cập nhật đều chia gradient cho kích thước lô hiện tại."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Each update uses a separate step size for every single weight.",
+          "vi": "Mỗi lần cập nhật dùng một độ lớn bước riêng cho từng trọng số."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Each update adds a decaying share of the previous update.",
+          "vi": "Mỗi lần cập nhật cộng thêm một phần của bước cập nhật trước, với ảnh hưởng giảm dần theo thời gian."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Each update clips the gradient to a fixed largest norm.",
+          "vi": "Mỗi lần cập nhật đều giới hạn chuẩn của gradient ở một mức tối đa cố định."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Classical momentum uses Δwₜ = βΔwₜ₋₁ − ηgₜ. With 0 < β < 1, the influence of older steps decays. Updates in the same direction accumulate, and updates in alternating directions tend to cancel out.",
+      "vi": "Với động lượng cổ điển, Δwₜ = βΔwₜ₋₁ − ηgₜ. Khi 0 < β < 1, ảnh hưởng của các bước cũ giảm dần. Những bước cùng hướng được tích lũy, còn các dao động đổi hướng có xu hướng triệt tiêu nhau."
+    }
+  },
+  {
+    "id": "bonus_0023",
+    "page": 8,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "The loss is L = (w * x - y)^2. What is dL/dx, the gradient with respect to the input, at w = 3, x = 1 and y = 2?",
+      "vi": "Cho hàm mất mát L = (w × x − y)². Đạo hàm dL/dx theo đầu vào bằng bao nhiêu tại w = 3, x = 1 và y = 2?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Set u = wx − y and apply the chain rule. Then dL/dx = 2u × du/dx = 2(wx − y)w. Substituting the values gives 2 × (3 × 1 − 2) × 3 = 6.",
+      "vi": "Đặt u = wx − y thì dL/dx = 2u × du/dx = 2(wx − y)w. Thay số được 2 × (3 × 1 − 2) × 3 = 6."
+    }
+  },
+  {
+    "id": "bonus_0024",
+    "page": 9,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "An input of 64 x 64 x 3 passes through a convolution with 32 filters of 3 x 3, stride 1, padding 1. What is the output shape?",
+      "vi": "Đầu vào kích thước 64 × 64 × 3 đi qua lớp tích chập có 32 bộ lọc kích thước 3 × 3, bước trượt 1 và độ đệm 1. Kích thước đầu ra là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "62 x 62 x 32",
+          "vi": "62 × 62 × 32"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "64 x 64 x 32",
+          "vi": "64 × 64 × 32"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "64 x 64 x 3",
+          "vi": "64 × 64 × 3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "32 x 32 x 32",
+          "vi": "32 × 32 × 32"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each spatial dimension has size ⌊(64 + 2 × 1 − 3)/1⌋ + 1 = 64. Each filter produces one channel, so the output is 64 × 64 × 32.",
+      "vi": "Mỗi chiều không gian của đầu ra bằng ⌊(64 + 2 × 1 − 3)/1⌋ + 1 = 64. Mỗi bộ lọc sinh một kênh nên đầu ra có 32 kênh."
+    }
+  },
+  {
+    "id": "bonus_0025",
+    "page": 10,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A batch X is 32 x 20, one input per row. A dense layer computes Y = X W + b. W is 20 x 7, and the bias b is a vector of length 7 added to every row. A scalar loss L is computed from Y. What is the shape of dL/db?",
+      "vi": "Một lô X có kích thước 32 × 20, mỗi hàng là một mẫu. Lớp kết nối đầy đủ tính Y = XW + b. Ma trận W có kích thước 20 × 7 và vector độ chệch b dài 7 được cộng vào từng hàng. Từ Y ta tính mất mát vô hướng L. Gradient dL/db có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A 7 x 7 matrix",
+          "vi": "Ma trận 7 × 7"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A vector of length 32",
+          "vi": "Vector dài 32"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A vector of length 7",
+          "vi": "Vector dài 7"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A 32 x 7 matrix",
+          "vi": "Ma trận 32 × 7"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The same bias vector is added to all 32 rows. The derivative for each bias component bⱼ is the sum of the derivatives for Yᵢⱼ across those rows. The result has one entry for each of the seven bias components.",
+      "vi": "Cùng một b được dùng cho cả 32 hàng. Đạo hàm theo mỗi bⱼ là tổng các đạo hàm theo Yᵢⱼ trên 32 mẫu. Sau khi cộng theo chiều lô, còn lại 7 phần tử tương ứng với 7 thành phần của b."
+    }
+  },
+  {
+    "id": "bonus_0026",
+    "page": 11,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "An image segmentation model fits only 2 images per batch on its GPU, and its batch normalization layers make training unstable. What is the most likely reason?",
+      "vi": "GPU chỉ đủ bộ nhớ cho mỗi lô gồm 2 ảnh khi huấn luyện một mô hình phân đoạn ảnh. Các lớp Batch Normalization làm quá trình huấn luyện kém ổn định. Nguyên nhân nào có khả năng nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The batch mean and variance from 2 images are very noisy estimates.",
+          "vi": "Trung bình và phương sai ước lượng từ một lô chỉ có 2 ảnh dao động rất nhiều."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Small batches make the learning rate schedule decay to zero far too quickly.",
+          "vi": "Lô nhỏ khiến lịch giảm tốc độ học đưa tốc độ học về 0 quá nhanh."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Batch normalization only works in fully connected layers, not convolutional ones.",
+          "vi": "Batch Normalization chỉ hoạt động ở lớp kết nối đầy đủ và không dùng được ở lớp tích chập."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Batch normalization turns off the gradient for every bias term.",
+          "vi": "Batch Normalization tắt gradient của mọi tham số độ chệch."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Convolutional BatchNorm estimates per-channel statistics across the batch and spatial locations. Locations within an image are often correlated. With only two images, the statistics can vary sharply across batches, making the normalized activations unstable.",
+      "vi": "BatchNorm trong CNN tính thống kê theo kênh trên cả lô và các vị trí không gian. Các vị trí trong cùng một ảnh thường tương quan, nên chỉ hai ảnh có thể cho thống kê thay đổi mạnh giữa các lô. Điều này làm tín hiệu sau chuẩn hóa kém ổn định."
+    }
+  },
+  {
+    "id": "bonus_0027",
+    "page": 12,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Which bug does this training loop have?",
+      "vi": "Vòng lặp huấn luyện này có lỗi gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The loss is summed over the epoch instead of averaged per batch.",
+          "vi": "Mất mát được cộng dồn trên cả epoch thay vì lấy trung bình theo từng lô."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Gradients add up across steps because they are never cleared.",
+          "vi": "Gradient bị cộng dồn qua các bước vì không bao giờ được xóa."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The loss compares labels with inputs rather than with predictions.",
+          "vi": "Hàm mất mát so sánh nhãn với dữ liệu đầu vào thay vì với dự đoán."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The optimizer updates weights before the loss has been computed.",
+          "vi": "Bộ tối ưu cập nhật trọng số trước khi tính xong mất mát."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "In PyTorch, loss.backward() adds to the stored gradient. Calling optimizer.step() updates the parameters and leaves the stored gradients in place. For independent minibatch updates, call optimizer.zero_grad() before the new backward pass.",
+      "vi": "Trong PyTorch, loss.backward() cộng gradient vào trường .grad hiện có. optimizer.step() cập nhật tham số nhưng không xóa gradient. Khi muốn cập nhật độc lập theo từng lô, cần gọi optimizer.zero_grad() trước lần backward() của lô mới."
+    },
+    "code": {
+      "text": "# optimizer.zero_grad() clears stored gradients; l…\nfor epoch in range(num_epochs):\n    for x, y in train_loader:\n        pred = model(x)\n        loss = loss_fn(pred, y)\n        loss.backward()\n        optimizer.step()",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0028",
+    "page": 13,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A model computes s = sigmoid(w * x) and the loss L = (s - y)^2. Here x = 1, y = 1 and w = 0, so s = 0.5. What is w after one gradient descent step with learning rate 0.1?",
+      "vi": "Mô hình tính s = sigmoid(w × x) và mất mát L = (s − y)². Với x = 1, y = 1 và w = 0, ta có s = 0,5. Sau một bước hạ gradient với tốc độ học 0,1, w bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.1",
+          "vi": "0.1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.0125",
+          "vi": "0.0125"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "-0.025",
+          "vi": "-0.025"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.025",
+          "vi": "0.025"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The chain rule gives dL/dw = 2(s − y)s(1 − s)x = 2 × (−0.5) × 0.5 × 0.5 × 1 = −0.25. The updated weight is 0 − 0.1 × (−0.25) = 0.025. The stated squared loss has no factor of 1/2.",
+      "vi": "Áp dụng quy tắc dây chuyền, dL/dw = 2(s − y)s(1 − s)x = 2 × (−0,5) × 0,5 × 0,5 × 1 = −0,25. Vậy w mới bằng 0 − 0,1 × (−0,25) = 0,025. Hàm mất mát trong đề không có hệ số 1/2."
+    }
+  },
+  {
+    "id": "bonus_0029",
+    "page": 14,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Abebe's model sorts medical notes into 4 departments. What is the shape of out after line 5?",
+      "vi": "Mô hình của Abebe phân loại ghi chú y tế vào 4 khoa. Sau dòng 5, biến out có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(32, 50, 4)",
+          "vi": "(32, 50, 4)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(50, 4)",
+          "vi": "(50, 4)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(32, 128, 4)",
+          "vi": "(32, 128, 4)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(32, 4)",
+          "vi": "(32, 4)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The embedding transforms (32, 50) to (32, 50, 128). Averaging along axis 1 removes the sequence dimension, giving (32, 128). The linear layer produces four scores for each example, so the output is (32, 4).",
+      "vi": "Embedding biến (32, 50) thành (32, 50, 128). Lấy trung bình theo trục 1 loại chiều dài chuỗi, còn (32, 128). Lớp tuyến tính biến 128 đặc trưng thành 4 điểm số cho mỗi mẫu, cho kết quả (32, 4)."
+    },
+    "code": {
+      "text": "# ids: (batch=32, seq=50), integer token ids\nemb = embedding(vocab=10000, dim=128)\ne = emb(ids)                # each id becomes a 12…\nm = e.mean(axis=1)          # average over the seq…\nout = linear(in_dim=128, out_dim=4)(m)",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0030",
+    "page": 15,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A network pretrained on general photos will sort 40 kinds of factory parts. You have 120,000 labeled part photos, which look quite unlike general photos. Which plan fits best?",
+      "vi": "Một mạng được tiền huấn luyện trên ảnh thông thường sẽ phân loại 40 loại linh kiện trong nhà máy. Bạn có 120.000 ảnh linh kiện đã gán nhãn, trông rất khác ảnh thông thường. Phương án nào phù hợp nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Fine-tune all layers, with a lower learning rate for the pretrained layers than the new head.",
+          "vi": "Tinh chỉnh toàn bộ mạng, dùng tốc độ học thấp hơn cho các lớp đã tiền huấn luyện so với đầu phân loại mới."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Freeze all pretrained layers and train only a new output head.",
+          "vi": "Đóng băng mọi lớp đã tiền huấn luyện và chỉ huấn luyện đầu ra mới."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Fine-tune all layers, with a higher learning rate for the pretrained layers than the new head.",
+          "vi": "Tinh chỉnh toàn bộ mạng, dùng tốc độ học cao hơn cho các lớp đã tiền huấn luyện so với đầu phân loại mới."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Keep the original output layer and train it alone to predict the 40 new classes.",
+          "vi": "Giữ nguyên lớp đầu ra ban đầu và chỉ huấn luyện lớp đó để dự đoán 40 lớp mới."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The large labeled dataset and the shift from general photos make it useful to fine-tune the whole network. A smaller learning rate for pretrained layers preserves useful features while allowing adaptation. The newly initialized classifier can learn faster with a higher rate.",
+      "vi": "Tập ảnh có nhãn lớn và khác đáng kể so với dữ liệu gốc nên cần cho phép các lớp trích xuất đặc trưng thích nghi. Tốc độ học thấp hơn ở phần đã tiền huấn luyện giúp giữ lại đặc trưng hữu ích, trong khi đầu phân loại mới cần học nhanh hơn."
+    }
+  },
+  {
+    "id": "bonus_0031",
+    "page": 1,
+    "section": 4,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "What is y.shape?",
+      "vi": "Giá trị của y.shape là gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "torch.Size([3])",
+          "vi": "torch.Size([3])"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "torch.Size([3, 8])",
+          "vi": "torch.Size([3, 8])"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "torch.Size([20, 8])",
+          "vi": "torch.Size([20, 8])"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "torch.Size([1, 3, 8])",
+          "vi": "torch.Size([1, 3, 8])"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The tensor x has shape (3,) and contains three indices. nn.Embedding(20, 8) returns an eight-dimensional vector for each index, so the shape is (3, 8). The 20 is the number of rows in the embedding table. The input has no extra batch dimension.",
+      "vi": "Tensor x có dạng (3,) và chứa ba chỉ số. nn.Embedding(20, 8) tra một vector 8 chiều cho mỗi chỉ số, cho kết quả (3, 8). Số 20 là số hàng của bảng embedding. Không có chiều lô bằng 1 trong đầu vào."
+    },
+    "code": {
+      "text": "emb = nn.Embedding(20, 8)\nx = torch.tensor([3, 7, 1])  # long indices, shape…\ny = emb(x)",
+      "position": "before",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus_0032",
+    "page": 1,
+    "section": 5,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which of these attributes does a fitted KMeans model have?",
+      "vi": "Sau khi khớp với dữ liệu, mô hình KMeans có những thuộc tính nào sau đây?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "inertia_",
+          "vi": "inertia_"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "components_",
+          "vi": "components_"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "labels_",
+          "vi": "labels_"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "explained_variance_ratio_",
+          "vi": "explained_variance_ratio_"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "cluster_centers_",
+          "vi": "cluster_centers_"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A fitted KMeans exposes inertia_ for the sum of squared distances to assigned centers, labels_ for cluster assignments on the training data, and cluster_centers_ for the centers. PCA exposes components_ and explained_variance_ratio_.",
+      "vi": "Trong scikit-learn, KMeans lưu tổng bình phương khoảng cách tới tâm qua inertia_, nhãn cụm của các mẫu huấn luyện qua labels_ và tọa độ các tâm qua cluster_centers_. Hai thuộc tính components_ và explained_variance_ratio_ thường gặp ở PCA."
+    }
+  },
+  {
+    "id": "bonus_0033",
+    "page": 2,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You fit PCA(n_components=3) on an array X with 200 rows and 10 features. What is the shape of pca.components_?",
+      "vi": "Bạn khớp PCA(n_components=3) trên mảng X gồm 200 dòng và 10 đặc trưng. Thuộc tính pca.components_ có kích thước nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "(3, 10)",
+          "vi": "(3, 10)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "(3, 3)",
+          "vi": "(3, 3)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "(10, 3)",
+          "vi": "(10, 3)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "(200, 3)",
+          "vi": "(200, 3)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each row of components_ is a principal axis expressed in the 10 original features. Three axes give shape (3, 10). The transformed data has shape (200, 3).",
+      "vi": "Mỗi hàng của components_ là một trục chính trong không gian 10 đặc trưng gốc. Ba trục tạo ma trận (3, 10). Kích thước (200, 3) thuộc về dữ liệu sau khi chiếu bằng transform."
+    }
+  },
+  {
+    "id": "bonus_0034",
+    "page": 3,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "After you fit a PCA model, which attribute holds the principal axes in feature space, one row per axis?",
+      "vi": "Sau khi khớp mô hình PCA, thuộc tính nào lưu các trục chính trong không gian đặc trưng, mỗi hàng tương ứng với một trục?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "singular_values_",
+          "vi": "singular_values_"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "mean_",
+          "vi": "mean_"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "cluster_centers_",
+          "vi": "cluster_centers_"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "components_",
+          "vi": "components_"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The rows of components_ are the principal axes. singular_values_ holds the singular values, mean_ holds the mean of each feature, and cluster_centers_ belongs to clustering models such as KMeans.",
+      "vi": "components_ lưu các vector chỉ phương của các trục chính. singular_values_ lưu các giá trị kỳ dị, mean_ lưu trung bình từng đặc trưng, còn cluster_centers_ là tọa độ các tâm cụm của mô hình phân cụm như KMeans."
+    }
+  },
+  {
+    "id": "bonus_0035",
+    "page": 4,
+    "section": 5,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "After fitting an IsolationForest, you call decision_function on the same rows. How do you read the scores it returns?",
+      "vi": "Sau khi khớp IsolationForest, bạn gọi decision_function trên chính các dòng dữ liệu đó. Nên diễn giải điểm số trả về như thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Scores are probabilities from 0 to 1 that each row is an outlier.",
+          "vi": "Điểm là xác suất từ 0 đến 1 cho biết mỗi dòng là một ngoại lệ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Positive scores mark likely outliers; negative ones mark inliers.",
+          "vi": "Điểm dương biểu thị các điểm có khả năng là ngoại lệ, điểm âm biểu thị các điểm bình thường."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Scores above 1 mark likely outliers; scores below 1 mark inliers.",
+          "vi": "Điểm trên 1 biểu thị các điểm có khả năng là ngoại lệ, điểm dưới 1 biểu thị các điểm bình thường."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Negative scores mark likely outliers; positive ones mark inliers.",
+          "vi": "Điểm âm biểu thị các điểm có khả năng là ngoại lệ, điểm dương biểu thị các điểm bình thường."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "In scikit-learn, decision_function equals score_samples minus offset_. The cutoff is zero. Negative scores indicate the outlier side and positive scores indicate the inlier side. The scores are signed values, not probabilities.",
+      "vi": "Trong scikit-learn, decision_function bằng score_samples trừ offset_. Mốc phân loại là 0. Điểm âm nằm phía ngoại lệ, còn điểm dương nằm phía bình thường. Điểm này không phải xác suất."
+    }
+  },
+  {
+    "id": "bonus_0036",
+    "page": 7,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A model predicts weekly energy use from the hours each appliance runs. No coefficient may be negative, and you want no penalty on coefficient size. Which choice fits?",
+      "vi": "Một mô hình dự báo mức tiêu thụ năng lượng hằng tuần từ số giờ hoạt động của từng thiết bị. Các hệ số phải không âm và bạn không muốn thêm hình phạt theo độ lớn hệ số. Lựa chọn nào phù hợp?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Lasso(alpha=1.0)",
+          "vi": "Lasso(alpha=1.0)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "LinearRegression(fit_intercept=False)",
+          "vi": "LinearRegression(fit_intercept=False)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "LinearRegression(positive=True)",
+          "vi": "LinearRegression(positive=True)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Ridge(alpha=100.0)",
+          "vi": "Ridge(alpha=100.0)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "LinearRegression(positive=True) solves least squares with a non-negative coefficient constraint and no L1 or L2 penalty. Setting fit_intercept=False removes the intercept and imposes no sign constraint on the other coefficients.",
+      "vi": "LinearRegression(positive=True) giải bài toán bình phương tối thiểu với ràng buộc hệ số không âm mà không thêm phạt L1 hay L2. Tắt fit_intercept chỉ loại bỏ hệ số chặn, không ràng buộc dấu của các hệ số còn lại."
+    }
+  },
+  {
+    "id": "bonus_0037",
+    "page": 8,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "When Ridge fits a model, what does it add to the least-squares loss?",
+      "vi": "Khi khớp mô hình, Ridge cộng thêm đại lượng nào vào hàm mất mát bình phương tối thiểu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "alpha times the sum of the absolute coefficient values",
+          "vi": "alpha nhân với tổng giá trị tuyệt đối của các hệ số."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "alpha times the squared value of the intercept",
+          "vi": "alpha nhân với bình phương hệ số chặn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "alpha times the number of nonzero coefficients",
+          "vi": "alpha nhân với số hệ số khác 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "alpha times the sum of the squared coefficient values",
+          "vi": "alpha nhân với tổng bình phương các hệ số."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Ridge adds the L2 penalty α∑ⱼwⱼ². Lasso uses the sum of absolute coefficients. Scikit-learn's Ridge handles the intercept separately and excludes it from the penalty.",
+      "vi": "Ridge dùng hạng phạt L2 bằng α∑ⱼwⱼ². Tổng giá trị tuyệt đối là hình phạt L1 của Lasso. Hệ số chặn thường được xử lý riêng và không chịu phạt trong Ridge của scikit-learn."
+    }
+  },
+  {
+    "id": "bonus_0038",
+    "page": 12,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A HistGradientBoostingClassifier was fit with three max_leaf_nodes values, all else fixed. Which statement fits the results?",
+      "vi": "Một mô hình HistGradientBoostingClassifier được huấn luyện với ba giá trị max_leaf_nodes, giữ nguyên các thiết lập khác. Nhận định nào phù hợp với kết quả?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The 255-leaf run is best, since boosting minimizes training error.",
+          "vi": "Cấu hình 255 lá tốt nhất vì boosting tối thiểu hóa sai số huấn luyện."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The 31-leaf run underfits, since its train score is below 1.00.",
+          "vi": "Cấu hình 31 lá bị thiếu khớp vì độ chính xác huấn luyện dưới 1,00."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The 4-leaf run overfits, since it has the lowest test score.",
+          "vi": "Cấu hình 4 lá bị quá khớp vì có độ chính xác kiểm tra thấp nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The 255-leaf run overfits: train rose while test fell.",
+          "vi": "Cấu hình 255 lá bị quá khớp vì độ chính xác huấn luyện tăng trong khi độ chính xác kiểm tra giảm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Increasing the limit from 31 to 255 leaves raises training accuracy from 0.93 to 1.00 and lowers test accuracy from 0.89 to 0.83. The train–test gap grows from 0.04 to 0.17, indicating overfitting.",
+      "vi": "Khi tăng giới hạn từ 31 lên 255 lá, độ chính xác huấn luyện tăng từ 0,93 lên 1,00 nhưng độ chính xác kiểm tra giảm từ 0,89 xuống 0,83. Khoảng cách giữa hai tập tăng từ 0,04 lên 0,17, cho thấy mô hình quá khớp."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "max_leaf_nodes",
+          "Train accuracy",
+          "Test accuracy"
+        ],
+        "rows": [
+          [
+            "4",
+            "0.82",
+            "0.81"
+          ],
+          [
+            "31",
+            "0.93",
+            "0.89"
+          ],
+          [
+            "255",
+            "1.00",
+            "0.83"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "max_leaf_nodes",
+          "Độ chính xác huấn luyện",
+          "Độ chính xác kiểm tra"
+        ],
+        "rows": [
+          [
+            "4",
+            "0.82",
+            "0.81"
+          ],
+          [
+            "31",
+            "0.93",
+            "0.89"
+          ],
+          [
+            "255",
+            "1.00",
+            "0.83"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus_0039",
+    "page": 15,
+    "section": 6,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A GradientBoostingClassifier with learning_rate=0.1 was fit with four settings, all else fixed. Which statement fits the results?",
+      "vi": "Một mô hình GradientBoostingClassifier với learning_rate=0.1 được huấn luyện theo bốn cấu hình trong bảng, giữ nguyên các thiết lập còn lại. Nhận định nào phù hợp với kết quả?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Deeper trees are always better, since they reach a perfect train score.",
+          "vi": "Cây sâu hơn luôn tốt hơn vì đạt độ chính xác tuyệt đối trên tập huấn luyện."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Shallow trees need many stages, while deep trees overfit within 100.",
+          "vi": "Cây nông cần nhiều vòng boosting, trong khi cây sâu đã quá khớp khi mới chạy 100 vòng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "More stages overfit at any depth, so 100 stages is the safer choice.",
+          "vi": "Tăng số vòng luôn gây quá khớp ở mọi độ sâu, vì vậy 100 vòng là lựa chọn an toàn hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Depth has no effect here; only the number of stages changes the score.",
+          "vi": "Độ sâu không ảnh hưởng đến kết quả ở đây, chỉ số vòng làm thay đổi điểm."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "At depth 1, increasing the number of stages from 100 to 1,000 raises test accuracy from 0.79 to 0.87. At depth 8, training accuracy is already 1.00 after 100 stages, while test accuracy is 0.82 and falls to 0.80 with more stages.",
+      "vi": "Với độ sâu 1, tăng từ 100 lên 1.000 vòng giúp độ chính xác kiểm tra tăng từ 0,79 lên 0,87. Với độ sâu 8, ngay ở 100 vòng độ chính xác huấn luyện đã đạt 1,00 nhưng độ chính xác kiểm tra chỉ đạt 0,82 và còn giảm xuống 0,80 khi tăng số vòng."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "max_depth",
+          "n_estimators",
+          "Train accuracy",
+          "Test accuracy"
+        ],
+        "rows": [
+          [
+            "1",
+            "100",
+            "0.80",
+            "0.79"
+          ],
+          [
+            "1",
+            "1000",
+            "0.88",
+            "0.87"
+          ],
+          [
+            "8",
+            "100",
+            "1.00",
+            "0.82"
+          ],
+          [
+            "8",
+            "1000",
+            "1.00",
+            "0.80"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "max_depth",
+          "n_estimators",
+          "Độ chính xác huấn luyện",
+          "Độ chính xác kiểm tra"
+        ],
+        "rows": [
+          [
+            "1",
+            "100",
+            "0.80",
+            "0.79"
+          ],
+          [
+            "1",
+            "1000",
+            "0.88",
+            "0.87"
+          ],
+          [
+            "8",
+            "100",
+            "1.00",
+            "0.82"
+          ],
+          [
+            "8",
+            "1000",
+            "1.00",
+            "0.80"
+          ]
+        ]
+      }
+    }
+  }
+]

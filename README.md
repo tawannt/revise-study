@@ -33,7 +33,9 @@ The seven top-level `question_bank/*_improved.json` files were normalized into `
 
 ## Exams
 
-Open `/#exams` or use **Exams** in the sidebar. The 35 fixed papers contain 1,378 items. The original 11 international papers have 268 items. Six PDFs in `practice/` add 24 papers, including ten Viettel AI Engineer mocks, ten Data Scientist mocks, AIO Module 4, two HUB papers and the Olympic AI qualifier. The AIO material is condensed into self-contained questions based on the supplied results. The HUB final includes two adapted written problems. Its clustering exercise uses the seven points visible in the source table.
+Open `/#exams` or use **Exams** in the sidebar. The 37 fixed papers contain 1,444 items. The original 11 international papers have 268 items. Six PDFs in `practice/` add 24 papers, including ten Viettel AI Engineer mocks, ten Data Scientist mocks, AIO Module 4, two HUB papers and the Olympic AI qualifier. The AIO material is condensed into self-contained questions based on the supplied results. The HUB final includes two adapted written problems. Its clustering exercise uses the seven points visible in the source table.
+
+The **Bonus** filter shows two NewGen study sets with 39 and 27 bilingual questions. Their timed modes allow one minute per question. The sets keep the original choice order and original question numbers, include the data tables and code in the question panel, and use suggested solutions by Revise. The question with a clipped sampling argument in Bonus 1 is excluded from scores.
 
 English translations of the new Vietnamese content are offline machine translations with selected manual corrections. Check technical wording against the Vietnamese text in the question panel. Suggested answers for papers without official solutions are editorial. Review notes flag disputed items that do not count toward the score. Solution text can be shared across a question, with additional option-specific explanations when available. The optional answer shuffle stores original option IDs, and keeps diagrams and choices that reference other labels in their original order.
 

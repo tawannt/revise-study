@@ -41,6 +41,21 @@ test('a retry is graded only on its own items', () => {
   assert.equal(percentage(retry),100)
 })
 
+test('Bonus uses exact selections and excludes the question with clipped code', () => {
+  const first = JSON.parse(readFileSync('public/exams/bonus-1.json','utf8'))
+  const second = JSON.parse(readFileSync('public/exams/bonus-2.json','utf8'))
+  const multi = first.find(q => q.id === 'bonus_0003')
+  const disputed = first.find(q => q.id === 'bonus_0006')
+  const attempt = { ...run, ids:first.map(q => q.id), answers:{ [multi.id]:['D','C','A'], [disputed.id]:['C'] } }
+  assert.equal(outcome(multi, attempt), 'right')
+  assert.equal(outcome(multi, { ...attempt, answers:{[multi.id]:['A','C']} }), 'wrong')
+  assert.equal(outcome(multi, { ...attempt, answers:{[multi.id]:['A','B','C','D']} }), 'wrong')
+  assert.equal(outcome(disputed, attempt), 'excluded')
+  assert.equal(finish(attempt, first, 120).score, 1)
+  assert.equal(finish(attempt, first, 120).total, 38)
+  assert.equal(finish({ ...run, ids:second.map(q => q.id) }, second, 120).total, 27)
+})
+
 import { optionOrder, progressFor, sampleBank } from '../src/app/exam-state.ts'
 const bank = ['math_for_ai','data_processing','new_technology'].flatMap(name =>
   JSON.parse(readFileSync('public/question-bank/'+name+'.json','utf8')))

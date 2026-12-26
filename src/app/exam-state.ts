@@ -10,6 +10,8 @@ export type Item = {
   options: { id: string; text: Text; explanation?: Text }[]
   correctAnswers: string[]
   images: { src: string; caption: Text }[]
+  table?: Record<Language, { columns: string[]; rows: string[][] }>
+  code?: { text: string; position: 'before' | 'after'; note?: Text }
   reviewNote?: Text
   solution?: Text
 }

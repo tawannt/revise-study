@@ -1,0 +1,1800 @@
+[
+  {
+    "id": "bonus2_0001",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A classifier labels 240 machine readings. What is its false positive rate?",
+      "vi": "Một bộ phân loại gán nhãn cho 240 số đo của máy. Tỷ lệ dương tính giả (FPR) của bộ phân loại là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.25",
+          "vi": "0.25"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.90",
+          "vi": "0.90"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0.10",
+          "vi": "0.10"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.40",
+          "vi": "0.40"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Use faults as the positive class. Among 20 + 180 = 200 actually normal readings, 20 were incorrectly flagged as faults. FPR = FP/(FP + TN) = 20/200 = 0.10. The other options give the true positive class's miss rate (0.25), the true negative rate (0.90), and the fraction of flagged readings that are false alarms (0.40).",
+      "vi": "Lấy “có lỗi” làm lớp dương. Ta cần xét hàng “thực tế bình thường” vì báo động giả chỉ xảy ra trên các số đo vốn bình thường. Trong 20 + 180 = 200 số đo này, có 20 số đo bị báo lỗi. Do đó FPR = FP/(FP + TN) = 20/200 = 0,10, tức 10%. Giá trị 0,90 là tỷ lệ âm tính thật, 0,25 là tỷ lệ bỏ sót lỗi và 0,40 là tỷ lệ báo sai trong số các lần máy báo lỗi."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "",
+          "Predicted fault",
+          "Predicted normal"
+        ],
+        "rows": [
+          [
+            "Actual fault",
+            "30",
+            "10"
+          ],
+          [
+            "Actual normal",
+            "20",
+            "180"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "",
+          "Dự đoán có lỗi",
+          "Dự đoán bình thường"
+        ],
+        "rows": [
+          [
+            "Thực tế có lỗi",
+            "30",
+            "10"
+          ],
+          [
+            "Thực tế bình thường",
+            "20",
+            "180"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0002",
+    "page": 2,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "This code picks k for a k-nearest neighbors classifier. Which k will it most likely pick, and why is that a problem?",
+      "vi": "Đoạn mã này chọn k cho bộ phân loại k láng giềng gần nhất. Nó có khả năng chọn k nào nhất và vì sao điều đó có vấn đề?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "k = 9, since more neighbors always raise training accuracy here.",
+          "vi": "k = 9, vì ở đây càng dùng nhiều láng giềng thì độ chính xác trên tập huấn luyện luôn càng cao."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "k = 1, since each point is its own neighbor; it likely overfits.",
+          "vi": "k = 1, vì mỗi điểm là láng giềng của chính nó. Mô hình dễ bị quá khớp."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "k = 1, since it predicts fastest and is therefore the most accurate.",
+          "vi": "k = 1, vì mô hình dự đoán nhanh nhất nên cũng chính xác nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "k = 5, since the middle value balances fitting and smoothing the data.",
+          "vi": "k = 5, vì giá trị ở giữa cân bằng giữa việc khớp dữ liệu và làm trơn kết quả."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Lines 3 and 4 train and score on the same rows. With k = 1, a row usually finds itself at distance zero and gets its own label. Duplicate features with conflicting labels can cause ties. If k = 1 gets 100% first, the strict comparison acc > best_acc keeps it even when another value ties. Use validation data or cross-validation to choose k based on generalization.",
+      "vi": "Dòng 3 huấn luyện trên train_rows và dòng 4 lại chấm trên chính các dòng đó. Với k = 1, mỗi điểm thường tìm thấy chính nó ở khoảng cách 0 nên dự đoán đúng nhãn của mình, trừ trường hợp như các điểm trùng đặc trưng nhưng khác nhãn. Nếu đạt 100% ngay lần đầu, điều kiện acc > best_acc giữ nguyên k = 1 kể cả khi giá trị khác hòa điểm. Cách này dễ chọn mô hình ghi nhớ cả nhiễu. Nên chọn k trên tập xác thực hoặc bằng kiểm định chéo. Mã không xét tốc độ hay ưu tiên giá trị ở giữa."
+    },
+    "code": {
+      "text": "best_k, best_acc = None, 0\nfor k in [1, 3, 5, 7, 9]:\n    model = train_knn(train_rows, k)\n    acc = accuracy(model, train_rows)\n    if acc > best_acc:\n        best_k, best_acc = k, acc\nprint(best_k)",
+      "position": "after"
+    }
+  },
+  {
+    "id": "bonus2_0003",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "On the same validation readings, fault classifier A has an ROC AUC of 0.92 and classifier B has 0.78. What does this tell you?",
+      "vi": "Trên cùng tập số đo xác thực, bộ phân loại lỗi A có ROC AUC bằng 0,92 và bộ phân loại B có ROC AUC bằng 0,78. Điều này cho biết gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A flags 92% of the faults, while B flags only 78% of them",
+          "vi": "A phát hiện 92% số lỗi, còn B chỉ phát hiện 78%."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A more often scores a random fault above a random normal reading",
+          "vi": "Trong các cặp được chọn ngẫu nhiên gồm một số đo lỗi và một số đo bình thường, A xếp số đo lỗi lên trên thường xuyên hơn B."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A's flagged readings are faults 92% of the time, and B's 78%",
+          "vi": "Trong các số đo được đánh dấu lỗi, tỷ lệ thực sự có lỗi là 92% với A và 78% với B."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A has higher accuracy than B at every decision threshold you choose",
+          "vi": "A có độ chính xác cao hơn B ở mọi ngưỡng quyết định bạn chọn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Pick a random fault and a random normal reading. ROC AUC gives the probability of ranking the fault higher, with ties counting half. A's value of 0.92 indicates better overall ranking than B's 0.78. Recall, precision and accuracy at a specific threshold depend on the chosen threshold.",
+      "vi": "Chọn ngẫu nhiên một số đo lỗi và một số đo bình thường. ROC AUC đo xác suất mô hình xếp số đo lỗi cao hơn, cộng nửa xác suất hai điểm bằng nhau. A đạt 0,92 so với 0,78 của B nên xếp hạng tốt hơn xét trên các cặp này. Phương án A mô tả recall, còn C mô tả precision. Cả hai phụ thuộc ngưỡng. Hai đường ROC có thể cắt nhau nên AUC cao hơn cũng không bảo đảm độ chính xác cao hơn tại mọi ngưỡng."
+    }
+  },
+  {
+    "id": "bonus2_0004",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Hierarchical clustering of server logs produced a dendrogram. How do you get a chosen number of clusters from it?",
+      "vi": "Phân cụm phân cấp dữ liệu nhật ký máy chủ tạo ra một sơ đồ cây (dendrogram). Làm thế nào để lấy số cụm mong muốn từ sơ đồ này?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Keep only the leaves that join the tree at the lowest heights.",
+          "vi": "Chỉ giữ các lá nhập vào cây ở những độ cao thấp nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Cut the tree at a height that crosses that many branches.",
+          "vi": "Cắt ngang cây ở độ cao sao cho đường cắt đi qua đúng số nhánh mong muốn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Rerun the clustering with that number of starting centers.",
+          "vi": "Chạy lại thuật toán với số tâm khởi tạo bằng số cụm mong muốn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Remove the points that merge last until that many points remain.",
+          "vi": "Loại dần các điểm được gộp sau cùng đến khi số điểm còn lại bằng số cụm mong muốn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each leaf represents a data point, and each merge joins two subtrees. A horizontal cut that crosses three branches produces three clusters containing all the original observations. If several merges have exactly the same height, the merge order may be needed to obtain an exact number of clusters.",
+      "vi": "Mỗi lá biểu diễn một quan sát và mỗi nút gộp biểu diễn việc hợp các cụm con. Khi cắt ngang cây, các lá cùng nằm dưới một nhánh bị cắt tạo thành một cụm. Ví dụ, nếu đường cắt qua ba nhánh thì ta thu được ba cụm và vẫn giữ mọi quan sát. Không cần xóa điểm hay khởi tạo tâm như trong k-means. Nếu nhiều lần gộp cùng độ cao, có thể phải xét thêm thứ tự gộp để lấy đúng số cụm."
+    }
+  },
+  {
+    "id": "bonus2_0005",
+    "page": 5,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Which statements about bagging and gradient boosting with trees are true?",
+      "vi": "Những nhận định nào đúng về bagging và gradient boosting khi dùng cây quyết định?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Bagging trains each tree independently, so its trees can be built in parallel.",
+          "vi": "Bagging huấn luyện từng cây độc lập nên có thể xây dựng các cây song song."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Boosting draws a fresh bootstrap sample for each tree and averages their votes.",
+          "vi": "Boosting lấy một mẫu bootstrap mới cho mỗi cây rồi tính trung bình các phiếu bầu của chúng."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Boosting mainly reduces bias, since each tree fits the errors left so far.",
+          "vi": "Boosting chủ yếu làm giảm độ chệch vì mỗi cây học cách sửa phần sai số còn lại của mô hình hiện tại."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Adding trees to bagging tends to overfit the way extra boosting rounds do.",
+          "vi": "Thêm cây vào bagging có xu hướng gây quá khớp giống như tăng số vòng boosting."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Bagging mainly reduces bias by averaging many shallow trees.",
+          "vi": "Bagging chủ yếu làm giảm độ chệch bằng cách lấy trung bình dự đoán của nhiều cây nông."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A holds because bagging fits each tree independently, often on its own bootstrap sample. Averaging mainly reduces variance, so E fails. Adding trees typically stabilizes the average, so D fails. C holds because gradient boosting fits trees sequentially to the negative loss gradients, which are proportional to residuals for squared loss. Correcting these errors tends to reduce bias. B describes bagging.",
+      "vi": "A đúng vì các cây của bagging có thể học trên những mẫu bootstrap riêng mà không cần dự đoán của cây trước. Lấy trung bình hoặc bỏ phiếu giúp giảm phương sai, đặc biệt khi các cây không mắc cùng lỗi. Vì vậy E sai và thêm cây thường làm kết quả ổn định dần, trái với D. C đúng vì gradient boosting thêm cây tuần tự để xấp xỉ hướng âm của gradient hàm mất mát. Với mất mát bình phương, hướng này tương ứng với phần dư. Việc sửa sai nối tiếp thường giúp giảm độ chệch. B mô tả cơ chế của bagging."
+    }
+  },
+  {
+    "id": "bonus2_0006",
+    "page": 6,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A ridge regression of hourly energy use is fit with the penalty strength set to 0. How do its coefficients compare with an ordinary least squares fit on the same data?",
+      "vi": "Một mô hình hồi quy Ridge dự đoán mức tiêu thụ năng lượng theo giờ được huấn luyện với hệ số phạt bằng 0. Các hệ số của nó so với hồi quy bình phương tối thiểu thông thường trên cùng dữ liệu như thế nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "They are larger than the least squares coefficients.",
+          "vi": "Chúng lớn hơn các hệ số của hồi quy bình phương tối thiểu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Some of them are set exactly to zero by the penalty.",
+          "vi": "Một số hệ số bị hạng phạt đưa về đúng 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "They are all shrunk to about half the least squares values.",
+          "vi": "Tất cả đều bị co lại còn khoảng một nửa giá trị của hồi quy bình phương tối thiểu."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "They are the same as the least squares coefficients.",
+          "vi": "Chúng bằng các hệ số của hồi quy bình phương tối thiểu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Ridge minimizes the sum of squared residuals plus α∑ⱼwⱼ². With α = 0, the objectives for Ridge and ordinary least squares coincide. They have identical coefficients when the solution is unique and share the same set of minimizers when it is non-unique.",
+      "vi": "Ridge tối thiểu hóa tổng bình phương phần dư cộng với α∑ⱼwⱼ². Khi α = 0, hạng phạt biến mất và bài toán trùng với bình phương tối thiểu thông thường. Nếu nghiệm là duy nhất, hai bộ hệ số trùng nhau. Nếu có nhiều nghiệm, cả hai có cùng tập nghiệm tối ưu. Không còn hạng phạt nào buộc hệ số tăng, giảm một nửa hay bằng 0."
+    }
+  },
+  {
+    "id": "bonus2_0007",
+    "page": 7,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "The table shows ridge fits of website visits at four penalty strengths. What should you do next?",
+      "vi": "Bảng cho thấy kết quả hồi quy Ridge dự đoán số lượt truy cập trang web với bốn mức phạt. Bạn nên làm gì tiếp theo?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Choose 10, since a middle strength balances bias and variance.",
+          "vi": "Chọn 10 vì mức phạt ở giữa cân bằng độ chệch và phương sai."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Test penalty strengths above 100, since a larger penalty lowers validation error.",
+          "vi": "Thử các mức phạt lớn hơn 100 vì tăng mức phạt làm giảm sai số xác thực."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Choose 100, since its training and validation errors are closest.",
+          "vi": "Chọn 100 vì ở mức này sai số huấn luyện và sai số xác thực gần nhau nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Test penalty strengths below 0.1, since the best may lie lower.",
+          "vi": "Thử các mức phạt dưới 0,1 vì mức tối ưu có thể còn thấp hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Validation error rises from 3.1 to 3.6, 4.4 and 6.0 as the penalty increases. The best trial is at the lower edge of the search range. Try values below 0.1, such as 0.01 or 0.001, on the same split and compare their validation errors. The small train–validation gap at 100 accompanies high error on both sets.",
+      "vi": "Khi mức phạt tăng từ 0,1 lên 1, 10 và 100, sai số xác thực tăng lần lượt từ 3,1 lên 3,6, 4,4 và 6,0. Điểm tốt nhất nằm ngay biên dưới của dải đã thử. Nên mở rộng tìm kiếm xuống dưới 0,1, chẳng hạn thử 0,01 và 0,001 trên cùng cách chia dữ liệu. Chưa thể khẳng định các mức đó tốt hơn. Mức 100 có khoảng cách giữa hai sai số nhỏ nhất nhưng cả hai sai số đều cao."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Penalty strength",
+          "Training error",
+          "Validation error"
+        ],
+        "rows": [
+          [
+            "0.1",
+            "2.9",
+            "3.1"
+          ],
+          [
+            "1",
+            "3.4",
+            "3.6"
+          ],
+          [
+            "10",
+            "4.2",
+            "4.4"
+          ],
+          [
+            "100",
+            "5.9",
+            "6.0"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Mức phạt",
+          "Sai số huấn luyện",
+          "Sai số xác thực"
+        ],
+        "rows": [
+          [
+            "0.1",
+            "2.9",
+            "3.1"
+          ],
+          [
+            "1",
+            "3.4",
+            "3.6"
+          ],
+          [
+            "10",
+            "4.2",
+            "4.4"
+          ],
+          [
+            "100",
+            "5.9",
+            "6.0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0008",
+    "page": 8,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "The table shows ridge fits of energy use at five penalty strengths. Which penalty strength should you choose?",
+      "vi": "Bảng cho thấy kết quả hồi quy Ridge dự đoán mức tiêu thụ năng lượng với năm mức phạt. Bạn nên chọn mức phạt nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "100",
+          "vi": "100"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "10",
+          "vi": "10"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.01",
+          "vi": "0.01"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Among the five settings, a penalty of 1 gives the lowest validation error, 3.2. A penalty of 0.01 has the lowest training error, 2.1, and much higher validation error, 5.9. Larger penalties of 10 and 100 raise validation error to 3.9 and 6.6.",
+      "vi": "Để chọn mức phạt, so sánh sai số xác thực của năm cấu hình. Giá trị thấp nhất là 3,2 tại mức phạt 1. Mức 0,01 có sai số huấn luyện thấp nhất là 2,1 nhưng sai số xác thực tới 5,9, cho thấy mô hình khớp dữ liệu huấn luyện quá sát. Tăng mức phạt lên 10 hoặc 100 lại làm sai số xác thực tăng lên 3,9 hoặc 6,6. Vì vậy chọn 1 trong các mức đã thử."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Penalty strength",
+          "Training error",
+          "Validation error"
+        ],
+        "rows": [
+          [
+            "0.01",
+            "2.1",
+            "5.9"
+          ],
+          [
+            "0.1",
+            "2.3",
+            "4.1"
+          ],
+          [
+            "1",
+            "2.8",
+            "3.2"
+          ],
+          [
+            "10",
+            "4.0",
+            "3.9"
+          ],
+          [
+            "100",
+            "6.5",
+            "6.6"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Mức phạt",
+          "Sai số huấn luyện",
+          "Sai số xác thực"
+        ],
+        "rows": [
+          [
+            "0.01",
+            "2.1",
+            "5.9"
+          ],
+          [
+            "0.1",
+            "2.3",
+            "4.1"
+          ],
+          [
+            "1",
+            "2.8",
+            "3.2"
+          ],
+          [
+            "10",
+            "4.0",
+            "3.9"
+          ],
+          [
+            "100",
+            "6.5",
+            "6.6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0009",
+    "page": 9,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Server log features form two long, curving bands. All along them, the gap between the bands is wider than the spacing between neighboring points within a band. Which method is most likely to return each band as one cluster?",
+      "vi": "Các điểm dữ liệu đặc trưng từ nhật ký máy chủ tạo thành hai dải dài, uốn cong. Dọc theo hai dải, khoảng cách giữa chúng luôn lớn hơn khoảng cách giữa các điểm kề nhau trong cùng một dải. Phương pháp nào có khả năng nhất sẽ gom mỗi dải thành một cụm riêng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Hierarchical clustering with complete linkage",
+          "vi": "Phân cụm phân cấp dùng liên kết đầy đủ (complete linkage)."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "PCA to one component, then k-means with k = 2",
+          "vi": "Dùng PCA giảm xuống một thành phần rồi chạy k-means với k = 2."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Hierarchical clustering with single linkage",
+          "vi": "Phân cụm phân cấp dùng liên kết đơn (single linkage)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "k-means with k = 2 on standardized features",
+          "vi": "Chạy k-means với k = 2 trên các đặc trưng đã chuẩn hóa."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Single linkage measures the distance between two clusters using their closest pair of points. Neighbors within a band link into a chain before any link crosses the wider gap. A cut at two clusters then preserves the bands. Complete linkage uses farthest pairs and can split a long band. A linear K-means boundary or a one-dimensional PCA projection can also fail to separate the curves.",
+      "vi": "Liên kết đơn đo khoảng cách giữa hai cụm bằng khoảng cách của cặp điểm gần nhất. Các điểm kề nhau nối tiếp thành chuỗi dọc theo từng dải trước khi có liên kết bắc qua khoảng trống giữa hai dải. Cắt cây ở mức còn hai cụm sẽ giữ được hình cong này. Liên kết đầy đủ xét cặp xa nhất nên dễ chia nhỏ dải dài. K-means với hai tâm tạo đường phân tách tuyến tính, còn chiếu xuống một chiều có thể làm hai dải chồng lên nhau."
+    }
+  },
+  {
+    "id": "bonus2_0010",
+    "page": 10,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A gradient boosted model for delivery delays is retrained with its learning rate lowered from 0.3 to 0.03, all else unchanged. What usually happens?",
+      "vi": "Một mô hình gradient boosting dự báo độ trễ giao hàng được huấn luyện lại với tốc độ học giảm từ 0,3 xuống 0,03. Các thiết lập khác giữ nguyên. Điều gì thường xảy ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Its trees no longer depend on the maximum depth that was set.",
+          "vi": "Các cây không còn phụ thuộc vào độ sâu tối đa đã đặt."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It needs far fewer trees to reach its best validation error.",
+          "vi": "Mô hình cần ít cây hơn nhiều để đạt sai số xác thực thấp nhất."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "It needs many more trees to reach its best validation error.",
+          "vi": "Mô hình cần nhiều cây hơn đáng kể để đạt sai số xác thực thấp nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Each tree is trained on a smaller bootstrap sample of rows.",
+          "vi": "Mỗi cây được huấn luyện trên một mẫu bootstrap có ít dòng hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each boosting step updates the current prediction as Fₜ = Fₜ₋₁ + ηhₜ. Changing η from 0.3 to 0.03 scales each new tree's contribution down by a factor of ten for a fixed tree. Reaching the best validation error generally takes more stages, although the exact factor varies. The learning rate leaves the tree depth and sampling settings unchanged.",
+      "vi": "Ở vòng t, gradient boosting cập nhật dự đoán theo Fₜ = Fₜ₋₁ + ηhₜ, trong đó hₜ là cây mới. Giảm η từ 0,3 xuống 0,03 làm đóng góp của cùng một cây chỉ còn một phần mười. Mô hình thường cần thêm nhiều vòng để đạt sai số xác thực tốt nhất, dù số cây không nhất thiết tăng đúng mười lần. Tốc độ học không thay đổi giới hạn độ sâu hay số dòng dùng để huấn luyện mỗi cây."
+    }
+  },
+  {
+    "id": "bonus2_0011",
+    "page": 11,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A single decision tree predicting machine failures was trained at several maximum depths. The table shows its error rates. Which maximum depth should be chosen?",
+      "vi": "Một cây quyết định dự đoán hỏng hóc máy móc được huấn luyện với nhiều giá trị độ sâu tối đa. Bảng cho biết tỷ lệ lỗi của từng cấu hình. Nên chọn độ sâu tối đa nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "12",
+          "vi": "12"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "8",
+          "vi": "8"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A maximum depth of 6 gives the lowest validation error, 0.20. At depths 8 and 12, training error drops to 0.08 and 0.01 while validation error rises to 0.23 and 0.29. This is consistent with overfitting as the tree grows.",
+      "vi": "Tỷ lệ lỗi xác thực giảm từ 0,31 xuống 0,24 rồi đạt mức thấp nhất là 0,20 tại độ sâu 6. Khi tăng độ sâu lên 8 và 12, lỗi huấn luyện tiếp tục giảm xuống 0,08 và 0,01 nhưng lỗi xác thực lại tăng lên 0,23 và 0,29. Đó là dấu hiệu quá khớp. Cây sâu 6 cho kết quả tốt nhất trên dữ liệu xác thực với 20% dự đoán sai."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Max depth",
+          "Training error",
+          "Validation error"
+        ],
+        "rows": [
+          [
+            "2",
+            "0.30",
+            "0.31"
+          ],
+          [
+            "4",
+            "0.22",
+            "0.24"
+          ],
+          [
+            "6",
+            "0.15",
+            "0.20"
+          ],
+          [
+            "8",
+            "0.08",
+            "0.23"
+          ],
+          [
+            "12",
+            "0.01",
+            "0.29"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Độ sâu tối đa",
+          "Tỷ lệ lỗi huấn luyện",
+          "Tỷ lệ lỗi xác thực"
+        ],
+        "rows": [
+          [
+            "2",
+            "0.30",
+            "0.31"
+          ],
+          [
+            "4",
+            "0.22",
+            "0.24"
+          ],
+          [
+            "6",
+            "0.15",
+            "0.20"
+          ],
+          [
+            "8",
+            "0.08",
+            "0.23"
+          ],
+          [
+            "12",
+            "0.01",
+            "0.29"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0012",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A regression tree predicts delivery time from distance. Its training deliveries ranged from 1 to 30 km, and delivery time rises steadily with distance. What will the tree predict for a 60 km delivery?",
+      "vi": "Một cây hồi quy dự đoán thời gian giao hàng theo quãng đường. Các đơn trong tập huấn luyện có quãng đường từ 1 đến 30 km và thời gian giao hàng tăng đều theo quãng đường. Cây sẽ dự đoán gì cho một đơn đi 60 km?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "No value, since the input lies outside the training range",
+          "vi": "Không trả về giá trị nào vì đầu vào nằm ngoài phạm vi huấn luyện."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A time found by extending the trend of the last split",
+          "vi": "Một giá trị thời gian thu được bằng cách kéo dài xu hướng ở lần chia cuối."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Roughly the mean time of the longest training deliveries",
+          "vi": "Xấp xỉ thời gian trung bình của các đơn có quãng đường dài nhất trong tập huấn luyện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Roughly double the time it predicts for 30 km",
+          "vi": "Xấp xỉ gấp đôi thời gian cây dự đoán cho 30 km."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Both 30 km and 60 km follow the same branches to the farthest-distance leaf. For a standard squared-error regression tree, that leaf predicts the mean time of the training examples it contains. The prediction stays constant beyond the training range.",
+      "vi": "Cây chỉ so sánh quãng đường với các ngưỡng đã học trong khoảng dữ liệu huấn luyện. Cả 30 km và 60 km đều đi tới cùng lá ở phía quãng đường lớn nhất. Với cây hồi quy chuẩn dùng sai số bình phương, dự đoán tại lá là trung bình thời gian của các đơn huấn luyện rơi vào lá đó. Vì đầu ra cố định trong từng lá, cây vẫn trả về giá trị nhưng không tự kéo dài xu hướng hay nhân đôi thời gian."
+    }
+  },
+  {
+    "id": "bonus2_0013",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "Sensors A and B give nearly identical readings. Both models were fit on standardized features. Which statements are true?",
+      "vi": "Hai cảm biến A và B cho số đo gần như giống hệt nhau. Cả hai mô hình đều được huấn luyện trên các đặc trưng đã chuẩn hóa. Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Lasso shows that sensor A is what drives the outcome.",
+          "vi": "Lasso cho thấy cảm biến A là nguyên nhân chi phối kết quả."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "On another sample, lasso might keep B and drop A.",
+          "vi": "Trên một mẫu dữ liệu khác, Lasso có thể giữ B và loại A."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Ridge failed, since it should have zeroed one sensor.",
+          "vi": "Ridge đã thất bại vì đáng lẽ phải đưa hệ số của một cảm biến về 0."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Lasso's zero for B does not show that B is unrelated to the target.",
+          "vi": "Việc Lasso đặt hệ số của B bằng 0 không chứng minh B không liên quan đến biến đích."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Ridge spread the weight across the two sensors.",
+          "vi": "Ridge phân bổ trọng số cho cả hai cảm biến."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "D",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The two sensors carry much the same information. Lasso's L1 penalty can retain A with coefficient 0.97 and give B a coefficient of zero. A different sample could flip that selection, so B and D hold. The coefficients alone do not establish causality, so A fails. Splitting weight between similar variables reduces the L2 penalty. Ridge's coefficients of 0.48 and 0.51 illustrate E and are consistent with how Ridge works.",
+      "vi": "Hai cảm biến gần như mang cùng thông tin. Với phạt L1, Lasso có thể dùng riêng A với hệ số 0,97 và đặt hệ số B bằng 0. Khi đổi mẫu, chênh lệch nhỏ có thể khiến mô hình chọn B thay A. Vì vậy B và D đúng, còn A suy diễn quan hệ nhân quả từ kết quả dự đoán. Với phạt L2, chia một tổng trọng số gần 1 cho hai biến tương tự nhau giúp giảm tổng bình phương hệ số. Ridge phân bổ 0,48 và 0,51 cho hai biến đúng như E mô tả. Việc cả hai hệ số đều khác 0 là bình thường nên C sai."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Model",
+          "Sensor A",
+          "Sensor B"
+        ],
+        "rows": [
+          [
+            "Ridge",
+            "0.48",
+            "0.51"
+          ],
+          [
+            "Lasso",
+            "0.97",
+            "0.00"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Mô hình",
+          "Cảm biến A",
+          "Cảm biến B"
+        ],
+        "rows": [
+          [
+            "Ridge",
+            "0.48",
+            "0.51"
+          ],
+          [
+            "Lasso",
+            "0.97",
+            "0.00"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0014",
+    "page": 15,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "On validation data, a classifier for sensor alarms has an ROC AUC of 0.5. What does this tell you?",
+      "vi": "Trên tập xác thực, một bộ phân loại cảnh báo cảm biến có ROC AUC bằng 0,5. Điều này cho biết gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Its scores separate alarms from normal readings no better than chance.",
+          "vi": "Xét khả năng xếp hạng tổng thể, điểm của mô hình phân biệt cảnh báo với số đo bình thường chỉ ngang mức ngẫu nhiên."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It labels exactly half of all the readings correctly at its threshold.",
+          "vi": "Ở ngưỡng đang dùng, mô hình gán nhãn đúng chính xác một nửa số đo."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "It catches exactly half of the real alarms at its current threshold.",
+          "vi": "Ở ngưỡng hiện tại, mô hình phát hiện đúng một nửa số cảnh báo thật."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Its precision for alarms is exactly 0.5 at every possible threshold.",
+          "vi": "Precision của lớp cảnh báo bằng đúng 0,5 tại mọi ngưỡng có thể chọn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "An AUC of 0.5 is chance-level overall ranking of positive–negative pairs, counting ties as half. Accuracy, recall and precision at a threshold can take other values. If 90% of readings are normal and every score is the same and below the threshold, AUC is 0.5, accuracy is 90%, and recall for alarms is 0%.",
+      "vi": "ROC AUC bằng 0,5 nghĩa là điểm xếp hạng trung bình trên các cặp gồm một mẫu dương và một mẫu âm chỉ đạt mức ngẫu nhiên, với mỗi cặp hòa được tính nửa điểm. Điều này không ấn định accuracy, recall hay precision ở một ngưỡng cụ thể. Ví dụ, nếu 90% số đo là bình thường và mô hình cho mọi mẫu cùng điểm dưới ngưỡng, AUC bằng 0,5 nhưng accuracy bằng 90% và recall của lớp cảnh báo bằng 0%."
+    }
+  },
+  {
+    "id": "bonus2_0015",
+    "page": 1,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A classifier turns logits into probabilities with a softmax, and the loss is cross-entropy with the natural log. Which statements are true?",
+      "vi": "Một bộ phân loại dùng softmax để chuyển các logit thành xác suất. Hàm mất mát là entropy chéo dùng logarit tự nhiên. Những nhận định nào đúng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Doubling every logit leaves the probabilities unchanged.",
+          "vi": "Nhân đôi mọi logit sẽ giữ nguyên các xác suất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "For logits (z, 0), the first probability is sigmoid(z).",
+          "vi": "Với cặp logit (z, 0), xác suất của lớp thứ nhất bằng sigmoid(z)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The gradient for a wrong class's logit is never negative.",
+          "vi": "Đạo hàm của hàm mất mát theo logit của một lớp sai không bao giờ âm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The loss turns negative when the model is very confident.",
+          "vi": "Hàm mất mát nhận giá trị âm khi mô hình rất tự tin."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "If the true class gets probability 1, the loss is 0.",
+          "vi": "Nếu xác suất của lớp đúng bằng 1 thì mất mát bằng 0."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "For logits (z, 0), the first softmax probability is eᶻ/(eᶻ + 1) = sigmoid(z), so B holds. With a one-hot target, ∂L/∂zⱼ = pⱼ − yⱼ. For an incorrect class this equals pⱼ ≥ 0, so C holds. The loss is −ln(p_true), which is non-negative and equals zero at probability 1. Thus E holds and D fails. Doubling the logits can change the probabilities. For example, the first probability goes from about 0.731 at (1, 0) to 0.881 at (2, 0).",
+      "vi": "Với hai logit (z, 0), xác suất đầu tiên là eᶻ/(eᶻ + 1) = sigmoid(z), nên B đúng. Với một nhãn đúng dạng one-hot, ∂L/∂zⱼ = pⱼ − yⱼ. Ở lớp sai, yⱼ = 0 nên đạo hàm bằng pⱼ ≥ 0, xác nhận C. Mất mát L = −ln(p_đúng) luôn không âm và bằng 0 khi p_đúng = 1, nên E đúng và D sai. A sai vì nhân đôi logit thường làm phân phối tập trung hơn. Chẳng hạn (1, 0) cho xác suất đầu khoảng 0,731, còn (2, 0) cho khoảng 0,881. Cộng cùng một hằng số vào mọi logit mới giữ nguyên softmax."
+    }
+  },
+  {
+    "id": "bonus2_0016",
+    "page": 2,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A model looks at one photo of each finished part from a factory line and reports only whether the part has any defect, yes or no. Which task type fits?",
+      "vi": "Một mô hình xem một ảnh của mỗi linh kiện hoàn thiện trên dây chuyền và chỉ trả lời linh kiện có lỗi hay không. Đây là dạng bài toán nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Object detection",
+          "vi": "Phát hiện đối tượng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Semantic segmentation",
+          "vi": "Phân đoạn ngữ nghĩa."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Image classification",
+          "vi": "Phân loại ảnh."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Instance segmentation",
+          "vi": "Phân đoạn từng đối tượng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each image gets one binary label indicating whether any defect exists. Object detection also locates defects with bounding boxes. Semantic segmentation labels pixels, and instance segmentation separates individual instances.",
+      "vi": "Mỗi ảnh chỉ cần một nhãn trong hai nhãn “có lỗi” và “không lỗi”, nên đây là phân loại ảnh nhị phân. Phát hiện đối tượng còn cần xác định vị trí bằng khung bao. Phân đoạn ngữ nghĩa cần nhãn cho từng điểm ảnh, còn phân đoạn từng đối tượng phải tách riêng từng cá thể. Đề không yêu cầu vị trí, đường viền hay số lượng lỗi."
+    }
+  },
+  {
+    "id": "bonus2_0017",
+    "page": 3,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A large pretrained image model is fine-tuned on 800 labeled photos. Validation loss is lowest after epoch 1 and then rises while training loss keeps falling. Which changes are likely to help?",
+      "vi": "Bạn có một mô hình ảnh lớn đã được tiền huấn luyện và dùng 800 ảnh có nhãn để tinh chỉnh mô hình. Mất mát xác thực thấp nhất sau epoch đầu tiên, sau đó tăng trong khi mất mát huấn luyện tiếp tục giảm. Những thay đổi nào có khả năng giúp cải thiện kết quả?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Remove weight decay so the weights can fit these photos better.",
+          "vi": "Bỏ weight decay để các trọng số khớp với những ảnh này tốt hơn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Freeze the earlier layers and train only the last few.",
+          "vi": "Đóng băng các lớp đầu và chỉ huấn luyện vài lớp cuối."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Add augmentation such as random crops and small shifts.",
+          "vi": "Tăng cường dữ liệu bằng các phép như cắt ảnh ngẫu nhiên và dịch chuyển nhẹ."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Raise the learning rate so training ends sooner.",
+          "vi": "Tăng tốc độ học để việc huấn luyện kết thúc sớm hơn."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Use a lower learning rate for the pretrained layers.",
+          "vi": "Dùng tốc độ học thấp hơn cho các lớp đã được tiền huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Falling training loss with rising validation loss suggests overfitting. Freezing early layers reduces the number of trainable parameters (B). Mild crops and shifts that preserve labels add diversity (C). A lower rate limits changes to any pretrained layers that remain trainable (E). Removing weight decay weakens regularization, and a higher rate does not guarantee an earlier stop. The epoch 1 checkpoint is also worth keeping.",
+      "vi": "Mất mát huấn luyện giảm nhưng mất mát xác thực tăng sau epoch 1 là dấu hiệu quá khớp. Với chỉ 800 ảnh, đóng băng các lớp đầu giúp giảm số tham số phải học (B). Cắt và dịch ảnh nhẹ tạo thêm biến thể, miễn là còn giữ nội dung quyết định nhãn (C). Với các lớp tiền huấn luyện vẫn được cập nhật, tốc độ học nhỏ giúp bảo toàn đặc trưng hữu ích (E). Bỏ weight decay làm yếu cơ chế hạn chế quá khớp. Tăng tốc độ học không bảo đảm dừng sớm và có thể làm thay đổi trọng số quá mạnh. Có thể lưu lại mô hình ở epoch 1 theo kết quả xác thực."
+    }
+  },
+  {
+    "id": "bonus2_0018",
+    "page": 4,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Ngozi predicts how many units of a product a store sells per day; most days are 0 to 5 units. Predictions must never be negative, and the loss should suit count data. Which output and loss fit?",
+      "vi": "Ngozi dự đoán số đơn vị của một sản phẩm mà cửa hàng bán được mỗi ngày. Hầu hết các ngày bán được từ 0 đến 5 đơn vị. Dự đoán không được âm và hàm mất mát phải phù hợp với dữ liệu đếm. Nên kết hợp đầu ra và hàm mất mát nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A tanh output trained with absolute error",
+          "vi": "Đầu ra tanh với mất mát sai số tuyệt đối."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A sigmoid output trained with binary cross-entropy",
+          "vi": "Đầu ra sigmoid với mất mát entropy chéo nhị phân."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "An exponential output trained with Poisson loss",
+          "vi": "Đầu ra hàm mũ với mất mát Poisson."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A linear output trained with squared error",
+          "vi": "Đầu ra tuyến tính với mất mát sai số bình phương."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "An exponential output λ = exp(z) gives a positive expected count, including values above 1. The Poisson loss is λ − y ln λ up to a constant depending on the observed count y. This works when y = 0, and the expected count can be fractional. Tanh and linear outputs can be negative. Sigmoid with binary cross-entropy suits a binary target.",
+      "vi": "Đặt số lượng kỳ vọng λ = exp(z) thì λ luôn dương và có thể lớn hơn 1. Mất mát Poisson cho số đếm y là λ − y ln λ nếu bỏ hằng số chỉ phụ thuộc y. Khi y = 0, mất mát còn λ nên mô hình vẫn học được từ ngày không bán được hàng. Giá trị kỳ vọng có thể là số thập phân. Tanh cho phép giá trị âm, sigmoid giới hạn đầu ra trong khoảng 0 đến 1 và entropy chéo nhị phân dành cho nhãn nhị phân. Đầu ra tuyến tính có thể dự đoán âm."
+    }
+  },
+  {
+    "id": "bonus2_0019",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Tomas removes the position embeddings from his self-attention encoder, which reads delivery instructions. Nothing else changes. What is the effect?",
+      "vi": "Tomas bỏ các vector nhúng vị trí khỏi bộ mã hóa dùng cơ chế tự chú ý để đọc hướng dẫn giao hàng. Mọi thứ khác giữ nguyên. Điều gì xảy ra?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The attention weights become uniform, so every token attends equally to all.",
+          "vi": "Các trọng số chú ý trở nên đồng đều nên mỗi token chú ý như nhau đến mọi token."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Each token attends only to its neighbors, so long-range context is lost.",
+          "vi": "Mỗi token chỉ chú ý đến các token lân cận nên mất ngữ cảnh ở xa."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The encoder can no longer handle inputs of different lengths in one batch.",
+          "vi": "Bộ mã hóa không còn xử lý được các đầu vào dài ngắn khác nhau trong cùng một lô."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Shuffling the input tokens only shuffles the outputs, so word order is lost.",
+          "vi": "Hoán vị các token đầu vào chỉ làm các đầu ra bị hoán vị tương ứng, nên mô hình mất thông tin về thứ tự từ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "For standard bidirectional self-attention with no other position signal, permuting the tokens permutes the rows of Q, K and V together. Each output follows its corresponding input token, so the encoder loses the original order. The attention weights still depend on content and can include distant tokens. Padding and padding masks can still handle different input lengths.",
+      "vi": "Trong bộ mã hóa tự chú ý hai chiều chuẩn, giả sử không có tín hiệu vị trí nào khác. Khi hoán vị các token, các hàng của Q, K và V đổi chỗ cùng nhau. Mỗi token vẫn so khớp với cùng tập nội dung nên đầu ra đi theo chính token đó. Mô hình không biết từ nào đứng trước hay sau. Trọng số vẫn phụ thuộc nội dung nên có thể khác nhau và vẫn bao quát các token ở xa. Việc đệm chuỗi và dùng mặt nạ cho phần đệm vẫn hoạt động."
+    }
+  },
+  {
+    "id": "bonus2_0020",
+    "page": 6,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Farah's fraud model ends in one output unit followed by softmax and trains with binary cross-entropy. The loss never changes. Why?",
+      "vi": "Mô hình phát hiện gian lận của Farah có một nơ-ron đầu ra duy nhất, sau đó áp dụng softmax và huấn luyện bằng entropy chéo nhị phân. Vì sao giá trị mất mát không bao giờ thay đổi?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The unit needs a ReLU before softmax, or its gradient vanishes at 0.",
+          "vi": "Nơ-ron cần ReLU trước softmax, nếu không gradient của nó sẽ triệt tiêu tại 0."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Binary cross-entropy needs two output units, so its gradient is always 0.",
+          "vi": "Entropy chéo nhị phân cần hai nơ-ron đầu ra nên gradient ở đây luôn bằng 0."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Softmax over one unit always outputs 0.5, so every payment gets one score.",
+          "vi": "Softmax trên một nơ-ron luôn cho giá trị 0,5 nên mọi giao dịch đều nhận cùng một điểm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Softmax over one unit always outputs 1, so the loss has no gradient.",
+          "vi": "Softmax trên một nơ-ron luôn cho giá trị 1 nên hàm mất mát không cung cấp gradient để học."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Softmax over one logit always returns exp(z)/exp(z) = 1 and has zero derivative with respect to z. ReLU leaves that behavior unchanged. The theoretical BCE is infinite for a negative target at probability 1. Clamping may yield a finite loss, but no useful gradient reaches the logit. Use a single logit with BCEWithLogitsLoss or a sigmoid followed by binary cross-entropy.",
+      "vi": "Với duy nhất một logit z, softmax cho p = exp(z)/exp(z) = 1 với mọi z. Đạo hàm dp/dz = p(1 − p) = 0. Thêm ReLU cũng không thay đổi kết quả này. Với nhãn 0, entropy chéo lý thuyết tại p = 1 là vô hạn. Các cách cài đặt có chặn xác suất có thể cho mất mát hữu hạn nhưng vẫn không truyền được tín hiệu học hữu ích qua softmax một phần tử. Cách sửa là dùng một logit với BCEWithLogitsLoss, hoặc một đầu ra sigmoid với entropy chéo nhị phân. Giá trị 0,5 là sigmoid(0)."
+    }
+  },
+  {
+    "id": "bonus2_0021",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A dense layer maps 12 inputs to 3 outputs and has no bias. How many trainable parameters does it have?",
+      "vi": "Một lớp kết nối đầy đủ ánh xạ 12 đầu vào thành 3 đầu ra và không có hệ số chệch (bias). Lớp này có bao nhiêu tham số có thể huấn luyện?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "15",
+          "vi": "15"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "36",
+          "vi": "36"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "39",
+          "vi": "39"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "48",
+          "vi": "48"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "There are 12 weights for each of the 3 outputs, for a total of 12 × 3 = 36. Including one bias per output would yield 39, but this layer has no bias.",
+      "vi": "Mỗi đầu ra nhận một trọng số riêng cho từng đầu vào, tức 12 trọng số. Ba đầu ra cần 3 × 12 = 36 trọng số. Đề loại bỏ bias nên không cộng thêm tham số nào. Nếu có một bias cho mỗi đầu ra thì mới được 36 + 3 = 39. Cộng số đầu vào và số đầu ra để được 15 sẽ bỏ qua các kết nối giữa chúng."
+    }
+  },
+  {
+    "id": "bonus2_0022",
+    "page": 9,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Keoni trains a model with a learning rate far lower than it needs. What is the most likely pattern in its training loss?",
+      "vi": "Keoni huấn luyện mô hình với tốc độ học thấp hơn nhiều so với mức cần thiết. Mất mát huấn luyện có khả năng diễn biến như thế nào nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "It swings up and down from one epoch to the next without settling.",
+          "vi": "Mất mát dao động lên xuống qua các epoch mà không ổn định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "It drops quickly at first and then rises again after a few epochs.",
+          "vi": "Lúc đầu mất mát giảm nhanh rồi tăng trở lại sau vài epoch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "It falls steadily but very slowly from one epoch to the next.",
+          "vi": "Mất mát giảm đều nhưng rất chậm qua từng epoch."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "It jumps to very large values within a few steps and then becomes NaN.",
+          "vi": "Chỉ sau vài bước, mất mát tăng vọt lên giá trị rất lớn rồi trở thành NaN."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A gradient descent update is Δw = −η∇L. A very small learning rate η makes the updates small, so the usual trend is very slow improvement. Individual minibatches can still introduce some noise. Large oscillations or NaNs suggest a different problem such as oversized steps or numerical instability.",
+      "vi": "Trong hạ gradient, bước cập nhật là Δw = −η∇L. Với cùng gradient, tốc độ học η càng nhỏ thì trọng số thay đổi càng ít. Vì vậy xu hướng điển hình là mất mát giảm rất chậm, dù từng lô dữ liệu vẫn có thể gây dao động nhỏ. Dao động mạnh hoặc mất mát tăng vọt đến NaN thường gợi ý bước cập nhật quá lớn hay bất ổn số học. Tốc độ học rất nhỏ cũng khó tạo ra mức giảm nhanh ngay từ đầu như B mô tả."
+    }
+  },
+  {
+    "id": "bonus2_0023",
+    "page": 10,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You add random horizontal flips to the training images of an object detector that predicts boxes. What else must happen for each flipped image?",
+      "vi": "Bạn thêm phép lật ngang ngẫu nhiên vào ảnh huấn luyện của mô hình phát hiện đối tượng dự đoán khung bao. Với mỗi ảnh được lật, bạn còn phải làm gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Its matching test image is flipped as well, so both sets stay aligned.",
+          "vi": "Lật cả ảnh tương ứng trong tập kiểm tra để hai tập vẫn khớp nhau."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Its boxes keep their coordinates, since the object classes did not change.",
+          "vi": "Giữ nguyên tọa độ các khung bao vì lớp của đối tượng không thay đổi."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Its boxes are removed, and only the class names are kept for training.",
+          "vi": "Bỏ các khung bao và chỉ giữ tên lớp để huấn luyện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Its boxes are mirrored left to right so they cover the same objects.",
+          "vi": "Phản chiếu các khung bao theo chiều trái–phải để chúng vẫn bao đúng các đối tượng ban đầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The boxes must move with the flipped image. For continuous edges from 0 to W, [x_min, x_max] becomes [W − x_max, W − x_min], and y stays the same. For example, [10, 30] becomes [70, 90] at width 100. For inclusive pixel indices from 0 to W − 1, use W − 1 in place of W. The labels still need the transformed boxes, and the test images are independent of this training augmentation.",
+      "vi": "Khi ảnh bị lật ngang, vị trí đối tượng cũng đổi. Với tọa độ biên liên tục từ 0 đến W, khoảng ngang [x_min, x_max] trở thành [W − x_max, W − x_min], còn tọa độ dọc giữ nguyên. Ví dụ, ảnh rộng 100 với khung từ 10 đến 30 sẽ có khung mới từ 70 đến 90. Nếu dùng chỉ số pixel từ 0 đến W − 1 thì thay W bằng W − 1 trong công thức. Giữ nguyên hoặc xóa khung sẽ làm sai nhãn vị trí. Phép tăng cường trên ảnh huấn luyện không đòi hỏi đổi ảnh kiểm tra."
+    }
+  },
+  {
+    "id": "bonus2_0024",
+    "page": 11,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Amara trains a speech command model and gets these losses. Which change is most likely to help?",
+      "vi": "Amara huấn luyện một mô hình nhận dạng lệnh nói và thu được các giá trị mất mát trong bảng. Thay đổi nào có khả năng hữu ích nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Lower the learning rate",
+          "vi": "Giảm tốc độ học."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Add more layers to the model",
+          "vi": "Thêm nhiều lớp vào mô hình."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Add dropout to the hidden layers",
+          "vi": "Thêm dropout vào các lớp ẩn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Add a stronger weight decay penalty",
+          "vi": "Tăng mức phạt weight decay."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Training loss goes 0.55 → 0.92 → 0.48 → 1.05 over epochs 2–5. Validation loss moves with it and differs by only 0.02–0.05 throughout. The pattern suggests unstable updates. Lowering the learning rate can help avoid stepping past low-loss regions. The curves give little support for adding capacity or stronger regularization.",
+      "vi": "Từ epoch 2 đến 5, mất mát huấn luyện lần lượt là 0,55 → 0,92 → 0,48 → 1,05. Mất mát xác thực cũng lên xuống cùng chiều và chỉ cách mất mát huấn luyện 0,02–0,05 trong cả bảng. Mẫu này gợi ý quá trình tối ưu thiếu ổn định, có thể do bước cập nhật quá lớn khiến mô hình liên tục vượt qua vùng có mất mát thấp. Giảm tốc độ học là lựa chọn nên thử trước. Chưa có dấu hiệu rõ ràng rằng cần thêm lớp hay tăng các biện pháp chống quá khớp như dropout và weight decay."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Epoch",
+          "Training loss",
+          "Validation loss"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.80",
+            "0.82"
+          ],
+          [
+            "2",
+            "0.55",
+            "0.58"
+          ],
+          [
+            "3",
+            "0.92",
+            "0.95"
+          ],
+          [
+            "4",
+            "0.48",
+            "0.52"
+          ],
+          [
+            "5",
+            "1.05",
+            "1.10"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Epoch",
+          "Mất mát huấn luyện",
+          "Mất mát xác thực"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.80",
+            "0.82"
+          ],
+          [
+            "2",
+            "0.55",
+            "0.58"
+          ],
+          [
+            "3",
+            "0.92",
+            "0.95"
+          ],
+          [
+            "4",
+            "0.48",
+            "0.52"
+          ],
+          [
+            "5",
+            "1.05",
+            "1.10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonus2_0025",
+    "page": 12,
+    "section": 1,
+    "adapted": false,
+    "type": "multiple",
+    "prompt": {
+      "en": "A model labels scanned text pages by how they were fed into the scanner: upright, upside down, turned 90 degrees left, or turned 90 degrees right. Which training augmentations keep each page's label correct?",
+      "vi": "Mô hình gán nhãn các trang văn bản theo hướng đưa vào máy quét, gồm đúng chiều, lộn ngược, xoay trái 90° hoặc xoay phải 90°. Những phép tăng cường dữ liệu huấn luyện nào giữ đúng nhãn ban đầu của từng trang?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Flip each page from top to bottom",
+          "vi": "Lật từng trang theo chiều trên xuống dưới."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Rotate each page by at most 3 degrees",
+          "vi": "Xoay mỗi trang tối đa 3°."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Add a mild blur to each page",
+          "vi": "Làm mờ nhẹ mỗi trang."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Rotate each page by exactly 180 degrees",
+          "vi": "Xoay mỗi trang đúng 180°."
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "Rotate each page 90 degrees clockwise",
+          "vi": "Xoay mỗi trang 90° theo chiều kim đồng hồ."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A rotation of up to 3° simulates a small scanning tilt and stays in the same orientation class. Mild blur leaves the orientation intact. A vertical flip reflects the text and can reverse the top and bottom. Rotating by 180° or 90° changes the orientation class, so those augmentations would need new labels.",
+      "vi": "Nhãn mô tả hướng chính của trang. Xoay lệch tối đa 3° chỉ mô phỏng trang hơi nghiêng khi quét nên vẫn thuộc cùng nhóm hướng (B). Làm mờ nhẹ thay đổi độ nét mà vẫn giữ hướng chữ (C). Lật trên xuống dưới tạo ảnh phản chiếu và có thể đổi đầu trang thành cuối trang nên A không bảo toàn nhãn cho mọi ảnh. Xoay 180° đổi đúng chiều thành lộn ngược và đổi trái thành phải. Xoay 90° cũng chuyển sang nhóm hướng khác. Hai phép xoay này cần cập nhật nhãn."
+    }
+  },
+  {
+    "id": "bonus2_0026",
+    "page": 13,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Zainab's cross-attention runs without errors but learns poorly. Which line is wrong, and what does it cause?",
+      "vi": "Đoạn mã chú ý chéo (cross-attention) của Zainab chạy không báo lỗi nhưng mô hình học kém. Dòng nào sai và gây ra hệ quả gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Line 5: w should multiply q, not v, so each output is built from the queries.",
+          "vi": "Dòng 5 sai vì w phải nhân với q thay cho v để mỗi đầu ra được tạo từ các truy vấn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Line 4: it normalizes over queries, so a query's weights need not sum to 1.",
+          "vi": "Dòng 4 chuẩn hóa theo các truy vấn nên tổng trọng số của một truy vấn có thể khác 1."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Line 2: the transpose is not needed, since k already matches the shape of q.",
+          "vi": "Dòng 2 thừa phép chuyển vị vì k đã có cùng kích thước với q."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Line 3: dividing by sqrt(d) makes the softmax nearly uniform for every query.",
+          "vi": "Dòng 3 chia cho sqrt(d) khiến softmax gần như đồng đều đối với mọi truy vấn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "After transposing k, the product of q and the transposed k has shape (batch, n_q, n_k). Each query should have weights that sum to one across keys, using softmax along axis -1 or 2. Axis 1 normalizes over queries. With two queries, three keys and equal scores, a query's weights sum to 1.5. The division by √d scales the dot products, and w @ v correctly combines the value vectors.",
+      "vi": "Sau khi chuyển vị k, phép nhân q @ kᵀ cho scores có dạng (batch, n_q, n_k). Mỗi truy vấn cần một phân phối trên n_k khóa, vì vậy phải dùng softmax(scores, axis=-1) hoặc axis=2. Dòng 4 dùng axis=1 nên với mỗi khóa, tổng theo các truy vấn bằng 1, còn tổng theo các khóa của từng truy vấn có thể khác 1. Chẳng hạn với 2 truy vấn, 3 khóa và mọi điểm bằng nhau, mã cho mỗi hàng tổng 3 × 1/2 = 1,5. Phép chia cho √d giúp kiểm soát độ lớn tích vô hướng và w @ v là phép lấy tổng có trọng số của các vector giá trị."
+    },
+    "code": {
+      "text": "# q: (batch, n_q, d); k, v: (batch, n_k, d)\nscores = q @ transpose(k, (0, 2, 1))  # (batch, n_…\nscores = scores / sqrt(d)\nw = softmax(scores, axis=1)\nout = w @ v  # (batch, n_q, d)",
+      "position": "after",
+      "note": {
+        "en": "… indicates text clipped in the source screenshot.",
+        "vi": "Dấu … đánh dấu phần bị khuất trong ảnh gốc."
+      }
+    }
+  },
+  {
+    "id": "bonus2_0027",
+    "page": 14,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "An image classifier with dropout of 0.5 gives these losses. What best explains the pattern?",
+      "vi": "Một mô hình phân loại ảnh dùng dropout với tỷ lệ 0,5 cho các giá trị mất mát trong bảng. Điều gì giải thích hợp lý nhất diễn biến này?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The learning rate is too high, so training loss is unstable",
+          "vi": "Tốc độ học quá cao nên mất mát huấn luyện không ổn định."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Dropout is active during training but turned off during validation",
+          "vi": "Dropout được bật khi huấn luyện và tắt khi xác thực."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The model is overfitting and needs stronger regularization",
+          "vi": "Mô hình đang quá khớp và cần tăng mức điều chuẩn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The validation set is too large to give a trustworthy loss estimate",
+          "vi": "Tập xác thực quá lớn nên không thể ước lượng mất mát đáng tin cậy."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Both losses decrease, with validation loss staying lower. Dropout at rate 0.5 randomly zeroes about half of the activations at the affected layers during training, making each training pass harder. Validation disables dropout and can achieve a lower loss with the full set of features. The curves show neither strong oscillation nor rising validation loss.",
+      "vi": "Mất mát huấn luyện giảm đều từ 1,40 xuống 0,74. Mất mát xác thực cũng giảm từ 1,05 xuống 0,58 và luôn thấp hơn. Khi huấn luyện, dropout với tỷ lệ 0,5 đặt ngẫu nhiên khoảng một nửa số giá trị kích hoạt tại lớp áp dụng về 0, làm nhiệm vụ khó hơn. Khi xác thực, dropout chuẩn được tắt nên mô hình dùng đầy đủ các đặc trưng và có thể đạt mất mát thấp hơn. Bảng không cho thấy dao động mạnh hay mất mát xác thực tăng dần do quá khớp. Tập xác thực lớn tự nó không khiến ước lượng kém tin cậy."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Epoch",
+          "Training loss",
+          "Validation loss"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.40",
+            "1.05"
+          ],
+          [
+            "2",
+            "1.10",
+            "0.82"
+          ],
+          [
+            "3",
+            "0.92",
+            "0.70"
+          ],
+          [
+            "4",
+            "0.81",
+            "0.63"
+          ],
+          [
+            "5",
+            "0.74",
+            "0.58"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Epoch",
+          "Mất mát huấn luyện",
+          "Mất mát xác thực"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.40",
+            "1.05"
+          ],
+          [
+            "2",
+            "1.10",
+            "0.82"
+          ],
+          [
+            "3",
+            "0.92",
+            "0.70"
+          ],
+          [
+            "4",
+            "0.81",
+            "0.63"
+          ],
+          [
+            "5",
+            "0.74",
+            "0.58"
+          ]
+        ]
+      }
+    }
+  }
+]

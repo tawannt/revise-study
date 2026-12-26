@@ -721,5 +721,67 @@
       }
     ],
     "count": 18
+  },
+  {
+    "id": "bonus-1",
+    "school": "NewGen",
+    "title": {
+      "en": "Bonus 1",
+      "vi": "Bonus 1"
+    },
+    "minutes": 39,
+    "source": "NewGen",
+    "sections": [
+      {
+        "en": "Set 1 · Practice",
+        "vi": "Lượt 1 · Luyện tập"
+      },
+      {
+        "en": "Set 1 · Test",
+        "vi": "Lượt 1 · Bài thi"
+      },
+      {
+        "en": "Set 2 · Practice",
+        "vi": "Lượt 2 · Luyện tập"
+      },
+      {
+        "en": "Set 2 · Test",
+        "vi": "Lượt 2 · Bài thi"
+      },
+      {
+        "en": "Set 3 · Practice",
+        "vi": "Lượt 3 · Luyện tập"
+      },
+      {
+        "en": "Set 4 · Practice",
+        "vi": "Lượt 4 · Luyện tập"
+      },
+      {
+        "en": "Set 4 · Test",
+        "vi": "Lượt 4 · Bài thi"
+      }
+    ],
+    "count": 39
+  },
+  {
+    "id": "bonus-2",
+    "school": "NewGen",
+    "title": {
+      "en": "Bonus 2",
+      "vi": "Bonus 2"
+    },
+    "minutes": 27,
+    "source": "NewGen",
+    "sections": [
+      {
+        "en": "Set 1 · Test",
+        "vi": "Lượt 1 · Bài thi"
+      },
+      {
+        "en": "Set 2 · Test",
+        "vi": "Lượt 2 · Bài thi"
+      }
+    ],
+    "count": 27
   }
 ]

@@ -8,13 +8,15 @@ const ids = new Set()
 const topics = read('src/data/question-bank/catalog.json')
 const bankIds = new Set()
 const bonusPapers = new Map([
-  ['bonus-1', { count: 39, multiple: 8, tables: 4, code: 8, unscored: true }],
-  ['bonus-2', { count: 27, multiple: 5, tables: 7, code: 2, unscored: false }],
+  ['special-bonus', { school: 'MoMo', source: 'MoMo · TestGorilla', count: 58, multiple: 0, tables: 4, code: 0, unscored: [] }],
+  ['bonus-1', { school: 'NewGen', source: 'NewGen', count: 39, multiple: 8, tables: 4, code: 8, unscored: ['bonus_0006'] }],
+  ['bonus-2', { school: 'NewGen', source: 'NewGen', count: 27, multiple: 5, tables: 7, code: 2, unscored: [] }],
 ])
 const bonusIds = new Set()
-assert.equal(catalog.length, 37)
+assert.equal(catalog.length, 38)
+assert.deepEqual(catalog.filter(e => bonusPapers.has(e.id)).map(e => e.id), [...bonusPapers.keys()])
 assert.equal(topics.length, 7)
-assert.equal(catalog.reduce((n,e) => n + e.count, 0), 1444)
+assert.equal(catalog.reduce((n,e) => n + e.count, 0), 1502)
 for (const prefix of ['vt-ai-', 'vt-ds-']) {
   const collection = catalog.filter(e => e.id.startsWith(prefix))
   assert.equal(collection.length, 10)
@@ -33,7 +35,7 @@ for (const entry of [...catalog,...topics]) {
   assert(!ids.has(entry.id), entry.id)
   if (!bank) {
     assert(entry.minutes > 0, entry.id)
-    if (bonus) assert(entry.school === 'NewGen' && entry.source === 'NewGen' && entry.minutes === bonus.count, entry.id)
+    if (bonus) assert(entry.school === bonus.school && entry.source === bonus.source && entry.minutes === bonus.count, entry.id)
     else assert(entry.source.endsWith('.pdf'), entry.id)
   }
   ids.add(entry.id)
@@ -46,7 +48,7 @@ for (const entry of [...catalog,...topics]) {
     assert.equal(questions.filter(q => q.type === 'multiple').length, bonus.multiple, entry.id)
     assert.equal(questions.filter(q => q.table).length, bonus.tables, entry.id)
     assert.equal(questions.filter(q => q.code).length, bonus.code, entry.id)
-    assert.deepEqual(questions.filter(q => q.reviewNote).map(q => q.id), bonus.unscored ? ['bonus_0006'] : [], entry.id)
+    assert.deepEqual(questions.filter(q => q.reviewNote).map(q => q.id), bonus.unscored, entry.id)
   }
   const seen = new Set()
   for (const item of questions) {
@@ -65,8 +67,12 @@ for (const entry of [...catalog,...topics]) {
     if (item.reviewNote) { text(item.reviewNote,ref); excluded++ }
     if (item.solution) text(item.solution,ref)
     if (bonus) {
-      assert(!bonusIds.has(item.id) && item.solution && item.images.length === 0,ref)
-      assert.deepEqual(item.options.map(o => o.id), item.type === 'single' ? ['A','B','C','D'] : ['A','B','C','D','E'],ref)
+      assert(!bonusIds.has(item.id) && item.solution,ref)
+      assert.equal(item.images.length, item.id === 'de_0036' ? 1 : 0, ref)
+      const letters = item.type === 'multiple' || item.id === 'de_0048' ? 'ABCDE'
+        : item.id === 'de_0052' ? 'ABCDEF'
+        : ['de_0011', 'de_0024', 'de_0036', 'de_0050'].includes(item.id) ? 'AB' : 'ABCD'
+      assert.deepEqual(item.options.map(o => o.id), [...letters], ref)
       assert(item.type !== 'multiple' || item.correctAnswers.length > 1,ref)
       bonusIds.add(item.id)
     }
@@ -107,5 +113,5 @@ for (const entry of [...catalog,...topics]) {
 }
 assert.equal(bankIds.size,331)
 assert(bankIds.has('cv_0000'))
-assert.equal(bonusIds.size, 66)
+assert.equal(bonusIds.size, 124)
 console.log(`Validated ${catalog.length} papers, ${total - bankIds.size} exam questions, ${bankIds.size} bank questions, ${adapted} adapted, ${excluded} unscored.`)

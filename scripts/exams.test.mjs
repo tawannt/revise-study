@@ -56,6 +56,36 @@ test('Bonus uses exact selections and excludes the question with clipped code', 
   assert.equal(finish({ ...run, ids:second.map(q => q.id) }, second, 120).total, 27)
 })
 
+const special = JSON.parse(readFileSync('public/exams/special-bonus.json','utf8'))
+test('Special Bonus scores all 58 questions, including those with caveats', () => {
+  const ids = special.map(q => q.id)
+  const attempt = { ...run, exam:'special-bonus', ids }
+  const answers = Object.fromEntries(special.map(q => [q.id, q.correctAnswers]))
+  const full = finish({...attempt, answers}, special, 20)
+  assert.equal(full.score, 58)
+  assert.equal(full.total, 58)
+  assert.equal(percentage(full), 100)
+  const empty = finish(attempt, special, 20)
+  assert.equal(empty.score, 0)
+  assert.equal(empty.total, 58)
+  assert(special.every((q, i) => q.id === 'de_' + String(i + 1).padStart(4,'0') && q.page === i + 1))
+  assert.deepEqual([0,1,2,3].map(s => special.filter(q => q.section === s).length), [19,20,18,1])
+})
+
+test('Special Bonus preserves the missing cell, graph and nonstandard choices', () => {
+  for (const lang of ['en','vi']) assert.equal(special[5].table[lang].rows[2][2], '?')
+  assert.equal(special[35].images[0].src, '/exams/special-bonus-sales.svg')
+  const odds = special[47]
+  assert.equal(odds.options[2].text.en, '1/(1+e¹)')
+  assert.equal(odds.options[4].text.vi, 'Không phương án nào đúng')
+  assert.equal(outcome(odds, {...run, answers:{[odds.id]:['C']}}), 'wrong')
+  assert.equal(outcome(odds, {...run, answers:{[odds.id]:['E']}}), 'right')
+  const linkage = special[51]
+  assert.deepEqual(linkage.options.map(o => o.text.en), ['1','2','3','4','5','6'])
+  assert.deepEqual(choose(linkage,['A'],'F'), ['F'])
+  assert.deepEqual(linkage.correctAnswers, ['A'])
+})
+
 import { optionOrder, progressFor, sampleBank } from '../src/app/exam-state.ts'
 const bank = ['math_for_ai','data_processing','new_technology'].flatMap(name =>
   JSON.parse(readFileSync('public/question-bank/'+name+'.json','utf8')))

@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, BookOpen, Clock3, Flag, Maximize2, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BookOpen, Clock3, Flag, Maximize2, Star, X } from 'lucide-react'
 import Bank, { readBank } from './bank'
 import topics from '@/data/question-bank/catalog.json'
 import exams from '@/data/exams/catalog.json'
@@ -13,9 +13,8 @@ const bankMeta = { id:'bank', title:{en:'Question Bank',vi:'Ngân hàng câu h�
   minutes:45, count:topics.reduce((n,t) => n+t.count,0), sections:topics.map(t => t.title) }
 const bankStorage = 'revise-bank-v1'
 const groups = ['Viettel', 'AI Vietnam', 'HUB', 'Olympic']
-const bonusSchool = 'NewGen'
 function group(school: string) {
-  if (school === bonusSchool) return 'bonus'
+  if (school === 'NewGen' || school === 'MoMo') return 'bonus'
   return !groups.includes(school) ? 'international' : ['HUB','Olympic'].includes(school) ? 'academic' : school
 }
 const durations = (ms: number) => {
@@ -163,7 +162,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
       const minutes = limit ?? entry.minutes
       const run: Attempt = previous ?? {
         exam: id, mode, start, deadline: mode === 'timed' ? start + minutes * 60000 : undefined,
-        order: mixOptions && entry.school !== bonusSchool ? optionOrder(data.filter(q => !subset || subset.includes(q.id))) : undefined,
+        order: mixOptions && group(entry.school) !== 'bonus' ? optionOrder(data.filter(q => !subset || subset.includes(q.id))) : undefined,
         ids: subset ?? data.map(item => item.id), index: 0, answers: {}, checked: [], flags: [],
       }
       setPaper(data)
@@ -220,10 +219,12 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
         const best = runs.filter(r => r.mode === 'timed' && r.end).map(percentage)
         const done = study?.checked.length ?? 0
         const history = runs.filter(r => r.end || r.mode === 'retry')
-        return <article className="exam-box" key={e.id}>
-          <div className="exam-row spread"><b className="eyebrow">{e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : e.school === 'Stanford' ? 'Stanford University' : e.school}</b><span><Clock3 size={14}/> {e.minutes} {e.school === bonusSchool ? t('min practice time', 'phút thi thử') : t('min','phút')}</span></div>
-          <h2>{e.title[l]}</h2>
-          <p>{e.school === bonusSchool ? t('AI and machine learning', 'AI và học máy') : e.sections.map(s => s[l]).join(' · ')}</p>
+        const special = e.id === 'special-bonus'
+        const bonus = group(e.school) === 'bonus'
+        return <article className={special ? 'exam-box exam-special' : 'exam-box'} key={e.id}>
+          <div className="exam-row spread"><b className="eyebrow">{special ? e.source : e.school === 'UW' ? 'University of Washington' : e.school === 'TUM' ? 'TU Munich' : e.school === 'Stanford' ? 'Stanford University' : e.school}</b><span><Clock3 size={14}/> {e.minutes} {bonus ? t('min practice time', 'phút thi thử') : t('min','phút')}</span></div>
+          <h2>{special && <Star size={18} fill="currentColor" aria-hidden="true"/>}{e.title[l]}</h2>
+          <p>{bonus && !special ? t('AI and machine learning', 'AI và học máy') : e.sections.map(s => s[l]).join(' · ')}</p>
           <div className="exam-row spread"><span>{done}/{e.count} {t('reviewed','câu đã ôn')}</span><span>{t('Best','Cao nhất')} {best.length ? Math.max(...best)+'%' : '—'}</span></div>
           <progress max={e.count} value={done} />
           <div className="exam-row exam-buttons">
@@ -279,7 +280,7 @@ export default function Exams({ locale: l, bank }: { locale: Language; bank: boo
   const item = items[run.index]
   const picked = run.answers[item.id] ?? []
   const reveal = graded || (!testing && checked(item.id))
-  const bonus = meta.school === bonusSchool
+  const bonus = group(meta.school) === 'bonus'
   const localSource = bank || groups.includes(meta.school)
   const table = item.table?.[l]
   const code = item.code && <figure>

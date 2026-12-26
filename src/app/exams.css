@@ -11,6 +11,9 @@
 .exam-metrics strong { display:block; color:var(--green); font:700 1.7rem var(--font-display) }
 .exam-box { display:flex; flex-direction:column; padding:22px; background:var(--surface); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow-card); min-width:0 }
 .exam-grid .exam-box p { margin:0 0 auto; padding-bottom:22px }
+.exam-special { border-color:var(--green); background:linear-gradient(135deg,var(--green-soft),var(--surface) 65%) }
+.exam-special h2 { display:flex; align-items:center; gap:8px }
+.exam-special h2 svg { color:var(--green) }
 .exam-box progress { width:100%; height:6px; accent-color:var(--green); margin:8px 0 20px }
 .exam-box details { border-top:1px solid var(--line); padding-top:12px; margin-top:16px; font-size:.8rem }
 .exam-box summary, .exams button:not(:disabled) { cursor:pointer }

@@ -723,6 +723,35 @@
     "count": 18
   },
   {
+    "id": "special-bonus",
+    "school": "MoMo",
+    "title": {
+      "en": "Special Bonus",
+      "vi": "Special Bonus"
+    },
+    "minutes": 58,
+    "source": "MoMo · TestGorilla",
+    "sections": [
+      {
+        "en": "Classical Machine Learning",
+        "vi": "Học máy truyền thống"
+      },
+      {
+        "en": "Deep Learning",
+        "vi": "Học sâu"
+      },
+      {
+        "en": "Probability and Statistics",
+        "vi": "Xác suất và thống kê"
+      },
+      {
+        "en": "Data Visualization",
+        "vi": "Trực quan hóa dữ liệu"
+      }
+    ],
+    "count": 58
+  },
+  {
     "id": "bonus-1",
     "school": "NewGen",
     "title": {

@@ -1,0 +1,3033 @@
+[
+  {
+    "id": "de_0001",
+    "page": 1,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying a decision-tree regressor on house prices and have got 12,345 as the value of the residual sum of squares (RSS). How should you find an acceptable value for RSS?",
+      "vi": "Bạn dùng cây hồi quy để dự đoán giá nhà và thu được tổng bình phương phần dư (RSS) là 12.345. Bạn nên xác định mức RSS chấp nhận được bằng cách nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Find the highest price and set it as the maximal threshold for RSS.",
+          "vi": "Lấy giá cao nhất làm ngưỡng trên cho RSS."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Calculate the average house price and compute the difference.",
+          "vi": "Tính giá nhà trung bình rồi tính chênh lệch."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Find the lowest price and set it as the minimal threshold for RSS.",
+          "vi": "Lấy giá thấp nhất làm ngưỡng dưới cho RSS."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Calculate the median house price and compute the difference.",
+          "vi": "Tính trung vị giá nhà rồi tính chênh lệch."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "B is the closest choice. The training mean minimizes squared error among constant predictions on the training set. On the same evaluation set, compare the tree’s RSS of 12,345 with the sum of squared differences between observed prices and that baseline prediction. A lower RSS beats the baseline, but the acceptable error depends on the application. RSS is measured in squared price units.",
+      "vi": "B là cách gần nhất để lập mốc so sánh. Mô hình cơ sở dự đoán cùng một giá cho mọi căn nhà. Giá trung bình của tập huấn luyện làm nhỏ nhất tổng sai số bình phương của mô hình hằng trên tập đó. Trên cùng tập đánh giá, tính RSS cơ sở = Σ(yᵢ − ȳ_train)² rồi so với 12.345. Nếu RSS của cây nhỏ hơn thì cây dự đoán tốt hơn mốc này theo sai số bình phương. Ngưỡng chấp nhận còn tùy yêu cầu bài toán."
+    }
+  },
+  {
+    "id": "de_0002",
+    "page": 2,
+    "section": 3,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are working as a financial analyst for a multinational company. You want to show the running total of the company's net income visually. Which type of chart is best suited to the task?",
+      "vi": "Bạn là chuyên viên phân tích tài chính tại một công ty đa quốc gia và muốn thể hiện trực quan tổng lũy kế thu nhập ròng của công ty. Loại biểu đồ nào phù hợp nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Bar chart",
+          "vi": "Biểu đồ cột"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Scatter diagram",
+          "vi": "Biểu đồ phân tán"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Waterfall chart",
+          "vi": "Biểu đồ thác nước"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Pie chart",
+          "vi": "Biểu đồ tròn"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each increase or decrease in a waterfall chart starts at the previous running total. This shows how individual gains and losses build up to the final net income.",
+      "vi": "Mỗi cột tăng hoặc giảm trong biểu đồ thác nước bắt đầu từ mức lũy kế trước đó. Nhờ vậy có thể thấy từng khoản làm thay đổi thu nhập ròng ra sao và tổng cuối cùng là bao nhiêu."
+    }
+  },
+  {
+    "id": "de_0003",
+    "page": 3,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are auditing the output of a DBSCAN (Density-Based Spatial Clustering of Applications with Noise) model where the min_samples (minimum points to form a dense region) hyperparameter is set to 3. You identify a specific point that has exactly two other points located within its neighborhood radius (eps). Including the point itself, there are a total of three points in the neighborhood. According to the internal logic of the algorithm, how should this specific point be classified?",
+      "vi": "Bạn kiểm tra kết quả của mô hình phân cụm theo mật độ DBSCAN với min_samples (số điểm tối thiểu để tạo vùng dày đặc) bằng 3. Một điểm có đúng hai điểm khác trong bán kính lân cận eps. Tính cả chính nó thì có ba điểm. Theo thuật toán, điểm này thuộc loại nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "As a core point",
+          "vi": "Điểm lõi"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "As a border point",
+          "vi": "Điểm biên"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "As a centroid",
+          "vi": "Tâm cụm"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "As a noise point (outlier)",
+          "vi": "Điểm nhiễu (ngoại lệ)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "DBSCAN includes the point itself when counting its neighborhood. The two neighbors plus the point give 3, meeting min_samples = 3. This makes it a core point.",
+      "vi": "DBSCAN tính cả điểm đang xét khi đếm lân cận. Có 2 + 1 = 3 điểm, vừa đủ ngưỡng min_samples nên đây là điểm lõi."
+    }
+  },
+  {
+    "id": "de_0004",
+    "page": 4,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying linear regression and you want to minimize the time complexity of the algorithm by using the appropriate number of predictors. How many predictors should you pick to achieve the least possible time complexity?",
+      "vi": "Bạn dùng hồi quy tuyến tính và muốn giảm tối đa độ phức tạp thời gian bằng cách chọn số biến dự báo phù hợp. Trong các lựa chọn sau, nên dùng bao nhiêu biến?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "With n observations and p predictors, a typical QR-based least-squares fit takes on the order of np² operations when n is much larger than p. With the same n, one predictor requires the least work here. If p is treated as a fixed constant, all four choices scale linearly in n.",
+      "vi": "Với n quan sát và p biến dự báo, một cách giải bình phương tối thiểu bằng phân rã QR thường tốn cỡ O(np²) phép tính khi n lớn hơn nhiều so với p. Giữ n cố định, p = 1 cần ít phép tính nhất trong bốn lựa chọn. Nếu chỉ xét bậc tăng theo n và coi p là hằng số thì cả bốn đều tuyến tính theo n."
+    }
+  },
+  {
+    "id": "de_0005",
+    "page": 5,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're leading a team focused on revolutionizing medical imaging diagnostics. The project involves assessing neural network architectures capable of meeting the high demands for precision and complexity inherent in medical image analysis. Which type of neural networks should you use?",
+      "vi": "Bạn dẫn dắt nhóm đổi mới chẩn đoán hình ảnh y khoa. Nhóm cần đánh giá các kiến trúc mạng nơ-ron có khả năng đáp ứng yêu cầu cao về độ chính xác và xử lý cấu trúc phức tạp trong ảnh y khoa. Nên chọn loại mạng nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Quantum networks",
+          "vi": "Mạng lượng tử"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Spiking networks",
+          "vi": "Mạng nơ-ron phát xung"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Graph neural networks (GNNs)",
+          "vi": "Mạng nơ-ron đồ thị (GNN)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Capsule networks",
+          "vi": "Mạng capsule"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A capsule can encode a feature and its pose, helping a model represent spatial relationships between parts and larger structures in an image. This makes D a plausible choice for complex anatomy. Actual diagnostic performance must be measured on validation data.",
+      "vi": "Mạng capsule biểu diễn đặc trưng cùng tư thế và quan hệ không gian giữa bộ phận với toàn thể. Trong bốn phương án, đây là kiến trúc phù hợp trực tiếp với việc nhận biết cấu trúc phức tạp trên ảnh. Độ chính xác thực tế cần được đo trên dữ liệu kiểm định."
+    }
+  },
+  {
+    "id": "de_0006",
+    "page": 6,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are the president of a university’s student welfare organization. You surveyed a random sample of students regarding their concerns about student facilities. The table below represents your findings, but some numbers are missing. The probability that a student is from the science faculty given that the student has some concern is 0.15. How many science students in your sample have “some concern” about student facilities?",
+      "vi": "Bạn là chủ tịch tổ chức phúc lợi sinh viên của trường và đã khảo sát ngẫu nhiên sinh viên về mức độ lo ngại đối với cơ sở vật chất. Bảng kết quả còn thiếu số liệu. Biết một sinh viên có chút lo ngại, xác suất sinh viên đó thuộc khoa Khoa học là 0,15. Có bao nhiêu sinh viên khoa Khoa học trong mẫu có chút lo ngại?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "15",
+          "vi": "15"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "30",
+          "vi": "30"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "45",
+          "vi": "45"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "60",
+          "vi": "60"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Condition on the “Some concern” column. The other faculties contribute 85 + 60 + 25 = 170 students. With x science students, x/(170 + x) = 0.15, so 0.85x = 25.5 and x = 30. Check that 30/200 = 0.15. The blurred Science entry in the “No concern” column may read 16 or 15 and does not enter this calculation.",
+      "vi": "Chỉ xét cột “Có chút lo ngại” vì đây là điều kiện đã biết. Ba khoa còn lại có 85 + 60 + 25 = 170 sinh viên. Gọi số sinh viên khoa Khoa học trong cột này là x. Khi đó x/(170 + x) = 0,15, suy ra 0,85x = 25,5 và x = 30. Kiểm tra lại được 30/200 = 0,15. Ô Khoa học ở cột “Không lo ngại” có thể là 16 hoặc 15 do ảnh mờ. Số này không ảnh hưởng đến kết quả."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Faculty",
+          "No concern",
+          "Some concern",
+          "Great concern"
+        ],
+        "rows": [
+          [
+            "Business",
+            "55",
+            "85",
+            "15"
+          ],
+          [
+            "IT",
+            "30",
+            "60",
+            "10"
+          ],
+          [
+            "Science",
+            "16",
+            "?",
+            "10"
+          ],
+          [
+            "Engineering",
+            "40",
+            "25",
+            "10"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Khoa",
+          "Không lo ngại",
+          "Có chút lo ngại",
+          "Rất lo ngại"
+        ],
+        "rows": [
+          [
+            "Kinh doanh",
+            "55",
+            "85",
+            "15"
+          ],
+          [
+            "Công nghệ thông tin",
+            "30",
+            "60",
+            "10"
+          ],
+          [
+            "Khoa học",
+            "16",
+            "?",
+            "10"
+          ],
+          [
+            "Kỹ thuật",
+            "40",
+            "25",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "de_0007",
+    "page": 7,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're developing a neural network to dynamically adjust a renewable energy grid's output based on predictive weather modeling. The model needs to adapt quickly to changing weather patterns and maintain high prediction accuracy. Which optimization algorithm should you use to improve the model's efficiency?",
+      "vi": "Bạn đang phát triển mạng nơ-ron để điều chỉnh linh hoạt công suất lưới điện tái tạo theo dự báo thời tiết. Mô hình cần thích ứng nhanh khi thời tiết thay đổi và duy trì độ chính xác dự báo cao. Nên dùng thuật toán tối ưu nào để cải thiện hiệu quả mô hình?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Conjugate gradient optimization method",
+          "vi": "Phương pháp gradient liên hợp"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Stochastic gradient descent with Nesterov momentum",
+          "vi": "Hạ gradient ngẫu nhiên với động lượng Nesterov"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Standard Adam optimizer",
+          "vi": "Bộ tối ưu Adam tiêu chuẩn"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "AdaGrad",
+          "vi": "AdaGrad"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Adam adapts each parameter’s step size using moving averages of gradients and squared gradients. Older observations gradually lose influence. AdaGrad accumulates squared gradients throughout training, which can shrink its steps too far. Adapting to changing weather still requires updating the model with new data.",
+      "vi": "Adam điều chỉnh bước học cho từng tham số bằng trung bình trượt của gradient và bình phương gradient. Nhờ giảm dần ảnh hưởng của dữ liệu cũ, Adam là lựa chọn hợp lý cho các đợt cập nhật liên tục. AdaGrad tích lũy bình phương gradient từ đầu nên bước học có thể giảm quá nhỏ. Mô hình vẫn cần được cập nhật bằng dữ liệu mới để thích ứng khi thời tiết thay đổi."
+    }
+  },
+  {
+    "id": "de_0008",
+    "page": 8,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are working on a project to enhance language processing capabilities, particularly in understanding and generating text that is nuanced and context-rich. Your team is evaluating the latest advancements in neural network architectures. Which type of neural networks should you use?",
+      "vi": "Bạn đang cải thiện khả năng xử lý ngôn ngữ, đặc biệt là hiểu và tạo văn bản giàu sắc thái và ngữ cảnh. Nhóm đang đánh giá những tiến bộ mới nhất về kiến trúc mạng nơ-ron. Nên dùng loại mạng nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Recurrent neural networks (RNNs)",
+          "vi": "Mạng nơ-ron hồi tiếp (RNN)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Transformers",
+          "vi": "Mạng Transformer"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Long short-term memory (LSTM) networks",
+          "vi": "Mạng bộ nhớ dài ngắn hạn (LSTM)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Capsule networks",
+          "vi": "Mạng capsule"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Self-attention lets a token use information from relevant positions throughout the available context, even when they are far apart. This helps with both understanding and generating nuanced text.",
+      "vi": "Cơ chế tự chú ý của Transformer cho phép mỗi vị trí liên kết trực tiếp với các vị trí liên quan trong ngữ cảnh, kể cả khi cách xa nhau. Điều này hỗ trợ cả hiểu và sinh văn bản."
+    }
+  },
+  {
+    "id": "de_0009",
+    "page": 9,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You have an educational website with 5,000 math articles. You are interested in knowing the mean number of examples in an article. You have randomly selected 64 articles. The average number of examples in an article is 25 and the standard deviation is 4. What is the 99% confidence interval for the average number of examples in an article?",
+      "vi": "Trang giáo dục của bạn có 5.000 bài toán học. Bạn muốn ước lượng số ví dụ trung bình mỗi bài. Trong 64 bài chọn ngẫu nhiên, trung bình mỗi bài có 25 ví dụ, độ lệch chuẩn là 4. Khoảng tin cậy 99% cho số ví dụ trung bình mỗi bài là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "21.00 < μ < 29.00",
+          "vi": "21.00 < μ < 29.00"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "23.71 < μ < 26.29",
+          "vi": "23.71 < μ < 26.29"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "24.02 < μ < 25.98",
+          "vi": "24.02 < μ < 25.98"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "24.94 < μ < 25.06",
+          "vi": "24.94 < μ < 25.06"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The estimated standard error is 4/√64 = 0.5. Using the two-sided 99% normal approximation gives 25 ± 2.576 × 0.5, or 23.71 < μ < 26.29 (B). If 4 is the sample standard deviation, a t interval with 63 degrees of freedom gives 23.67 < μ < 26.33. The choices use the normal approximation.",
+      "vi": "Sai số chuẩn ước lượng là 4/√64 = 0,5. Dùng xấp xỉ chuẩn cho khoảng hai phía 99%, ta được 25 ± 2,576 × 0,5, tức 23,71 < μ < 26,29 (B). Nếu 4 là độ lệch chuẩn mẫu và dùng phân phối t với 63 bậc tự do thì khoảng là 23,67 < μ < 26,33. Các phương án trong đề dùng cách xấp xỉ chuẩn."
+    }
+  },
+  {
+    "id": "de_0010",
+    "page": 10,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You want to learn how much the residents of your state make, so you're going to do some research. Your professor has advised you that income varies by city in your state. What is the most effective sampling method to use when choosing a random sample?",
+      "vi": "Bạn muốn nghiên cứu thu nhập của cư dân trong bang. Giảng viên cho biết thu nhập khác nhau giữa các thành phố. Phương pháp lấy mẫu ngẫu nhiên nào hiệu quả nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Systematic random sampling",
+          "vi": "Lấy mẫu ngẫu nhiên hệ thống"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Multi-stage random sampling",
+          "vi": "Lấy mẫu ngẫu nhiên nhiều giai đoạn"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Stratified random sampling",
+          "vi": "Lấy mẫu ngẫu nhiên phân tầng"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Simple random sampling",
+          "vi": "Lấy mẫu ngẫu nhiên đơn"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Treat each city as a stratum and draw randomly within each one. This represents all cities despite their different income distributions. Weight the city estimates by population share when estimating the state mean.",
+      "vi": "Chia dân cư thành các tầng theo thành phố rồi chọn ngẫu nhiên trong từng tầng giúp mọi thành phố đều có đại diện. Khi ước lượng thu nhập toàn bang, có thể dùng trọng số theo quy mô dân số của từng thành phố."
+    }
+  },
+  {
+    "id": "de_0011",
+    "page": 11,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "The average temperature of the leaves of an oak tree over a year follows a normal distribution with a mean of 0°C and standard deviation of 1°C. The growth of the plant roots in centimeters per year is a function of the absolute value of the mean temperature of the leaves. True or false: The probability that root growth is at most one centimeter is equivalent to twice the probability that mean temperature remains in the range 0°–1°C.",
+      "vi": "Nhiệt độ trung bình trong năm của lá cây sồi có phân phối chuẩn với kỳ vọng 0°C và độ lệch chuẩn 1°C. Mức tăng trưởng của rễ tính bằng cm mỗi năm là một hàm của trị tuyệt đối nhiệt độ trung bình của lá. Đúng hay sai? Xác suất rễ tăng tối đa 1 cm bằng hai lần xác suất nhiệt độ trung bình nằm trong khoảng từ 0°C đến 1°C."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Let T be the mean temperature. If root growth G = |T|, symmetry gives P(G ≤ 1) = P(−1 ≤ T ≤ 1) = 2P(0 ≤ T ≤ 1) ≈ 68.27%, so A follows. The question only specifies a function of |T|. For example, G = 2|T| would give P(|T| ≤ 0.5) ≈ 38.29%. A depends on the assumed growth rule.",
+      "vi": "Gọi T là nhiệt độ trung bình. Nếu mức tăng trưởng G = |T| thì P(G ≤ 1) = P(−1 ≤ T ≤ 1) = 2P(0 ≤ T ≤ 1) ≈ 68,27% do phân phối chuẩn đối xứng quanh 0. Khi đó chọn A. Đề chỉ cho biết G là một hàm của |T|. Chẳng hạn, nếu G = 2|T| thì P(G ≤ 1) = P(|T| ≤ 0,5) ≈ 38,29%. Vì vậy cần thêm giả định về hàm tăng trưởng để khẳng định A."
+    }
+  },
+  {
+    "id": "de_0012",
+    "page": 12,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Olympic athletes from the US and China are among those most likely to win a gold medal. For a random athlete from either of these two countries, the following information is known:\n\n- The probability of winning a gold medal if they practiced at least five hours per day is 0.6.\n\n- The probability of winning a gold medal if they practiced less than five hours per day is 0.3.\n\n- 20% of athletes practice at least five hours per day.\n\nIf an American athlete wins a gold medal, what is the probability that they practiced at least five hours per day?",
+      "vi": "Vận động viên Olympic của Mỹ và Trung Quốc thuộc nhóm có khả năng giành huy chương vàng cao nhất. Với một vận động viên chọn ngẫu nhiên từ hai nước, xác suất giành vàng là 0,6 nếu tập ít nhất 5 giờ mỗi ngày và 0,3 nếu tập ít hơn. Có 20% vận động viên tập ít nhất 5 giờ mỗi ngày. Nếu một vận động viên Mỹ giành vàng, xác suất người đó đã tập ít nhất 5 giờ mỗi ngày là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1/3",
+          "vi": "1/3"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2/5",
+          "vi": "2/5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1/2",
+          "vi": "1/2"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3/5",
+          "vi": "3/5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Assume the given rates apply to US athletes as well. Out of 100 athletes, expect 20 × 0.6 = 12 gold medalists who train at least five hours daily and 80 × 0.3 = 24 who train less. Among medalists the required fraction is 12/(12 + 24) = 1/3. Pooled rates alone would not determine the US-specific probability.",
+      "vi": "Giả sử các tỷ lệ đã cho cũng áp dụng riêng cho vận động viên Mỹ. Xét 100 người theo các tỷ lệ này, trong 20 người tập ít nhất 5 giờ có khoảng 12 người giành vàng, còn trong 80 người tập ít hơn có khoảng 24 người giành vàng. Trong số người giành vàng, tỷ lệ tập ít nhất 5 giờ là 12/(12 + 24) = 1/3. Nếu các tỷ lệ chỉ đúng cho hai nước gộp lại thì chưa đủ dữ liệu để tính riêng cho Mỹ."
+    }
+  },
+  {
+    "id": "de_0013",
+    "page": 13,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying mini-batch K-means with the following parameters: batch size = 10, K = 6, number of iterations = 100. There are 180 data points in the dataset. How many samples will randomly be drawn from the dataset to form a mini-batch in each iteration?",
+      "vi": "Bạn chạy mini-batch K-means với kích thước lô bằng 10, K = 6 và 100 vòng lặp trên tập gồm 180 điểm dữ liệu. Mỗi vòng lặp sẽ lấy ngẫu nhiên bao nhiêu mẫu để tạo một lô nhỏ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "10",
+          "vi": "10"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "18",
+          "vi": "18"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "30",
+          "vi": "30"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Batch size directly specifies the number of observations drawn for each iteration, here 10. K = 6 sets the number of clusters. Dividing 180 by 10 gives the number of equal batches in a partition of the dataset.",
+      "vi": "Kích thước lô quy định trực tiếp số mẫu được rút ở mỗi vòng, tức 10. K = 6 là số cụm, còn 180/10 = 18 là số lô nếu chia dữ liệu thành các phần bằng nhau."
+    }
+  },
+  {
+    "id": "de_0014",
+    "page": 14,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying regression on a dataset with one target and three independent variables. You have already fitted four different models and got the residual sum of squares (RSS) for the test set for all of them. The results are shown below. Which of the models should you choose for the final analysis?",
+      "vi": "Bạn thực hiện hồi quy trên tập dữ liệu có một biến đích và ba biến độc lập. Bạn đã khớp bốn mô hình và tính tổng bình phương phần dư (RSS) của từng mô hình trên cùng tập kiểm tra như bảng dưới. Nên chọn mô hình nào để phân tích cuối cùng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "On the same observations a smaller RSS means less total squared prediction error. Model 2 has the lowest RSS, 0.23. In practice, select models using validation data and reserve the test set for final evaluation.",
+      "vi": "Trên cùng tập dữ liệu, RSS nhỏ hơn nghĩa là tổng sai số bình phương thấp hơn. Mô hình 2 có RSS bằng 0,23, nhỏ nhất trong bốn giá trị. Trong thực tế nên chọn mô hình bằng tập xác thực và dành tập kiểm tra cho lần đánh giá cuối."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Model",
+          "RSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "34.13"
+          ],
+          [
+            "2",
+            "0.23"
+          ],
+          [
+            "3",
+            "12.31"
+          ],
+          [
+            "4",
+            "1.5"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Mô hình",
+          "RSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "34.13"
+          ],
+          [
+            "2",
+            "0.23"
+          ],
+          [
+            "3",
+            "12.31"
+          ],
+          [
+            "4",
+            "1.5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "de_0015",
+    "page": 15,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Your company has organized a small raffle draw for a 950 USD Christmas hamper. The price of a raffle ticket is 10 USD and 100 tickets were printed and sold. If you buy a ticket, what is the expected value of your gain?",
+      "vi": "Công ty bạn tổ chức bốc thăm trúng giỏ quà Giáng sinh trị giá 950 USD. Mỗi vé giá 10 USD, cả 100 vé đã được in và bán hết. Nếu mua một vé, bạn có lợi nhuận kỳ vọng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "$950.00",
+          "vi": "$950.00"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "$9.50",
+          "vi": "$9.50"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "-$0.50",
+          "vi": "-$0.50"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "-$10.00",
+          "vi": "-$10.00"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "One ticket has a 1/100 chance of winning. The expected prize is 950/100 = 9.50 USD. Subtracting the 10 USD ticket cost gives an expected net gain of −0.50 USD.",
+      "vi": "Mỗi vé có xác suất trúng 1/100. Giá trị giải thưởng kỳ vọng là 950/100 = 9,50 USD. Trừ 10 USD tiền vé, lợi nhuận kỳ vọng là −0,50 USD."
+    }
+  },
+  {
+    "id": "de_0016",
+    "page": 16,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying a maximal margin classifier for a binary classification problem, and the data points are plotted on a cartesian plane. There are four data points. Two points belong to class A with coordinates (0, 0) and (-4, 0), and two belong to class B with coordinates (1, 0) and (2, 0). How many support vectors does the dataset contain?",
+      "vi": "Bạn dùng bộ phân loại biên cực đại cho bài toán hai lớp trên mặt phẳng tọa độ. Lớp A gồm (0, 0) và (−4, 0), lớp B gồm (1, 0) và (2, 0). Tập dữ liệu có bao nhiêu véc-tơ hỗ trợ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The closest opposite-class points are (0, 0) and (1, 0). The maximum-margin separator is x = 0.5. Only those two observations touch the margins, so there are two support vectors.",
+      "vi": "Hai điểm khác lớp gần nhau nhất là (0, 0) và (1, 0). Đường phân tách tối ưu x = 0,5 nằm giữa chúng. Chỉ hai điểm này chạm hai biên nên có hai véc-tơ hỗ trợ."
+    }
+  },
+  {
+    "id": "de_0017",
+    "page": 17,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are an investment advisor. To forecast future share prices, you have created a statistical model. Your manager has requested you evaluate how well your statistical model captures the collected data. What does your manager want to check?",
+      "vi": "Bạn là cố vấn đầu tư và đã xây dựng mô hình thống kê để dự báo giá cổ phiếu. Quản lý yêu cầu đánh giá mức độ mô hình mô tả được dữ liệu đã thu thập. Quản lý muốn kiểm tra điều gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Homogeneity",
+          "vi": "Tính đồng nhất"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Robustness",
+          "vi": "Tính bền vững"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Validity",
+          "vi": "Tính hợp lệ"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Fit",
+          "vi": "Độ phù hợp"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Goodness of fit describes how closely the model reproduces the observed data. Residuals and R² are examples of regression diagnostics. Robustness concerns sensitivity to changes in data or assumptions.",
+      "vi": "Độ phù hợp đo mức mô hình mô tả được các quan sát. Chẳng hạn, khi hồi quy có thể xem phần dư và R². Tính bền vững lại liên quan đến độ nhạy với thay đổi dữ liệu hoặc giả định."
+    }
+  },
+  {
+    "id": "de_0018",
+    "page": 18,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You receive the following data from your company’s production department. Mean weight of product = 590 g. Standard deviation = 30 g. Later, the production department informs you that they have found an error. The scale was showing 5 g more than the actual weight. You want to rectify the error in your data. What is the standard deviation of the product weight?",
+      "vi": "Bộ phận sản xuất báo khối lượng trung bình của sản phẩm là 590 g và độ lệch chuẩn là 30 g. Sau đó họ phát hiện cân luôn chỉ cao hơn khối lượng thực 5 g. Sau khi sửa dữ liệu, độ lệch chuẩn của khối lượng sản phẩm là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "6 g",
+          "vi": "6 g"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "25 g",
+          "vi": "25 g"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "30 g",
+          "vi": "30 g"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "35 g",
+          "vi": "35 g"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Subtracting 5 g from every reading also lowers the mean by 5 g. Each deviation stays unchanged because (xᵢ − 5) − (x̄ − 5) = xᵢ − x̄. The standard deviation therefore stays at 30 g. The slightly blurred mean of 590 g is unnecessary for the calculation.",
+      "vi": "Khi sửa sai số cân, mỗi số đo xᵢ và số trung bình x̄ đều giảm 5 g. Vì (xᵢ − 5) − (x̄ − 5) = xᵢ − x̄ nên các độ lệch giữ nguyên. Phương sai và độ lệch chuẩn cũng giữ nguyên. Chọn C, 30 g. Giá trị trung bình 590 g hơi mờ trong ảnh và không cần dùng để tính đáp án."
+    }
+  },
+  {
+    "id": "de_0019",
+    "page": 19,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You have done a study to find whether there is any relationship between your company’s revenue and the investment in the company’s corporate social responsibility (CSR) initiatives. You have calculated the figures below. X = The investment in the company’s CSR initiatives. Y = Your company’s revenue. Sxy = 20,000. Sxx = 12,500. Syy = 50,000. What is the coefficient of correlation for your data set?",
+      "vi": "Bạn nghiên cứu mối liên hệ giữa doanh thu công ty và mức đầu tư vào các sáng kiến trách nhiệm xã hội của doanh nghiệp (CSR). Gọi X là khoản đầu tư CSR và Y là doanh thu. Bạn tính được Sxy = 20.000, Sxx = 12.500, Syy = 50.000. Hệ số tương quan của tập dữ liệu bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.40",
+          "vi": "0.40"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.65",
+          "vi": "0.65"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0.80",
+          "vi": "0.80"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.90",
+          "vi": "0.90"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Pearson’s correlation is r = Sxy/√(Sxx × Syy). Substitution gives 20,000/√(12,500 × 50,000) = 20,000/25,000 = 0.80.",
+      "vi": "Hệ số tương quan Pearson là r = Sxy/√(Sxx × Syy). Thay số được 20.000/√(12.500 × 50.000) = 20.000/25.000 = 0,80."
+    }
+  },
+  {
+    "id": "de_0020",
+    "page": 20,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're training a sophisticated neural network for natural language processing tasks. The network’s convergence is slower than expected, potentially delaying the project’s timeline and affecting performance. Which optimization algorithm should you use?",
+      "vi": "Bạn đang huấn luyện một mạng nơ-ron phức tạp để xử lý ngôn ngữ tự nhiên. Mạng hội tụ chậm hơn dự kiến, có thể làm trễ dự án và ảnh hưởng đến hiệu năng. Nên dùng thuật toán tối ưu nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Stochastic gradient descent",
+          "vi": "Hạ gradient ngẫu nhiên"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Adagrad optimizer",
+          "vi": "Bộ tối ưu Adagrad"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Adam optimizer",
+          "vi": "Bộ tối ưu Adam"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "RMSprop",
+          "vi": "RMSprop"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Adam combines momentum with per-parameter adaptive steps and corrects the initial bias of the moment estimates. This is useful when infrequent words receive sparse updates. It is a reasonable first choice, though convergence speed depends on the learning rate and data.",
+      "vi": "Adam kết hợp động lượng với bước học thích nghi theo từng tham số và hiệu chỉnh độ chệch của các ước lượng ban đầu. Điều này hữu ích khi một số từ ít xuất hiện và gradient cập nhật không đều. C là lựa chọn hợp lý để thử trước. Tốc độ hội tụ thực tế còn phụ thuộc tốc độ học và dữ liệu."
+    }
+  },
+  {
+    "id": "de_0021",
+    "page": 21,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are evaluating a machine learning model, and your primary goal is to ensure that your test error estimate has the lowest possible bias. You want the training sets in your resampling process to be as close as possible in size to the full dataset to avoid overestimating the true error rate. Which resampling approach should you implement to best achieve this goal?",
+      "vi": "Bạn đánh giá một mô hình học máy và muốn ước lượng sai số kiểm tra có độ chệch thấp nhất có thể. Trong mỗi lần lấy mẫu lại, bạn muốn kích thước tập huấn luyện gần bằng tập đầy đủ nhất để tránh ước lượng quá cao tỷ lệ lỗi thực. Nên dùng phương pháp nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Leave-One-Out Cross-Validation (LOOCV)",
+          "vi": "Kiểm định chéo bỏ một mẫu (LOOCV)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Validation set approach (50/50 split)",
+          "vi": "Chia đôi dữ liệu huấn luyện và xác thực (50/50)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "5-fold cross-validation",
+          "vi": "Kiểm định chéo 5 phần"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "10-fold cross-validation",
+          "vi": "Kiểm định chéo 10 phần"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Leave-one-out cross-validation trains on n − 1 observations and tests on the remaining one, rotating through every observation. This training size is closest to n, reducing bias from training on substantially smaller datasets.",
+      "vi": "LOOCV giữ lại một quan sát để kiểm tra và huấn luyện trên n − 1 quan sát còn lại, lần lượt cho từng mẫu. Đây là kích thước huấn luyện gần n nhất, giúp giảm độ chệch do dùng tập huấn luyện nhỏ."
+    }
+  },
+  {
+    "id": "de_0022",
+    "page": 22,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're developing a recurrent neural network (RNN) for a real-time translation app used in international business meetings, where speakers often switch between languages rapidly. The app handles individual languages well but struggles with lag during these quick transitions, leading to fragmented translations. Which action should you take to improve the app’s performance?",
+      "vi": "Bạn đang phát triển mạng hồi tiếp (RNN) cho ứng dụng dịch thời gian thực trong các cuộc họp kinh doanh quốc tế. Người nói thường đổi ngôn ngữ rất nhanh. Ứng dụng xử lý tốt từng ngôn ngữ nhưng bị trễ khi chuyển đổi, khiến bản dịch rời rạc. Nên làm gì để cải thiện hiệu năng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Increase the number of nodes in the input and output layers.",
+          "vi": "Tăng số nút ở lớp đầu vào và đầu ra."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Implement stateful long short-term memories (LSTMs).",
+          "vi": "Dùng mạng LSTM duy trì trạng thái giữa các đoạn."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Add convolutional layers before the RNN.",
+          "vi": "Thêm các lớp tích chập trước RNN."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Increase the depth of the network.",
+          "vi": "Tăng độ sâu của mạng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A stateful LSTM carries both its hidden state and cell memory across consecutive segments of the same conversation. This can reduce fragmentation caused by losing context during a language switch. Measure computational latency separately because carrying state alone may not speed up inference.",
+      "vi": "B phù hợp khi bản dịch bị đứt đoạn vì mô hình mất ngữ cảnh giữa các phần đầu vào liên tiếp. LSTM có thể chuyển trạng thái ẩn và trạng thái bộ nhớ sang phần tiếp theo của cùng cuộc hội thoại. Nếu độ trễ xuất phát từ thời gian xử lý mỗi bước, cần đo riêng yếu tố này vì giữ trạng thái không bảo đảm tăng tốc suy luận."
+    }
+  },
+  {
+    "id": "de_0023",
+    "page": 23,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are developing an advanced deep-learning model for a security system that requires real-time facial recognition. The model needs to maintain high accuracy in various lighting conditions, which is challenging due to the complexity of facial features and the variability in image quality. Which of the following architectural modifications should you prioritize?",
+      "vi": "Bạn đang xây dựng mô hình học sâu cho hệ thống an ninh cần nhận diện khuôn mặt theo thời gian thực. Mô hình phải đạt độ chính xác cao trong nhiều điều kiện ánh sáng dù đặc trưng khuôn mặt phức tạp và chất lượng ảnh thay đổi. Nên ưu tiên thay đổi kiến trúc nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Use a shallow convolutional neural network (CNN) with minimal layers.",
+          "vi": "Dùng mạng tích chập nông (CNN) với rất ít lớp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Opt for a generative adversarial network (GAN).",
+          "vi": "Chọn mạng sinh đối kháng (GAN)."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Apply a recurrent neural network (RNN) layer.",
+          "vi": "Dùng một lớp mạng hồi tiếp (RNN)."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Implement a deep convolutional neural network (CNN) with residual connections.",
+          "vi": "Dùng mạng tích chập sâu (CNN) với kết nối tắt kiểu residual."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A deep CNN can learn image features ranging from edges to complex facial structures. Residual connections help gradients propagate through many layers. Verify latency on the target device and accuracy under different lighting conditions.",
+      "vi": "CNN sâu học đặc trưng từ cạnh đến cấu trúc khuôn mặt. Kết nối tắt giúp gradient truyền qua nhiều lớp, hỗ trợ huấn luyện mạng sâu. Cần kiểm tra thêm độ trễ trên thiết bị và độ chính xác ở các mức sáng khác nhau."
+    }
+  },
+  {
+    "id": "de_0024",
+    "page": 24,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You work in a telephone company and are interested in knowing whether your customers would like you to improve the signal quality. You have done the study at a 90% confidence level. You decide to change the confidence interval of the test to 95%. True or false: The power of the test is decreased by changing the confidence interval.",
+      "vi": "Bạn làm tại công ty viễn thông và muốn biết khách hàng có muốn cải thiện chất lượng tín hiệu hay không. Bạn đã nghiên cứu với mức tin cậy 90% rồi quyết định tăng lên 95%. Đúng hay sai? Thay đổi này làm giảm lực kiểm định."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "With sample size, variability, effect size and test design fixed, raising confidence from 90% to 95% lowers α from 0.10 to 0.05. The rejection region shrinks. When the null is false, the probability of detecting the effect (power, 1 − β) decreases.",
+      "vi": "Giữ nguyên cỡ mẫu, độ biến thiên, hiệu ứng thực và loại kiểm định. Khi mức tin cậy tăng từ 90% lên 95%, mức ý nghĩa α giảm từ 0,10 xuống 0,05. Điều kiện bác bỏ H₀ trở nên khắt khe hơn. Khi H₀ sai, xác suất phát hiện được hiệu ứng thực (lực kiểm định 1 − β) vì thế giảm."
+    }
+  },
+  {
+    "id": "de_0025",
+    "page": 25,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You want to apply random forest regression on a dataset with 16 predictors, but you want to only look at four of them when applying each split of the trees. How should the predictors be selected by random forest?",
+      "vi": "Bạn muốn dùng hồi quy rừng ngẫu nhiên với 16 biến dự báo nhưng chỉ xét 4 biến tại mỗi lần tách nút của cây. Rừng ngẫu nhiên nên chọn các biến đó bằng cách nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The predictors with the highest average value should be picked.",
+          "vi": "Chọn các biến có giá trị trung bình cao nhất."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The predictors should be picked randomly.",
+          "vi": "Chọn ngẫu nhiên các biến."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The predictors with the lowest median value should be picked.",
+          "vi": "Chọn các biến có trung vị thấp nhất."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The predictors with the fewest missing values should be picked.",
+          "vi": "Chọn các biến có ít giá trị bị thiếu nhất."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "At each node, randomly choose four of the 16 predictors as candidates, then find the best split among those candidates. Varying the candidate set reduces correlation between trees.",
+      "vi": "Ở mỗi nút, thuật toán lấy ngẫu nhiên 4 trong 16 biến làm ứng viên rồi tìm cách tách tốt nhất trong số đó. Việc thay đổi tập ứng viên giúp giảm tương quan giữa các cây."
+    }
+  },
+  {
+    "id": "de_0026",
+    "page": 26,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Your company’s vaccine production is taking place at three large laboratories L1, L2, and L3. These labs are producing 50%, 25%, and 25% of your total vaccine production, respectively. Some of the vaccines produced do not pass your quality control (QC). The proportion of vaccines produced by L1, L2, and L3 that pass your QC is 9/10, 4/5, and 3/5, respectively. If your QC department finds a faulty vaccine, what is the probability that the dose was obtained from L2?",
+      "vi": "Ba phòng thí nghiệm L1, L2 và L3 lần lượt chiếm 50%, 25% và 25% sản lượng vắc-xin của công ty. Tỷ lệ qua kiểm tra chất lượng tại ba nơi lần lượt là 9/10, 4/5 và 3/5. Nếu bộ phận kiểm tra phát hiện một liều lỗi, xác suất liều đó đến từ L2 bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1/4",
+          "vi": "1/4"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1/3",
+          "vi": "1/3"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1/2",
+          "vi": "1/2"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "3/4",
+          "vi": "3/4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "For every 100 doses, the expected faulty counts are 50 × (1 − 9/10) = 5 from L1, 25 × (1 − 4/5) = 5 from L2 and 25 × (1 − 3/5) = 10 from L3. Conditioning on a faulty dose gives 5/(5 + 5 + 10) = 1/4 for L2.",
+      "vi": "Xét 100 liều theo các tỷ lệ trong đề. L1 có 50 × (1 − 9/10) = 5 liều lỗi, L2 có 25 × (1 − 4/5) = 5 liều lỗi và L3 có 25 × (1 − 3/5) = 10 liều lỗi. Vì đã biết liều được chọn là liều lỗi, xác suất nó đến từ L2 là 5/(5 + 5 + 10) = 1/4."
+    }
+  },
+  {
+    "id": "de_0027",
+    "page": 27,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're a data scientist at a financial institution developing a deep-learning model to analyze an increasing volume of transactions. The model struggles with scalability and needs to maintain performance despite the increasing transaction volume. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn là nhà khoa học dữ liệu tại một tổ chức tài chính, đang phát triển mô hình học sâu để phân tích lượng giao dịch ngày càng tăng. Mô hình khó mở rộng nhưng vẫn cần duy trì hiệu năng khi số giao dịch tăng. Nên làm gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Use a serverless computing framework for model inference.",
+          "vi": "Dùng nền tảng điện toán không máy chủ để chạy suy luận."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Implement distributed data processing and model training across multiple nodes.",
+          "vi": "Phân tán việc xử lý dữ liệu và huấn luyện mô hình trên nhiều nút."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Increase the batch size during training.",
+          "vi": "Tăng kích thước lô khi huấn luyện."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Apply gradient checkpointing during training.",
+          "vi": "Áp dụng kỹ thuật lưu điểm kiểm tra gradient khi huấn luyện."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Distributing processing and training across multiple nodes increases total capacity as transaction volume grows. A addresses inference only. If serving predictions is the sole bottleneck, measure serving throughput and latency before deciding.",
+      "vi": "B cho phép chia dữ liệu và công việc huấn luyện cho nhiều nút, giúp tăng tổng năng lực xử lý khi số giao dịch tăng. A chỉ đề cập đến giai đoạn chạy dự đoán. Nếu khó khăn thực tế chỉ nằm ở việc phục vụ yêu cầu dự đoán, cần đo thông lượng và độ trễ ở giai đoạn đó trước khi chọn giải pháp."
+    }
+  },
+  {
+    "id": "de_0028",
+    "page": 28,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "While collecting data on the weight of children in the age group of 5–10 years, you find that the mean weight of children was 14 kg and that the weight of 7 kg was the most frequent in your data set. You want to use the empirical relationship between the mode, median, and mean to estimate the median weight of children in your sample. What is your estimate?",
+      "vi": "Khi thu thập cân nặng của trẻ 5–10 tuổi, bạn thấy cân nặng trung bình là 14 kg và mức xuất hiện nhiều nhất là 7 kg. Dùng quan hệ thực nghiệm giữa mốt, trung vị và trung bình, bạn ước lượng trung vị cân nặng trong mẫu là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "10.67 kg",
+          "vi": "10.67 kg"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "11.67 kg",
+          "vi": "11.67 kg"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "12.00 kg",
+          "vi": "12.00 kg"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "14.00 kg",
+          "vi": "14.00 kg"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The empirical relationship is mode ≈ 3 × median − 2 × mean. Rearranging gives median ≈ (7 + 2 × 14)/3 = 35/3 ≈ 11.67 kg. This is an estimate.",
+      "vi": "Theo công thức thực nghiệm, mốt ≈ 3 × trung vị − 2 × trung bình. Suy ra trung vị ≈ (7 + 2 × 14)/3 = 35/3 ≈ 11,67 kg. Đây chỉ là ước lượng."
+    }
+  },
+  {
+    "id": "de_0029",
+    "page": 29,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying regression on a dataset with one target and four independent variables. You have already fitted four different models and have gotten the AIC for the test set for all of them. The results are shown below. Which of the models should you choose for the final analysis?",
+      "vi": "Bạn thực hiện hồi quy trên dữ liệu có một biến đích và bốn biến độc lập. Bạn đã khớp bốn mô hình và thu được chỉ số AIC trên tập kiểm tra cho từng mô hình như bảng dưới. Nên chọn mô hình nào để phân tích cuối cùng?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Model 4 has the lowest AIC at 1.2, below 10.3, 105 and 103.4. AIC = 2k − 2 ln(L̂), where k is the number of estimated parameters and L̂ is the maximized likelihood. Standard AIC uses the fitting data, so the reference to test-set AIC is unusual.",
+      "vi": "Chọn mô hình 4 vì AIC = 1,2 là nhỏ nhất trong bốn giá trị 10,3, 105, 103,4 và 1,2. AIC = 2k − 2 ln(L̂), trong đó k là số tham số ước lượng và L̂ là giá trị cực đại của hàm hợp lý. AIC thông thường được tính trên dữ liệu dùng để khớp mô hình. Cụm “AIC trên tập kiểm tra” trong đề không phải cách dùng chuẩn."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Model",
+          "AIC"
+        ],
+        "rows": [
+          [
+            "1",
+            "10.3"
+          ],
+          [
+            "2",
+            "105"
+          ],
+          [
+            "3",
+            "103.4"
+          ],
+          [
+            "4",
+            "1.2"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Mô hình",
+          "AIC"
+        ],
+        "rows": [
+          [
+            "1",
+            "10.3"
+          ],
+          [
+            "2",
+            "105"
+          ],
+          [
+            "3",
+            "103.4"
+          ],
+          [
+            "4",
+            "1.2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "de_0030",
+    "page": 30,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're a data scientist at an e-commerce company developing a neural network for personalized shopping recommendations. The model is overfitting, resulting in highly specific recommendations based on a narrow set of user interactions, limiting product discovery. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn là nhà khoa học dữ liệu tại công ty thương mại điện tử, đang xây dựng mạng nơ-ron gợi ý mua sắm cá nhân hóa. Mô hình quá khớp nên chỉ đề xuất những sản phẩm rất sát với một nhóm nhỏ tương tác, hạn chế khả năng khám phá sản phẩm. Nên làm gì để cải thiện mô hình?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Increase the dataset size with synthetic user interaction data.",
+          "vi": "Tăng kích thước tập dữ liệu bằng các tương tác người dùng tổng hợp."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Apply dropout in densely connected layers.",
+          "vi": "Áp dụng dropout trong các lớp kết nối đầy đủ."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Integrate a simpler linear regression model.",
+          "vi": "Tích hợp mô hình hồi quy tuyến tính đơn giản hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Use a larger neural network with more parameters.",
+          "vi": "Dùng mạng nơ-ron lớn hơn với nhiều tham số hơn."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Dropout randomly switches off some units during training. This reduces reliance on overly specific combinations of features and can improve generalization to new user interactions.",
+      "vi": "Dropout tạm tắt ngẫu nhiên một phần nơ-ron khi huấn luyện. Nhờ đó mô hình bớt phụ thuộc vào các tổ hợp đặc trưng quá đặc thù và có thể khái quát tốt hơn cho tương tác mới."
+    }
+  },
+  {
+    "id": "de_0031",
+    "page": 31,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying k-means clustering to geospatial coordinates (latitude and longitude) of various cities across the U.S. to identify climate regions. Which distance metric is most appropriate to ensure the clustering reflects the true physical proximity between cities on Earth’s surface?",
+      "vi": "Bạn dùng k-means để phân cụm tọa độ địa lý (vĩ độ và kinh độ) của các thành phố trên khắp nước Mỹ nhằm xác định các vùng khí hậu. Thước đo khoảng cách nào phản ánh tốt nhất độ gần nhau thực tế giữa các thành phố trên bề mặt Trái Đất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Haversine distance",
+          "vi": "Khoảng cách Haversine"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Euclidean distance",
+          "vi": "Khoảng cách Euclid"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Manhattan distance",
+          "vi": "Khoảng cách Manhattan"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Chebyshev distance",
+          "vi": "Khoảng cách Chebyshev"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Haversine measures great-circle distance on a spherical approximation of Earth. A degree of longitude covers less ground at higher latitudes. A is the appropriate measure for this question. For direct use of Haversine, consider k-medoids because standard k-means minimizes squared Euclidean distances to arithmetic means.",
+      "vi": "Haversine tính độ dài cung tròn lớn giữa hai vị trí trên Trái Đất khi xấp xỉ bề mặt bằng hình cầu. Điều này quan trọng vì cùng một độ chênh kinh độ tương ứng với khoảng cách khác nhau ở mỗi vĩ độ. Chọn A cho câu hỏi về thước đo. Để dùng trực tiếp khoảng cách này có thể chọn k-medoids, vì k-means chuẩn tối ưu tổng khoảng cách Euclid bình phương đến các tâm trung bình."
+    }
+  },
+  {
+    "id": "de_0032",
+    "page": 32,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "A DBSCAN (Density-Based Spatial Clustering of Applications with Noise) model is executed with the min_samples (minimum points to form a dense region) hyperparameter set to 4. The algorithm identifies an isolated group of five points where every single point is within the neighborhood radius (eps) of all four other points in the group (meaning each point has a total of five points in its neighborhood). How many of the five points in this specific group will the algorithm designate as core points?",
+      "vi": "Một mô hình phân cụm theo mật độ DBSCAN có min_samples (số điểm tối thiểu để tạo vùng dày đặc) bằng 4. Trong một nhóm biệt lập gồm 5 điểm, mỗi điểm đều nằm trong bán kính eps của cả 4 điểm còn lại. Như vậy lân cận mỗi điểm có tổng cộng 5 điểm. Thuật toán sẽ xác định bao nhiêu điểm lõi trong nhóm?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0",
+          "vi": "0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "5",
+          "vi": "5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Every point has four neighbors plus itself, giving 5 ≥ 4. DBSCAN tests the core condition separately for each point, so all five qualify.",
+      "vi": "Mỗi điểm có 4 điểm khác và chính nó trong lân cận, tổng cộng 5 ≥ 4. Điều kiện điểm lõi được kiểm tra riêng cho từng điểm nên cả 5 điểm đều là điểm lõi."
+    }
+  },
+  {
+    "id": "de_0033",
+    "page": 33,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You're working on an automotive project that’s integrating neural networks with augmented reality (AR) to develop advanced driver-assistance systems (ADAS). This system aims to provide real-time, enhanced visual information to drivers, improving safety and navigation. Which approach should you take?",
+      "vi": "Bạn đang tích hợp mạng nơ-ron với thực tế tăng cường (AR) trong dự án ô tô để phát triển hệ thống hỗ trợ lái xe nâng cao (ADAS). Hệ thống cần bổ sung thông tin trực quan theo thời gian thực cho người lái để tăng an toàn và hỗ trợ điều hướng. Nên chọn cách nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Focus on AR visualization, using neural networks for back-end data processing.",
+          "vi": "Tập trung vào hiển thị AR và dùng mạng nơ-ron để xử lý dữ liệu ở phía máy chủ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Use neural networks to interpret and augment real-time road and traffic data for AR displays.",
+          "vi": "Dùng mạng nơ-ron để diễn giải và bổ sung thông tin đường sá, giao thông theo thời gian thực cho màn hình AR."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Implement neural networks for post-drive analysis, not for real-time AR integration.",
+          "vi": "Dùng mạng nơ-ron để phân tích sau chuyến đi, không tích hợp AR theo thời gian thực."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Apply neural networks only for the initial calibration of AR systems.",
+          "vi": "Chỉ dùng mạng nơ-ron để hiệu chỉnh hệ thống AR ban đầu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Interpreting road and traffic data as they arrive lets the system identify lanes, vehicles or hazards and overlay relevant information while the driver can still act on it.",
+      "vi": "Phương án B cho phép nhận diện làn đường, phương tiện hoặc vật cản ngay trong lúc xe chạy rồi đưa thông tin phù hợp lên màn hình AR. Cách này đáp ứng yêu cầu hỗ trợ người lái tức thời."
+    }
+  },
+  {
+    "id": "de_0034",
+    "page": 34,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are running in the next election for the student union. 80 out of the 100 students in a sample have indicated that they would support you. What is the interval estimate for the percentage of votes in your favor at the 95% level of confidence?",
+      "vi": "Bạn ứng cử trong kỳ bầu cử hội sinh viên sắp tới. Trong mẫu 100 sinh viên, 80 người cho biết sẽ ủng hộ bạn. Khoảng ước lượng tỷ lệ phiếu ủng hộ ở mức tin cậy 95% là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "70.00% < p < 90.00%",
+          "vi": "70.00% < p < 90.00%"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "72.16% < p < 87.84%",
+          "vi": "72.16% < p < 87.84%"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "74.88% < p < 85.12%",
+          "vi": "74.88% < p < 85.12%"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "75.25% < p < 84.75%",
+          "vi": "75.25% < p < 84.75%"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The sample proportion is 0.80. Its standard error is √(0.8 × 0.2/100) = 0.04. The approximate 95% interval is 0.80 ± 1.96 × 0.04, giving 72.16% to 87.84%.",
+      "vi": "Tỷ lệ mẫu là 0,8 và sai số chuẩn là √(0,8 × 0,2/100) = 0,04. Khoảng xấp xỉ chuẩn 95% là 0,8 ± 1,96 × 0,04, tức từ 72,16% đến 87,84%."
+    }
+  },
+  {
+    "id": "de_0035",
+    "page": 35,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Your team needs to enhance the computer vision system of an autonomous vehicle. The focus is on developing a robust neural network model that can accurately detect and classify road signs, especially in varying weather conditions. Which of the following neural network approaches should you use?",
+      "vi": "Nhóm bạn cần cải thiện hệ thống thị giác máy tính của xe tự lái. Mục tiêu là xây dựng mạng nơ-ron có khả năng phát hiện và phân loại chính xác biển báo, đặc biệt khi thời tiết thay đổi. Nên dùng cách nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Convolutional neural network (CNN) with data augmentation",
+          "vi": "Mạng tích chập (CNN) có tăng cường dữ liệu"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Recurrent neural network (RNN) with data augmentation",
+          "vi": "Mạng hồi tiếp (RNN) có tăng cường dữ liệu"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Recurrent neural network (RNN) without data augmentation",
+          "vi": "Mạng hồi tiếp (RNN) không tăng cường dữ liệu"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Convolutional neural network (CNN) without data augmentation",
+          "vi": "Mạng tích chập (CNN) không tăng cường dữ liệu"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A CNN learns the shapes and spatial features of signs. Varying brightness and contrast or simulating rain and fog during training helps it recognize the same signs in different weather.",
+      "vi": "CNN học hình dạng và đặc trưng không gian của biển báo. Tăng cường dữ liệu bằng cách thay đổi ánh sáng, độ tương phản hoặc mô phỏng mưa, sương giúp mạng nhận diện cùng một biển báo trong nhiều điều kiện."
+    }
+  },
+  {
+    "id": "de_0036",
+    "page": 36,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are gathering data to examine the relationship between average daily temperature and your ice cream company’s sales. Your plot of sales against temperature is shown below. True or false: From the plot, we can infer that lower temperatures cause sales to dip, and higher temperatures cause sales to spike.",
+      "vi": "Bạn thu thập dữ liệu để nghiên cứu mối quan hệ giữa nhiệt độ trung bình ngày và doanh số của công ty kem. Biểu đồ doanh số theo nhiệt độ được trình bày bên dưới. Đúng hay sai? Từ biểu đồ, có thể suy ra nhiệt độ thấp khiến doanh số giảm và nhiệt độ cao khiến doanh số tăng vọt."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [
+      {
+        "src": "/exams/special-bonus-sales.svg",
+        "caption": {
+          "en": "Ice cream sales tend to rise with daily temperature. The plot is redrawn from the source image.",
+          "vi": "Doanh số kem có xu hướng tăng theo nhiệt độ trong ngày. Biểu đồ được vẽ lại theo ảnh gốc."
+        }
+      }
+    ],
+    "solution": {
+      "en": "The upward trend indicates a positive association. Observational data alone cannot rule out factors such as season, holidays or foot traffic. The plot does not establish causation.",
+      "vi": "Các điểm có xu hướng đi lên nên dữ liệu cho thấy tương quan dương. Biểu đồ quan sát chưa loại trừ yếu tố gây nhiễu như mùa, kỳ nghỉ hay lượng khách, do đó chưa thể kết luận quan hệ nhân quả."
+    }
+  },
+  {
+    "id": "de_0037",
+    "page": 37,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are developing a custom neural network architecture for a brain-computer interface that translates neural signals into digital commands. The challenge is ensuring the model accurately interprets a wide range of neural signal patterns. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn đang thiết kế mạng nơ-ron riêng cho giao diện não–máy tính chuyển tín hiệu thần kinh thành lệnh số. Thách thức là diễn giải chính xác nhiều dạng tín hiệu thần kinh khác nhau. Nên làm gì để cải thiện mô hình?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Implement a hybrid convolutional-spike neural network for diverse signal processing.",
+          "vi": "Dùng mạng lai giữa mạng tích chập và mạng phát xung để xử lý nhiều dạng tín hiệu."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Employ a deep reinforcement learning algorithm with continuous control.",
+          "vi": "Dùng thuật toán học tăng cường sâu với điều khiển liên tục."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Integrate a bio-inspired neural coding layer.",
+          "vi": "Tích hợp lớp mã hóa thần kinh lấy cảm hứng từ sinh học."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Use a generative adversarial network (GAN) for real-time signal augmentation.",
+          "vi": "Dùng mạng sinh đối kháng (GAN) để tăng cường tín hiệu theo thời gian thực."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A combines convolutional filters for local patterns across channels or time with spiking neurons that can represent event timing. This is useful when both kinds of information matter. C could also be suitable depending on the signal and encoding. The question provides no comparative performance data.",
+      "vi": "A kết hợp bộ lọc tích chập để trích xuất mẫu cục bộ theo kênh hoặc thời gian với nơ-ron phát xung để biểu diễn thời điểm xuất hiện xung. Hai cơ chế bổ sung cho nhau khi tín hiệu có cả cấu trúc cục bộ lẫn thông tin về thời điểm. C cũng có thể phù hợp tùy cách thu và mã hóa tín hiệu. Đề chưa có dữ liệu so sánh hai cách."
+    }
+  },
+  {
+    "id": "de_0038",
+    "page": 38,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You work with radar to capture the movements of sharks and small fish in the ocean. The signals from the radar can be 0, 1, or 2 for shark movements, but only 0 or 1 for small fish movements. The joint probability density function for these two kinds of signals is given in the table below. What is the conditional probability of getting the signal 0 due to small fish movements given that the radar signal for sharks is 2?",
+      "vi": "Bạn dùng radar ghi nhận chuyển động của cá mập và cá nhỏ trong đại dương. Tín hiệu cá mập có thể là 0, 1 hoặc 2, còn tín hiệu cá nhỏ chỉ có thể là 0 hoặc 1. Bảng dưới cho phân phối xác suất đồng thời của hai tín hiệu. Biết tín hiệu cá mập là 2, xác suất tín hiệu cá nhỏ là 0 bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.0",
+          "vi": "0.0"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.5",
+          "vi": "0.5"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1.5",
+          "vi": "1.5"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "2.5",
+          "vi": "2.5"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "In the column for shark signal 2, each row has probability 1/8. The conditional probability is (1/8)/(1/8 + 1/8) = 1/2 = 0.5.",
+      "vi": "Trong cột tín hiệu cá mập bằng 2, hai hàng đều có xác suất 1/8. Xác suất cần tìm là (1/8)/(1/8 + 1/8) = 1/2 = 0,5."
+    },
+    "table": {
+      "en": {
+        "columns": [
+          "Signals due to small fish movements",
+          "Shark signal 0",
+          "Shark signal 1",
+          "Shark signal 2"
+        ],
+        "rows": [
+          [
+            "0",
+            "1/8",
+            "2/8",
+            "1/8"
+          ],
+          [
+            "1",
+            "2/8",
+            "1/8",
+            "1/8"
+          ]
+        ]
+      },
+      "vi": {
+        "columns": [
+          "Tín hiệu do cá nhỏ di chuyển",
+          "Tín hiệu cá mập 0",
+          "Tín hiệu cá mập 1",
+          "Tín hiệu cá mập 2"
+        ],
+        "rows": [
+          [
+            "0",
+            "1/8",
+            "2/8",
+            "1/8"
+          ],
+          [
+            "1",
+            "2/8",
+            "1/8",
+            "1/8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "de_0039",
+    "page": 39,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "In a project to optimize algorithmic trading strategies, your team is experimenting with reinforcement learning (RL) to maximize long-term investment returns. The RL model must adapt to volatile market conditions and learn from successful and unsuccessful trades. Which algorithm should you use to optimize the model’s performance?",
+      "vi": "Trong dự án tối ưu chiến lược giao dịch thuật toán, nhóm bạn thử học tăng cường (RL) nhằm tối đa hóa lợi nhuận đầu tư dài hạn. Mô hình cần thích ứng với biến động thị trường và học từ cả giao dịch thành công lẫn thất bại. Nên chọn thuật toán nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Proximal policy optimization (PPO)",
+          "vi": "Tối ưu chính sách lân cận (PPO)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Q-learning",
+          "vi": "Q-learning"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Deep deterministic policy gradient (DDPG)",
+          "vi": "Gradient chính sách tất định sâu (DDPG)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Monte Carlo Tree Search",
+          "vi": "Tìm kiếm cây Monte Carlo"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "PPO uses estimated advantages to favor actions that performed better than expected and discourage those that performed worse. Clipping the probability ratio in the objective helps limit excessive updates. A is a reasonable choice, but the action space and evaluation results would be needed to establish which algorithm performs best.",
+      "vi": "PPO dùng lợi thế ước lượng để tăng xác suất của hành động có kết quả tốt hơn kỳ vọng và giảm xác suất của hành động kém hơn kỳ vọng. Việc cắt tỷ số xác suất trong hàm mục tiêu giúp hạn chế các bước cập nhật quá lớn. Đây là lý do chọn A. Đề chưa cho biết không gian hành động hay kết quả thử nghiệm để kết luận PPO tối ưu duy nhất."
+    }
+  },
+  {
+    "id": "de_0040",
+    "page": 40,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "To improve your company’s chatbot, you’re exploring the latest advancements in neural network models. The goal is to enhance the chatbot’s ability to provide contextually relevant responses, a key factor in user satisfaction and engagement. Which neural network models should you use?",
+      "vi": "Để cải thiện chatbot của công ty, bạn đang tìm hiểu những tiến bộ mới nhất về mô hình mạng nơ-ron. Mục tiêu là giúp chatbot trả lời sát ngữ cảnh hơn, yếu tố quan trọng đối với sự hài lòng và mức độ tương tác của người dùng. Nên dùng loại mô hình nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Traditional long short-term memory (LSTM) networks",
+          "vi": "Mạng bộ nhớ dài ngắn hạn (LSTM) truyền thống"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Autoencoders",
+          "vi": "Bộ tự mã hóa"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Convolutional neural networks (CNNs)",
+          "vi": "Mạng nơ-ron tích chập (CNN)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Transformer-based models",
+          "vi": "Mô hình dựa trên Transformer"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Transformer self-attention relates words and turns within the context window. The chatbot can use relevant details from earlier messages when composing a reply.",
+      "vi": "Cơ chế tự chú ý của Transformer cho phép mô hình liên hệ các từ và lượt thoại trong cửa sổ ngữ cảnh. Nhờ đó chatbot có thể dựa vào các chi tiết trước đó để tạo câu trả lời phù hợp."
+    }
+  },
+  {
+    "id": "de_0041",
+    "page": 41,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are researching the effects of COVID-19 on the local populations of three large US cities: New York, Chicago, and Los Angeles. You travel to each city and collect blood samples from 250, 350, and 400 random patients from hospitals in New York, Chicago, and Los Angeles, respectively. What kind of sampling did you use?",
+      "vi": "Bạn nghiên cứu tác động của COVID-19 lên dân cư ba thành phố lớn của Mỹ là New York, Chicago và Los Angeles. Bạn đến từng thành phố và lấy mẫu máu từ lần lượt 250, 350 và 400 bệnh nhân chọn ngẫu nhiên tại các bệnh viện. Bạn đã dùng cách lấy mẫu nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Multi-stage sampling",
+          "vi": "Lấy mẫu nhiều giai đoạn"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Stratified sampling",
+          "vi": "Lấy mẫu phân tầng"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Blind sampling",
+          "vi": "Lấy mẫu mù"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Cluster sampling",
+          "vi": "Lấy mẫu cụm"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "The three cities are predefined strata. Random samples of 250, 350 and 400 patients are drawn within them. There is no separate random selection of hospitals specified, so B fits better than multistage sampling. Hospital patients may still be unrepresentative of all residents.",
+      "vi": "Mỗi thành phố là một tầng đã xác định trước. Nghiên cứu lấy mẫu ngẫu nhiên trong cả ba tầng, lần lượt 250, 350 và 400 người. Đề không mô tả bước chọn ngẫu nhiên các bệnh viện trước khi chọn bệnh nhân nên B phù hợp hơn lấy mẫu nhiều giai đoạn. Việc chỉ khảo sát bệnh nhân vẫn có thể gây sai lệch khi suy rộng ra toàn bộ cư dân."
+    }
+  },
+  {
+    "id": "de_0042",
+    "page": 42,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are an AI engineer at a security company developing a smart surveillance system. The AI model struggles to accurately interpret a wide range of human activities under varying environmental conditions and needs to distinguish between normal and suspicious behaviors. Which of the following should you use to improve the system’s performance?",
+      "vi": "Bạn là kỹ sư AI phát triển hệ thống giám sát thông minh tại công ty an ninh. Mô hình khó nhận diện chính xác nhiều hoạt động của con người trong các điều kiện môi trường khác nhau và cần phân biệt hành vi bình thường với hành vi đáng ngờ. Nên dùng phương án nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A transformer-based model",
+          "vi": "Mô hình dựa trên Transformer"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A Siamese network",
+          "vi": "Mạng Siamese"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "An I3D convolutional network",
+          "vi": "Mạng tích chập I3D"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "An optical flow technique with convolutional neural networks (CNNs)",
+          "vi": "Kỹ thuật luồng quang học kết hợp mạng tích chập (CNN)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "I3D convolves over two spatial dimensions and time. Multiple frames can distinguish a person standing still from someone falling. D also models movement through optical flow. Comparing these approaches would require labeled videos covering the relevant environments and behaviors.",
+      "vi": "C là lựa chọn hợp lý vì I3D học đặc trưng theo cả hai chiều không gian và chiều thời gian. Chẳng hạn, nhiều khung hình liên tiếp giúp phân biệt người đang đứng với người vừa ngã. D cũng khai thác chuyển động bằng luồng quang học. Để so sánh hai cách cần đánh giá trên video có điều kiện môi trường và nhãn hành vi phù hợp."
+    }
+  },
+  {
+    "id": "de_0043",
+    "page": 43,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Bear Grylls, a British adventurer and television presenter, encounters very heavy rain an average of 14 times a week during tours. Every time he encounters heavy rain, he covers his head with large leaves. What is the probability that he covers his head with leaves only 11 times on an 11-day tour?",
+      "vi": "Bear Grylls, nhà thám hiểm và người dẫn chương trình truyền hình người Anh, gặp mưa rất lớn trung bình 14 lần mỗi tuần khi đi thực địa. Mỗi lần gặp mưa lớn, ông dùng lá to che đầu. Xác suất ông che đầu bằng lá đúng 11 lần trong chuyến đi 11 ngày là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "0.0023",
+          "vi": "0.0023"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "0.0034",
+          "vi": "0.0034"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "0.0041",
+          "vi": "0.0041"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "0.0052",
+          "vi": "0.0052"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Assume independent heavy rain events at a constant rate and one head covering per event. In 11 days the expected count is λ = (14/7) × 11 = 22. For exactly 11 events, P(X = 11) = exp(−22) × 22¹¹/11! ≈ 0.00408334, which rounds to 0.0041 (C). The mean rate alone does not establish the Poisson assumption.",
+      "vi": "Giả sử các lần gặp mưa lớn xảy ra độc lập với tốc độ trung bình không đổi và mỗi lần mưa tương ứng một lần che đầu. Trong 11 ngày, số lần kỳ vọng là λ = (14/7) × 11 = 22. Đề hỏi đúng 11 lần nên dùng P(X = 11) = e^(−22) × 22¹¹/11! ≈ 0,00408334, làm tròn thành 0,0041 (C). Chỉ biết số lần trung bình thì chưa đủ để khẳng định phân phối Poisson."
+    }
+  },
+  {
+    "id": "de_0044",
+    "page": 44,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are training a model using the AdaBoost algorithm. After the first iteration, observations 1 and 2 are correctly classified, while observations 3 and 4 are misclassified. Which of the following describes the weight updates for the next iteration?",
+      "vi": "Bạn đang huấn luyện mô hình bằng AdaBoost. Sau vòng đầu tiên, quan sát 1 và 2 được phân loại đúng, còn quan sát 3 và 4 bị phân loại sai. Phương án nào mô tả cách cập nhật trọng số cho vòng tiếp theo?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "The weights of both observations 1 and 3 increase.",
+          "vi": "Trọng số của cả quan sát 1 và 3 đều tăng."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "The weights of both observations 1 and 3 decrease.",
+          "vi": "Trọng số của cả quan sát 1 và 3 đều giảm."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "The weight of observation 1 increases, and the weight of observation 3 decreases.",
+          "vi": "Trọng số của quan sát 1 tăng và của quan sát 3 giảm."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "The weight of observation 1 decreases, and the weight of observation 3 increases.",
+          "vi": "Trọng số của quan sát 1 giảm và của quan sát 3 tăng."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "In binary AdaBoost with weighted error 0 < ε < 0.5, α = ½ ln((1 − ε)/ε) > 0. Before normalization, correctly classified observation 1 receives a factor of exp(−α) and misclassified observation 3 receives exp(α), giving D. If these are the only four observations and have equal weights, ε = 2/4 and α = 0. The weights then stay unchanged or training stops, so none of the choices describes that special case.",
+      "vi": "Trong AdaBoost nhị phân, nếu lỗi có trọng số ε của bộ phân loại nằm giữa 0 và 0,5 thì α = ½ ln((1 − ε)/ε) > 0. Trước khi chuẩn hóa, mẫu 1 được dự đoán đúng nên trọng số nhân với exp(−α), còn mẫu 3 bị dự đoán sai nên trọng số nhân với exp(α). Vì vậy D là đáp án dự kiến. Nếu chỉ có đúng bốn mẫu đồng trọng số, ε = 2/4 = 0,5 nên α = 0. Trọng số sẽ giữ nguyên hoặc thuật toán dừng, và cả bốn lựa chọn đều không khớp trường hợp này."
+    }
+  },
+  {
+    "id": "de_0045",
+    "page": 45,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying gender classification and want to estimate the portion of correctly classified observation. Which metric should you use?",
+      "vi": "Bạn thực hiện phân loại giới tính và muốn ước lượng tỷ lệ quan sát được phân loại đúng trong toàn bộ dữ liệu. Nên dùng chỉ số nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Precision",
+          "vi": "Độ chính xác của dự đoán dương (Precision)"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Duality",
+          "vi": "Tính đối ngẫu (Duality)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Accuracy",
+          "vi": "Tỷ lệ dự đoán đúng tổng thể (Accuracy)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Recall",
+          "vi": "Độ bao phủ (Recall)"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Accuracy is the number of correct predictions divided by the total number of observations. For binary classification it equals (TP + TN)/(TP + TN + FP + FN).",
+      "vi": "Accuracy bằng số quan sát phân loại đúng chia tổng số quan sát. Trong trường hợp hai lớp, công thức là (TP + TN)/(TP + TN + FP + FN)."
+    }
+  },
+  {
+    "id": "de_0046",
+    "page": 46,
+    "section": 2,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are the director of student wellness at a large school. To get a sense of students’ satisfaction with the amenities, you choose a few classes at random, and then include all students from those classes in your sample. What sampling technique did you use?",
+      "vi": "Bạn phụ trách phúc lợi học sinh tại một trường lớn. Để tìm hiểu mức độ hài lòng về tiện ích của trường, bạn chọn ngẫu nhiên một số lớp rồi đưa toàn bộ học sinh của các lớp đó vào mẫu. Bạn đã dùng kỹ thuật nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Quota sampling",
+          "vi": "Lấy mẫu hạn ngạch"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Stratified sampling",
+          "vi": "Lấy mẫu phân tầng"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Cluster sampling",
+          "vi": "Lấy mẫu cụm"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Convenience sampling",
+          "vi": "Lấy mẫu thuận tiện"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Each class is a natural cluster. Randomly selecting some classes and including every student in them is one-stage cluster sampling.",
+      "vi": "Mỗi lớp là một cụm tự nhiên. Việc chọn ngẫu nhiên một số cụm rồi khảo sát toàn bộ thành viên trong các cụm được chọn là lấy mẫu cụm một giai đoạn."
+    }
+  },
+  {
+    "id": "de_0047",
+    "page": 47,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are an AI engineer at a customer service company. You’re enhancing a chatbot to provide more contextually relevant responses in prolonged interactions. The model often loses track of the conversation context in extended dialogues. Which model should you implement to improve the system’s performance?",
+      "vi": "Bạn là kỹ sư AI tại công ty dịch vụ khách hàng, đang cải thiện chatbot để trả lời sát ngữ cảnh hơn trong các cuộc trao đổi kéo dài. Mô hình thường quên ngữ cảnh khi hội thoại dài. Nên dùng mô hình nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "BERT",
+          "vi": "BERT"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "GPT-4",
+          "vi": "GPT-4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "KeyBERT",
+          "vi": "KeyBERT"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Auto-GNN",
+          "vi": "Auto-GNN"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "GPT-4 can generate replies from multiple conversation turns supplied within its context window. BERT primarily encodes text, KeyBERT extracts keywords, and Auto-GNN targets graph data.",
+      "vi": "Trong bốn phương án, GPT-4 phù hợp trực tiếp với việc tạo câu trả lời dựa trên nhiều lượt hội thoại. Cần cung cấp lịch sử liên quan trong cửa sổ ngữ cảnh. BERT chủ yếu dùng để mã hóa văn bản, KeyBERT để trích từ khóa và Auto-GNN cho dữ liệu đồ thị."
+    }
+  },
+  {
+    "id": "de_0048",
+    "page": 48,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying classification on a dataset of two classes and know that the “log odds” value of the positive class is equal to 1. What is the probability of belonging to the positive class for a randomly selected observation?",
+      "vi": "Bạn thực hiện phân loại trên tập dữ liệu hai lớp và biết log-odds của lớp dương bằng 1. Xác suất một quan sát chọn ngẫu nhiên thuộc lớp dương bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "2e",
+          "vi": "2e"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "1/(1+e⁰)",
+          "vi": "1/(1+e⁰)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "1/(1+e¹)",
+          "vi": "1/(1+e¹)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "1/e²",
+          "vi": "1/e²"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "None of the above",
+          "vi": "Không phương án nào đúng"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "E"
+    ],
+    "images": [],
+    "solution": {
+      "en": "If ln(p/(1 − p)) = 1, then p/(1 − p) = e and p = e/(1 + e) ≈ 0.731059. A exceeds 1, B is 0.5, C is about 0.2689 and D is about 0.1353. C would need an exponent of −1. E was added to the web version because none of the four original choices matches.",
+      "vi": "Gọi p là xác suất thuộc lớp dương. Từ ln(p/(1 − p)) = 1 suy ra p/(1 − p) = e, nên p = e/(1 + e) ≈ 0,731059. Kiểm tra nhanh, log-odds dương đòi hỏi p > 0,5. A lớn hơn 1, B bằng 0,5, C xấp xỉ 0,2689 và D xấp xỉ 0,1353. Cả hai ảnh đều ghi C với số mũ +1. Để đúng, biểu thức phải là 1/(1 + e⁻¹). Bản web bổ sung phương án E vì cả bốn phương án gốc đều không khớp."
+    }
+  },
+  {
+    "id": "de_0049",
+    "page": 49,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are a machine learning engineer at a marine robotics company. You’re developing a computer vision system for an autonomous underwater vehicle. The system needs to accurately identify and classify various marine species under varying lighting conditions and turbidity levels. Which of the following should you use to optimize the system’s performance?",
+      "vi": "Bạn là kỹ sư học máy tại công ty robot biển, đang phát triển hệ thống thị giác máy tính cho phương tiện tự hành dưới nước. Hệ thống cần nhận diện và phân loại chính xác các loài sinh vật biển khi ánh sáng và độ đục của nước thay đổi. Nên dùng phương án nào?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A deep convolutional neural network (CNN) with real-time data augmentation",
+          "vi": "Mạng tích chập sâu (CNN) với tăng cường dữ liệu theo thời gian thực"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A standard convolutional neural network (CNN) with fixed preprocessing for all images",
+          "vi": "Mạng tích chập tiêu chuẩn (CNN) với cùng quy trình tiền xử lý cố định cho mọi ảnh"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A generative adversarial network (GAN)",
+          "vi": "Mạng sinh đối kháng (GAN)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A recurrent neural network",
+          "vi": "Mạng nơ-ron hồi tiếp"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A deep CNN learns visual features for classification. Generating variations in brightness, color, blur and contrast during training helps it cope with changing underwater visibility.",
+      "vi": "CNN sâu học các đặc trưng hình ảnh cần cho phân loại. Tạo biến thể về độ sáng, màu sắc, độ mờ và tương phản trong lúc huấn luyện giúp mô hình thích ứng với nhiều điều kiện nước khác nhau."
+    }
+  },
+  {
+    "id": "de_0050",
+    "page": 50,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You take random guessing as a baseline model in the case of a two-class classification task. True or false: The minimal accuracy threshold should be 0.6 for this type of model to be considered good.",
+      "vi": "Bạn dùng đoán ngẫu nhiên làm mô hình cơ sở trong bài toán phân loại hai lớp. Đúng hay sai? Ngưỡng accuracy tối thiểu để mô hình loại này được coi là tốt phải là 0,6."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "True",
+          "vi": "Đúng"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "False",
+          "vi": "Sai"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Guessing uniformly between two classes gives an expected accuracy of 0.5. There is no universal threshold of 0.6 for good performance. With a 90% majority class, always predicting that class already gives 0.9 accuracy.",
+      "vi": "Đoán đều giữa hai lớp có accuracy kỳ vọng bằng 0,5. Không có quy tắc chung ấn định 0,6 là mức tốt. Chẳng hạn, nếu một lớp chiếm 90% thì luôn đoán lớp đó đã đạt 0,9."
+    }
+  },
+  {
+    "id": "de_0051",
+    "page": 51,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying regression and trying to predict the number of goals scored by football players. You have four predictors, and you want to find out which one is the most important in the decision tree model you created. You have information about at which depth in the tree each predictor appeared first:\n\n- Goals scored last year: depth 0.\n- Goals scored in pre-season: depth 1.\n- Assists last year: depth 2.\n- Salary: depth 3.\n\nWhat is the most important predictor?",
+      "vi": "Bạn dùng hồi quy để dự đoán số bàn thắng của cầu thủ bóng đá và muốn tìm biến quan trọng nhất trong bốn biến dự báo của cây quyết định. Độ sâu xuất hiện lần đầu của các biến như sau.\n\n- Số bàn thắng năm ngoái ở độ sâu 0.\n- Số bàn thắng trước mùa giải ở độ sâu 1.\n- Số kiến tạo năm ngoái ở độ sâu 2.\n- Lương ở độ sâu 3.\n\nBiến nào quan trọng nhất?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Assists last year",
+          "vi": "Số kiến tạo năm ngoái"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Salary",
+          "vi": "Lương"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Goals scored in pre-season",
+          "vi": "Số bàn thắng trước mùa giải"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Goals scored last year",
+          "vi": "Số bàn thắng năm ngoái"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Using the first split depth as the criterion gives D. Last year’s goals are used at depth 0, affecting the entire sample. Ranking features by total weighted error reduction would require the contributions of all splits for each feature, which the first depth alone cannot establish.",
+      "vi": "Theo độ sâu xuất hiện đầu tiên, số bàn thắng năm ngoái đứng đầu vì được dùng tại nút gốc (độ sâu 0), nơi tách toàn bộ dữ liệu. Đó là cơ sở để chọn D. Nếu đo tầm quan trọng bằng tổng mức giảm sai số có trọng số, cần cộng đóng góp của mọi nút dùng từng biến. Chỉ biết vị trí xuất hiện đầu tiên thì chưa xếp hạng được theo tiêu chí này."
+    }
+  },
+  {
+    "id": "de_0052",
+    "page": 52,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying hierarchical clustering and want to find the dissimilarity value between two clusters using single linkage. You get the following values for pairwise dissimilarities between the points of the clusters: 1, 4, 5, 2. What is the dissimilarity value?",
+      "vi": "Bạn đang phân cụm phân cấp và muốn tính độ bất tương đồng giữa hai cụm theo liên kết đơn (single linkage). Các độ bất tương đồng giữa từng cặp điểm thuộc hai cụm lần lượt là 1, 4, 5, 2. Độ bất tương đồng giữa hai cụm bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "1",
+          "vi": "1"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "2",
+          "vi": "2"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "en": "5",
+          "vi": "5"
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Single linkage uses the smallest dissimilarity between a point in one cluster and a point in the other. Here min(1, 4, 5, 2) = 1.",
+      "vi": "Liên kết đơn dùng khoảng cách nhỏ nhất giữa một điểm của cụm này và một điểm của cụm kia. Do đó min(1, 4, 5, 2) = 1."
+    }
+  },
+  {
+    "id": "de_0053",
+    "page": 53,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are working on a project that involves using a recurrent neural network (RNN) to generate music based on various genres. The model creates cohesive short pieces but struggles to maintain thematic consistency in longer compositions. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn dùng mạng hồi tiếp (RNN) để tạo nhạc thuộc nhiều thể loại. Mô hình tạo được các đoạn ngắn mạch lạc nhưng khó duy trì chủ đề nhất quán trong tác phẩm dài. Nên làm gì để cải thiện mô hình?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Add attention mechanisms to enhance the model’s focus on long-term musical patterns.",
+          "vi": "Thêm cơ chế chú ý để mô hình tập trung tốt hơn vào các mẫu âm nhạc dài hạn."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Apply data augmentation by transposing musical pieces.",
+          "vi": "Tăng cường dữ liệu bằng cách chuyển giọng các bản nhạc."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Limit the length of music pieces generated by the model.",
+          "vi": "Giới hạn độ dài bản nhạc do mô hình tạo ra."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Increase the size of the hidden state in the RNN.",
+          "vi": "Tăng kích thước trạng thái ẩn của RNN."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Attention lets the network access relevant earlier states directly. This helps it maintain relationships between distant passages of a long composition.",
+      "vi": "Cơ chế chú ý cho phép mạng truy cập trực tiếp các trạng thái trước đó liên quan đến chủ đề đang phát triển. Nhờ vậy mô hình có thể duy trì quan hệ dài hạn giữa các đoạn cách xa nhau."
+    }
+  },
+  {
+    "id": "de_0054",
+    "page": 54,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "Your team is involved in an advanced driver-assistance systems (ADAS) research project using deep learning. The goal is to develop a predictive model that not only reacts to immediate road conditions but also anticipates potential hazards based on traffic patterns, pedestrian behavior, and environmental factors. Which of the following should you use to optimize the system?",
+      "vi": "Nhóm bạn nghiên cứu hệ thống hỗ trợ lái xe nâng cao (ADAS) bằng học sâu. Mô hình cần phản ứng với điều kiện đường hiện tại và dự báo nguy cơ dựa trên quy luật giao thông, hành vi người đi bộ và yếu tố môi trường. Nên dùng phương án nào để tối ưu hệ thống?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "A feedforward vanilla neural network",
+          "vi": "Mạng nơ-ron truyền thẳng cơ bản"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "A recurrent neural network (RNN)",
+          "vi": "Mạng nơ-ron hồi tiếp (RNN)"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "A convolutional neural network (CNN)",
+          "vi": "Mạng nơ-ron tích chập (CNN)"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "A multimodal deep-learning system",
+          "vi": "Hệ thống học sâu đa phương thức"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "A multimodal model can combine images, motion sequences, sensor readings and environmental data to assess current conditions and anticipate how hazards may develop.",
+      "vi": "Hệ thống đa phương thức có thể kết hợp ảnh, chuỗi chuyển động, dữ liệu cảm biến và thông tin môi trường để đánh giá đồng thời hiện trạng và diễn biến nguy cơ."
+    }
+  },
+  {
+    "id": "de_0055",
+    "page": 55,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are working on a project to develop an adaptive AI scriptwriter using a transformer model. The model needs to create dialogues for various film genres. While it excels in generating short dialogues, it struggles to maintain genre-specific tones and themes in longer scripts. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn phát triển công cụ AI viết kịch bản bằng Transformer để tạo lời thoại cho nhiều thể loại phim. Mô hình viết tốt các đoạn hội thoại ngắn nhưng khó giữ giọng điệu và chủ đề đặc trưng của thể loại trong kịch bản dài. Nên làm gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Implement genre-specific token embeddings.",
+          "vi": "Dùng véc-tơ nhúng token đặc trưng cho từng thể loại."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Increase the number of encoder-decoder layers.",
+          "vi": "Tăng số lớp mã hóa và giải mã."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Expand the training dataset with more diverse script genres.",
+          "vi": "Mở rộng tập huấn luyện với các thể loại kịch bản đa dạng hơn."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Introduce a reinforcement learning layer.",
+          "vi": "Thêm một lớp học tăng cường."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Encoding the genre in the input embeddings gives the model a conditioning signal throughout generation. It can use that information to maintain the appropriate tone and themes across a long script.",
+      "vi": "Đưa thông tin thể loại vào biểu diễn đầu vào tạo tín hiệu định hướng cho quá trình sinh lời thoại. Mô hình có thể dựa vào tín hiệu này xuyên suốt kịch bản để giữ giọng điệu và chủ đề nhất quán."
+    }
+  },
+  {
+    "id": "de_0056",
+    "page": 56,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying the K-nearest neighbors classifier on a dataset with two classes. You want to pick a value for K such that there will be no ties in the “majority vote” between the neighbors, so that you can pick the corresponding class without randomness. What value should you pick for K?",
+      "vi": "Bạn dùng bộ phân loại K láng giềng gần nhất cho tập dữ liệu hai lớp. Bạn muốn tránh hòa phiếu khi các láng giềng bỏ phiếu theo đa số để có thể chọn lớp mà không cần phân xử ngẫu nhiên. Nên chọn K bằng bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "3",
+          "vi": "3"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "4",
+          "vi": "4"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "6",
+          "vi": "6"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "12",
+          "vi": "12"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "images": [],
+    "solution": {
+      "en": "With one equal vote per neighbor, a tie between two classes requires an even number of votes. Only K = 3 is odd among the four choices.",
+      "vi": "Khi mỗi láng giềng có một phiếu, hai lớp chỉ có thể hòa nếu số phiếu là số chẵn. Trong bốn lựa chọn, chỉ có K = 3 là số lẻ."
+    }
+  },
+  {
+    "id": "de_0057",
+    "page": 57,
+    "section": 1,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You’re working on an innovative project to develop an AI-based personal fitness assistant using a neural network that is designed to cater to a wide range of body types and fitness levels. However, the model tends to overfit to the most frequently represented user profiles in the training data, limiting its effectiveness for users with unique or less common fitness needs. Which action should you take to improve the model’s performance?",
+      "vi": "Bạn đang phát triển trợ lý tập luyện cá nhân bằng mạng nơ-ron cho nhiều vóc dáng và trình độ thể lực. Mô hình có xu hướng quá khớp với các kiểu người dùng phổ biến trong tập huấn luyện, làm giảm hiệu quả với những người có nhu cầu ít gặp. Nên làm gì?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "Use dropout in alternating layers.",
+          "vi": "Dùng dropout ở các lớp xen kẽ."
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "Apply noise injection in the input data.",
+          "vi": "Thêm nhiễu vào dữ liệu đầu vào."
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "Integrate weight constraint regularization.",
+          "vi": "Thêm chính quy hóa bằng ràng buộc trọng số."
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "Implement a data augmentation strategy.",
+          "vi": "Triển khai chiến lược tăng cường dữ liệu."
+        }
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Targeted augmentation gives underrepresented profiles more valid examples in training. Dropout and weight constraints can reduce overfitting generally, but they do not directly address the lack of examples for rare profiles.",
+      "vi": "Tăng cường dữ liệu có mục tiêu cho nhóm ít xuất hiện giúp mô hình tiếp xúc với nhiều biến thể hợp lệ của các hồ sơ hiếm. Dropout và ràng buộc trọng số có thể giảm quá khớp chung nhưng không trực tiếp bù sự thiếu đại diện."
+    }
+  },
+  {
+    "id": "de_0058",
+    "page": 58,
+    "section": 0,
+    "adapted": false,
+    "type": "single",
+    "prompt": {
+      "en": "You are applying regression with decision trees, and you want to test the results with bagging. You bootstrap four samples and, after running the algorithm on them, you get the following predictions for the current observation: 32, 34, 24, and 30. What value will you predict for the current observation?",
+      "vi": "Bạn thực hiện hồi quy bằng cây quyết định và muốn thử bagging. Bạn tạo bốn mẫu bootstrap và thu được bốn dự đoán cho quan sát hiện tại là 32, 34, 24 và 30. Giá trị dự đoán cuối cùng là bao nhiêu?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "en": "24",
+          "vi": "24"
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "en": "30",
+          "vi": "30"
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "en": "32",
+          "vi": "32"
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "en": "34",
+          "vi": "34"
+        }
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "images": [],
+    "solution": {
+      "en": "Regression bagging averages the tree predictions. The result is (32 + 34 + 24 + 30)/4 = 120/4 = 30.",
+      "vi": "Trong hồi quy, bagging lấy trung bình cộng dự đoán từ các cây. Kết quả là (32 + 34 + 24 + 30)/4 = 120/4 = 30."
+    }
+  }
+]

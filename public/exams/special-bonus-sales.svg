@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="362" viewBox="0 0 640 362" role="img" aria-labelledby="title">
+  <title id="title">Ice cream sales by temperature · Doanh số kem theo nhiệt độ</title>
+  <rect width="640" height="362" fill="white"/>
+  <path d="M80 32H604 M80 100H604 M80 168H604 M80 236H604 M135 32V304 M190 32V304 M245 32V304 M300 32V304 M355 32V304 M410 32V304 M465 32V304 M520 32V304 M575 32V304" stroke="#e0e8e6" fill="none"/>
+  <path d="M80 32V304H604" fill="none" stroke="#54736c" stroke-width="2"/>
+  <g fill="#203f39" font-size="18" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text transform="translate(44 168) rotate(-90)">Sales · Doanh số ($)</text>
+    <text x="342" y="339">Temperature · Nhiệt độ (°C)</text>
+  </g>
+  <path d="M116 261L588 81" stroke="#a8692c" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#216d5a" stroke="white" stroke-width="1.5">
+    <circle cx="147" cy="248" r="6"/>
+    <circle cx="211" cy="235" r="6"/>
+    <circle cx="239" cy="196" r="6"/>
+    <circle cx="281" cy="198" r="6"/>
+    <circle cx="307" cy="169" r="6"/>
+    <circle cx="330" cy="164" r="6"/>
+    <circle cx="350" cy="169" r="6"/>
+    <circle cx="373" cy="166" r="6"/>
+    <circle cx="452" cy="127" r="6"/>
+    <circle cx="470" cy="152" r="6"/>
+    <circle cx="497" cy="121" r="6"/>
+    <circle cx="583" cy="93" r="6"/>
+  </g>
+</svg>
